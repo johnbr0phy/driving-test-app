@@ -22,7 +22,7 @@ const statePractice = stateVariants("notary").map((exam) => ({
 }));
 // Versions that mix general questions with the state's own law (every state but CA and NY).
 const mixedCount = stateVariants("notary").filter((exam) => exam.stateQuestionCount).length;
-const examStatesAnswer = `As of December 2026, ${statePractice.length} states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois, New Jersey and Arizona. Others require only training or no test. The exam content is the general notary law in this bank plus your state's own rules on fees, terms, the journal and remote notarization.`;
+const examStatesAnswer = `As of December 2026, ${statePractice.length} states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois, New Jersey and Arizona. Others require only training or no test. Virginia adds a required course and written exam on July 1, 2027. The exam content is the general notary law in this bank plus your state's own rules on fees, terms, the journal and remote notarization.`;
 const myStateAnswer = `California and New York have their own versions here, each written only from that state's own notary law and official study booklet. ${mixedCount} more states that test notaries have versions that mix general notary questions with questions on that state's own law. Choose your state on the dashboard. For every other state, this bank covers the principles every state tests and flags where states differ. Study it first, then read your state's notary handbook for its specific numbers. No question in the general bank states one state's rule as if it applied everywhere.`;
 
 const siteUrl = SITE_URL;
@@ -117,7 +117,7 @@ const jsonLd = {
           name: "Is the Tigertest notary practice test free?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
+            text: "Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
           },
         },
       ],
@@ -328,7 +328,7 @@ export default function NotaryLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the Tigertest notary practice test free?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
+              Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
             </p>
           </div>
         </div>

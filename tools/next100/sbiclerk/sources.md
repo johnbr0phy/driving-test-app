@@ -68,3 +68,7 @@ unique solution.
 ## Unverified
 - Exact Prelims days (26 and 27 September 2026) are from secondary reports only.
 - Five options per question is past-paper practice, not in the advertisement.
+
+## Official recheck for 2027
+
+- 2027-01-01: SBI, Junior Associates advertisement CRPD/CR/2026-27/17, https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf: 30/35/35 questions, 20 minutes each, 100 marks, 1/4 penalty, no minimum marks, about 10 times vacancies. Matches; no 2027 advertisement yet.

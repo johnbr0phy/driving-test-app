@@ -164,3 +164,7 @@ details (GVC, PDRA, operational authorisations) beyond the point that flying out
 needs CAA authorisation, Flight Restriction Zone dimensions (the Code points to maps), the 2028
 changes to legacy A2 aircraft and Remote ID beyond one dated fact, and weather or battery numbers
 not in an official text (wind limits are the manufacturer's).
+
+## Official recheck for 2027
+
+- CAA Drone Code, Flyer ID test and A2 CofC pages and UAS.OPEN.030, fetched 2027-01-01: C class drones treated as UK class until 31 December 2027; 40 questions, pass mark 30; A2 exam at least 30 questions, 75%.

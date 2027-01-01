@@ -83,7 +83,7 @@ const jsonLd = {
           name: "What score do you need to pass the MPJE?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A scaled score of 75 on a scale of 0 to 100. A scaled 75 is not the same as answering 75% of the questions correctly. The 75% line on the practice tests here is only a target to aim for.",
+            text: "NABP reports the MPJE only as pass or fail. Its current candidate bulletin says you will not receive a scaled score, and it does not give a percentage to aim for. The 75% line on the practice tests here is only a target to aim for.",
           },
         },
         {
@@ -290,7 +290,7 @@ export default function MpjeLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What score do you need to pass the MPJE?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              A scaled score of 75 on a scale of 0 to 100. A scaled 75 is not the same as answering 75% of the questions correctly. The 75% line on the practice tests here is only a target to aim for.
+              NABP reports the MPJE only as pass or fail. Its current candidate bulletin says you will not receive a scaled score, and it does not give a percentage to aim for. The 75% line on the practice tests here is only a target to aim for.
             </p>
           </div>
           <div>

@@ -69,3 +69,7 @@ National items left out because they conflict with Texas law or a Texas item cov
 | SECTX-TXUSE-004 | Penal Code 9.41(a) |
 | SECTX-TXUSE-005 | Penal Code 9.43 |
 | SECTX-TXUSE-006 | Penal Code 9.03 |
+
+## Official recheck for 2027
+
+- 

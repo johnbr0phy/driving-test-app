@@ -143,3 +143,7 @@ added. Texts re-read 2026-11-25 for this rewrite:
   Crossing sign at least 100 m ahead; 4.2.7 hatching between opposing flows above 80 km/h; 4.6.1
   speed measurement markings; 4.6.2 spacing reduced toward the curve; 4.6.5.1 broken white line
   for part-time bus lanes; 3.2.42 End plate at the end of a clearway.
+
+## Official recheck for 2027
+
+- 2027-01-01: driving school regulation read in Arabic; no official count, time or pass mark could be opened. Source: https://www.uqn.gov.sa/details?p=18426

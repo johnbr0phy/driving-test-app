@@ -117,8 +117,7 @@ const contentAreas = [
 
 // From the NCK's 2026 and 2027 schedule (checked November 2026).
 const series = [
-  { name: "November 2026", papers: "12 Nov (KRCHN), 13 Nov (BScN, KRN/M)", results: "11 December 2026" },
-  { name: "May 2027", papers: "20 May (KRCHN), 21 May (BScN, KRN/M)", results: "Set by the Council" },
+  { name: "May 2027", papers: "20 May (KRCHN), 21 May (BScN, KRN/M)", results: "30 June 2027" },
 ];
 
 export default function KenckLandingPage() {

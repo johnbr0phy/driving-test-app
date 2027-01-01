@@ -86,3 +86,7 @@ Checked 2026-11-04.
 - Duplicate scan: stems compared (token overlap) against every bank in data/ and data/v2; items
   close to nbdhe (stages of change), nasm-cpt (protein RDA), uknmc (NG placement), phr (halo
   effect) and aswb-clinical (zero-based budget) were replaced.
+
+## Official recheck for 2027
+
+- Commission on Dietetic Registration, Registered Dietitian Examination Test Specifications January 1, 2027 to December 31, 2031, https://www.cdrnet.org/vault/2459/web//2027-2031%20RD%20Test%20Specifications%20and%20Expanded%20Study%20Outline.pdf, Exam FAQ 2025 and https://www.cdrnet.org/rdexamoverview, fetched 2027-01-01: domains 23/22/40/15 percent, 125 to 145 questions (25 pretest), 3 hours, pass 25 on 1 to 50, eight lifetime attempts for those first eligible from 2027-01-01. Page and test weights already follow it.

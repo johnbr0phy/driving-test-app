@@ -162,3 +162,7 @@ commercial practice site. Checked 2026-11-06 unless noted.
   fire extinguisher, as cited.
 - Kept clear of `cpr`, `ukfaw`, `casfa`, `aufirstaid` stems (all English; scenarios and wording
   here are Hungarian and Hungary-specific: KRESZ 58. §, Btk., 104, Rautek grip, 250 mg aspirin).
+
+## Official recheck for 2027
+
+- 31/1992. (XII. 19.) NM decree (net.jogtar.hu docid=99200031.nm, text of 2024-09-01) and Magyar Vöröskereszt exam rules (voroskereszthajdu.hu copy and the 2022 extract on voroskereszt.hu), fetched 2027-01-01: 2 to 4 candidates, one-rescuer CPR, patient check, recovery position, A and B tasks from one drawn card, megfelelt or nem felelt meg, no question count or pass mark. Unchanged.

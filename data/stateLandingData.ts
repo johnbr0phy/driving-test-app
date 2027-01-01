@@ -64,7 +64,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "",
     retakeInfo: "Teens get three attempts to pass the test within 12 months.",
-    handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
+    handbookUrl: "https://azdot.gov/mvd/services/driver-services/tests-manuals-and-driving-schools/manuals",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
       "Arizona driver licenses do not expire until age 65.",
@@ -252,7 +252,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Illinois requires permit holders under 18 to hold their permit for at least 9 months before testing.",
       "Drivers under 18 cannot drive between 10:00 PM (11:00 PM on weekends) and 6:00 AM.",
-      "All Illinois drivers must pass a vision screening at each license renewal."
+      "Illinois drivers must pass a vision screening when they renew a license in person at a DMV."
     ],
     neighboringSlugs: ["indiana", "wisconsin", "iowa", "missouri", "kentucky"],
     onlineTestInfo: ""
@@ -290,7 +290,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Kansas Driving Handbook",
     notableRules: [
       "Restricted license holders who are 16 may drive anywhere only from 5 a.m. to 9 p.m.; 15-year-olds may drive only to or from work, school or religious activities, or with a licensed adult.",
-      "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading."
+      "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading.",
+      "Kansas bans handheld phone use in active school zones and in signed construction zones while workers are present. Officers give warnings until July 1, 2027."
     ],
     neighboringSlugs: ["nebraska", "missouri", "oklahoma", "colorado"],
     onlineTestInfo: "Yes. Kansas offers a web-based written test at ks.knowtodrive.com. The in-office test is still available."
@@ -342,7 +343,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test."
+      "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test.",
+      "The Maryland knowledge test now includes questions on motorcycle safety awareness."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "No. The Maryland knowledge test is taken at an MVA office."
@@ -379,7 +381,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota prohibits all cell phone use (handheld and hands-free) for drivers under 18.",
       "Provisional license holders under 18 cannot drive between midnight and 5:00 AM for the first 6 months.",
-      "Minnesota requires permit holders under 18 to hold the permit for at least 6 months and complete 50 hours of supervised driving (40 if a parent takes the parent class), 15 of them at night."
+      "Minnesota requires permit holders under 18 to hold the permit for at least 6 months and complete 50 hours of supervised driving (40 if a parent takes the parent class), 15 of them at night.",
+      "Since January 1, 2027, Minnesota law requires the knowledge test to cover work zone safety."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Partly. Approved third-party proctors give the Class D knowledge test at their own sites, and DVS exam stations give it too. It is not taken at home."
@@ -392,7 +395,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Mississippi allows learner's permits at age 15 with parental consent.",
       "For the first 6 months, license holders under 18 may drive unsupervised only from 6:00 AM to 10:00 PM Sunday to Thursday and 6:00 AM to 11:30 PM Friday and Saturday.",
-      "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license."
+      "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license.",
+      "From July 1, 2027, you must show proof of a completed certified driver education course to get a regular Class R license."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
     onlineTestInfo: "No. All knowledge exams must be taken in person."
@@ -543,11 +547,12 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   OH: {
     retakeWaitTime: "1 day",
     retakeInfo: "If you fail the Ohio knowledge test, you must wait at least 24 hours before you retest.",
-    handbookUrl: "https://www.bmv.ohio.gov/dl-manuals.aspx",
+    handbookUrl: "https://www.bmv.ohio.gov/forms-general.aspx",
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
       "Temporary permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
-      "Probationary license holders may not drive between midnight and 6 a.m. or carry more than one non-family passenger, unless a parent or guardian is with them."
+      "Probationary license holders may not drive between midnight and 6 a.m. or carry more than one non-family passenger, unless a parent or guardian is with them.",
+      "Since March 20, 2026, license applicants under 21, not only those under 18, must complete an approved driver training course."
     ],
     neighboringSlugs: ["michigan", "indiana", "kentucky", "west-virginia", "pennsylvania"],
     onlineTestInfo: "Yes. You can take the knowledge test through Ohio BMV Online Services. Applicants aged 15 and a half to 18 need a supervising adult present, and some applicants must test in person."
@@ -590,9 +595,9 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     onlineTestInfo: "No. The Pennsylvania knowledge test is given at PennDOT Driver License Centers."
   },
   RI: {
-    retakeWaitTime: "",
-    retakeInfo: "",
-    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/licenses-permits/drivers-manual",
+    retakeWaitTime: "8 days",
+    retakeInfo: "If you fail the knowledge exam, you must wait at least 8 days before you retake it.",
+    handbookUrl: "https://dmv.ri.gov/licenses-permits-ids/permits-tests/operator-manuals",
     handbookName: "Rhode Island Driver's Manual",
     notableRules: [
       "Rhode Island requires learner's permit holders to be at least 16 years old.",
@@ -634,7 +639,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Tennessee requires permit holders to hold the permit for at least 180 days before taking the road test.",
       "Intermediate restricted license holders under 18 cannot drive between 11:00 PM and 6:00 AM.",
-      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18."
+      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18.",
+      "Since January 1, 2027, a Tennessee license earned with the written test in a language other than English lasts 36 months and cannot be renewed. To get another license you must pass the written test in English."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
     onlineTestInfo: "Yes, for ages 15 to 17. A parent or legal guardian proctors the online test at home. Everyone else tests at a Driver Services Center."
@@ -693,14 +699,15 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   WA: {
     retakeWaitTime: "",
-    retakeInfo: "If you do not pass, there may be a waiting period before you can retest. Ask your testing location.",
+    retakeInfo: "If you fail the Washington knowledge test, wait at least 4 hours before your second attempt. From the third attempt on, you may test once per day.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington requires an intermediate license (IDL) for all new drivers under 18, with passenger and nighttime restrictions.",
       "Permit holders must hold the permit for at least 6 months and complete approved driver training.",
       "Washington requires a minimum of 50 hours of supervised driving practice (10 at night).",
-      "Since November 1, 2026, first-time Washington license applicants under 25 must pass a free online work zone and first responder safety course to get their license."
+      "Since November 1, 2026, first-time Washington license applicants under 25 must pass a free online work zone and first responder safety course to get their license.",
+      "Since January 1, 2027, 18-year-olds applying for their first Washington license must complete driver education. The rule extends one age a year until it covers everyone under 22 in 2030."
     ],
     neighboringSlugs: ["oregon", "idaho", "alaska", "hawaii"],
     onlineTestInfo: "Schedule the Washington knowledge test at a driver training and testing location."

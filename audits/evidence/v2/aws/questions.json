@@ -1,0 +1,142 @@
+{
+  "bank": "data/v2/aws/questions.json",
+  "sources": "tools/aws/sources.md",
+  "items": {
+    "AWS-D-023": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Enterprise Support: designated TAM and 15-minute production-critical response",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Enterprise Support",
+          "quote": "A designated Technical Account Manager (TAM). Up to 15 minute production-critical case response."
+        },
+        {
+          "claim": "Business Support+ engages within 30 minutes for business critical cases",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Business Support+",
+          "quote": "Less than 30 minutes human engagement for business critical system down cases."
+        },
+        {
+          "claim": "Price order: Business Support+ $29, Enterprise $5k, Unified Operations $50k a month, so Enterprise is the cheapest that qualifies",
+          "url": "https://aws.amazon.com/premiumsupport/pricing/",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Plan comparison",
+          "quote": "Minimum spend $29/month per account $5k/month $50k/month"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f70a6b0ee9622b217ac7950018a0afb05844f233a2c9a1e5e79661f181df528",
+        "reviewer": "source-reader-2027-world",
+        "reason": "AWS gives Enterprise Support a designated TAM and a 15-minute target, at $5k a month. Business Support+ is cheaper but 30 minutes with no designated TAM, Basic has no technical cases, and Unified Operations qualifies but starts at $50k.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html": "ed748d048a5cbe58bc3479d0dd63841bdd1db6e9876f30bca33f9f796bd5a280",
+        "https://aws.amazon.com/premiumsupport/pricing/": "f98a7bea3ca823ef936da238ccc0c60d07c5d4ae9d4a1c3f12e0d6954fba8fd0"
+      }
+    },
+    "AWS-D-032": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Basic Support comes with every account",
+          "url": "https://aws.amazon.com/premiumsupport/plans/",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Basic Support",
+          "quote": "Basic Support included for all AWS customers"
+        },
+        {
+          "claim": "It covers customer service, documentation and re:Post",
+          "url": "https://aws.amazon.com/premiumsupport/plans/",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Basic Support",
+          "quote": "Customer Service and Communities - 24/7 access to customer service, documentation, whitepapers, and AWS re:Post."
+        },
+        {
+          "claim": "It covers the core Trusted Advisor checks",
+          "url": "https://aws.amazon.com/premiumsupport/plans/",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Basic Support",
+          "quote": "AWS Trusted Advisor - Core checks"
+        },
+        {
+          "claim": "The other plans have a minimum monthly charge",
+          "url": "https://aws.amazon.com/premiumsupport/pricing/",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Plan comparison",
+          "quote": "Minimum spend $29/month per account $5k/month $50k/month"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d0063ad8a7fd34500f86e194e3c329013eae345baa919e88a7a1cccb385ab4ae",
+        "reviewer": "source-reader-2027-world",
+        "reason": "AWS says Basic Support is included for all customers, and its page lists customer service, documentation, re:Post, Health and core Trusted Advisor checks. The other three plans have minimum charges of $29, $5k and $50k a month.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://aws.amazon.com/premiumsupport/plans/": "95e40f493a8a71e1da8d2a83ade7f02b136d382dcd9a21cc602434d24cb02aea",
+        "https://aws.amazon.com/premiumsupport/pricing/": "f98a7bea3ca823ef936da238ccc0c60d07c5d4ae9d4a1c3f12e0d6954fba8fd0"
+      }
+    },
+    "AWS-T2-062": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "One bill for accounts with the same seller of record (SOR)",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Benefits",
+          "quote": "You get one bill for multiple accounts in the same SOR"
+        },
+        {
+          "claim": "Combined usage and discounts",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Benefits",
+          "quote": "You can combine the usage across all accounts in the organization. This shares the volume pricing discounts, Reserved Instance discounts, and Savings Plans."
+        },
+        {
+          "claim": "Support is separate",
+          "url": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidatedbilling-support.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Support charges",
+          "quote": "Each account subscribes independently."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4f9ebd028f86614379aa75f5ab42a0e900b2c673762adb51bb0c5603924790a4",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "Read both AWS billing pages whole. The benefits list names one bill for accounts in the same seller of record, which the stem specifies for all 15 accounts, and combined usage that shares volume pricing, Reserved Instance and Savings Plans discounts: options 1 and 3. Free Business Support+ fails: the Support page says fees are calculated per member account and each account subscribes independently. Automatic rightsizing is not among the listed benefits. Bills per IAM user fail because billing is by account, paid by the management account. The Enterprise aggregated billing option does not make Support a part of consolidated billing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidated-billing.html": "a6506e212ee62562688bf2d9f7a4d1b0dfd59d71457b2972b9cc1994b125ec71",
+        "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/consolidatedbilling-support.html": "6a1c962e283075f2f996782318d217fbcfb0743f90690c287c4f6e25c514bdfd"
+      }
+    }
+  }
+}

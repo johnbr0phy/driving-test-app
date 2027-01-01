@@ -125,3 +125,7 @@ Checked and left alone: individual A&S required provisions in 33-15-4 (grace 7/1
 | healthProvisions | 15 | 1 | 16 |
 | healthPolicyTypes | 16 | 4 | 20 |
 | Total | 95 | 55 | 150 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, West Virginia handbook https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124900.pdf and outlines https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124901.pdf, fetched 2027-01-01: 90 questions, 120 minutes, scaled 70 for each exam, weights unchanged. The outline headings total 89 and 91. No change.

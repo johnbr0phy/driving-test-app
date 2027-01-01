@@ -121,3 +121,7 @@ the CELI 2 i sheet above and the generic extract, which agree.
 - Usage where standard Italian accepts two forms (for example congiuntivo or indicativo after
   "penso che" in informal speech, "a me mi"): each grammar item has exactly one form accepted in
   standard written Italian.
+
+## Official recheck for 2027
+
+- CVCL, Università per Stranieri di Perugia, CELI 2 scoring (https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-2-valutazione.pdf) and exam description (https://www.unistrapg.it/sites/default/files/docs/certificazioni/celi-2-descrizione-prova.pdf), read 2027-01-01: written part 120 points, 72 to pass; oral 40 points, 22 to pass; whole exam 94 of 160; grades A to E; oral 10 to 12 minutes. 2027 calendar read the same day. Unchanged.

@@ -190,3 +190,7 @@ recognition items are written as situations in words (no images). Checked 2026-1
   RTE-010. HRS-017 distractor fixed (1 hour without a break is also lawful). New facts: AdBlue
   freezes at about -11 C and its tank and lines are heated; multi-circuit protection valve; a
   retarder brakes only the drive axle (risk on ice); low W-grade oil for cold starts.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: Traficom news of November 10, 2026 and its customer tips page on the 2027 service network, and regulation TRAFICOM/523973/03.04.03.00/2019 (PDF). Repair 2027-01-01: Updated where the theory test is taken: three companies at new Traficom service points from January 2027, in supervised group sessions, and replaced a dead Traficom link.

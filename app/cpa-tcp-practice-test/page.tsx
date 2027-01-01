@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "CPA TCP Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free CPA Exam TCP practice: 200 original multiple-choice questions on the AICPA's 2026 Tax Compliance and Planning blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam TCP practice: 200 original multiple-choice questions on the AICPA's 2027 Tax Compliance and Planning blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Tax Compliance and Planning (TCP) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 TCP blueprint. Four 50-question mock tests weighted like the real section's four content areas, and six training sets covering individual tax planning, gift tax and personal financial planning, C corporations, trusts and exempt organizations, S corporations and partnerships, entity tax planning, and property transactions.";
+  "Free practice for the Tax Compliance and Planning (TCP) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2027 TCP blueprint. Four 50-question mock tests weighted like the real section's four content areas, and six training sets covering individual tax planning, gift tax and personal financial planning, C corporations, trusts and exempt organizations, S corporations and partnerships, entity tax planning, and property transactions.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA TCP section?",
-    a: "Tax Compliance and Planning (TCP) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits TCP into four content areas: tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). The AICPA's summary of 2027 changes lists no revisions to TCP.",
+    a: "Tax Compliance and Planning (TCP) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2027 blueprint splits TCP into four content areas: tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). The AICPA's summary of 2027 changes lists no revisions to TCP.",
   },
   {
     q: "How many questions are on TCP and what score do I need?",
@@ -170,7 +170,7 @@ export default function CpaTcpLandingPage() {
                 Built on the AICPA&apos;s TCP Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of TCP&apos;s four content areas a range, and the 2027 blueprint leaves TCP unchanged. Each mock test here sits at the middle of those ranges, so individuals and entity compliance make up 35 of every 50 questions. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint, in effect since January 1, gives each of TCP&apos;s four content areas a range. TCP is unchanged from 2026. Each mock test here sits at the middle of those ranges, so individuals and entity compliance make up 35 of every 50 questions. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

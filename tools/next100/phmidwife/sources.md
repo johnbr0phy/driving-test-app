@@ -134,3 +134,7 @@ Checked by script against every `data/*-questions.json`, every `data/v2` bank an
 `tools/next100/ph*/q_*.py` (phnle in particular) for near-duplicate stems. Facts used in phnle's
 maternal, CHN, growth and professional files were avoided (see the comment at the top of each
 `q_*.py`).
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/12%20-%20APR2026%20MIDWIVES%20tacloban.pdf, fetched 2027-01-01: April 22 and 23 and November 6 and 7. The revised April 2026 program (five subjects, two hours each, two days, no calculators) and RA 7392 section 16 (75%, none under 50%) match. No change.

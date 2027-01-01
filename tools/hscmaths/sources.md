@@ -44,3 +44,7 @@
   trigonometry and statistics answer is computed in its `q_*.py`.
 - Normal distribution percentages use the 68-95-99.7 rule only (no z-tables), as Standard 2 does.
 - 200 items: 80 in the two tests, 120 drill-only (20 per drill). All original.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: NESA Mathematics Standard 11-12 (2024) assessment and HSC examinations pages.

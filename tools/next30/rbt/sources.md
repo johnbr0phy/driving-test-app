@@ -70,3 +70,7 @@ remains original. Sources read on 2026-12-12:
   records; 2.03 improve from supervisor feedback; 2.05 restrictive procedures only in a documented plan;
   2.09 no identifying client information, including photos, on social media; 3.04 self-reporting within
   30 days.
+
+## Official recheck for 2027
+
+- Behavior Analyst Certification Board, RBT Handbook (Updated 1/2027), https://www.bacb.com/wp-content/uploads/2026/12/RBTHandbook_261215-2-a.pdf, and Recent and Upcoming Changes, https://www.bacb.com/upcoming-changes/, fetched 2027-01-01: 85 questions (75 scored), 90 minutes, 43 tasks, areas 13/8/19/14/10/11, 3rd ed. outline, 5% monthly supervision, 12 PDUs per 2-year cycle; Australian residents can no longer apply but can maintain certification. No change needed.

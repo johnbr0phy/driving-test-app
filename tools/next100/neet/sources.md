@@ -64,3 +64,11 @@ Checked 1 November 2026. All official documents were downloaded from the links o
 - Score is percent correct; +4/-1 marking is explained, not applied.
 - Original questions only, written to the NCERT class 11 and 12 content named in the NMC syllabus. No past NEET
   paper, NTA sample or coaching-app item was used. Every numeric answer is computed by an assert in the source file.
+
+## Official recheck for 2027
+
+- 2027-01-01: NTA, NEET (UG) 2026 bulletin (https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf) matches all stated 2026 figures; https://nta.gov.in/exams/neet/ says the 2027 dates, mode, duration, marking and languages are yet to be published; newsonair.gov.in reports the minister announcing computer based mode from 2027.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now says the 2027 mode, duration and marking are not published and that a computer based test is planned. Source: https://nta.gov.in/exams/neet/

@@ -87,3 +87,7 @@ All checked 2026-11-01.
 - Review pass (2026-11-01): 38 more items rewritten for overlap with the India banks as they then stood (same fact
   asked either way round, or same numbers), plus two ambiguity fixes (Farmer : Field :: Sailor : ? had Sea as an
   option; 1 GB = ? MB had 1000 as an option).
+
+## Official recheck for 2027
+
+- 

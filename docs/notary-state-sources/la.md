@@ -11,9 +11,9 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 | Fact | Value | Source |
 |---|---|---|
 | Exam provider | Louisiana Secretary of State (Notary Division), statewide standards set with the courts; exams given at regional testing centers | R.S. 35:191.1; SOS press release 11/13/2024, https://legis.la.gov/legis/Law.aspx?d=207697 |
-| Format | Written examination given at least twice a year, after a pre-assessment test with no minimum score; computer-based from spring 2025, at LSU Baton Rouge | R.S. 35:191(C); SOS press release 11/13/2024, https://legis.la.gov/legis/LawPrint.aspx?d=92603 |
+| Format | Written examination given at least twice a year, after a pre-assessment test with no minimum score; computer-based, 4 hours, at LSU Baton Rouge; a scaled score of 70 out of 100 passes | R.S. 35:191(C); SOS press release 11/13/2024, https://legis.la.gov/legis/LawPrint.aspx?d=92603 |
 | Required course | None required by statute; SOS may set up an education program | R.S. 35:191.1, https://legis.la.gov/legis/Law.aspx?d=207697 |
-| Study source | SOS study guide ($100) listing the sources of exam questions; 2025 edition used for 2025 exams | R.S. 35:191.1; SOS press release 11/13/2024, https://legis.la.gov/legis/Law.aspx?d=207697 |
+| Study source | SOS study guide ($100) listing the sources of exam questions; exam items are based on the 2026 edition, which may be used in the testing room | R.S. 35:191.1; SOS press release 11/13/2024, https://legis.la.gov/legis/Law.aspx?d=207697 |
 
 Pass score: not stated in any source read.
 
@@ -67,3 +67,11 @@ Pass score: not stated in any source read.
 - Parish-by-parish jurisdiction lists in R.S. 35:191(D) to (V).
 - Ex officio notary sections (R.S. 35:391 to 418).
 - Detailed self-proving testament rules (C.C.P. art. 2887), as new and procedural.
+
+## Official recheck for 2027
+
+- 2027-01-01: https://www.sos.la.gov/notary/get-exam-information fetched 2027-01-01. The Secretary of State now says exam items are based on the 2026 edition of the Official Study Guide, which may be used in the testing room, with a four-hour computer sitting at LSU Baton Rouge and a scaled score of 70 of 100 to pass. Our study source row still names the 2025 edition; the time and pass mark are official figures our page does not show. The rest of the format row matches R.S. 35:191.1.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The 2026 study guide edition, the four-hour time and the scaled pass mark of 70 added. Source: https://www.sos.la.gov/notary/get-exam-information

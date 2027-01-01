@@ -2033,13 +2033,13 @@
     "skill": "User mode",
     "difficulty": 3,
     "format": "single",
-    "stem": "In API version 67.0 and later, whose object and field permissions does Apex enforce by default?",
-    "explanation": "From API version 67.0, Apex runs in user context by default, enforcing the current user's object permissions and field-level security; to ignore them code must ask for system mode. In API version 66.0 and earlier, Apex ran in system mode by default, ignoring the user's object permissions and field-level security unless code checked them.",
+    "stem": "In API version 66.0 and earlier, whose object and field permissions does Apex enforce by default?",
+    "explanation": "In these versions, Apex database operations default to system mode, which bypasses the user's object permissions and field-level security. From API version 67.0 the default is user mode.",
     "options": [
-      "The org's admin user's",
-      "The class author's",
       "The running user's",
-      "None, it runs in system mode"
+      "The org's admin user's",
+      "None, it runs in system mode",
+      "The class author's"
     ],
     "correct": [
       2
@@ -2677,16 +2677,16 @@
     "skill": "Sharing keywords",
     "difficulty": 2,
     "format": "single",
-    "stem": "In API version 67.0 and later, how does a class with no sharing keyword run?",
-    "explanation": "From API version 67.0, Apex without an explicit sharing declaration runs with sharing, unless it extends a parent class, whose mode it adopts. In API version 66.0 and earlier, such a class usually ran without sharing unless it was an Aura or LWC controller or was called from a with sharing class. Salesforce recommends always declaring it.",
+    "stem": "In API version 66.0 and earlier, how does a class with no sharing keyword usually run when a trigger calls it?",
+    "explanation": "Before API version 67.0, a class with no sharing keyword ran without sharing in most cases. From version 67.0 the default is with sharing.",
     "options": [
-      "It fails to compile",
+      "With sharing",
+      "Only with user approval",
       "Without sharing",
-      "In the caller's mode always",
-      "With sharing"
+      "It fails to compile"
     ],
     "correct": [
-      3
+      2
     ]
   },
   {

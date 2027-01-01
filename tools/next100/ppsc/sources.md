@@ -147,3 +147,7 @@ no primary PPSC document could be read, so the format stays guide-level and is l
   ibpsrrb, ibpsclerk, rpfconst, upscse, agniveer, ugcnet, cdcfib, vicsel, nigeria-customs and others
   were rewritten. Remaining overlaps are generic stems ("Which sentence is correct?") with
   different options.
+
+## Official recheck for 2027
+
+- 

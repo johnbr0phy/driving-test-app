@@ -75,3 +75,7 @@ Overlap checking covered 600 items in the Malta Category B, taxi and Driver CPC 
 Hosted candidate validation ran the complete original `bash scripts/automerge-checks.sh`, exact blueprint checks and real browser navigation. Desktop and mobile dashboard, test/training screens were checked in light and dark, plus landing, OG, catalog and sitemap routes. Four captured views were visually inspected. Vercel skips previews; this evidence uses the hosted Next development server and Playwright, not a production-build or payment-flow claim. The final exact candidate run is linked in the PR.
 
 Final question-bank SHA256: `d492096f388ec25ed9071f3173e64cf505ed03386fe244a6ec908de8f56a26e3`.
+
+## Official recheck for 2027
+
+- Malta, S.L. 65.33 (amended to L.N. 171 of 2026), https://legislation.mt/eli/sl/65.33/eng, and Transport Malta, Approved Training and Tests, https://www.transport.gov.mt/land/approved-training-820, fetched 2027-01-01: written or oral examination, same Third Schedule subjects, no count, time or pass mark; LPTV provider guidelines still marked being updated. Unchanged.

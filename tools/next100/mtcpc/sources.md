@@ -148,3 +148,7 @@ crosswind, harsh acceleration, cab steps, recovery position, bleeding, zero limi
   Reg 1071/2009 as amended (vehicle returns within 8 weeks); ADR 5.3.2 (plain orange plates);
   S.L. 65.18 reg. 28 exemptions (road tests after repair, emergency and civil defence services,
   driving lessons). No repeats remain against mttaxi, mtguard, mtmoto or mttheory.
+
+## Official recheck for 2027
+
+- Transport Malta, Driver CPC guidelines (February 2011), https://www.transport.gov.mt/Land-approved-training-providers-guidelines-1.pdf-f969, and S.L. 65.18, https://legislation.mt/eli/sl/65.18/eng, fetched 2027-01-01: 80 questions in 100 minutes, six case studies in 100 minutes, 60% each; theory at least four hours; CPC five years; 35 hours periodic training. Cap. 65 alcohol limits and S.L. 65.11 speed limits also match. Unchanged. This is the first direct reading of the guidelines PDF.

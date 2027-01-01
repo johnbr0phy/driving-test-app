@@ -1,0 +1,128 @@
+{
+  "bank": "data/de-jaegerpruefung-questions.json",
+  "sources": "tools/next100/dejagd/sources.md",
+  "items": {
+    "DEJGD-WAF-003": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Fallenjagd nur mit nachgewiesenen Kenntnissen",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJG-29a",
+          "edition": "BayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "Art. 29a Abs. 1",
+          "quote": "Die Fallenjagd darf nur ausüben, wer die hierfür erforderlichen Kenntnisse nachweisen kann."
+        },
+        {
+          "claim": "Der Jagdschein allein genügt nicht: Nachweis durch Jägerprüfung in Bayern nach dem 1. Januar 2027 oder Lehrgang",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVJG/true",
+          "edition": "AVBayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "§ 12g Abs. 1",
+          "quote": "Jägerprüfung in Bayern nach dem 1. Januar 2027 erfolgreich abgelegt oder die Teilnahme an einem Lehrgang für die Fallenjagd nachgewiesen wird"
+        },
+        {
+          "claim": "Bauart, Funktion und Recht der Fallen sind Prüfungsstoff",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJFPO/true",
+          "edition": "BayJFPO, text in force 2027-01-01, read 2027-01-01",
+          "locator": "§ 10",
+          "quote": "Jagd- und Fanggeräte einschließlich Bauart und Funktionsweise der für den Lebend- und Totfang zulässigen Fallen sowie die gesetzlichen und praktischen Grundlagen der Fallenjagd"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "789e44d77bfca829d6a53d7ad25d0092d62ce0bb71ca769d9768f5e6e881bd15",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Art. 29a Abs. 1 BayJG in der ab 1.1.2027 geltenden Fassung verlangt nachgewiesene Kenntnisse. Nach § 12g AVBayJG zählen die bayerische Prüfung nach dem 1.1.2027 oder ein Lehrgang, also genügt nicht jeder Jagdschein (A). Auf Aufseher oder Revierinhaber (B, D) ist sie nicht beschränkt. § 10 JFPO nennt den Prüfungsstoff.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayJG-29a": "50a88f80d190824e768004a6c16b0656f5efaaed7114fe287ebd7e94ac3baa68",
+        "https://www.gesetze-bayern.de/Content/Document/BayAVJG/true": "4f635e8a3fae3dabaafd0d1c64c3e0b9741052f004d8ae9dce764065db7b6fff",
+        "https://www.gesetze-bayern.de/Content/Document/BayJFPO/true": "48b207fa6c7cff894ab25b7d86af3163ade9e9fd601e8c66b5415f4737af3924"
+      }
+    },
+    "DEJGD-WAF-009": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Zulässige Orte für Fangeisen, der Zweck und der Ausschluss aller offenen Orte",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJG-29a",
+          "edition": "BayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "Art. 29a Abs. 3",
+          "quote": "Fangeisen dürfen nur in geschlossenen Räumen, Fangbunkern oder Fanggärten, in denen die Schlagfalle nach oben verblendet ist, so aufgestellt werden, daß von ihnen keine Gefährdung von Menschen, geschützten Tieren und Haustieren ausgeht."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "668c1c63b19332e118fc8b15674328bcf9a9904b8876eaa162818f5d66cc6350",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Art. 29a Abs. 3 BayJG lässt Fangeisen nur in geschlossenen Räumen, Fangbunkern oder nach oben verblendeten Fanggärten zu. Offener Wechsel, Warnschild und getarntes Ufer sind offene Orte und damit ausgeschlossen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayJG-29a": "50a88f80d190824e768004a6c16b0656f5efaaed7114fe287ebd7e94ac3baa68"
+      }
+    },
+    "DEJGD-WAF-022": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Die Verwendung ist der Jagdbehörde anzuzeigen",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJG-29a",
+          "edition": "BayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "Art. 29a Abs. 4",
+          "quote": "Die Verwendung von Schlagfallen ist der Jagdbehörde anzuzeigen."
+        },
+        {
+          "claim": "Die Anzeige erfolgt vorher und bei der Jagdbehörde, nicht bei Polizei oder Gemeinde",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayAVJG/true",
+          "edition": "AVBayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "§ 12c",
+          "quote": "Wer Schlagfallen verwendet, hat dies vorher der Jagdbehörde anzuzeigen"
+        },
+        {
+          "claim": "Regelmäßige Prüfung der Betriebssicherheit",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJG-29a",
+          "edition": "BayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "Art. 29a Abs. 2",
+          "quote": "ihre Betriebssicherheit regelmäßig überprüft wird"
+        },
+        {
+          "claim": "Dauerhafte Kennzeichnung",
+          "url": "https://www.gesetze-bayern.de/Content/Document/BayJG-29a",
+          "edition": "BayJG, text in force 2027-01-01, read 2027-01-01",
+          "locator": "Art. 29a Abs. 2",
+          "quote": "sie dauerhaft so gekennzeichnet sind, daß ihr Besitzer feststellbar ist"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4638899aa2aa9a02001135632455675c7f0f199b277c0a98565c5c5be9c1967",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Art. 29a Abs. 4 BayJG und § 12c AVBayJG verlangen die vorherige Anzeige bei der Jagdbehörde. Polizei, Gemeindeerlaubnis und Schild am Revierrand kommen dort nicht vor. Kennzeichnung und Prüfung der Fangeisen stehen in Abs. 2.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.gesetze-bayern.de/Content/Document/BayJG-29a": "50a88f80d190824e768004a6c16b0656f5efaaed7114fe287ebd7e94ac3baa68",
+        "https://www.gesetze-bayern.de/Content/Document/BayAVJG/true": "4f635e8a3fae3dabaafd0d1c64c3e0b9741052f004d8ae9dce764065db7b6fff"
+      }
+    }
+  }
+}

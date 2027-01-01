@@ -103,7 +103,7 @@ const jsonLd = {
           name: "Does passing the Tigertest practice test give me a certificate?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Tigertest is free practice to prepare you for any state or provider's responsible beverage service course and exam. To get a certificate or permit you must complete a course approved in your state and pass its exam. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).",
+            text: "No. Tigertest is free practice to prepare you for any state or provider's responsible beverage service course and exam. To get a certificate or permit you must complete a course approved in your state and pass its exam. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).",
           },
         },
       ],
@@ -295,7 +295,7 @@ export default function AlcoholServerLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does passing the Tigertest practice test give me a certificate?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Tigertest is free practice to prepare you for any state or provider&apos;s responsible beverage service course and exam. To get a certificate or permit you must complete a course approved in your state and pass its exam. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).
+              No. Tigertest is free practice to prepare you for any state or provider&apos;s responsible beverage service course and exam. To get a certificate or permit you must complete a course approved in your state and pass its exam. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).
             </p>
           </div>
         </div>

@@ -72,3 +72,7 @@ Definitions follow standard behavior-analytic usage as the outline names it, che
 - Every fact-and-answer pair in data/rbt-questions.json and data/bcba-questions.json. The bank
   was checked against both; overlapping items were rewritten (resurgence replaced by a
   multiple-schedule FCT thinning item, contextual fit replaced by social significance).
+
+## Official recheck for 2027
+
+- Behavior Analyst Certification Board, BCaBA Handbook (Updated 1/2027), https://www.bacb.com/wp-content/uploads/2026/12/BCaBAHandbook_261215-2.pdf, fetched 2027-01-01: 175 questions (150 scored, 25 unscored), 4 hours, 90 tasks, nine areas 10/18/20/10/18/17/22/20/15, 6th ed. outline, 8 attempts in 2 years, 30 days apart; two eligibility pathways from 2027-01-01. No change needed.

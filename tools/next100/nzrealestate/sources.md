@@ -96,3 +96,7 @@ Fees, commission rates and percentages, fines and compensation amounts, licence 
 tax rates, Overseas Investment Office thresholds, office-holders, and any question about the
 assessment itself. Rules and sections changed after the 2021 Act copy (check before relying on the
 Act's section numbers: explanations cite sections only where this copy shows them).
+
+## Official recheck for 2027
+
+- NZQA, May 2025 review summary for real estate qualifications and the qualification 3111 page, and REA's required criteria page, fetched 2027-01-01: version 2 last assessed 31 May 2027, replaced by 3111-3; 50 credits, current. Repair 2027-01-01: Added the May 31, 2027 end date of the old version of the qualification.

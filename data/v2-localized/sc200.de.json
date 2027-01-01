@@ -438,11 +438,11 @@
         "skillLabel": "Sentinel-Playbooks"
       },
       "SC200-T1-040": {
-        "stem": "Ein Bericht in Threat Analytics behandelt eine Ransomware-Gruppe. Die SOC-Leitung fragt, welchen Geräten noch die empfohlenen Patches und sicheren Einstellungen fehlen. Wo sollte der Analyst nachsehen?",
-        "explanation": "Threat Analytics zeigt unter Exposure and mitigations Geräte mit den für diese Bedrohung relevanten Sicherheitslücken und fehlenden Schutzmaßnahmen. Der Analyst report beschreibt die Bedrohung selbst und geht nicht auf die eigenen Geräte ein.",
+        "stem": "Ein Bericht in Threat Analytics behandelt eine Ransomware-Gruppe. Die SOC-Leitung fragt, wie stark die Geräte der Organisation gefährdet sind und ob die Sicherheitsupdates für die ausgenutzten Schwachstellen verteilt wurden. Wo sollte der Analyst nachsehen?",
+        "explanation": "Der Abschnitt Endpoints exposure zeigt, wie stark die Organisation der Bedrohung ausgesetzt ist und ob die Sicherheitsupdates für die genutzten Schwachstellen verteilt sind. Der Analyst report beschreibt die Bedrohung selbst, empfohlene sichere Einstellungen stehen unter Recommended actions.",
         "options": [
           "In der Attack Story eines Incidents",
-          "Unter Exposure and mitigations",
+          "Im Abschnitt Endpoints exposure",
           "Im Abschnitt Analyst report",
           "Auf der Registerkarte Related incidents"
         ],

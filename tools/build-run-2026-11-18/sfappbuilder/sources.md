@@ -117,3 +117,7 @@ matrix formats; cross filter WITHOUT; Data Export Service; Export All; hard dele
 for 400,000 records; reporting snapshot; field history; delegated administration; delegated
 approver; implicit sharing; Testing Center; escalation and auto-response rules; Dynamic Forms and
 Dynamic Actions visibility) were rewritten to other facts on the same objectives.
+
+## Official recheck for 2027
+
+- Salesforce Certified Platform App Builder Exam Guide, https://help.salesforce.com/s/articleView?id=005298964&type=1, fetched 2027-01-01 in a browser. The page renders in a normal browser. Questions align to the Summer '26 release; 60 multiple-choice questions plus up to five unscored, 105 minutes, 73%; Salesforce Fundamentals 18%, Data Modeling and Management 20%, Business Logic and Process Automation 32%, User Interface 17%, App Deployment 13%. This confirms the format directly. The guide gives no refresh date, so the August 2026 claim was removed from the landing and facts. SFAPP-T2-058 uses the October 2026 name Lifecycle Center and gives the earlier DevOps Center name in its explanation.

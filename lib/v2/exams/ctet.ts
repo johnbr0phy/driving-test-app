@@ -105,6 +105,6 @@ export const CTET: ExamV2Config = {
       "Use your results to pick a topic to review.",
     ],
     sourceLine: "Original questions on the CBSE CTET Paper I syllabus (CDP, Language I English, Mathematics, EVS). Language II is not included. Not affiliated with or endorsed by CBSE.",
-    scoreNote: "Percent correct across the four sections modelled here. The real CTET has no negative marking and you qualify with 60 percent (90 of 150) as a general candidate; reserved categories are usually given a concession to 55 percent.",
+    scoreNote: "Percent correct across the four sections modelled here. The real CTET has no negative marking and you qualify with 60 percent (90 of 150) as a general candidate; CBSE leaves any concession for reserved categories to the school or government that recruits.",
   },
 };

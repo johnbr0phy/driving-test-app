@@ -42,3 +42,7 @@ Tigertest has no connection with TfL. Checked 2026-10-30.
   charges and discounts often), charge amounts and hours. Items keep to "pay the daily charge unless
   exempt" and the Euro 4 petrol / Euro 6 diesel ULEZ standards, which still apply.
 - Helpline phone numbers, fees, attempt limits.
+
+## Official recheck for 2027
+
+- TfL, Taxi and private hire driver policy (sections 3.10 and 4.8.3), fetched 2027-01-01: PHVs must display TfL signage from 4 January 2027 unless exempt; the PHV SERU is based on the PHV driver's handbook. The TfL SERU requirement page returned 404 that day.

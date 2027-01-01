@@ -1,0 +1,146 @@
+{
+  "bank": "data/cpc-questions.json",
+  "sources": "tools/next30/cpc/sources.md",
+  "items": {
+    "CPC-URO-001": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "The four phases are antepartum, labor management, delivery and postpartum",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "separately identifying four phases of care: antepartum, labor management, delivery and postpartum."
+        },
+        {
+          "claim": "The changes took effect January 1, 2027",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "These changes are effective Jan. 1. 2027."
+        },
+        {
+          "claim": "Before 2027 maternity care was largely reported with one global code",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Comparison of reporting",
+          "quote": "Previously: Maternity care was largely reported using one “global” code"
+        },
+        {
+          "claim": "The global codes, including 59400 and 59510, are in the deleted list",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Deleted codes",
+          "quote": "Deleted codes 59050 59400 59409 59410 59425 59426 59430 59510"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "955a61d2e4a8703337de4dee83495290d32cda783ad2eee1ce4c93a7860b34bf",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The AMA page names four phases: antepartum, labor management, delivery and postpartum. Newborn care, ultrasound and complications are not phases. The deleted list includes global codes such as 59400 and 59510, effective January 1, 2027.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes": "e618c9b99f92ceb5672b21e9b2ab9ceee24d22edf3a03853c23033597d015d0e"
+      }
+    },
+    "CPC-URO-006": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Antepartum codes were deleted; each encounter takes an E/M code under E/M rules",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Antepartum",
+          "quote": "All previous antepartum care codes have been deleted and are now reported per encounter with an E/M code. As such, E/M rules apply to these as well."
+        },
+        {
+          "claim": "The changes took effect January 1, 2027",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "These changes are effective Jan. 1. 2027."
+        },
+        {
+          "claim": "A single global code at delivery no longer exists, so option A fails",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Deleted codes",
+          "quote": "Deleted codes 59050 59400 59409 59410 59425 59426 59430 59510"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dc4a3092e5defdd91d2549206d1e86d9a034050d39881135b2180e81e3a3e0d9",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The AMA page says antepartum codes were deleted and each encounter is reported with an E/M code under E/M rules. The global code is deleted, and neither an add-on nor an unlisted code is described. The HIPAA enforcement discretion for 2026 codes does not change reporting under CPT 2027.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes": "e618c9b99f92ceb5672b21e9b2ab9ceee24d22edf3a03853c23033597d015d0e"
+      }
+    },
+    "CPC-URO-009": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Labor management is reported once per calendar date, with initial and subsequent day codes",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Labor Management",
+          "quote": "Daily reporting: Reported once per calendar date. Codes created for Initial and Subsequent Days."
+        },
+        {
+          "claim": "Each has a straightforward and a complex level",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Labor Management",
+          "quote": "Further divided into two levels: Straightforward (SF) and Complex."
+        },
+        {
+          "claim": "The four phases are antepartum, labor management, delivery and postpartum",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "separately identifying four phases of care: antepartum, labor management, delivery and postpartum."
+        },
+        {
+          "claim": "The changes took effect January 1, 2027",
+          "url": "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes",
+          "edition": "AMA, CPT 2027 maternity care FAQ, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "These changes are effective Jan. 1. 2027."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e16c907df3be991d5e886374806d4e3d5bf7f288cefa6de4e0710cf04318cb94",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The AMA page says labor management is reported once per calendar date with initial and subsequent day codes at straightforward and complex levels. Per pregnancy and per hour contradict that, and the codes are separate from delivery type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-maternity-care-services-code-changes": "e618c9b99f92ceb5672b21e9b2ab9ceee24d22edf3a03853c23033597d015d0e"
+      }
+    }
+  }
+}

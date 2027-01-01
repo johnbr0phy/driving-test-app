@@ -23,11 +23,11 @@ const description =
 const faqs = [
   {
     q: "How many questions are in JAMB Chemistry?",
-    a: "Chemistry is one of your three UTME subjects besides Use of English, and has 40 questions. The whole UTME is 180 questions (English 60, each other subject 40) in 2 hours on a computer, and each subject is scored out of 100, so the total is out of 400. Tigertest practice tests have the full 40 Chemistry questions in 30 minutes, which is one subject's share of the 2 hours if you split the time by questions.",
+    a: "Chemistry is one of your three UTME subjects besides Use of English, and guides give it 40 questions. They give the whole UTME as 180 questions (English 60, each other subject 40) in 2 hours on a computer, and each subject is scored out of 100, so the total is out of 400. Tigertest practice tests have the full 40 Chemistry questions in 30 minutes, which is one subject's share of the 2 hours if you split the time by questions.",
   },
   {
     q: "What topics does the JAMB Chemistry syllabus cover?",
-    a: "The JAMB Chemistry syllabus has 18 topics: separation of mixtures, chemical combination, kinetic theory and gas laws, atomic structure and bonding, nuclear chemistry, solubility, environmental pollution, acids, bases and salts, oxidation and reduction, electrolysis, energy changes, rates of reaction, chemical equilibria, non-metals, metals, organic compounds, chemistry and industry, and astronomical chemistry. JAMB does not say how many questions come from each topic, so Tigertest spreads its tests across all of them.",
+    a: "The JAMB Chemistry syllabus has 18 topics: separation of mixtures, chemical combination, kinetic theory and gas laws, atomic structure and bonding (with nuclear chemistry), air, water, solubility, environmental pollution, acids, bases and salts, oxidation and reduction, electrolysis, energy changes, rates of reaction, chemical equilibria, non-metals, metals, organic compounds, and chemistry and industry. JAMB does not say how many questions come from each topic, so Tigertest spreads its tests across all of them.",
   },
   {
     q: "Are there calculations in JAMB Chemistry?",
@@ -109,7 +109,7 @@ const sections = [
   { name: "Acids, bases, salts and redox", detail: "5 questions" },
   { name: "Electrolysis, energy, rates and equilibrium", detail: "6 questions" },
   { name: "Non-metals, water, air and pollution", detail: "5 questions" },
-  { name: "Metals, industry and astronomical chemistry", detail: "4 questions" },
+  { name: "Metals and industry", detail: "4 questions" },
   { name: "Organic chemistry", detail: "5 questions" },
 ];
 

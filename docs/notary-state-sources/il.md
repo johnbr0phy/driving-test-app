@@ -54,3 +54,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 - The $25 cap for acts "under Section 3-102": the text of 3-102 could not be read, so this figure is not tested.
 - The no-fee rule for the homeless status certification form (Public Act 104-0083): effective date not confirmed.
 - 6-104(q) (records kept 5 years after the commission ends): not tested, to avoid confusion with the 7-year journal rule.
+
+## Official recheck for 2027
+
+- 2027-01-01: https://ilga.gov/documents/legislation/ilcs/documents/000503120K2-101.5.htm fetched 2027-01-01. The Act and 14 Ill. Adm. Code 176.205 and 176.225 still require an exam with a passing score at the end of a certified course, and publish no count, time or pass percentage; our 70 percent is a declared practice target. Fees, bonds and terms used in the bank match the Act. Since January 1, 2027 (P.A. 104-486) a felony conviction no longer bars an applicant once 10 years have passed since all sentences were completed; no Illinois question in our bank states the old rule.

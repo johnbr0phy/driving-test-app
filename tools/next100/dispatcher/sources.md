@@ -108,3 +108,7 @@ commercial prep test or app item was used. Checked 2026-11-19.
 - Emergency medical dispatch protocols and their codes (proprietary), criminal law, fire behavior
   and patient care, which belong to the police, emt, paramedic and firefighter banks.
 - Fees, the PST1 price and anything about the APCO exam itself.
+
+## Official recheck for 2027
+
+- APCO International, https://www.apcointl.org/training/courses/pst8/ and https://www.apcointl.org/apco_course_category/pst/, and NENA-STA-020.2-2026, fetched 2027-01-01: PST 1 8th Edition replaced the 7th from September 30, 2026; 7th Edition affidavits accepted only through September 30, 2027; 48 hours of CDE every two years; 90% of calls in 15 seconds, 95% in 20; 60 and 90 seconds to dispatchable. Page already follows the 8th Edition. No change needed.

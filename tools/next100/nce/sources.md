@@ -75,3 +75,7 @@ above; none is copied from NBCC sample items, a past form or any commercial prep
 Checked against the ASWB draft bank (tools/next100/aswb) built in the same batch: items sharing a
 fact and answer (Berry integration, Rogers congruence, self-disclosure, mandated reporting) were
 rewritten to test a different point, and the OARS item (also in the NASM bank) was replaced.
+
+## Official recheck for 2027
+
+- National Board for Certified Counselors, NCE Content Outline, https://www.nbcc.org/assets/exam/nce_content_outline.pdf, candidate handbook (revised November 30, 2026), https://nbcc.org/assets/exam/handbooks/nce.pdf, and 2027 specifications, https://www.cce-global.org/Assets/exams/NCE_exam_spec_2027.pdf, fetched 2027-01-01: 200 questions, 160 scored, 225 minutes, domains 19/19/47/14/48/13; from July 1, 2027 170 questions with three options, 30 field-test, 360 on a 100 to 500 scale. Current page and dated notice both match. ACA 2027 Code effective February 15, 2027 renumbers sections cited in explanations.

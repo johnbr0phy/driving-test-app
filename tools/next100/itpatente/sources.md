@@ -99,3 +99,7 @@ symbol), never shown. Fetched 2026-11-12 unless noted.
   regional bans, ZTL rules).
 - The 150 km/h motorway option (art. 142, comma 1) as a question: it depends on the operator.
 - True/false format: every item is a four-option single-answer question on the same rules.
+
+## Official recheck for 2027
+
+- Decreto 27 ottobre 2021, Gazzetta Ufficiale n. 292 of 9 December 2021 (https://www.gazzettaufficiale.it/eli/gu/2021/12/09/292/sg/pdf), fetched 2027-01-01: 30 statements, 20 minutes, no more than 3 errors. Codice della Strada arts. 121 and 122 on Normattiva, same day: code last updated 24 April 2026; six months, one month between attempts, learner permit 12 months. Unchanged.

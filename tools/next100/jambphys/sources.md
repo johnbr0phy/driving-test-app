@@ -51,3 +51,7 @@ Checked 1 November 2026.
   used. Numbers and facts were checked against the neet, jeemain, mhtcet, nda, agniveervayu,
   agniveer, rrbalp, rrbgroupd, India SSC and police banks, jambchem, jambbio and the Nigeria v1
   banks; items repeating a fact or number set were rewritten.
+
+## Official recheck for 2027
+
+- JAMB, 2027 activity schedule at https://www.jamb.gov.ng/news and the IBASS syllabus PDF https://ibass.jamb.gov.ng/static/media/Physics%20edited.65b8f641c277efa3d4c8.pdf, fetched 2027-01-01: JAMB dates the 2027 UTME 15 to 25 March 2027, registration 7 December 2026 to 17 January 2027; our page and facts are silent. The current IBASS Physics syllabus (39 topics, file dated October 2026) was read: it ends with Introductory Electronics and has no separate fibre optics and lasers topic (optical fibre appears only under refraction), but our landing and facts say it ends with fibre optics and lasers. JAMB's public pages read today do not print the 40 questions per subject, 180 in all or 2 hours; those remain guides' figures. Our Physics page already labels them as guides' figures. Repair 2027-01-01: Added the 2027 UTME dates and matched the topic list to the current JAMB syllabus.

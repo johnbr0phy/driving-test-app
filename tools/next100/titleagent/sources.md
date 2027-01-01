@@ -103,3 +103,7 @@ statutes) is left out or worded as "varies by state".
 - Kept clear of the real-estate, life-health, property-casualty and NMLS banks: nine items that repeated
   a fact and answer from those banks (acreage, TRID timing, special warranty deed, sufferance, equitable
   title, reinsurance, express and apparent authority, prepayment penalty) were replaced.
+
+## Official recheck for 2027
+
+- 

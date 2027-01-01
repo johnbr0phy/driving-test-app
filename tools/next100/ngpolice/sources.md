@@ -109,3 +109,7 @@ trcnpqe, ngfrsc, jambeng, the India police and recruitment banks and phcse found
 (square root of 0.0169, LCM of 18, 24 and 30, binary 101101, x² − 5x − 14, the 3, 8, 15, 24, 35
 and 5, 11, 23, 47 series, the POLICE/QPMJDF code, "the only son of my father", the A-E seating
 puzzle, "good at", "charged with", "with her team", "since"/"for"); those items were rewritten.
+
+## Official recheck for 2027
+
+- 2027-01-01: PSC notices read; latest is 24 April 2026; no official format published. Source: https://psc.gov.ng/

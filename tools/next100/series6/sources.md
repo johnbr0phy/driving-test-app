@@ -119,3 +119,7 @@ OFF-013 (now Rule 506(b)(2)(ii) sophistication), OFF-017 (now Rule 147A out-of-s
 INV-017 (now participating preferred), DIS-004 (wrap fee account for a buy-and-hold customer),
 VAR-013 (1035 exchange as a direct insurer-to-insurer transfer). FINRA's Series 6 page re-read
 2026-11-23: 50 items, 1 hour 30 minutes, passing score 70, $100, SIE corequisite, retake waits as stated.
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series6, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 50 scored and 5 unscored items, 1 hour 30 minutes, pass 70, functions 12, 8, 25 and 5, cost $100. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

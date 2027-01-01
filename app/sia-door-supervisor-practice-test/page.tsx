@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     q: "Is the SIA door supervisor qualification changing?",
-    a: "The SIA began a review of all licence-linked qualifications in November 2025, with new qualifications expected to become mandatory in spring 2027. Until then the units and exams are those introduced in April 2021, which these practice questions follow. One question covers Martyn's Law, the Terrorism (Protection of Premises) Act 2025, because the SIA is its regulator.",
+    a: "The SIA began a review of all licence-linked qualifications in November 2025, and consulted on draft specifications from August to October 2026. It says new qualifications will launch later in 2027. Until then the units and exams are those introduced in April 2021, which these practice questions follow. One question covers Martyn's Law, the Terrorism (Protection of Premises) Act 2025, because the SIA is its regulator.",
   },
 ];
 

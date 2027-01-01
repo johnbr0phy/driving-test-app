@@ -73,3 +73,7 @@ ASSURE, SAMR, TPACK, item analysis).
 
 All 200 items are original, written for Tigertest from the TOS above. No item is copied from a
 past LET, a PRC sample or any commercial reviewer.
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, Board for Professional Teachers Resolution 11 s. 2025 with Annex A, https://www.prc.gov.ph/sites/default/files/2025-11%20published%20tos%20BOPT.pdf, the September 2025 LEPT program and the 2027 schedule, fetched 2027-01-01: area weights unchanged from 2022 (ProfEd 15/30/20/15/20), elementary 40/60 or 20/40/40 with a specialization, exams on March 21 and September 19, 2027. Landing wording updated. Repair 2027-01-01: Confirmed the topic weights on the PRC's own table and removed the old note that they came from guides.

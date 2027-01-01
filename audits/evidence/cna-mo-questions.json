@@ -1,0 +1,156 @@
+{
+  "bank": "data/cna-mo-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAMO-RST-014": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Training uses a bathroom schedule that is followed consistently.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 2-4",
+          "quote": "establish schedule for use of bathroom, at least q2h 3. explain training schedule to resident 4. follow schedule consistently"
+        },
+        {
+          "claim": "Fluids are encouraged, so a 500 mL limit is wrong.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 12",
+          "quote": "encourage or increase fluid intake, if permitted"
+        },
+        {
+          "claim": "The aide is encouraging about progress and accidents.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 277, Guidelines for bladder training, 16",
+          "quote": "be positive with success and understanding of accidents"
+        },
+        {
+          "claim": "A resident in retraining may wear a product for leaks, and the goal is still continence, so briefs do not replace the toilet.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.25(e), bladder rehabilitation",
+          "quote": "may wear incontinence products for episodic urine leakage, and has a goal to maintain his/her highest level of continence and decrease urine leakage."
+        },
+        {
+          "claim": "A catheter needs a clinical reason, which an accident during training is not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.25(e)(2)(i)",
+          "quote": "is not catheterized unless the resident’s clinical condition demonstrates that catheterization was necessary;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4aec8ba3f8b10924ab7c70c99b546bb66457090a748ad0e5a13e1b701fe1f7bc",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 276 builds bladder training on a bathroom schedule followed consistently, B. Keeping her in briefs (A) replaces the scheduled trips, 500 mL a day (C) contradicts encouraging fluids, and 483.25(e)(2)(i) allows a catheter only for a clinical condition, not for accidents (D). Missouri: 483.25(e) applies in Missouri and offering the toilet on schedule is basic aide work, so no delegation rule changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNAMO-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5ec05022a4fa7f3d4cb92e0f0418f09742e31636b08893846ba845b384548d2f",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Missouri: hearing aid care is basic personal care and I see no delegation or scope rule in Missouri that could change it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAMO-COM-012": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "An objective report states what was seen or smelled.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Objective Information",
+          "quote": "Objective Information – information based on what is factually seen, heard, touched or smelled."
+        },
+        {
+          "claim": "Facts are reported, not opinions or guesses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 3.g",
+          "quote": "document only facts, not opinions"
+        },
+        {
+          "claim": "Dark urine and strong smelling urine are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 149, Urinary system, F.6",
+          "quote": "report the following to the appropriate licensed nurse a. cloudy urine b. dark or rust-colored urine c. strong, offensive smelling urine"
+        },
+        {
+          "claim": "Changes are reported throughout the day, so a report is prompt.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 1",
+          "quote": "throughout the day report changes in condition to the appropriate staff per facility policy"
+        },
+        {
+          "claim": "An aide may do only trained tasks. The listed duties do not include diagnosis.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Scope of Practice (page 4)",
+          "quote": "Scope of Practice – the tasks for which a nurse aide is trained, thus, allowed to do."
+        },
+        {
+          "claim": "An aide stays inside the scope of practice.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 308, Professional conduct, 7",
+          "quote": "do not perform tasks outside your scope of practice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "304eec964fdcfeabb2ae5aff6497f94a28f86a1423d359c8cfc9ac41d7f47cf5",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "CNAMO-COM-012 (MO): Indiana's curriculum defines objective information as what is factually seen, heard, touched or smelled, and Virginia's says to record only facts, not opinions, and to report dark or strong smelling urine to the licensed nurse. Option A gives only the color and odor. B names an infection, which is a diagnosis: Indiana limits an aide to trained tasks, its duties list (not exhaustive) is daily care with no diagnosing, and Virginia says not to go outside the scope of practice. C guesses at a cause (low intake). D is a vague judgment plus a decision about testing. Objective reporting is general nurse aide training, and nothing in the item depends on a state rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    }
+  }
+}

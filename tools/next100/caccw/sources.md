@@ -144,3 +144,7 @@ https://oag.ca.gov/system/files/media/2025-dle-06.pdf
 
 - California DOJ, Bulletin 2025-DLE-06, attached opinion in Wolford v. Lopez, read 2026-12-21. https://oag.ca.gov/system/files/media/2025-dle-06.pdf
   CACCW-PLC-011
+
+- California DOJ, Information Bulletin 2026-DLE-21 (December 30, 2026), AB 1948 (Stat. 2026, Ch. 44), standard license up to three years from January 1, 2027, read 2027-01-01. https://oag.ca.gov/system/files/media/2026-dle-21.pdf
+
+- California DOJ, CCW license FAQ, validity periods of the employment, reserve and custodial licenses (its two-year line for the standard license predates AB 1948), read 2027-01-01. https://oag.ca.gov/firearms/ccwlicfaqs

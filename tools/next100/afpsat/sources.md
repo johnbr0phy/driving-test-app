@@ -171,3 +171,7 @@ Each general-information and passage fact below was checked on 2026-11-05.
   regional reports in the landing and examFacts; the landing now says the AFPSAT is "the subject of
   AFP circulars (2013, 2015 and 2020)" rather than "governed by", and the examFacts "Bring" row names
   its 2025 regional notice. The six-month retake wait is not used anywhere.
+
+## Official recheck for 2027
+
+- 2027-01-01: AFP home page read; no AFPSAT information on it. Source: https://www.afp.mil.ph/

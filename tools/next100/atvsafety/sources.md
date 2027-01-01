@@ -134,3 +134,7 @@ question was used or reworded, and no training provider is named in a question. 
   wheels in a quick stop (motorcycle, Singapore RTT), painting a helmet (Greece motorcycle) and
   overdriving headlights (Alberta Class 7, Ontario G1) were replaced; the scarf item
   (NZ motorcycle) was replaced by a two-up suspension item.
+
+## Official recheck for 2027
+
+- 2027-01-01: Minnesota DNR ice page, Minnesota Rules 6102.0070 and 6100.5500, PA DCNR, CPSC and NY snowmobile guide (Aug 2024) read. 4 in on foot, 5 to 7 in snowmobile or small ATV, NY final exam 75%. No change. https://www.dnr.state.mn.us/safety/ice/thickness.html

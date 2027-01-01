@@ -36,3 +36,7 @@ Domain 4 7, Domain 5 4, Domain 6 4. Pools are four times each count, so no item 
 - HHS: HIPAA Privacy, Security and Breach Notification Rules (45 CFR 160 and 164); 42 CFR Part 2;
   ONC information blocking rule (21st Century Cures Act); OIG compliance program guidance.
 - UHDDS definitions (principal diagnosis, other diagnoses, significant procedures).
+
+## Official recheck for 2027
+
+- American Health Information Management Association, https://ahima.org/certification/cca/, https://www.ahima.org/media/ratnzekf/cca-contentoutline-2027.pdf and the 2022 to 2027 crosswalk, fetched 2027-01-01: 105 questions (90 scored), 2 hours, pass 300; from May 1, 2027 domains 30 to 34, 21 to 25, 12 to 16, 11 to 15, 6 to 10 and 8 to 12 percent, with AI tasks 5.4, 5.5 and 6.11. Page already states it and the practice mix fits both outlines.

@@ -73,3 +73,7 @@ Single, multi "Choose two", yes/no statement sets as `matrix` with columns Yes/N
 
 ## Overlap check
 Stems and key-answer pairs checked against the az900, ai901, sc900, gcdl and Salesforce admin banks on disk; none covers Power Platform facts.
+
+## Official recheck for 2027
+
+- Microsoft, https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-900 and the Power Platform Fundamentals certification page, fetched 2027-01-01: skills measured as of December 18, 2026, weights 5 to 10 percent and four areas at 20 to 25, all changes marked Minor, pass 700, 45 minutes. Page already states the revision. Localized versions follow about eight weeks after English.

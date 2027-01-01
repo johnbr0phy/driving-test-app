@@ -45,3 +45,7 @@ Vendor note: the Kentucky Board of Nursing page says KCTCS is the sole provider 
 
 - The national bank's client rights and legal and ethical items are left out of the Kentucky bank: the 10 Kentucky items cover those areas from Kentucky law instead.
 - No conflict found: KRS 216.515(6) (restraints only in emergencies or with a physician's written justification for a limited time) and KRS 216.515(18) (privacy in treatment and personal care) agree with the national care items on restraints and privacy. The rest are care skills that Kentucky law does not change.
+
+## Official recheck for 2027
+
+- 2027-01-01: KCTCS Kentucky SRNA testing manual (revision 7/14/26), https://hdmaster.com/assets/ky-srna-testing-manual.pdf. 75 MC, 2 h, 70%, 5 procedures, blueprint 7/6/6/9/4/10/9/9/4/4/5/2. Conclusion: unchanged.

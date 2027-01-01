@@ -131,3 +131,7 @@ The exam tests federal law in effect January 1, 2026, so every dated figure is a
 - Pub. 15-T wage bracket and percentage tables are not reproduced; any federal income tax amount a
   calculation needs is given in the stem.
 - Kept clear of facts and answers in the phr, cpafar, cpareg, cpatcp, ea1, ea2, ea3 and afsp banks.
+
+## Official recheck for 2027
+
+- - PayrollOrg FPC page, https://payroll.org/certification/certification/fundamental-payroll-certification-%28fpc%29, and content outline https://info.payroll.org/pdfs/certification/fpc-ksa-outline02-09-05-26.pdf, fetched 2027-01-01: 150 questions and 3 hours; law as of January 1, 2026 through September 3, 2027, then January 1, 2027; weights 29/12/24/13/6/8/8 percent. Pass mark 300 and 125 scored and 25 pre-test questions not seen on PayrollOrg's site (handbook behind a form); a chapter-hosted copy of the 2026-2027 handbook agrees.

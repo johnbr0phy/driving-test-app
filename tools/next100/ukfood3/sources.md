@@ -100,3 +100,7 @@ All checked 2026-11-23.
   Highfield's 45 questions, 90 minutes, 30 to pass and 36 for distinction also appear in a training
   provider's course document; the landing line that "many awarding bodies" use 30 of 45 was cut to
   Highfield's alone.
+
+## Official recheck for 2027
+
+- Highfield, Level 3 Award in Food Safety for Catering (603/4942/6), specification v1.2, https://centres.highfieldqualifications.com/Assets/DownloadArea/QualificationDownloads/[25082021_1546]_L3_FSC_(RQF)_Qualification_specification_v1.2_Aug21.pdf, linked from its product page, fetched 2027-01-01: 45 questions, 90 minutes, pass 30/45 (66%), distinction 36/45 (80%), 20 GLH. Unchanged. legislation.gov.uk returned 503, so the law was not rechecked.

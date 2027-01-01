@@ -86,3 +86,7 @@ Linux-specific tasks.
 
 Rebuild with `python3 -I tools/build-run-2026-11-18/linuxplus/build.py`, validate with
 `python3 -I tools/validate_v2_bank.py linuxplus '{"1": {"linux": {"1": 90}}, "2": {"linux": {"1": 90}}}'`.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/linux/, fetched 2027-01-01 in a browser. XK0-006 (V8), maximum 90 questions, 90 minutes, 720 on 100 to 900, domains 23/20/18/17/22%. CompTIA estimates retirement in 2028. The bank, config, facts and landing match.

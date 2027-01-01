@@ -78,7 +78,7 @@ commercial item. The official Belgian question bank is not public.
   goods vehicles use motorways unless necessary; 48bis2 signs C24a/b/c ban them); 51 (triangle 30 m on ordinary roads, 100 m on
   motorways; reflective vest; 51.3 fallen load signalled like a broken-down vehicle); signs C21 (laden mass), C23 (goods vehicles), C25/C27/C29 (length,
   width, height including load), C35 and C39 (C39: no overtaking by goods vehicles over 3,5 t).
-  Art. 87: the 1975 regulation ceases on 1 June 2027, replaced by federal and regional codes; the
+  Art. 87: the 1975 regulation ceases on 1 January 2028 (put off from 1 June 2027, wegcode.be 9 December 2026), replaced by federal and regional codes; the
   bank follows the text in force in November 2026 and avoids figures the regions set differently.
 - Alcohol: Law of 16 March 1968, art. 34: 0,5 g/l blood (0,22 mg/l exhaled air); professional
   drivers 0,2 g/l (0,09 mg/l) since 1 January 2015. Federal Police (read 2026-11-01 by bedriving):
@@ -137,3 +137,7 @@ commercial item. The official Belgian question bank is not public.
   combined proef A 100 questions, max. 100 min, 80/100, 40/50 on one half exempts it for 3 years;
   B 8 case studies x 5, max. 80 min, 32/40; C oral 10 questions, max. 60 min, 80/100; 2 or 3
   options; sworn interpreter for other languages. All match the landing and examFacts.
+
+## Official recheck for 2027
+
+- Vlaanderen.be, Rijbewijs C en D stap voor stap (https://www.vlaanderen.be/rijbewijs-c-en-d-stap-voor-stap), be.brussels C/C1 page, GOCA brochures C-C1 and C-C1.CAP (16.11.2022) and wegcode.be news of 9 December 2026, fetched 2027-01-01: 50 questions, 50 minutes, 41; code 95 100 questions, 100 minutes, 80, cases 32 of 40 in 80 minutes, oral 80 of 100 in 60 minutes; from 1 January 2027 Flemish theory pass needed for the Flemish practical exam; new Highway Code put off to 1 January 2028. Exam unchanged.

@@ -76,3 +76,7 @@ S&P version), MBS prepayment risk when rates fall (Series 7, SIE) and the defini
 (CSSGB). The Jensen's alpha and Sharpe ratio items were given new numbers because the old ones gave
 the same answers as CFP, Series 66 and Series 7 items. Remaining matches share only a formula (CAPM,
 covariance, duration) with different numbers and answers.
+
+## Official recheck for 2027
+
+- GARP, FRM program page (https://www.garp.org/frm/program-exams), FAQ and 2027 download pages, read 2027-01-01: 2027 Study Guide and Learning Objectives last updated Dec. 1, 2026, but behind a contact form, so 2027 readings and weights were not read. Open pages still show 100 questions and the same four Part I areas.

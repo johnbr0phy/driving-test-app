@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "When is the Telangana Police SI exam in 2026?",
-    a: "The SI Preliminary Written Test of the 2026 recruitment was held on 29 November 2026, from 10 am to 1 pm at 335 centres across Telangana. The board's press note of that day says Aadhaar facial authentication of candidates was used for the first time, besides biometric attendance, and that the preliminary key would follow on www.tgprb.in. Qualifiers go on to the physical tests (PMT and PET). Its press note of 17 September 2026 put the constable test on 20 December 2026; check www.tgprb.in for the key, results and later dates.",
+    a: "The SI Preliminary Written Test of the 2026 recruitment was held on 29 November 2026, from 10 am to 1 pm at 335 centres across Telangana. The board's press note of that day says Aadhaar facial authentication of candidates was used for the first time, besides biometric attendance. The preliminary key was released on 9 December 2026, with objections taken from 10 to 12 December. Qualifiers go on to the physical tests (PMT and PET). The constable test was held on 20 December 2026; check www.tgprb.in for the final key, results and later dates.",
   },
   {
     q: "Is the Telangana SI exam in English or Telugu?",

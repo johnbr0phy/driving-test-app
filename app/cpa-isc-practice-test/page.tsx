@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "CPA ISC Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free CPA Exam ISC practice: 200 original multiple-choice questions on the AICPA's 2026 Information Systems and Controls blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam ISC practice: 200 original multiple-choice questions on the AICPA's 2027 Information Systems and Controls blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Information Systems and Controls (ISC) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 ISC blueprint. Four 50-question mock tests weighted like the real section's three content areas, and five training sets covering IT infrastructure, cloud, accounting systems and availability; change and data management, including SQL; HIPAA, GDPR, PCI DSS, NIST and CIS frameworks and cyber threats; security controls, privacy and incident response; and SOC 1 and SOC 2 engagements.";
+  "Free practice for the Information Systems and Controls (ISC) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's ISC blueprint, checked against the 2027 edition. Four 50-question mock tests weighted like the real section's three content areas, and five training sets covering IT infrastructure, cloud, accounting systems and availability; change and data management, including SQL; HIPAA, GDPR, PCI DSS, NIST and CIS frameworks and cyber threats; security controls, privacy and incident response; and SOC 1 and SOC 2 engagements.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA ISC section?",
-    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). From January 1, 2027, the AICPA removes the blockchain control design task and the related COSO reference. You should still recognize how accounting systems interact with blockchain.",
+    a: "Information Systems and Controls (ISC) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2027 blueprint splits ISC into three content areas: information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%). The 2027 edition removed the blockchain control design task and the related COSO reference. You should still recognize how accounting systems interact with blockchain.",
   },
   {
     q: "How many questions are on ISC and what score do I need?",
@@ -169,7 +169,7 @@ export default function CpaIscLandingPage() {
                 Built on the AICPA&apos;s ISC Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of ISC&apos;s three content areas a range, and the 2027 blueprint only narrows its blockchain coverage. Each mock test here gives information systems and data management 20 of 50 questions, security, confidentiality and privacy 20 and SOC engagements 10, inside every range. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint gives each of ISC&apos;s three content areas a range. Its only change was narrower blockchain coverage. Each mock test here gives information systems and data management 20 of 50 questions, security, confidentiality and privacy 20 and SOC engagements 10, inside every range. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

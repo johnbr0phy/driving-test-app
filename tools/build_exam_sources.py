@@ -11,7 +11,11 @@ MAX_PER_EXAM = 3
 URL = re.compile(r"https://[^\s)>\]\"'`,]+")
 out: dict[str, list[str]] = {}
 for path in sorted(glob.glob("tools/**/sources.md", recursive=True)):
-    exam = os.path.basename(os.path.dirname(path))
+    folder = os.path.dirname(path)
+    # A later round of work (tools/dmv/2027, insurance-ut/round2) belongs to the exam above it.
+    while re.fullmatch(r"rewrites|round\d+|\d{4}", os.path.basename(folder)):
+        folder = os.path.dirname(folder)
+    exam = os.path.basename(folder)
     urls = []
     for u in URL.findall(open(path, encoding="utf-8").read()):
         u = u.rstrip(".;:")

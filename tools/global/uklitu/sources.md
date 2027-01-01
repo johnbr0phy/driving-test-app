@@ -34,3 +34,7 @@ the official handbook fixed the topics and facts. Checked 2026-10-30.
 - The Home Office publishes no per-chapter question counts. Per 24-question test: values 2, what is
   the UK 1, history to 1688 4, history from 1689 5, society 6, government 6 (history 9 of 24,
   the largest share, as the brief and commonly reported test experience suggest).
+
+## Official recheck for 2027
+
+- GOV.UK, Life in the UK Test booking page and What happens at the test page, and the official booking site, fetched 2027-01-01: 24 questions, 45 minutes, 75% or more, book at least 3 days ahead, eVisa share code or a listed ID such as a valid passport, questions from the Guide for New Residents. Matches.

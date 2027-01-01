@@ -36,3 +36,7 @@ Explicitly says the fall 2027 redesign does not affect 2026–27. Finalized CED 
 College Board, AP Computer Science Principles Exam Reference Information, fetched 2026-11-28.
 https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-exam-reference-sheet.pdf
 The reference sheet supplies assignment, comparisons and Boolean logic, arithmetic and MOD, loop semantics and one-based list operations on pages 1 to 4. The worked examples, walkthroughs and practice questions are original.
+
+## Official recheck for 2027
+
+- College Board, https://apcentral.collegeboard.org/courses/ap-computer-science-principles/exam, the course page and the Course and Exam Description, fetched 2027-01-01: 70 questions in 120 minutes, 70 percent, 57/5/8 item types, big ideas 10 to 13, 17 to 22, 30 to 35, 11 to 15 and 21 to 26 percent; redesign applies from the 2027-28 school year, not the May 2027 exam. No change needed now.

@@ -110,3 +110,7 @@ liens 5, contracts 6, risk management 4, tax 6, labor 6, safety and environment 
   threshold, Miller Act and Davis-Bacon contract amounts), fees, fines and penalty amounts.
 - Facts and answers already asked in the `osha`, `phr`, `afsp`, `nhie`, `jelec`,
   `property-casualty`, `real-estate` and `cpa-reg` banks were rewritten or replaced.
+
+## Official recheck for 2027
+
+- 

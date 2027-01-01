@@ -82,3 +82,7 @@ Property 11, ownership/title 9, valuation 11, contracts and agency 16, practice 
 | RETX-TXSPC-005 | Property Code 53.254 |
 
 National overrides cite: 1101.652(b)(4) (RE-CON-037), 1101.558(b), (c)(3) (RE-CON-040), Family Code 3.001/3.003 (RE-OWN-004), Property Code 13.001 (RE-OWN-023), 1101.654 and Rule 537.11 (RE-PRAC-001), Rule 535.146 (RE-PRAC-002), 1101.556 (RE-DISC-018), Rule 535.148 (RE-FIN-013).
+
+## Official recheck for 2027
+
+- 2027-01-01: Pearson VUE Texas handbook 094400 (September 2026) and outline 094401 (state outline effective January 1, 2026), plus the TREC rules page. National 80 scored, 150 min, pass 56; state 40 scored, 90 min, pass 28; state items 3/3/9/11/9/5. Conclusion: unchanged.

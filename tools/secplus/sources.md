@@ -23,3 +23,7 @@ CompTIA Security+ SY0-701 (V7) exam objectives. Every question is original.
   fetched 2026-12-09. SY0-701; retirement English June 11, 2027, Japanese, Portuguese, Spanish
   and Thai August 13, 2027; maximum of 90 questions, 90 minutes, 750 on 100 to 900; domains
   12/22/18/28/20, the weights the bank and landing use.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/security/v7/, fetched 2027-01-01 in a browser. SY0-701 (V7) launched 2023-11-07; maximum of 90 questions, 90 minutes, 750 on 100 to 900; domains 12/22/18/28/20%. English exam retires 2027-06-11 and translated exams 2027-08-13. V8 (SY0-801) is offered alongside and recommended by CompTIA; the landing names both. Recheck before June. The bank, config, facts and landing match.

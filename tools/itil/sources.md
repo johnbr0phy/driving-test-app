@@ -30,3 +30,7 @@
 Blueprint per 40-item test: itilConcepts 5, itilPrinciples 6, itilSystem 5 (dimensions 2, SVS 1, value chain 2),
 itilPracticePurpose 7, itilChangeImprove 8 (continual improvement, change enablement, SLM), itilSupport 9
 (incident, problem, service request, service desk). Drill-only items: 80 (13/13/13/13/14/14). Total 160.
+
+## Official recheck for 2027
+
+- PeopleCert, https://www.peoplecert.org/help-and-support/faq-itil and the ITIL 4 Foundation page, fetched 2027-01-01: 40 questions, 60 minutes, closed book, 65%; ITIL 4 planned to end December 31, 2027. Matches.

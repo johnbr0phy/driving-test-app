@@ -1,0 +1,361 @@
+{
+  "bank": "data/salesforce-admin-questions.json",
+  "sources": "tools/next100/sfadmin/sources.md",
+  "items": {
+    "SFADM-AGT-004": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Topics and subagents are the same thing under a new name",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Introduction, terminology",
+          "quote": "Topics are now subagents."
+        },
+        {
+          "claim": "Instructions inside a topic direct how the agent handles conversations and which actions it picks",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Subagents, Instructions, and Actions",
+          "quote": "Instructions are the guidelines that direct how conversations are handled within a subagent, guiding action selection, setting conversation patterns, and providing business context."
+        },
+        {
+          "claim": "Instructions are what the admin refines when the agent does not behave as asked",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-testing-tools-and-strategies/explore-agent-testing-tools-and-considerations",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Agent Testing Considerations",
+          "quote": "Refine the wording in your existing instructions, or add instructions to cover different types of input."
+        },
+        {
+          "claim": "Instructions are the place for response format and tone",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "When to Use Actions vs. Instructions",
+          "quote": "defining response formatting and tone"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4841119e00683b530ec44fa842d5d75f8e4efc274427c423184fc0d00139b958",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "Read the Agentforce guide for the legacy builder and the Trailhead testing page. The guide says to use instructions for defining response formatting and tone, and actions for business logic that must be consistently enforced, which gives topic instructions for replies that are too long and formal. Org-wide defaults set record access, page layouts arrange record fields and fiscal year settings set reporting periods, so none affects an agent's wording. The guide notes topics were renamed subagents from April 2026; the bank's source list records that the exam guide still aligns to Summer '25, when the term was topic, so the wording fits the exam.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60",
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-testing-tools-and-strategies/explore-agent-testing-tools-and-considerations": "ea200d7e8e912bc7914ef4c14eb57e40a01313e915adfb3246bb8a94982ba040"
+      }
+    },
+    "SFADM-AGT-010": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Topics and subagents are the same thing under a new name",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Introduction, terminology",
+          "quote": "Topics are now subagents."
+        },
+        {
+          "claim": "The builder's Conversation Preview shows the topic, actions and responses the agent chooses",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/view-test-results",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Troubleshoot with Agentforce Builder",
+          "quote": "lets you dig into the utterance to see the subagents, actions, and responses the agent chooses"
+        },
+        {
+          "claim": "It is the Conversation Preview in Agentforce Builder",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/view-test-results",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Troubleshoot with Agentforce Builder",
+          "quote": "Switch to the Agentforce Builder and manually test the utterance in the Conversation Preview."
+        },
+        {
+          "claim": "It is used before launch",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-testing-tools-and-strategies/explore-agent-testing-tools-and-considerations",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Agentforce Builder Testing and Troubleshooting Tools",
+          "quote": "so you can iterate your agent before you launch it to your users"
+        },
+        {
+          "claim": "The reasoning can be inspected",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-testing-tools-and-strategies/explore-agent-testing-tools-and-considerations",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Interaction Summary",
+          "quote": "including the subagents and reasoning it called"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87ccea26922d641c6c275df256a5a39734523f31dcc83732d7608d2cee0a4c0c",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Trailhead says testing in the builder's Conversation Preview shows the subagents (topics), actions and responses chosen, before launch. Dashboard filters, Login History and the Recycle Bin do not run an agent conversation. The reasoning view is also documented.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60",
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/view-test-results": "8e8bcce710f79cbcc82a559955204ab0685aa9219c5c84e4dda59b9f6fd35771",
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-testing-tools-and-strategies/explore-agent-testing-tools-and-considerations": "ea200d7e8e912bc7914ef4c14eb57e40a01313e915adfb3246bb8a94982ba040"
+      }
+    },
+    "SFADM-AGT-011": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Topics and subagents are the same thing under a new name",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Introduction, terminology",
+          "quote": "Topics are now subagents."
+        },
+        {
+          "claim": "Testing Center runs a file of test cases, each with its expected outcomes",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/set-up-testing-criteria",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Create Test Cases",
+          "quote": "Each question or utterance and its expected outcomes are on a separate line."
+        },
+        {
+          "claim": "The cases are uploaded to the Agentforce Testing Center",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/set-up-testing-criteria",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Create Test Cases",
+          "quote": "you need a place to store them so you can upload them into the Agentforce Testing Center"
+        },
+        {
+          "claim": "Expected responses are compared as well as topics and actions",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/set-up-testing-criteria",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Create Test Cases",
+          "quote": "The last column is for the expected response to the actions and is set as a description of what the response should cover."
+        },
+        {
+          "claim": "Results show success criteria and their evaluation",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/view-test-results",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Working with Test Results",
+          "quote": "Success Criteria, Success Criteria Evaluation, and Agent Conversation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4d567271fdd27f4d2c9a181961d55d1cbaedf82564aee62e8fb8b060f806cdbc",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Trailhead describes uploading a file of utterances with expected topic, actions and response to the Testing Center and reading the evaluation. Data Loader moves records, Health Check rates security settings, and report subscriptions send reports.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60",
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/set-up-testing-criteria": "e0b4173251d4a9331c085eafe3d72cfc133762f88b830c2771b20963d62a4f28",
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-agent-testing/view-test-results": "8e8bcce710f79cbcc82a559955204ab0685aa9219c5c84e4dda59b9f6fd35771"
+      }
+    },
+    "SFADM-AGT-012": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Logic that must be enforced every time belongs in actions, not instructions",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "When to Use Actions vs. Instructions",
+          "quote": "Use actions for critical business logic that must be consistently enforced"
+        },
+        {
+          "claim": "Filters are deterministic",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Filters vs. Instructions",
+          "quote": "Filters operate deterministically: They use variable matching to include/exclude subagents and actions."
+        },
+        {
+          "claim": "Prompt wording alone is non-deterministic, so a longer prompt fails",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Instructions",
+          "quote": "instructions are merged into a prompt and sent to the LLM, and are therefore non-deterministic. They do not replace the need for coded business rules within the action."
+        },
+        {
+          "claim": "A flow is the rules-based action type",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Custom Action Selection",
+          "quote": "To run low-code rules-based automation and record retrieval"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6a36a0480e9bc10647a33b3748db1e18cda8dd4d36f29c441d3cafed275a17d9",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The guide says to use actions for logic that must be enforced consistently, and calls filters deterministic and instructions non-deterministic. That rules out a longer prompt alone, and a matching rule or list view does not control routing. Flow is listed as the rules-based action type.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60"
+      }
+    },
+    "SFADM-AGT-015": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Service agents escalate to service reps through an outbound Omni-Channel flow",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-deployment-quick-look/set-up-the-messaging-connection",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "How the Outbound Flow Works",
+          "quote": "Agentforce Service agents use the Escalation subagent and an outbound Omni-Channel flow to escalate conversations to destinations like service reps and queues."
+        },
+        {
+          "claim": "The messaging session moves to the rep queue with its history",
+          "url": "https://trailhead.salesforce.com/content/learn/modules/agentforce-deployment-quick-look/set-up-the-messaging-connection",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "How the Outbound Flow Works",
+          "quote": "applies the Route Work action to forward the session and conversation history to that queue"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "11867f34f54f88a9c5ebc20cbb6bbbc4731fa10b94a72a01086d7dbf5ff95523",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Trailhead says service agents use the Escalation subagent and an outbound Omni-Channel flow to pass the session and history to reps. Freezing the user or deleting the topic stops the agent, and emailing a report transfers nothing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://trailhead.salesforce.com/content/learn/modules/agentforce-deployment-quick-look/set-up-the-messaging-connection": "74ec03e87b9bb6ced1894c6f96f47ba730e57afa80fa67b72f29f0018d14502f"
+      }
+    },
+    "SFADM-AGT-001": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "The rename",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Introduction, terminology",
+          "quote": "As of April 2026, these terms are changing to align with industry norms. Topics are now subagents."
+        },
+        {
+          "claim": "What a topic defines",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Subagents: Define the Jobs to Be Done",
+          "quote": "Think of them as specialized departments with specific expertise, actions that lead to action, and instructions."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ed462a754228f52c994a589d952c7ddd4eb7a9c21b4be56e2b721c5308e52d30",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The guide defines topics, now called subagents, as units with their own actions and instructions, and dates the naming change to April 2026. Permission set groups, record types and list views hold no agent actions. The exam guide still uses Summer '25 names, so topic is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60"
+      }
+    },
+    "SFADM-AGT-002": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Topics are subagents",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Introduction, terminology",
+          "quote": "Topics are now subagents."
+        },
+        {
+          "claim": "Classification inputs",
+          "url": "https://www.salesforce.com/agentforce/legacy-guide/",
+          "edition": "Salesforce Agentforce guide (legacy builder), 2026, read 2027-01-01",
+          "locator": "Reasoning steps, 2",
+          "quote": "the Reasoning Engine looks at subagent name and subagent classification description only"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d9e0b141d3984b45fdd5ff8f1aed2a0e1d4a9f0967c47f5d77b3d24524fb2635",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The guide says classification looks at the subagent (topic) name and classification description only. Record owner, user role and page layout are not inputs. Scope is injected only after the choice, and the explanation now leaves it out.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/agentforce/legacy-guide/": "5a10e30be87fc5c2e520a2d3a0a6029edf239262322ad1f4c6c2b5c7e3bb5e60"
+      }
+    },
+    "SFADM-AGT-013": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Einstein first",
+          "url": "https://trailhead.salesforce.com/content/learn/projects/create-an-agent-using-pro-code-tools/get-started-with-agentforce-dx",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Setup steps",
+          "quote": "Make sure the Turn on Einstein toggle is set to On."
+        },
+        {
+          "claim": "Then Agentforce",
+          "url": "https://trailhead.salesforce.com/content/learn/projects/create-an-agent-using-pro-code-tools/get-started-with-agentforce-dx",
+          "edition": "Salesforce Trailhead, current page, read 2027-01-01",
+          "locator": "Setup steps",
+          "quote": "enter Agentforce and select Agentforce (Default). Click Get Started. Click Turn On."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "26536638aed23c3e7ea52b640a61cde9941fff0d9d1569468025f563c8347080",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Trailhead's steps turn on the Einstein toggle in Einstein Setup and then turn on Agentforce. Multiple currencies, person accounts and state picklists are unrelated features. The explanation claims only this documented order.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://trailhead.salesforce.com/content/learn/projects/create-an-agent-using-pro-code-tools/get-started-with-agentforce-dx": "9d6a1787522ae91e6b535fe661392f555f037a278bae47f93a6f488e100aa4cb"
+      }
+    }
+  }
+}

@@ -114,3 +114,7 @@ handguns" item). Overlapping topics are asked from the handgun and restricted-cl
 Fees, fines and penalties; the May 2020 and later Orders in Council and the buyback; provincial
 range rules and Quebec registry details; magazine-capacity items beyond the federal 10-cartridge
 handgun rule; any modification, conversion, concealment or tactical content; the test itself.
+
+## Official recheck for 2027
+
+- - RCMP, Safety courses page, read 2027-01-01: Canadian Restricted Firearms Safety Course topics, written and practical tests and eligibility match. Storage, display, transport and handling regulations SOR/98-209 (Justice Laws, current to 2026-12-07) were last amended 2012-11-30. Question count and pass mark are not published by the RCMP, so they could not be confirmed.

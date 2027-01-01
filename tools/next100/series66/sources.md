@@ -87,3 +87,7 @@ Numeric items that share a template with Series 65 use different numbers and ans
   S66-COM-009 (surface cues). S66-COM-009's key now names all three Form CRS triggers (order,
   recommendation, account opening), per SEC Form CRS Rule 17a-14 (eCFR, fetched 2026-11-22).
   Key letters now come from a seeded balanced shuffle instead of a fixed A-D cycle.
+
+## Official recheck for 2027
+
+- - NASAA Series 66 outline page, Exam FAQ and https://www.nasaa.org/exams/general-exam-information/, fetched 2027-01-01: 100 scored and 10 pretest questions, 150 minutes, 73 correct to pass, sections 8, 17, 30 and 45, fee $177. No remote testing from January 4, 2027. Exam questions on adviser advertising change on January 11, 2027 (model rules 102(a)(4)-1, 203(a)-2, 411(c)-1, USA 2002 502(b)). Repair 2027-01-01: Added NASAA's January 11 2027 update of the adviser advertising questions.

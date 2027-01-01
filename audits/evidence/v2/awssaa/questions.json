@@ -1,0 +1,87 @@
+{
+  "bank": "data/v2/awssaa/questions.json",
+  "sources": "tools/awssaa/sources.md",
+  "items": {
+    "SAA-T1-052": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "The idle load balancer check",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Idle Load Balancers",
+          "quote": "Checks your Elastic Load Balancing configuration for load balancers that are idle."
+        },
+        {
+          "claim": "The underutilized EBS check flags unattached volumes",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Underutilized Amazon EBS volumes",
+          "quote": "If a volume remains unattached or has very low write activity"
+        },
+        {
+          "claim": "Unassociated Elastic IPs are checked",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Unassociated Elastic IP Addresses",
+          "quote": "Checks for Elastic IP addresses (EIPs) that are not associated with a running Amazon Elastic Compute Cloud (Amazon EC2) instance."
+        },
+        {
+          "claim": "Low use EC2 instances are checked",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Check names",
+          "quote": "Low utilization Amazon EC2 instances"
+        },
+        {
+          "claim": "The full set needs Business Support+ or higher",
+          "url": "https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "Introduction",
+          "quote": "If you have a AWS Business Support+, AWS Enterprise Support, or AWS Unified Operations plan, you can use the Trusted Advisor console and the AWS Trusted Advisor API to access all Trusted Advisor checks."
+        },
+        {
+          "claim": "CloudTrail records actions, not waste",
+          "url": "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "What is AWS CloudTrail",
+          "quote": "Actions taken by a user, role, or an AWS service are recorded as events in CloudTrail."
+        },
+        {
+          "claim": "GuardDuty is for threats",
+          "url": "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "What is Amazon GuardDuty",
+          "quote": "Amazon GuardDuty is a threat detection service that continuously monitors, analyzes, and processes AWS data sources and logs"
+        },
+        {
+          "claim": "Artifact holds compliance documents",
+          "url": "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html",
+          "edition": "AWS, current page, read 2027-01-01",
+          "locator": "What is AWS Artifact",
+          "quote": "AWS Artifact provides on-demand downloads of AWS security and compliance documents."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61e78f1e9a8382ecb95dc373a1be7cebe8a5cf5645dba2c5217e68826eabd256",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Trusted Advisor has checks for unattached or low-use EBS volumes and for idle load balancers (that check covers Classic Load Balancers). GuardDuty detects threats, CloudTrail records actions and Artifact supplies compliance documents. Full checks need Business Support+ or higher.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html": "300df4c1c975ef19eaf0121274452f5b3c8559a24fee67f922c413aef1963c7f",
+        "https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html": "0fc815e395863310dbc4979d10b590f5d71e3220a5b7b63b560f2be946b662f9",
+        "https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html": "34e2b1df86c962f84c3d354df8cf1e0a70a405ffd5a195834fbfac489de9ecea",
+        "https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html": "67ba516126a42f99e3b942322eedb9e1d2f5c2f93eeda54b38147f046ec9925c",
+        "https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html": "3bf5d861f48a82ce6e7b65171c14b229f5de0fd84b02a7c0b064ab4a8bd7a9eb"
+      }
+    }
+  }
+}

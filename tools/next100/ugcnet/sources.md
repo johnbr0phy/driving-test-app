@@ -78,3 +78,7 @@ All checked 1 November 2026.
 - No past UGC-NET questions or commercial mock items were copied; every passage and table is original and
   the figures in tables are invented.
 - No current affairs, office-holders, fees or exam dates in questions.
+
+## Official recheck for 2027
+
+- 2027-01-01: NTA, UGC-NET December 2026 Information Bulletin, https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/20261016860019603.pdf, and Paper I syllabus code 00: 50 questions/100 marks, 180 minutes for both papers, no negative marking, 40%/35%, ten units of five. Matches; no 2027 bulletin yet.

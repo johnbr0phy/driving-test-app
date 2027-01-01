@@ -108,3 +108,7 @@ names (AACN is moving to generic names only); resuscitation drug doses and strok
   testing resumes at PSI testing centers only; automatic 150-day extension for testing windows
   expiring Nov 1, 2026 to Mar 31, 2027. Landing FAQ, examFacts and docs updated; no question
   content changed.
+
+## Official recheck for 2027
+
+- AACN certification exam administration FAQ and CCRN Exam Handbook, fetched 2027-01-01: CCRN (Adult) suspended until further notice, resumption expected toward the end of Q1 2027, appointments through 28 February cancelled; 150 items, 125 scored, 3 hours; test plan unchanged. Repair 2027-01-01: Updated the testing suspension notice: CCRN (Adult) is expected back toward the end of the first quarter of 2027.

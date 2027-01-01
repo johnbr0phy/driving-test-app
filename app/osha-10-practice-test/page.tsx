@@ -105,7 +105,7 @@ const jsonLd = {
           name: "Is the Tigertest OSHA 10 practice test an official OSHA course?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Tigertest is a free study tool, not an OSHA-authorized Outreach course, and it does not issue a card. Use it to learn the material and check your readiness, then take the real course from an OSHA-authorized trainer. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).",
+            text: "No. Tigertest is a free study tool, not an OSHA-authorized Outreach course, and it does not issue a card. Use it to learn the material and check your readiness, then take the real course from an OSHA-authorized trainer. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).",
           },
         },
         classFaqJsonLd("osha"),
@@ -299,7 +299,7 @@ export default function OshaLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the Tigertest OSHA 10 practice test an official OSHA course?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Tigertest is a free study tool, not an OSHA-authorized Outreach course, and it does not issue a card. Use it to learn the material and check your readiness, then take the real course from an OSHA-authorized trainer. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).
+              No. Tigertest is a free study tool, not an OSHA-authorized Outreach course, and it does not issue a card. Use it to learn the material and check your readiness, then take the real course from an OSHA-authorized trainer. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).
             </p>
           </div>
           <ExamClassFaq examId="osha" />

@@ -170,3 +170,7 @@ a linked-brakes item because `fitruck` asks brake fade on descents.
   bemoto, hukreszmoto, dkmoto, nzmoto, ukmoto) and the EU car banks: 22 items that repeated another
   bank's scenario and answer were rewritten (see the reviewer report); licence-category items keep
   the EU-wide figures but with Finland-specific stems.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: Traficom news of November 10, 2026 and its customer tips page on the 2027 service network, and regulation TRAFICOM/523973/03.04.03.00/2019 (PDF). Repair 2027-01-01: Updated where the theory test is taken: three companies at new Traficom service points from January 2027, in supervised group sessions, and replaced a dead Traficom link.

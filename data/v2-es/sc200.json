@@ -398,14 +398,14 @@
    "explanation": "El encuestador da acceso al incidente y Playbook Operator permite al analista ejecutar manualmente un libro de juego. Logic App Contributor también permitiría editar el libro de reproducción, y Automation Contributor es sólo para la cuenta de servicio Sentinel, no para los usuarios."
   },
   "SC200-T1-040": {
-   "stem": "Un informe de análisis de amenazas cubre un grupo de ransomware. El gerente de SOC pregunta qué dispositivos todavía faltan los parches y los ajustes seguros que recomienda el informe. ¿Dónde debe buscar el analista?",
+   "stem": "Un informe de análisis de amenazas trata de un grupo de ransomware. El gerente del SOC pregunta qué tan expuestos están los dispositivos de la organización y si ya se instalaron las actualizaciones de seguridad para las vulnerabilidades que explota. ¿Dónde debe buscar el analista?",
    "options": [
-    "La historia de un incidente",
-    "Exposición y mitigación",
-    "La sección del informe de analistas",
-    "La pestaña de incidentes conexos"
+    "La historia del ataque de un incidente",
+    "La sección Endpoints exposure",
+    "La sección Analyst report",
+    "La pestaña Related incidents"
    ],
-   "explanation": "La analítica de amenazas muestra la exposición y las atenuaciones, enumerando dispositivos con vulnerabilidades y mitigacións perdidas relevantes para esa amenaza.El informe analista describe la amenaza en sí mismo en lugar de sus propios dispositivos."
+   "explanation": "La sección Endpoints exposure muestra el nivel de exposición de la organización a la amenaza y el estado de instalación de las actualizaciones de seguridad para las vulnerabilidades que usa. El Analyst report describe la amenaza en sí, y los ajustes seguros recomendados están en Recommended actions."
   },
   "SC200-T1-041": {
    "stem": "Transmisiones de Contoso Microsoft Graph actividad se registra en su espacio de trabajo Log Analytics a través de la configuración de diagnóstico Entra. ¿Qué tabla debería una consulta analista para ver la API llama una aplicación sospechosa?",

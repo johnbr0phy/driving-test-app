@@ -42,3 +42,7 @@ Every question in this bank is original, written from the primary law and offici
 - Fees, penalty levels, WRAS product approval processes, the content of the Water Regulations Guide, and Type AUK4 (in force 6 May 2027).
 - Unvented cylinder G3 detail beyond Schedule 2 paragraphs 17 to 24 (the ukg3 bank covers it).
 - Exam format, pass marks and certificate validity (landing only).
+
+## Official recheck for 2027
+
+- City & Guilds 3345 page (updated 26 August 2026) and handbook v1.8, BPEC Water Regulations page and Defra's Specification on the Prevention of Backflow, fetched 2027-01-01: last registration 31 August 2027, last certification 31 August 2028; C&G 50 questions, 105 minutes; BPEC 52 questions, 104 minutes, 42 to pass (80%); new specification in effect from 6 May 2027. Re-check the backflow items then.

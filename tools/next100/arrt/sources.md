@@ -69,3 +69,7 @@ for perforation, seizure first aid); the replacements cover the clean and dirty 
 method, medical asepsis, creatinine before contrast, metformin and contrast (ACR Manual on Contrast
 Media: hold for 48 hours when eGFR is below 30 or in AKI), ordered oxygen, and the cervical collar on
 a trauma cross-table lateral. The lateral skull item (HSP-007) now asks for a line, not a plane. NCRP Report 180 (2018) keeps the NCRP 116 effective dose limits used here.
+
+## Official recheck for 2027
+
+- American Registry of Radiologic Technologists, Radiography content specifications through February 28, 2027 (RAD_CS_2022.pdf) and effective March 1, 2027 (Radiography_Content_Specifications_2027.pdf), both linked from https://www.arrt.org/Content-Specifications, and Primary Eligibility Pathway Handbook, fetched 2027-01-01: 200 scored and 30 pilot questions, 230 minutes; 33/50/51/66 now, 31/46/51/72 from March 1, 2027; scaled score of 75 on 1 to 99 to pass. Page matches both windows. From March 1 retire ARRT-EQP-014 (computed radiography) and reweight.

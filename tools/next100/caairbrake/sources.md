@@ -76,3 +76,11 @@ prep-site practice test or question pool was used, even reworded. All sources fe
   parking knobs as the answer. Where the handbook gives the same idea, questions ask it from a
   different angle (Ontario's kPa limits, a pass or fail call, what to do next).
 - The practical test as an exam (its booking, versions and kit list are on the landing only).
+
+## Official recheck for 2027
+
+- - MTO Official Air Brake Handbook and Ontario.ca Get a truck driver's licence (updated 21 September 2026), read 2027-01-01: endorsement routes, referral envelope within 6 months, 552 to 1000 kPa range, 380 kPa warning and 414 kPa spring brake figures unchanged. No question count or Z-specific pass mark is published; DriveTest's general page gives at least 80% for knowledge tests in all licence classes.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The 80 percent pass mark now cites DriveTest, which asks for at least 80 percent on knowledge tests in every licence class. The page says the question count is not published.

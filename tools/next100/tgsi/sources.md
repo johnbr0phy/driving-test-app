@@ -140,3 +140,7 @@ All pages fetched 2026-11-13.
   attendance; the preliminary key will follow on www.tgprb.in. The "tentatively 29 November"
   wording in examFacts, the landing FAQ, the v2 config comment and docs was updated; no question
   changed.
+
+## Official recheck for 2027
+
+- Telangana State Level Police Recruitment Board, https://www.tgprb.in/SI_PC_2026/Press%20Note%20dated%2009-12-2026.pdf, the press notes of November 29, December 20 and January 1, and the SI notification of July 29, 2026, fetched 2027-01-01: 200 questions, 3 hours, 20 percent penalty, qualifying 30, 25 and 20 percent; SI preliminary key released December 9, objections December 10 to 12; constable test held December 20. Facts and FAQ dates were updated. Repair 2027-01-01: Updated the SI result dates: the preliminary key came out on 9 December 2026.

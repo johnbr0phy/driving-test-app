@@ -125,3 +125,11 @@ Checked and kept: PAP UM definitions (PC-AUTO-015, PC-AUTO-016 insolvent or deny
 - Mine subsidence premium caps and the $300,000 reinsured value (ORC 3929.52, 3929.56(B)), the UM property damage $7,500 figure (ORC 3937.181) and the surplus lines broker bond amount (ORC 3905.35): dollar trivia.
 - Intrafamily liability exclusion (ORC 3937.46): its exception (UM/UIM without its own intrafamily exclusion) is too conditional for a fair four-option item.
 - Total-loss auto sales tax reimbursement (OAC 3901-1-54, 30 days): correct but narrower than the items kept.
+
+## Official recheck for 2027
+
+- - PSI, Ohio insurance bulletin https://test-takers.psiexams.com/api/content/bulletin/5493 (updated 3/24/2026), fetched 2027-01-01: 150 questions, 2.5 hours, 70 percent, weights unchanged, but the outline names the Homeowners '22 policy. NCRB circular P-25-5 lists money $200 to $300 and jewelry theft $1,500 to $2,000, so PCOH-HO-003, 012 and 013 need updating.
+
+## Official recheck for 2027
+
+- Repaired 2027-01-01: PCOH-HO-012 keys $300 and PCOH-HO-013 keys $2,000, the 2022 homeowners limits. PCOH-HO-003 no longer quotes a homeowners dollar limit.

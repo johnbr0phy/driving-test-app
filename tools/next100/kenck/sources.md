@@ -86,3 +86,11 @@ and data/v2/{nclex,nclexpn,uknmc,rexpn}: items with the same fact and answer wer
   ("ten promoters with 100 households each ... 1,000 households ... form a Community Health Unit"),
   https://www.the-star.co.ke/news/2023-09-25-ruto-flags-off-100000-community-health-promoters-kits ,
   checked 2026-11-05. Kept.
+
+## Official recheck for 2027
+
+- Nursing Council of Kenya, Instructions and Schedules for 2026 and 2027 Licensure Examinations, https://nckenya.com/wp-content/uploads/2026/07/Examination-instructions-and-schedule-August-November-2026-May-2027.pdf, fetched 2027-01-01: two hours per paper, two papers for KRCHN (20 May 2027) and BScN, KRN/M (21 May 2027), applications close 16 March 2027, results 30 June 2027. Format unchanged; next-series dates updated.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The May 2027 series and its result date added. Source: https://nckenya.com/wp-content/uploads/2026/07/Examination-instructions-and-schedule-August-November-2026-May-2027.pdf

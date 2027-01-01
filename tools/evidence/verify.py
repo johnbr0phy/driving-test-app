@@ -83,6 +83,11 @@ def current_sources(source, text, rows):
         raise ValueError(f"{source}: {error}") from error
 
 
+def source_lists(book):
+    """Every source list a ledger's reviews are bound to."""
+    return {book["sources"], *(e["sources"] for e in book["items"].values() if "sources" in e)}
+
+
 def prepare(root, path, rows, author, sources):
     dest = ledger(root, path)
     book = load(root, path) if dest.exists() else dict(bank=path, sources=sources, items={})
@@ -96,8 +101,11 @@ def prepare(root, path, rows, author, sources):
 
 class Evidence:
     def __init__(self, root, path, book, live=None, *, new_rows=None):
+        self.root = root
         self.path = path
         self.book = book
+        self.new_rows = new_rows
+        self.own = {}
         self.live = live if live is not None else Sources()
         src = Path(book["sources"])
         require(src.name == "sources.md" and src.parts[0] == "tools" and ".." not in src.parts and
@@ -128,7 +136,14 @@ class Evidence:
 
     def packet(self, qid, item):
         entry = self.book["items"][qid]
-        require(set(entry) <= {"author", "citations", "calculations", "review", "verified_on", "documents"}, "unknown evidence fields")
+        require(set(entry) <= {"author", "citations", "calculations", "review", "verified_on", "documents", "sources"}, "unknown evidence fields")
+        own = entry.get("sources", self.book["sources"])
+        if own != self.book["sources"]:
+            # This question is bound to its own source list in place of the bank's.
+            if own not in self.own:
+                self.own[own] = Evidence(self.root, self.path, {**self.book, "sources": own}, self.live,
+                                         new_rows=self.new_rows)
+            return self.own[own].packet(qid, item)
         require(nonblank(entry["author"]), "missing author")
         citations = entry["citations"]
         require(isinstance(citations, list) and citations, "missing citations")

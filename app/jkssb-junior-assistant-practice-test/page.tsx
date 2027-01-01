@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "When was the latest JKSSB Junior Assistant exam?",
-    a: "The OMR-based written test for the Junior Assistant posts of Advertisement Notification No. 08 of 2025 (27 September 2025) was moved from 5 April to 19 April 2026 by JKSSB's notice of 24 March 2026. Watch jkssb.nic.in for the next advertisement and its syllabus.",
+    a: "The OMR-based written test for the Junior Assistant posts of Advertisement Notification No. 08 of 2025 (27 September 2025) was moved from 5 April to 19 April 2026 by JKSSB's notice of 24 March 2026. New Junior Assistant posts were advertised in Advertisement Notifications No. 13 of 2026 (24 December 2026, applications 5 January to 3 February 2027) and No. 18 of 2026 (30 December 2026, applications 22 February to 23 March 2027). Their syllabus is to be notified separately, so watch jkssb.nic.in.",
   },
   {
     q: "What does the J&K part of General Awareness cover?",

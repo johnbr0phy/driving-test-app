@@ -114,7 +114,7 @@ const title = "Free Real Estate Practice Test 2027 - National Exam";
 const metaDescription =
   "Free real estate practice tests: 200 questions on the national salesperson exam outline, from ownership and contracts to financing and real estate math.";
 const description =
-  "Free real estate practice tests with 200 questions weighted to the national salesperson exam outline used by Pearson VUE and PSI: property, ownership and title, contracts and agency, practice and fair housing, disclosures, financing and real estate math with worked solutions.";
+  "Free real estate practice tests with 200 questions weighted to the Pearson VUE national salesperson exam outline: property, ownership and title, contracts and agency, practice and fair housing, disclosures, financing and real estate math with worked solutions.";
 
 export const metadata: Metadata = {
   title,
@@ -200,7 +200,7 @@ const jsonLd = {
           name: "Is the Tigertest real estate practice test free?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
+            text: "Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
           },
         },
         classFaqJsonLd("realestate"),
@@ -312,7 +312,7 @@ export default function RealestateLandingPage() {
                 Built on the National Exam Outline
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Pearson VUE and PSI publish the content outline for the national portion of the salesperson exam, and the two match closely. Every practice test here follows that weighting. The state law portion is separate and not covered.
+                Pearson VUE and PSI each publish a content outline for the national portion of the salesperson exam. Every practice test here follows the Pearson VUE weighting. PSI covers the same subjects but gives more weight to contracts and agency. The state law portion is separate and not covered.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -422,7 +422,7 @@ export default function RealestateLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the Tigertest real estate practice test free?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
+              Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
             </p>
           </div>
           <ExamClassFaq examId="realestate" />

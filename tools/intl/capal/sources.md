@@ -45,3 +45,7 @@
 
 All 200 questions are original; nothing copied from the RCMP CFSC handbook, its test or any
 commercial question bank. No modification, acquisition-workaround or tactical content.
+
+## Official recheck for 2027
+
+- - RCMP, Safety courses page, read 2027-01-01: Canadian Firearms Safety Course topics, written and practical tests and eligibility match. Storage, display, transport and handling regulations SOR/98-209 (Justice Laws, current to 2026-12-07) were last amended 2012-11-30. Question count and pass mark are not published by the RCMP, so they could not be confirmed.

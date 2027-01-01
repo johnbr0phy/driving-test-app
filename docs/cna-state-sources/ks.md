@@ -41,3 +41,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Kansas bank: the 10 Kansas items cover those areas from Kansas law instead.
 - Kansas law read here does not change a national care rule. CNA-BNS-022 (a physician's order before a restraint) agrees with K.A.R. 28-39-150(a)(1)(A); the 12-hour emergency rule in (a)(4) is for licensed nurses, not aides. Kansas certifies medication aides separately (K.A.R. 26-50-30 to 26-50-40), and K.S.A. 39-936(c) covers nurse aides who do not give medication, so the national medication items (CNA-BNS-076, CNA-TEAM-001) stand. Note for item writers: K.S.A. 39-1402(a) does not list certified nurse aides as mandated reporters, so KSLAW-009 is written about a mandated reporter, not an aide.
+
+## Official recheck for 2027
+
+- 2027-01-01: KDADS Kansas 90-Hour CNA Program Instruction Manual, https://www.kdads.ks.gov/home/showpublisheddocument/1512/638521580252470000. 100 MC, two hours, 75 percent, three attempts within one year, English only. Conclusion: unchanged. Renewal document not re-read.

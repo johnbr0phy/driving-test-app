@@ -11,7 +11,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 | Fact | Value | Source |
 |---|---|---|
 | Exam provider | Headmaster (D&S Diversified Technologies) gives the Arizona nurse aide exam for the Arizona State Board of Nursing | Headmaster "Arizona Certified Nurse Aide", https://hdmaster.com/testing/cnatesting/arizona/AZ_CNA_Home.htm |
-| Format | Knowledge test of 75 multiple-choice questions in 60 minutes, plus a skills test of 3 or 4 tasks in 35 minutes | Headmaster Arizona Nurse Aide Candidate Handbook, eff. 2026-02-01, https://hdmaster.com/assets/az-na-candidate-handbook-2.1.26.pdf |
+| Format | Knowledge test: 75 multiple-choice questions, 60 minutes. Skills test: 3 or 4 tasks, 35 minutes. Skill steps are reworded for tests from February 1, 2027, so use the handbook for your test date | Headmaster Arizona Nurse Aide Candidate Handbook, eff. 2026-02-01, https://hdmaster.com/assets/az-na-candidate-handbook-2.1.26.pdf |
 | Pass score | 75% or better on the knowledge test; on each skill task, all key steps and 80% of the other steps | Headmaster Arizona Nurse Aide Candidate Handbook, https://hdmaster.com/assets/az-na-candidate-handbook-2.1.26.pdf |
 | Content areas | Infection control 8, basic nursing skills 9, personal care 9, communication 7, role and responsibility 7, safety 7, data collection 6, resident rights 6, 4 each for 4 others | Headmaster Arizona Nurse Aide Candidate Handbook, https://hdmaster.com/assets/az-na-candidate-handbook-2.1.26.pdf |
 | Languages | English; an audio version reads the first 63 questions aloud; communication with the testing team must be in English | Headmaster Arizona Nurse Aide Candidate Handbook, https://hdmaster.com/assets/az-na-candidate-handbook-2.1.26.pdf |

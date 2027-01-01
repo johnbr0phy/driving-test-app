@@ -61,3 +61,11 @@ Unconfirmed / judgement calls:
 - Pass mark: HLTAID011 has no national pass mark; RTOs set their own knowledge assessments
   (many require all items correct with re-attempts). 80% here is a readiness line, said so in copy.
 - Heart Foundation 10-minute rule is cited as ARC 9.2.1 wording, which matches it.
+
+## Official recheck for 2027
+
+- ANZCOR Guidelines 4, 5, 6, 7 and 8, https://www.anzcor.org/home/basic-life-support/guideline-6-compressions , fetched 2027-01-01: infant compressions use the two-thumb encircling technique, heel of one hand as the alternative; 30:2, 100 to 120 a minute, one third depth. AUFIRSTAID-CPR-007 (two fingers) contradicts this and needs rewriting. training.gov.au offline, HLTAID011 status not checked.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): AUFIRSTAID-CPR-007 corrected 2027-01-01 to the two-thumb encircling technique in ANZCOR Guideline 6. training.gov.au could not be read, so whether HLTAID011 is still current is unconfirmed and there is no badge.

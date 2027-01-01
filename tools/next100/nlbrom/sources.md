@@ -167,3 +167,7 @@ images), with the BABW code where it helps. Checked 2026-11-22 unless noted.
   ("inrit", art. 54), VRR-029 (key names the snorfiets), BYZ-003 (erf 15 km/u), BYZ-007
   (busstrook stopping rule is art. 23 lid 1 f), BYZ-022 (no fixed RVV rule for an unsigned
   narrowing), BYZ-027 (article without lid number).
+
+## Official recheck for 2027
+
+- 

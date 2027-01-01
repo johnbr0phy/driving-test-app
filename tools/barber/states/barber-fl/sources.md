@@ -175,3 +175,7 @@ F.S. means Florida Statutes. Inspection numbers refer to the DBPR Barber Shop In
 | BARBERFL-CON-015 | Hair Cosmetics, An Overview, Conditioners. Lubricating the cuticle lowers combing friction. |
 | BARBERFL-FLSHA-001 | AAD Tips for healthy hair, Apply shampoo. Focus cleansing on scalp to avoid drying lengths. |
 | BARBERFL-FLSHA-002 | AAD Tips for healthy hair, Be gentle. For thick curls, detangle with wide-tooth comb before rinsing conditioner. |
+
+## Official recheck for 2027
+
+- 2027-01-01: https://www2.myfloridalicense.com/servop/testing/documents/barb_cib.pdf fetched 2027-01-01. The Florida Barber bulletin (effective August 2024) still states 100 multiple-choice questions, three hours, 70 percent to pass and weights 30/25/15/10/10/5/5. All match our page.

@@ -34,3 +34,7 @@ Checked 2026-10-30.
 ## Not independently verified against the printed 2023 text (from working knowledge)
 - Annex C EMT counts (9 and 16 of 12 AWG THHN; checked arithmetically from Chapter 9 Tables 4 and 5).
 - Pool luminaire 12 ft, spa emergency shutoff 5 ft, PV 600 V dwelling limit, rapid-shutdown 30 V / 30 s.
+
+## Official recheck for 2027
+
+- 

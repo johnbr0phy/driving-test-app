@@ -73,3 +73,7 @@ them is invented. US spelling throughout.
 - Drag-and-drop and match-table items are modelled as multiple choice, inline choice (dropdowns),
   multiselect and hot text (select a sentence).
 - No question about the test itself (counts, times, scores, retests).
+
+## Official recheck for 2027
+
+- Texas Education Agency, https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment, https://tea.texas.gov/data-reports/staar/staar-english-i-blueprint-schematic-pdf.pdf, the June 2026 English I conversion table and https://tea.texas.gov/data-reports/staar/sst-english-i-summative-blueprint.pdf, fetched 2027-01-01: 52 questions, 64 points, reading 29 to 31, writing 21 to 23, one 10-point response, Approaches 3775. STAAR stays through 2026-27; the draft new blueprint starts with spring 2028 (18 to 21 reading, 10 to 12 writing, a 6-point response).

@@ -24,3 +24,7 @@ Not confirmed / kept general on purpose:
   "varies by jurisdiction".
 - Biohazardous infectious materials pictogram has a circular (not diamond) border: from Health Canada's
   set; CCOHS says only "most pictograms" have the red diamond, and training sources (safetynow.com WHMIS pictograms sheet) confirm the black circle.
+
+## Official recheck for 2027
+
+- Health Canada, Amended Hazardous Products Regulations page, fetched 2027-01-01: transition ended December 14, 2025; compliance promotion until November 19, 2027, risk-based enforcement after. The rules themselves do not change.

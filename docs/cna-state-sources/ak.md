@@ -39,3 +39,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Alaska bank: the 10 Alaska items cover those areas from Alaska law instead.
 - CNA-TEAM-016 (a new training program or competency exam after 24 consecutive months without paid work) is looser than Alaska: 12 AAC 44.815(c) and (d) require 160 paid hours in each two-year period, or a competency evaluation, and 815(g) requires retraining in some cases. Leave CNA-TEAM-016 out of the Alaska bank. CNA-TEAM-015 (12 in-service hours a year) agrees with the 24 hours each two years in 12 AAC 44.825. CNA-RTS-003 (no resident photo on social media) agrees with 12 AAC 44.870(30). The care-skill items are not changed by Alaska law.
+
+## Official recheck for 2027
+
+- 2027-01-01: Credentia Alaska handbook, https://kb-ak.credentia.com/en/article/exam-overview, and Alaska Board of Nursing form nua4227 and statutes PDF. 70 MC (10 pretest), 5 skills, 3 attempts, renewal March 31 of even years, 24 CE hours and 160 paid hours. Conclusion: unchanged. AS 47.24.010 not re-read.

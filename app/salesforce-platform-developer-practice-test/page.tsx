@@ -23,11 +23,11 @@ const description =
 const faqs = [
   {
     q: "How many questions are on the Salesforce Platform Developer exam?",
-    a: "Guides that quote Salesforce's exam guide give 60 scored multiple-choice and multiple-select questions, plus up to five unscored questions, in 105 minutes. Check the current exam guide on Trailhead before you book.",
+    a: "Salesforce's exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions, plus up to five unscored questions, in 105 minutes. Check the current exam guide on Trailhead before you book.",
   },
   {
     q: "What is the passing score for Platform Developer I?",
-    a: "Guides quoting the exam guide put the passing score at 68 percent; older guides that say 65 percent or 110 minutes are out of date. Aim for 80 percent or better on these practice tests before you book.",
+    a: "The exam guide puts the passing score at 68 percent; older guides that say 65 percent or 110 minutes are out of date. Aim for 80 percent or better on these practice tests before you book.",
   },
   {
     q: "What is on the Salesforce Platform Developer exam?",

@@ -111,3 +111,7 @@ bus rules, oral fluid testing, under-20 zero alcohol, phone ban, restraints unde
   `data/south-africa-k53-code-3-questions.json`; the closest nine were rewritten. Bare alcohol
   limits, demerits, tread depth, headlight hours, crash reporting times and school bus passing speed
   were left out because nzroad asks them.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: NZTA theory test page, NZTA changes to getting a car licence, and the Land Transport (Driver Licensing) Amendment Rule 2026 on legislation.govt.nz. Repair 2027-01-01: The 35 questions and 33 to pass now come from NZTA's own page.

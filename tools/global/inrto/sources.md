@@ -49,3 +49,7 @@ Checked 30 Oct 2026.
 - Exact fine amounts (2019 set central minimums; states may raise them, Section 210A).
 - Exact speed limits by vehicle and road (MoRTH notification 2018, states can set lower).
 - PUC validity periods, retest waiting periods and fees (vary by state / emission norm).
+
+## Official recheck for 2027
+
+- 

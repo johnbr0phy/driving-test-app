@@ -45,7 +45,7 @@ const STATE_ROWS: Omit<State, "passingScore">[] = [
   { name: "Oklahoma", code: "OK", slug: "oklahoma", dmvName: "DPS", writtenTestQuestions: 20, passCount: 15, minPermitAge: "15" },
   { name: "Oregon", code: "OR", slug: "oregon", dmvName: "DMV", writtenTestQuestions: 35, passCount: 28, minPermitAge: "15" },
   { name: "Pennsylvania", code: "PA", slug: "pennsylvania", dmvName: "PennDOT", writtenTestQuestions: 18, passCount: 15, minPermitAge: "16" },
-  { name: "Rhode Island", code: "RI", slug: "rhode-island", dmvName: "DMV", writtenTestQuestions: 25, passCount: 20, minPermitAge: "16" },
+  { name: "Rhode Island", code: "RI", slug: "rhode-island", dmvName: "DMV", writtenTestQuestions: 40, passCount: 28, minPermitAge: "16" },
   { name: "South Carolina", code: "SC", slug: "south-carolina", dmvName: "DMV", writtenTestQuestions: 30, passCount: 24, minPermitAge: "15" },
   { name: "South Dakota", code: "SD", slug: "south-dakota", dmvName: "DPS", writtenTestQuestions: 25, passCount: 20, minPermitAge: "14" },
   { name: "Tennessee", code: "TN", slug: "tennessee", dmvName: "DDS", writtenTestQuestions: 30, passCount: 24, minPermitAge: "15" },

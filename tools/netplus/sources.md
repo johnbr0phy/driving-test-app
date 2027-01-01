@@ -28,3 +28,7 @@ Originality: written for Tigertest from the objectives. Scanned against the Secu
 AWS SAA banks by token overlap; the closest A+ items (methodology order, connector matrix, toner,
 plenum, RFC 1918, hybrid cloud) were rewritten from a different angle, and the top remaining overlap
 is topic-level only.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/network/, fetched 2027-01-01 in a browser. N10-009 (V9) launched 2024-06-20; maximum of 90 questions, 90 minutes, 720 on 100 to 900; domains 23/20/19/14/24%. Retirement is only estimated for 2027 and no successor is named on the page. The bank, config, facts and landing match.

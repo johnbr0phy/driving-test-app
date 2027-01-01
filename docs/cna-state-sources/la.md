@@ -40,3 +40,7 @@ Vendor note: LDH names two approved testing vendors, Prometric and the Louisiana
 
 - The national bank's client rights and legal and ethical items are left out of the Louisiana bank: the 10 Louisiana items cover those areas from Louisiana law instead.
 - One state rule is stricter than the federal one: LAC 48:I.10045.A limits employing an aide without completed training and evaluation to 60 days, not the federal 4 months. Check that no reused national item states 4 months as the limit. The rest are care skills that Louisiana law does not change.
+
+## Official recheck for 2027
+
+- 2027-01-01: Prometric Louisiana Candidate Information Bulletin (Revised 09102025), https://www.prometric.com/files/Nurse-Aide/LACNA-Candidate-Information-Bulletin.pdf. 60 MC, 90 min, weights 20/22/20/24/14, 5 skills, 3 attempts in 12 months, oral reading section about 15 questions. Conclusion: unchanged. LAC 48:I returned 403.

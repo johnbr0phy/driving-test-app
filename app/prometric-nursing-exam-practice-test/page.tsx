@@ -213,7 +213,7 @@ export default function GulfNursingLandingPage() {
           </table>
         </div>
         <p className="text-sm text-gray-500 dark:text-gray-400 mt-4">
-          Sources: DHP Qualifying Examination page and Nurse and Midwifery Blueprint; SCFHS SNLE Applicant Guide (2024). Checked October 2026. Tigertest is not affiliated with Prometric or any health authority.
+          Sources: DHP Qualifying Examination page and Nurse and Midwifery Blueprint; SCFHS SNLE Examination Content Guideline (2025). Checked January 2027. Tigertest is not affiliated with Prometric or any health authority.
         </p>
       </div>
 

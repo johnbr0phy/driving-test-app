@@ -174,3 +174,7 @@ provider workbooks, sample questions or prep sites.
   once the licensee who signed it stops being the occupier), the NZSA guidelines (blue COA
   supervised duties, induction table, wanding steps) and the PSPLA training and replacements pages
   (classes are added by an application form).
+
+## Official recheck for 2027
+
+- NZQA, unit standards 27364, 27360 and 27361 and skill standards 40146, 40145 and 40147, and the PSPLA training and skills page, fetched 2027-01-01: old units last assessed 31 December 2027; 12 credits either way; temporary certificate lasts 3 months. Repair 2027-01-01: Added the December 31, 2027 end date of the old unit standards.

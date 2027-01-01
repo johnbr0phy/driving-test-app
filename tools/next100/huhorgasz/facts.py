@@ -83,7 +83,7 @@ FACTS = [
     ("F084", "REN", "rule", "A nyakzóháló tiltott eszköz, kivéve, ha a halgazdálkodási hatóság állományfelmérésre vagy szelektáló halászatra engedélyt adott rá.", "JEGYZET 1.8"),
     # --- REN: horgászhely, éjszaka, jég és csónak ---
     ("F086", "REN", "number", "Az Országos Horgászrend szerint ki nem jelölt horgászhelyek között, a szomszédok eltérő megállapodása hiányában, legalább 5 méter távolságot kell tartani.", "OHR 13."),
-    ("F087", "REN", "number", "Az Országos Horgászrend szerint a horgászhelyet legalább 2,5 méteres körzetben szabadon kell tartani, és a szemetet a horgászat megkezdése előtt el kell onnan takarítani.", "OHR 14."),
+    ("F087", "REN", "number", "Az Országos Horgászrend szerint a ki nem jelölt horgászhelyek közötti távolságot a horgászok legszélső, már bevetett készségeitől, vízszintes vonalban kell mérni.", "OHR 13."),
     ("F088", "REN", "number", "Az Országos Horgászrend szerint csónakkal 20 méternél jobban nem szabad megközelíteni a partot, más csónakot vagy vízi műtárgyat, ha a helyi horgászrend másként nem rendelkezik.", "OHR 27."),
     ("F089", "REN", "rule", "Éjszakai horgászatnál a horgászhelyet és a csónakot folyamatosan ki kell világítani, kivéve a közvilágítással megvilágított partszakaszt.", "OHR 30.; JEGYZET 6.1"),
     ("F090", "REN", "rule", "Folyóvíz jegén tartózkodni és horgászni tilos.", "JEGYZET 6.1; OHR 32."),
@@ -91,7 +91,7 @@ FACTS = [
     ("F093", "REN", "number", "Az Országos Horgászrend szerint halradar (szonár) november 1. és február 28. között nem használható, ha a halgazdálkodási hasznosító másként nem rendelkezik.", "OHR 26."),
     ("F094", "REN", "rule", "Kijelölt fürdőhelyen a fürdőzési időszakban csak a kijelölő hatósággal vagy a strand üzemeltetőjével egyeztetett időpontban szabad horgászni.", "JEGYZET 6.1; OHR 33."),
     ("F095", "REN", "condition", "Védett természeti területen lévő, nem nyilvántartott vízen az állami horgászjegy önmagában nem elég, a természetvédelmi hatóság engedélye is kell.", "JEGYZET 6.1"),
-    ("F096", "REN", "rule", "A horgászkészség felügyeltnek számít, ha vizuális kapásjelzőnél a horgász azonnal, hangjelzős kapásjelzőnél az észleléstől számított legrövidebb időn belül be tud vágni.", "OHR 41.; JEGYZET 3"),
+    ("F096", "REN", "rule", "A horgászkészség felügyeltnek számít, ha vizuális kapásjelzőnél a horgász azonnal, hangjelzős kapásjelzőnél az észleléstől számított legrövidebb időn belül képes reagálni a kapásra.", "OHR 40.; JEGYZET 3"),
     ("F097", "REN", "rule", "Ha a horgász tartósan elhagyja a horgászhelyét, a horgászkészséget halfogásra alkalmatlan állapotba kell hoznia, és a végszereléket ki kell vennie a vízből.", "VMR 28/A. § (3)"),
     ("F098", "REN", "rule", "Az Országos Horgászrend szerint a parton csak fém és műanyag bottartó használható, ha a helyi horgászrend mást nem enged.", "OHR 23."),
 
@@ -184,8 +184,8 @@ FACTS = [
     ("F208", "ELL", "number", "Aki ellenőrzéskor nem tudja felmutatni az állami horgászjegyét, és 10 napon belül nem pótolja a hatóságnál, annak a jegyét a hatóság véglegesen visszavonja.", "JEGYZET 5.8.2"),
     # --- ELL: szankciók ---
     ("F210", "ELL", "rule", "Halvédelmi bírsággal sújtott személy az eltiltás lejárta után is csak akkor kaphat új állami horgászjegyet, ha a bírságot megfizette.", "JEGYZET 1.5; JEGYZET 5.8.2"),
-    ("F212", "ELL", "number", "Az Országos Horgászrend szerint a tilalmi időben való horgászás 3 hónaptól 1 évig, a védett vagy nem fogható hal megtartása 6 hónaptól 2 évig terjedő eltiltással jár.", "OHR 57."),
-    ("F213", "ELL", "number", "Az Országos Horgászrend szerint a méret- vagy mennyiségi korlát megszegése 1-5 év eltiltással jár, ismételt elkövetésnél az eltiltás kétszeres, de legfeljebb 5 év.", "OHR 57.; OHR 64."),
+    ("F212", "ELL", "number", "Az Országos Horgászrend szerint a tilalmi időben való horgászás 6 hónaptól 2 évig, a védett vagy nem fogható hal megtartása 1 évtől 3 évig terjedő eltiltással jár.", "OHR 55."),
+    ("F213", "ELL", "number", "Az Országos Horgászrend szerint a felső méretkorlát vagy a mennyiségi korlát megszegése 1-5 év, az alsó méretkorlát megszegése 1-3 év eltiltással jár, ismételt elkövetésnél az eltiltás kétszeres, de legfeljebb 5 év.", "OHR 55.; OHR 64."),
     ("F214", "ELL", "rule", "A hatóság által jóvá nem hagyott helyi horgászrendi szabály megszegését a halgazdálkodási hatóság nem szankcionálhatja; azt a horgászszervezet bünteti, például a területi jegy bevonásával.", "JEGYZET 1.10"),
 ]
 

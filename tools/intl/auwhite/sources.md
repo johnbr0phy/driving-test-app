@@ -28,3 +28,7 @@
 - UV: Cancer Council and Safe Work Australia, protection when UV index is 3 or above, SPF 30 or higher broad spectrum, reapply every 2 hours, slip slop slap seek slide.
 
 All 200 questions are original. Nothing is copied from any RTO's assessment, commercial White Card bank or regulator sample. Category counts are ours: the unit publishes no weights.
+
+## Official recheck for 2027
+
+- 

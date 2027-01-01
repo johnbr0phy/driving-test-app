@@ -74,3 +74,7 @@ Bußgelder, Punkte, fees and the 2027 reform's new rules are not asked.
 
 ## Review (2026-11-06)
 Re-read FeV Anlage 7 on gesetze-im-internet.de: 30 questions, 110 points, 10 error points (Ersterwerb A1/A2/A); Erweiterung 20, 72, 6; two wrong 5-point questions fail; 14 foreign languages listed. Matches the landing, FAQ and WIRING examFacts.
+
+## Official recheck for 2027
+
+- BMJ gesetze-im-internet.de, FeV Anlage 7 and §§ 6, 6b, 15 (https://www.gesetze-im-internet.de/fev_2010/anlage_7.html), TÜV NORD theory test page and Bundesrat KOMPAKT TOP 42 of 18 December 2026, fetched 2027-01-01: first licence 30 questions, 110 points, 10 error points; extension 20, 72, 6; no fixed time; upgrades by practical test only; reform starts 1 July 2027. Unchanged. Recheck before 1 July 2027.

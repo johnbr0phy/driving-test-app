@@ -166,3 +166,16 @@ species and place names, with different facts. Shared facts across the syllabus 
 course book. HEG-001 (Ausschlagen mit den Hinterläufen as a Kammerschuss sign) was replaced too:
 the catalogue reads the same sign, with a crooked back, as a Weidwundschuss, so a second answer
 was defensible.
+
+## Official recheck for 2027
+
+- 
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Three trapping questions added from Art. 29a BayJG, matching the syllabus text in force since January 1 2027. Source: https://www.gesetze-bayern.de/Content/Document/BayJFPO/true
+
+## Evidence sources read 2027-01-01
+
+- Verordnung zur Ausführung des Bayerischen Jagdgesetzes: https://www.gesetze-bayern.de/Content/Document/BayAVJG/true (AVBayJG, text in force 2027-01-01, read 2027-01-01)
+- Bayerisches Jagdgesetz, Art. 29a: https://www.gesetze-bayern.de/Content/Document/BayJG-29a (BayJG, text in force 2027-01-01, read 2027-01-01)

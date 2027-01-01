@@ -138,3 +138,7 @@ only to read the text of the law they host). Signs are described in words (no im
   157 (towing bar 4 m, rope 3-5 m, no towing on ice or snow).
 - Romanian warning sign names checked against codrutier.ro/semne-de-circulatie/de-avertizare
   ('Curbă dublă' there is the first-left sign, so WRN-003 no longer names it).
+
+## Official recheck for 2027
+
+- 

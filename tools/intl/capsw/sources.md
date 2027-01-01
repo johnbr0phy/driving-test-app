@@ -21,3 +21,7 @@ All 200 questions are original. No items were taken from NACC, any college, any 
 | Heart and Stroke / Canadian first aid guidelines (CPR 30:2, 5 to 6 cm, 100 to 120 per minute; back blows and abdominal thrusts; FAST) | Emergency items | from knowledge |
 
 Not confirmed: current NACC final exam length, timing and pass mark (not published). The two-hour release and reposition rule (O. Reg. 246/22 s. 119) was confirmed from CanLII text via search; e-Laws itself did not render. HSCPOA registration was voluntary at launch; check for any change.
+
+## Official recheck for 2027
+
+- - Ontario, College program standard: Personal Support Worker (January 2022, code 41469, page and PDF), read 2027-01-01: still the approved standard, 14 vocational learning outcomes. NACC PSW curriculum page, same day: based on the January 2022 standard, 700 hours, online final theory exam after both placements, no question count or pass mark given. HSCPOA home page, same day: PSW registration since 1 December 2024 is voluntary. Unchanged. The Ontario statutes used by the bank were not re-read.

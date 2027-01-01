@@ -23,7 +23,7 @@ const description =
 const faqs = [
   {
     q: "What is the NEET exam pattern?",
-    a: "Per the NEET (UG) 2026 information bulletin, NEET is one pen-and-paper paper set by the National Testing Agency with 180 compulsory multiple-choice questions in 180 minutes: Physics 45, Chemistry 45 and Biology (Botany and Zoology) 90, for 720 marks. Each question has four options and one correct answer. It is offered in 13 languages. The 2026 paper was held on 21 June 2026 in a 2:00 to 5:15 PM window, which included time for examination formalities.",
+    a: "Per the NEET (UG) 2026 information bulletin, NEET is one pen-and-paper paper set by the National Testing Agency with 180 compulsory multiple-choice questions in 180 minutes: Physics 45, Chemistry 45 and Biology (Botany and Zoology) 90, for 720 marks. Each question has four options and one correct answer. It is offered in 13 languages. The 2026 paper was held on 21 June 2026 in a 2:00 to 5:15 PM window, which included time for examination formalities. For 2027 the government has said NEET will move to a computer based test, and NTA has not yet published the 2027 mode, duration or marking, so check its website.",
   },
   {
     q: "Is there negative marking in NEET?",

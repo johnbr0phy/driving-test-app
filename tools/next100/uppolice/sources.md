@@ -60,3 +60,11 @@ All checked 2026-10-31.
 - Questions are original. Items were checked against the ssccgl, rrbntpc, ibpspo and ctet banks and the batch's
   other India banks present on 2026-10-31 (rrbgroupd, sscgd, sscmts, jnvst), and rewritten where the same fact or the
   same numbers appeared.
+
+## Official recheck for 2027
+
+- 2027-01-01: UPPRPB, constable notice PRPB-B-18/2026 dated 10.12.2026, https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf: 150 questions, 300 marks, 2 hours, OMR, four subjects with no per-subject split, minimum 30/25/25/20%, no negative marking mentioned, 2,060 + 894 posts, applications 11.12.2026 to 10.01.2027. Newer than Advt. 07/2025; copy needs updating.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the notice of December 10 2026: minimum marks, no stated deduction, no official subject split, and the new posts. Source: https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf

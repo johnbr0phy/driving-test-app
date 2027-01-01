@@ -62,3 +62,7 @@ Signs and markings are described in words (no images).
 - Flush median distance (Road Code says "a short distance"; 50 m is not in the rule).
 - Headlight dipping distance, restricted (R) plate rules, fees, stage durations, the adult
   alcohol limit for learners after the planned change.
+
+## Official recheck for 2027
+
+- NZTA, Changes to getting a car licence and Theory test for learner licence pages, and drive.govt.nz, Doing the learner licence test, fetched 2027-01-01: new system from 25 January 2027; 35 questions, 32 to pass, 30 minutes; wait 10 working days after failing twice in a day; zero alcohol change has no date yet.

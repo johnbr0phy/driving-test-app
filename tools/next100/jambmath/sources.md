@@ -81,3 +81,7 @@ Checked 1 November 2026.
   Nigeria banks); the two near matches found (a perpendicular-line item like one in mhtcet and an
   AP starting 7, 11, 15) were rewritten. The review pass rewrote nine more that shared a
   polynomial, data set, matrix or exact setting with act, gcsehigher, jeemain or nda.
+
+## Official recheck for 2027
+
+- JAMB, 2027 activity schedule at https://www.jamb.gov.ng/news and the IBASS syllabus PDF https://ibass.jamb.gov.ng/static/media/MATHS%20SYLLABUS.e38b5e51e2f2c5eb7b9e.pdf, fetched 2027-01-01: JAMB dates the 2027 UTME 15 to 25 March 2027, registration 7 December 2026 to 17 January 2027; our page and facts are silent. The current IBASS Mathematics syllabus was read: the same five sections as our page. Its first topic is Number bases/Modular Arithmetic and the bank has no modular arithmetic item. JAMB's public pages read today do not print the 40 questions per subject, 180 in all or 2 hours; those remain guides' figures. Our Mathematics page already labels them as guides' figures. Repair 2027-01-01: Added the 2027 UTME dates.

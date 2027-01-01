@@ -129,3 +129,7 @@ example "znak A-7"). Checked 2026-11-21 unless noted.
   white-red stripes, art. 61 ust. 9 pkt 4, so the key no longer names one method).
 - A-7 colour: driving-school and motoring guides (otomoto.pl, cuk.pl, searched 2026-11-22) agree
   the Polish A-7 has a yellow background with a red border.
+
+## Official recheck for 2027
+
+- Regulation of the Minister of Infrastructure, Dz.U. 2023 poz. 2659, par. 19, https://api.sejm.gov.pl/eli/acts/DU/2023/2659/text.html, fetched 2027-01-01: 32 questions (20 and 12), 74 points, 68 to pass, 25 minutes; ministry replies to Sejm interpellations 9840 and 13691 give Polish, English, German, sign language and Ukrainian for category B. Dz.U. 2026 poz. 1646 read, no effect on the bank. Unchanged.

@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on the CFP exam and how long is it?",
-    a: "170 multiple-choice questions in two 3-hour sections of 85, with a 40-minute break between them and an optional break inside the first section. CFP Board gives it three times a year in 8-day windows at Prometric test centers. It is pass or fail on your total score, each question is worth one point, and CFP Board publishes no percentage pass mark, so the 70% line here is Tigertest's readiness target. The July 2026 pass rate was 66%.",
+    a: "170 multiple-choice questions in two 3-hour sections of 85, with a 40-minute break between them and an optional break inside the first section. CFP Board gives it three times a year in 8-day windows at Prometric test centers. It is pass or fail on your total score, each question is worth one point, and CFP Board publishes no percentage pass mark, so the 70% line here is Tigertest's readiness target. The November 2026 pass rate was 63%.",
   },
   {
     q: "What topics does the CFP exam cover?",

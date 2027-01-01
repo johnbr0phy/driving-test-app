@@ -160,3 +160,7 @@ Training sets: set 1 (property, ownership) 25; set 2 (contracts and agency) 41; 
 - https://secure.vermont.gov/SOS/rules/display.php?r=326 and https://law.cornell.edu/regulations/vermont/04-290-Code-Vt-R-04-030-290-X : rule history (latest amendment December 1, 2015).
 
 Current build: `python3 -I tools/statefamily/build.py realestate`, from `tools/realestate/states/vt.json`.
+
+## Official recheck for 2027
+
+- 2027-01-01: PSI Vermont bulletin 547 (10/1/2023): national 100 questions, 150 minutes, pass 70. OPR sales jurisprudence exam, May 2026: 50 questions, 2 points each, pass 75. 26 V.S.A. chapter 41: 40 hours, 16 CE hours. Conclusion: unchanged. Commission rules not re-read.

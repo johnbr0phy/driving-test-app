@@ -1,0 +1,41 @@
+{
+  "bank": "data/ie-hcap-questions.json",
+  "sources": "tools/next100/iehcap/sources.md",
+  "items": {
+    "HCAP-LAW-023": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "A standard application goes to the Garda superintendent where the applicant lives, so not to NPWS, a council or Coillte.",
+          "url": "https://revisedacts.lawreform.ie/eli/1925/act/17/section/3/revised/en/html",
+          "edition": "Firearms Act 1925, revised text read 2027-01-01",
+          "locator": "Section 3(1)",
+          "quote": "Application for a firearm certificate (other than a restricted firearm certificate) shall be made to the Superintendent of the Garda Síochána of the district in which the applicant resides."
+        },
+        {
+          "claim": "Restricted certificates go to the Commissioner.",
+          "url": "https://revisedacts.lawreform.ie/eli/1925/act/17/section/3/revised/en/html",
+          "edition": "Firearms Act 1925, revised text read 2027-01-01",
+          "locator": "Section 3(2)",
+          "quote": "Application for a restricted firearm certificate shall be made to the Commissioner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fb82df888479c40aa7abf56f3c52cf67cee1164737017c11c253094e7460d4c4",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Section 3(1) of the revised 1925 Act sends a non-restricted application to the Garda superintendent of the district where the applicant lives, and 3(2) sends restricted ones to the Commissioner. The uncommenced 2022 wording still names a Garda superintendent, in the division of residence, so C and \"for the area\" hold under both. NPWS (A), a council (B) and Coillte (D) have no role in receiving it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://revisedacts.lawreform.ie/eli/1925/act/17/section/3/revised/en/html": "d140ade3afc5c168a88c7f302e360df616d5da438bc97720aafba2d1eef1e812"
+      }
+    }
+  }
+}

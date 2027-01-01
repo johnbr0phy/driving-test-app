@@ -65,3 +65,7 @@ Checked 1 November 2026.
 - GK per test: physics 10, chemistry and general science 10, history 10, geography 10. Current events (about 10
   percent) are not modelled, since they date within a year.
 - Score is percent correct; negative marking is explained, not applied.
+
+## Official recheck for 2027
+
+- UPSC, NDA and NA Examination (I) 2027, Notice No. 3/2027-NDA-I (2 December 2026), https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf, and the NDA (II) 2026 question booklets, fetched 2027-01-01: Mathematics 300 marks, GAT 600 (200 + 400), 2.5 hours each, one-third penalty, SSB 900, 120 and 150 questions. Unchanged.

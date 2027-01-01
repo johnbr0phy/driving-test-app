@@ -134,3 +134,7 @@ HbA1c window (cma), an ABG with the same numbers, RhIG timing, newborn screening
 testing consent (phnle), data privacy of health records (phpsychom), management "controlling"
 (kenck), a stock-dilution item (ptcb) and Beer's law (phpharm). Histopathology items avoid every fact HTL tests (fixatives, bluing, Pap OG-6, graded
 alcohols, section thickness).
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/2023-13%20published_Annex_TOS.pdf, fetched 2027-01-01: March 10 and 11 and August 7 and 8. Board Resolution 13 s. 2023 and its tables (100 items per subject, weights 20/20/20/20/10/10, microbiology 70 and parasitology 30) and RA 5527 (average 75%, no major subject under 50%) match our page and bank weights. No change.

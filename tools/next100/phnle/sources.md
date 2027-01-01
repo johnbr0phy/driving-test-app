@@ -184,3 +184,7 @@ Clinical content:
   rate, ABG) were recomputed 2026-11-05. CPR: 2025 AHA Guidelines (Circulation, Nov 2025, DOI
   10.1161/CIR.0000000000001369): adult rate 100 to 120 per minute, 30:2 without an advanced
   airway. All drug names are generic (R.A. 6675).
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/2025-10%20%20published%20Enhanced%20TOS%20nuse.pdf, fetched 2027-01-01: May 17 and 18 and November 20 and 21. The August 2026 program (five Nursing Practice parts, two hours each, two days), Board Resolution 10 s. 2025 (in force since November 2025) and RA 9173 (75% average, no subject under 60%) match. The 100 items per part is openly given as guides' figure. No change.

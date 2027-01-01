@@ -843,13 +843,13 @@
     "skill": "Threat analytics",
     "difficulty": 2,
     "format": "single",
-    "stem": "A threat analytics report covers a ransomware group. The SOC manager asks which devices are still missing the patches and secure settings the report recommends. Where should the analyst look?",
-    "explanation": "Threat analytics shows exposure and mitigations, listing devices with the vulnerabilities and missing mitigations relevant to that threat. The analyst report describes the threat itself rather than your own devices.",
+    "stem": "A threat analytics report covers a ransomware group. The SOC manager asks how exposed the organization's devices are and whether the security updates for the vulnerabilities it exploits are deployed. Where should the analyst look?",
+    "explanation": "The Endpoints exposure section shows the organization's exposure level to the threat and the deployment status of security updates for the vulnerabilities it uses. The Analyst report describes the threat itself, and secure settings to apply are listed under Recommended actions.",
     "options": [
       "The attack story of an incident",
-      "Exposure and mitigations",
-      "The analyst report section",
-      "The related incidents tab"
+      "The Endpoints exposure section",
+      "The Analyst report section",
+      "The Related incidents tab"
     ],
     "correct": [
       1

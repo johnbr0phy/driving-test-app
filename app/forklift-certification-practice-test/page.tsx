@@ -105,7 +105,7 @@ const jsonLd = {
           name: "Is the Tigertest forklift practice test free?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
+            text: "Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
           },
         },
         classFaqJsonLd("forklift"),
@@ -298,7 +298,7 @@ export default function ForkliftLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the Tigertest forklift practice test free?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
+              Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.
             </p>
           </div>
           <ExamClassFaq examId="forklift" />

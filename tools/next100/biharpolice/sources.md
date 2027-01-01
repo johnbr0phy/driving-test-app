@@ -70,3 +70,7 @@ All checked 2026-11-01.
   Vidhan Sabha 243 seats; Maithili added to the Eighth Schedule by the 92nd Amendment (2003); Bihar reserves 50% of
   panchayat seats for women (Bihar Panchayat Raj Act 2006). Standard references, cross-checked with Bihar
   government pages and NCERT where possible.
+
+## Official recheck for 2027
+
+- 2027-01-01: CSBC Bihar, Advt. 01/2025, https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf: 100 questions, 100 marks, 2 hours, 1 mark each, under 30% unsuccessful, 5 times vacancies to the physical test, written exam qualifying only. Matches; no newer general constable advertisement on csbc.bihar.gov.in or csbc-bih.bihar.gov.in.

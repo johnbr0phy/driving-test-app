@@ -49,7 +49,7 @@ const faqs = [
   },
   {
     q: "Is Tigertest CDL practice test free?",
-    a: "Yes! You can start for free: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). No hidden costs, premium requirements, or account registration needed.",
+    a: "Yes! You can start for free: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). No hidden costs, premium requirements, or account registration needed.",
   },
   {
     q: "What topics are covered in the CDL practice test?",

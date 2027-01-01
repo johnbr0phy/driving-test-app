@@ -230,9 +230,9 @@ export default function GcseHigherLandingPage() {
               </p>
             </div>
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Learn the formulae you are not given</h3>
+              <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Know your formulae sheet</h3>
               <p>
-                The quadratic formula, the sine and cosine rules, the area of a triangle using sine, and compound interest are not printed on the paper. Formulae for the volume of a cone or sphere are given in the question when needed.
+                Every paper comes with a formulae sheet. It includes the quadratic formula, the sine and cosine rules, the area of a triangle using sine, and compound interest. Practise picking the right formula and substituting into it. Formulae for the volume of a cone or sphere are given in the question when needed.
               </p>
             </div>
             <div>

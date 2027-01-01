@@ -45,3 +45,7 @@ from CITB's GT100 revision book, its question bank or any commercial mock test.
 - Control of Pollution (Oil Storage) (England) Regulations 2001: secondary containment 110%.
 - Wildlife and Countryside Act 1981 (nesting birds); Conservation of Habitats and Species Regulations 2017 (bats).
 - Environment Agency, SEPA, NRW, NIEA as pollution regulators.
+
+## Official recheck for 2027
+
+- CSCS FAQ, CITB Operatives test page and CITB standard test booking terms (April 2026, v17), fetched 2027-01-01: card £42 from 1 February 2027, apprentice cards free; 50 questions, 45 minutes, 45 to pass; test £23.50.

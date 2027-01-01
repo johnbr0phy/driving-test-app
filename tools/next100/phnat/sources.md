@@ -36,3 +36,11 @@ with soap and water). Vital sign ranges are the common adult textbook ranges.
 Second-pass review of all 200 items on 2026-11-10: no wrong keys; three wordings fixed
 (PHNAT-ARI-019, PHNAT-ALG-004, PHNAT-BIO-013). Weights are Tigertest's own: verbal 15, numerical
 12, science and health 14, mental ability 9 per 50-question test.
+
+## Official recheck for 2027
+
+- 2027-01-01: CPU 2027-2028 advisory, WVSU College of Nursing page and Filamer NAT page (February 2024) read. Source: https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the 2027-2028 admission advisory and the 40 percent ranking weight. Source: https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/

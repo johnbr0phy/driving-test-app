@@ -5926,14 +5926,14 @@
   "state": "DE",
   "questionId": "DE-024",
   "category": "stateUnique",
-  "question": "델라웨어에서 어린이는 몇 세까지 적절한 어린이 보호 장치에 타야 합니까?",
-  "optionA": "만 4세까지",
-  "optionB": "만 5세까지",
-  "optionC": "만 6세까지",
-  "optionD": "만 7세까지이고 체중 65파운드 이하",
+  "question": "델라웨어에서 벨트형 카시트가 작아진 어린이는 언제까지 부스터 시트를 사용해야 합니까?",
+  "optionA": "만 5세가 될 때까지",
+  "optionB": "만 6세가 될 때까지",
+  "optionC": "만 7세가 될 때까지",
+  "optionD": "제조사가 정한 키 또는 체중 한도에 이를 때까지",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "만 7세까지이고 체중 65파운드 이하인 모든 어린이는 자동차에 탈 때 적절한 어린이 보호 장치에 고정해야 합니다."
+  "explanation": "델라웨어에서는 만 2세 미만이고 30파운드 미만이면 뒤보기 카시트, 만 4세 미만이고 40파운드 미만이면 벨트형 카시트를 사용하고, 그다음 제조사가 정한 최대 키나 체중에 이를 때까지 부스터 시트를 사용합니다. 그 뒤에는 안전벨트를 매야 합니다."
  },
  {
   "type": "State-Specific",
@@ -9580,14 +9580,14 @@
   "state": "IN",
   "questionId": "IN-005",
   "category": "gdlLicensing",
-  "question": "인디애나에서 운전 교육을 받으면 보호관찰 면허는 몇 세에 받을 수 있습니까?",
-  "optionA": "16년 90일",
-  "optionB": "정확히 16년",
-  "optionC": "15년 180일",
-  "optionD": "정확히 17년",
+  "question": "인디애나에서 BMV 인가 운전 교육 과정을 이수하면 몇 세에 보호관찰 면허를 받을 수 있습니까?",
+  "optionA": "만 16세",
+  "optionB": "만 16세 90일",
+  "optionC": "만 15세 180일",
+  "optionD": "만 17세",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "보호관찰 면허는 16세 90일이 되고 운전 교육을 이수한 운전자가 받을 수 있습니다."
+  "explanation": "BMV 인가 운전 교육 과정을 이수하면 만 16세에 보호관찰 면허를 받을 수 있습니다. 이수하지 않으면 최소 연령은 만 16세 270일입니다."
  },
  {
   "type": "State-Specific",
@@ -9650,14 +9650,14 @@
   "state": "IN",
   "questionId": "IN-010",
   "category": "gdlLicensing",
-  "question": "보호관찰 운전자는 첫 180일 동안 누구를 승객으로 태울 수 있습니까?",
-  "optionA": "면허가 있는 운전자 누구나",
-  "optionB": "직계 가족만",
-  "optionC": "승객 허용 안 됨",
+  "question": "경험 있는 운전자가 옆에 없을 때, 인디애나 보호관찰 면허 첫 180일 동안 누구를 태울 수 있습니까?",
+  "optionA": "면허가 있는 사람 누구나",
+  "optionB": "자녀, 형제자매 또는 배우자",
+  "optionC": "승객은 전혀 안 됨",
   "optionD": "나이와 상관없이 친구들",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "보호관찰 면허의 첫 180일 동안에는 직계 가족만 승객으로 탈 수 있습니다."
+  "explanation": "첫 180일 동안 혼자 태울 수 있는 사람은 자녀, 의붓자녀, 형제자매 또는 배우자뿐입니다. 만 25세 이상 면허 소지자, 만 21세 이상 면허가 있는 배우자 또는 운전 강사가 앞 조수석에 앉으면 다른 승객도 태울 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -13962,14 +13962,14 @@
   "state": "MI",
   "questionId": "MI-038",
   "category": "stateUnique",
-  "question": "미시간에서 점멸등을 켠 정지한 허가 차량에 접근할 때 무엇을 해야 합니까?",
+  "question": "미시간에서 같은 방향 차로가 두 개 이상인 도로에서 점멸등을 켜고 정지한 긴급 차량을 만나면 어떻게 해야 합니까?",
   "optionA": "속도를 유지하고 차로에 머뭅니다",
-  "optionB": "한 차로를 옮기거나 제한속도보다 최소 10mph 낮게 감속합니다",
+  "optionB": "한 차로 옮기고 제한속도보다 최소 10mph 낮게 감속합니다",
   "optionC": "그들이 떠날 때까지 완전히 정지합니다",
   "optionD": "경고로 전조등을 깜박입니다",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "운전자는 경광등을 켜고 정지해 있는 긴급, 도로 서비스 또는 허가 차량을 지날 때 안전하면 인접 차로로 옮기고, 그렇지 않으면 게시된 제한속도보다 최소 10mph 낮게 감속해야 합니다."
+  "explanation": "두 가지를 모두 해야 합니다. 게시된 제한속도보다 최소 10mph 낮게 감속하고 최소 한 차로를 옮겨야 합니다. 차로를 옮길 수 없으면 같은 만큼 감속하고 조심해서 지나가야 합니다."
  },
  {
   "type": "State-Specific",
@@ -14396,14 +14396,14 @@
   "state": "MN",
   "questionId": "MN-029",
   "category": "stateUnique",
-  "question": "미네소타의 겨울 상황에서 운전할 때 차량에 무엇을 두어야 합니까?",
-  "optionA": "겨울철 생존 키트",
-  "optionB": "예비 휘발유 용기",
-  "optionC": "타이어 체인 한 세트",
-  "optionD": "휴대용 난방기만",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "운전자는 겨울철에 담요, 손전등, 음식, 물 등 비상용품이 든 겨울철 생존 키트를 차량에 두어야 합니다."
+  "question": "평소 제한속도가 시속 50마일 이상인 미네소타 도로에서 차로가 폐쇄되고 작업자가 있을 때 작업 구역의 일반적인 제한속도는 얼마입니까?",
+  "optionA": "시속 35마일",
+  "optionB": "시속 40마일",
+  "optionC": "시속 45마일",
+  "optionD": "시속 50마일",
+  "correctAnswer": "C",
+  "correctIndex": 2,
+  "explanation": "미네소타 법은 차로가 폐쇄되고 작업자가 있으면 이러한 도로의 제한속도를 시속 45마일로 낮춥니다. 방호벽이 작업자를 보호하거나 작업 구역이 24시간 미만으로 운영되면 적용되지 않습니다. 표지판에 다른 제한속도가 있으면 표지판을 따르십시오."
  },
  {
   "type": "State-Specific",
@@ -15012,14 +15012,14 @@
   "state": "MO",
   "questionId": "MO-033",
   "category": "stateUnique",
-  "question": "미주리에서 적색 점멸등을 켠 스쿨버스로부터 얼마나 떨어져 정지해야 합니까?",
-  "optionA": "최소 15피트",
-  "optionB": "최소 25피트",
-  "optionC": "최소 50피트",
-  "optionD": "최소 10피트",
-  "correctAnswer": "A",
-  "correctIndex": 0,
-  "explanation": "운전자는 적색 점멸등을 표시한 스쿨버스에서 최소 15피트 떨어져 정지해야 합니다."
+  "question": "미주리에서 학생을 태우거나 내려 주는 스쿨버스 앞에서 정지하지 않으면 운전 기록에 벌점이 몇 점 추가됩니까?",
+  "optionA": "2점",
+  "optionB": "3점",
+  "optionC": "4점",
+  "optionD": "5점",
+  "correctAnswer": "D",
+  "correctIndex": 3,
+  "explanation": "학생을 태우거나 내려 주는 스쿨버스 앞에서 정지하지 않으면 벌점 5점이 추가되며, 법원이 면허를 정지할 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -15768,14 +15768,14 @@
   "state": "MT",
   "questionId": "MT-007",
   "category": "gdlLicensing",
-  "question": "몬태나에서 15세 미만 운전자가 임시 면허를 받으려면 무엇이 필요합니까?",
+  "question": "몬태나에서 만 14세 6개월인 사람이 임시 면허를 받으려면 무엇이 필요합니까?",
   "optionA": "부모 동의만",
   "optionB": "도로 시험 이수",
-  "optionC": "운전 교육 이수",
+  "optionC": "교통 교육 과정",
   "optionD": "연습 50시간",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "만 15세 미만 운전자는 임시 면허를 받기 전에 운전 교육을 이수해야 합니다."
+  "explanation": "만 14세 6개월부터 교통 교육 과정을 수강 중이거나 마친 사람은 임시 면허를 받을 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -16006,14 +16006,14 @@
   "state": "MT",
   "questionId": "MT-024",
   "category": "stateUnique",
-  "question": "몬태나에서 주간고속도로가 아닌 고속도로의 낮 시간 최고 제한속도는 얼마입니까?",
+  "question": "주간고속도로가 아닌 몬태나 왕복 2차로 도로의 낮 시간 최고 제한속도는 얼마입니까?",
   "optionA": "주간 70mph",
   "optionB": "주간 65mph",
   "optionC": "주간 60mph",
   "optionD": "주간 75mph",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "주간고속도로가 아닌 공공 고속도로의 낮 시간 최고 제한속도는 70mph입니다."
+  "explanation": "주간고속도로가 아닌 몬태나 도로 대부분은 낮 시간 제한속도가 70mph입니다. 4차로로 확장된 10마일 이상의 국도 구간은 75mph까지 허용됩니다."
  },
  {
   "type": "State-Specific",
@@ -16160,14 +16160,14 @@
   "state": "MT",
   "questionId": "MT-035",
   "category": "stateUnique",
-  "question": "몬태나에서 주간고속도로가 아닌 고속도로의 야간 제한속도는 얼마입니까?",
+  "question": "주간고속도로가 아닌 몬태나 왕복 2차로 도로의 야간 제한속도는 얼마입니까?",
   "optionA": "55mph",
   "optionB": "60mph",
   "optionC": "65mph",
   "optionD": "70mph",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "주간고속도로가 아닌 공공 고속도로의 야간 제한속도는 65mph입니다."
+  "explanation": "주간고속도로가 아닌 몬태나 도로 대부분은 야간 제한속도가 65mph입니다. 4차로로 확장된 10마일 이상의 국도 구간은 70mph까지 허용됩니다."
  },
  {
   "type": "State-Specific",
@@ -18778,14 +18778,14 @@
   "state": "NJ",
   "questionId": "NJ-022",
   "category": "duiStateLaws",
-  "question": "뉴저지에서 DWI 유죄 판결을 받을 때마다 어떤 장치가 필요합니까?",
+  "question": "뉴저지에서 음주 관련 DWI 유죄 판결을 받으면 어떤 장치를 설치해야 합니까?",
   "optionA": "대시보드 카메라 장치",
   "optionB": "시동 잠금 장치",
   "optionC": "GPS 감시 시스템",
-  "optionD": "음주 측정기 부착 장치",
+  "optionD": "속도 제한 장치",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "DWI 유죄 판결을 받을 때마다 시동 잠금 장치를 설치해야 합니다."
+  "explanation": "뉴저지 법원은 음주 운전으로 유죄 판결을 받은 운전자에게 시동 잠금 장치 설치를 명령합니다. 이 장치는 운전자의 알코올 수치가 정해진 한도를 넘으면 시동이 걸리지 않게 합니다. 차량이 없는 운전자는 그 기간 동안 면허를 상실합니다."
  },
  {
   "type": "State-Specific",
@@ -23034,14 +23034,14 @@
   "state": "RI",
   "questionId": "RI-006",
   "category": "gdlLicensing",
-  "question": "로드아일랜드에서 조건부 면허 소지자의 야간 제한은 무엇입니까?",
-  "optionA": "평일 자정 이후 운전 금지",
-  "optionB": "직장/학교가 아니면 오전 1시~5시 운전 금지",
-  "optionC": "야간 제한이 전혀 없음",
-  "optionD": "평일 오후 11시 이후 운전 금지",
+  "question": "로드아일랜드에서 제한 조건부 면허 소지자의 운전이 제한되는 시간은 언제입니까?",
+  "optionA": "평일 자정 이후",
+  "optionB": "오전 1시~5시",
+  "optionC": "제한 시간 없음",
+  "optionD": "평일 오후 11시 이후",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "조건부 면허 소지자는 직장이나 학교를 오가는 경우가 아니면 오전 1시부터 5시 사이에 운전할 수 없습니다."
+  "explanation": "제한 조건부 면허 소지자는 오전 1시부터 5시 사이에 혼자 운전할 수 없습니다. 직장이나 자원 긴급 봉사를 위한 이동, 그리고 오전 4시부터 5시 사이 학교 운동 활동을 위한 이동은 예외입니다. 감독 운전자가 옆에 타면 언제든지 운전할 수 있습니다."
  },
  {
   "type": "State-Specific",
@@ -24518,14 +24518,14 @@
   "state": "SD",
   "questionId": "SD-032",
   "category": "stateUnique",
-  "question": "사우스다코타에서 정차한 긴급 차량에 접근할 때 무엇을 해야 합니까?",
-  "optionA": "먼저 완전히 정지",
+  "question": "사우스다코타에서 빨간 등을 켜고 정차한 긴급 차량에 접근할 때 무엇을 해야 합니까?",
+  "optionA": "빨리 지나가려고 가속",
   "optionB": "등을 깜박입니다",
   "optionC": "경적을 울립니다",
-  "optionD": "옆으로 이동/감속",
+  "optionD": "정지한 뒤 조심해서 통과",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "정차한 긴급 차량에 접근할 때 운전자는 옆으로 이동하거나 속도를 줄여야 합니다."
+  "explanation": "빨간 등을 켜고 정차한 긴급 차량에 이르기 전에 완전히 정지하고, 안전하면 조심해서 지나가야 합니다. 호박색, 노란색 또는 파란색 등이면 차로를 옮기거나 감속해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -24588,14 +24588,14 @@
   "state": "SD",
   "questionId": "SD-037",
   "category": "stateUnique",
-  "question": "사우스다코타의 옆으로 이동 법은 어떤 차량에 적용됩니까?",
-  "optionA": "긴급 및 정비",
-  "optionB": "경찰차만",
-  "optionC": "구급차만",
-  "optionD": "소방차만",
+  "question": "사우스다코타의 차로 변경 규칙은 어떤 정차 차량에 적용됩니까?",
+  "optionA": "호박색, 노란색 또는 파란색 등을 켠 모든 차량",
+  "optionB": "교통 단속 중인 경찰차만",
+  "optionC": "환자를 태운 구급차만",
+  "optionD": "화재 현장의 소방차만",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "옆으로 이동 법은 길가에 정차한 긴급 차량과 정비 차량 모두에 적용됩니다."
+  "explanation": "같은 방향 차로가 두 개 이상이면 차량에서 최소 300피트 전에 가장 먼 차로로 옮겨야 합니다. 왕복 2차로 도로에서는 제한속도보다 20mph 낮게, 제한속도가 20mph 이하이면 5mph로 감속해야 합니다."
  },
  {
   "type": "State-Specific",
@@ -25603,7 +25603,7 @@
   "optionD": "18세 미만 탑승자만",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "모든 좌석의 탑승자 전원은 좌석 위치와 상관없이 안전벨트를 착용해야 합니다."
+  "explanation": "앞좌석과 뒷좌석 모두, 탑승자 전원이 안전벨트나 카시트를 착용해야 합니다. 키가 4피트 9인치를 넘지 않는 8세 미만 어린이는 카시트에 타야 합니다."
  },
  {
   "type": "State-Specific",
@@ -28005,13 +28005,13 @@
   "questionId": "WI-001",
   "category": "gdlLicensing",
   "question": "위스콘신에서 교습 면허는 최소 몇 세에 신청할 수 있습니까?",
-  "optionA": "15년 6개월",
+  "optionA": "만 15세",
   "optionB": "만 16세",
   "optionC": "만 14세",
   "optionD": "만 17세",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "교습 면허를 신청할 수 있는 최소 나이는 15세 6개월입니다."
+  "explanation": "교습 면허의 최소 연령은 만 15세입니다. 만 18세 미만 신청자는 운전 교육 과정에도 등록되어 있어야 합니다."
  },
  {
   "type": "State-Specific",

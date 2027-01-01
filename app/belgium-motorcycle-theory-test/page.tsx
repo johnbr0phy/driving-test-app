@@ -54,7 +54,7 @@ const faqs = [
   },
   {
     q: "Do I need to take the theory exam if I already ride?",
-    a: "Not always. If you have held an A2 licence for at least two years you are exempt from the theory exam for category A, and Brussels exempts riders who have held A1 for two years from the A2 theory exam. You can then reach category A from 22 by progressive access instead of 24 by direct access. Since 1 January 2026 Wallonia requires the theory exam to have been passed in Wallonia before you take the Walloon practical exam.",
+    a: "Not always. If you have held an A2 licence for at least two years you are exempt from the theory exam for category A, and Brussels exempts riders who have held A1 for two years from the A2 theory exam. You can then reach category A from 22 by progressive access instead of 24 by direct access. Since 1 January 2026 Wallonia requires the theory exam to have been passed in Wallonia before you take the Walloon practical exam. Since 1 January 2027 Flanders has the same rule: unless you are exempt from the theory exam, you must pass it at a Flemish centre before you take the practical exam in Flanders.",
   },
   {
     q: "Are the rules the same in Flanders, Wallonia and Brussels?",

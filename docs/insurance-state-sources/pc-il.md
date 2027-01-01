@@ -149,3 +149,7 @@ Official pages: IDOI producer pages as listed in the life and health file (becom
 | pcLiability | 10 | 1 | 11 |
 | pcOther | 4 | 1 | 5 |
 | Total | 90 | 60 | 150 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, Illinois Insurance Content Outlines #121402 (10/2026) and Candidate Handbook #121400 (August 2026), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121402.pdf, fetched 2027-01-01: 2027 edition, Property 50+30, Casualty 50+37, times 75/50 and 75/55 minutes, $92, 70 to pass. Topics compared with the 2026 edition: no change.

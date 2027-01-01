@@ -17,7 +17,7 @@ const title = "Greece Motorcycle Theory Test 2027 in English - Free A1, A2 and A
 const metaDescription =
   "Free Greek motorcycle theory test practice in English: 200 original questions for categories A1, A2 and A, six 30-question mock tests and every answer explained.";
 const description =
-  "Free practice in English for the Greek motorcycle theory test, categories A1, A2 and A: 200 original questions on helmets and protective gear, braking and cornering, road position and filtering under the 2025 Highway Code, junctions, passengers and loads, road surfaces and weather, and the Code's rules for riders. Six 30-question mock tests at the 29 of 30 pass line guides report, and four training sets.";
+  "Free practice in English for the Greek motorcycle theory test, categories A1, A2 and A: 200 original questions on helmets and protective gear, braking and cornering, road position and filtering under the 2025 Highway Code, junctions, passengers and loads, road surfaces and weather, and the Code's rules for riders. Six 30-question mock tests, longer than the official 10-question motorcycle questionnaire, and four training sets.";
 
 export const metadata: Metadata = {
   title,
@@ -46,11 +46,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the Greek motorcycle theory test like?",
-    a: "It is a multiple-choice test taken on a computer at a Transport Directorate exam centre. The Ministry of Infrastructure and Transport runs the computer theory test in four licence groups, and motorcycles are one of them; each candidate gets a questionnaire drawn at random from the question bank, with the answers in shuffled order. Guides describe the motorcycle test like the car test: 30 questions with a pass at 29 correct, so only one mistake is allowed. The Ministry's page gives no count or time, so check the current rule with your driving school.",
+    a: "It is a multiple-choice test taken on a computer at a Transport Directorate exam centre. The Ministry of Infrastructure and Transport runs the computer theory test in four licence groups, and motorcycles are one of them; each candidate gets a questionnaire drawn at random from the question bank, with the answers in shuffled order. The motorcycle questionnaire has 10 questions and lasts 15 minutes, with at most one wrong answer. If this is your first licence, you also take the 30-question car questionnaire, which lasts 35 minutes and allows one wrong answer.",
   },
   {
     q: "Can I take the Greek motorcycle theory test in English?",
-    a: "Greek law makes the theory questionnaires available in foreign languages as well as in Greek, in Greek with audio and in Greek Sign Language. The law does not list the foreign languages, so check whether English is offered with your Transport Directorate or driving school when you register.",
+    a: "Greek law makes the theory questionnaires available in foreign languages as well as in Greek, in Greek with audio and in Greek Sign Language. The ministerial decision lists English, Albanian and Russian.",
   },
   {
     q: "What is the difference between the A1, A2 and A licences?",
@@ -159,7 +159,7 @@ export default function GreeceMotorcycleTheoryLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Real-Length Mock Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Six tests of 30 questions, the length guides report for the motorcycle test, with a pass at 29. No question repeats across tests, and every answer explains the rule and the common wrong pick.
+                Six tests of 30 questions with a pass at 29. The official motorcycle questionnaire is shorter: 10 questions, with one mistake allowed. No question repeats across tests, and every answer explains the rule and the common wrong pick.
               </p>
             </div>
           </div>
@@ -227,7 +227,7 @@ export default function GreeceMotorcycleTheoryLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Train for near-perfect scores</h3>
               <p>
-                With one mistake allowed in 30, knowing most of the material is not enough. Practise until you score 29 or 30 in every mock test, not just a pass on a good day.
+                The official motorcycle questionnaire allows one mistake in 10 questions, so knowing most of the material is not enough. Practise until you score 29 or 30 in every mock test, not just a pass on a good day.
               </p>
             </div>
             <div>

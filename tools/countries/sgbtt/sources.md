@@ -61,3 +61,7 @@ not opened) or any commercial app. Signs and markings are described in words (no
 - All fines and fees, including the seat belt composition fine and the drink-driving and phone penalties.
 - Part C material (URA/HDB car parks, lane use signs, eco-driving, theft prevention, the Motor Claims
   Framework), which the handbook does not mark as tested.
+
+## Official recheck for 2027
+
+- Singapore Police Force, demerit point notice of 31 July 2026, fee notice of 13 March 2026, PDL page and Basic Theory of Driving handbook (last updated 2.1.2026), fetched 2027-01-01: thresholds 18 points (12 on probation) from 1 January 2027, theory test fee S$7.20 and S$8.00 from 13 March 2027, PDL valid 2 years. No bank question uses the thresholds.

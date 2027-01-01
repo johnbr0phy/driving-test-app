@@ -38,3 +38,7 @@
   work positioning system, then fall arrest system; WA's revised Managing the risk of falls in housing
   construction code is referenced. No change: the bank already teaches the model reg 78 to 80 hierarchy,
   cites the model (Safe Work Australia) housing code, and says rules vary by state.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: WorkSafe WA statement of regulatory intent on falls from heights, valid October 1, 2026 to March 31, 2027.

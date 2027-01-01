@@ -250,3 +250,7 @@ The forms assess knowledge. Behind-the-wheel skills are examined separately. Sta
 | SCBUS-OPS-030 | https://www.nhtsa.gov/planning-safer-school-bus-stops-and-routes/planning-safety Hazards Near Bus Stops, Commercial Driveway Entrances |
 | SCBUS-OPS-031 | https://dmv.ny.gov/brochure/cdl10sec10.pdf 10.6.2 and 10.6.5, pp. 10-12 to 10-13 |
 | SCBUS-OPS-032 | https://www.nhtsa.gov/sites/nhtsa.gov/files/2023-10/Guideline-Safe-Transportation-Preschool-Age-Children-School-Buses.pdf section 1, Child Safety Restraint System Specifications |
+
+## Official recheck for 2027
+
+- 2027-01-01: 49 CFR 383.123 and 383.135 (eCFR as of 2026-12-28) and NY CDL-10 Section 10, edition 12/26 (was 11/25), read. 80% federal minimum; 200 ft mirror view, 10 ft in front, 300 ft upwind, 15 to 50 ft at rail. No change. https://dmv.ny.gov/brochure/cdl10sec10.pdf

@@ -84,3 +84,7 @@ guide example or commercial prep item was used or reworded.
 - Regression items that need a graphing calculator's fit (A.4A, A.4C, A.8B, A.9E) are written
   with the data and the fitted model given, so they can be answered with the scientific
   calculator on the platform.
+
+## Official recheck for 2027
+
+- Texas Education Agency, https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment, https://tea.texas.gov/data-reports/staar/2022-staar-algebra-i-blueprint-0.pdf, the Spring 2026 Algebra I conversion table and the STAAR Test Administrator Manual, fetched 2027-01-01: 50 questions, 59 points, categories 9 to 11, 10 to 12, 12 to 14, 9 to 11 and 5 to 7; Approaches 3550 at 19 points; three to four hours, at most seven. STAAR stays through 2026-27 and the new program starts in 2027-28. Blueprint for it is already on the HB 8 page.

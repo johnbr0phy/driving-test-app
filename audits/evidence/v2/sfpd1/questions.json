@@ -1,0 +1,76 @@
+{
+  "bank": "data/v2/sfpd1/questions.json",
+  "sources": "tools/build-run-2026-11-18/sfpd1/sources.md",
+  "items": {
+    "SFPD1-D-007": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Before 67.0 the usual default was without sharing.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Previously, Apex defaulted to without sharing in most cases."
+        },
+        {
+          "claim": "From 67.0 the default is with sharing.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Apex classes without an explicit sharing declaration now default to with sharing."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4af14e551d64e3b7c417916dca90ad83f4eeca1c8c3ac8ba409142a4576a4e63",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "The article says Apex defaulted to without sharing in most cases before 67.0, and its trigger paragraph says handler classes called by triggers, with no sharing declaration, relied on implicit without sharing. That supports the key for 66.0 and earlier. With sharing is the 67.0 default; a compile error and user approval are not described for a missing keyword.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/blog/summer-26-release-architect-highlights/": "75570c55a7ca958937a0908069e9b6cff77c7826504ae60e050402da7f29c525"
+      }
+    },
+    "SFPD1-T2-037": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Earlier versions default to system mode, which bypasses object permissions and field-level security, so no user's permissions are enforced.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Previously, SOQL, SOSL, DML, and Database methods defaulted to system mode, bypassing the current user’s field-level security (FLS) and object permissions."
+        },
+        {
+          "claim": "Version 66.0 defaults to system mode and 67.0 to user mode.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "While v66.0 defaults database operations to system mode, v67.0 flips the default to user mode"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "67b36200e660c95cface0c83b7b255629ea2979a03593d033a9b4a52a7b2731d",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "The article says SOQL, SOSL, DML and Database methods defaulted to system mode, bypassing the current user's object permissions and field-level security, and that 66.0 does so while 67.0 flips to user mode. So no user's permissions are enforced by default. The running user applies only from 67.0, and the author and admin are never the basis.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.salesforce.com/blog/summer-26-release-architect-highlights/": "75570c55a7ca958937a0908069e9b6cff77c7826504ae60e050402da7f29c525"
+      }
+    }
+  }
+}

@@ -29,9 +29,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "5a751e0fe6cdd40fcbde8634c805529baee1a6d2990ab96dea8d0285a18c82b7",
-        "reviewer": "policy-provision-reader",
-        "reason": "Section I, B.2.b excludes C because the shed is rented for storage to a nontenant of the dwelling. The exception for exclusive use as a private garage applies to D. B.1 expressly includes the fence connection in A. Storing the owner's garden tools in B gives no basis for a rental or business exclusion under B.2.b through d.",
+        "revision": "c3728d24325c182fb4d3028fc75573f3ad559d7c6a57bf387c344d87eba0b81a",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Coverage B 2.b excludes a structure rented to a person who is not a tenant of the dwelling unless used solely as a private garage, so the shed rented for storage (C) is excluded. A is covered by B.1 (joined only by a fence), B is neither rented nor business use, and D meets the garage exception. The 2022 form has the same wording.",
         "math": "none",
         "official": true,
         "question": true,
@@ -39,7 +39,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2027-01-01",
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }
@@ -77,9 +77,9 @@
         }
       ],
       "review": {
-        "revision": "dee3c571d1f019ad28745805b485186ab04e9dbc7f17d735fe750054d6db1c40",
-        "reviewer": "policy-provision-reader",
-        "reason": "Section I, E.1.a counts reasonable removal of the fire debris against the property limit. The extra 5% becomes available only above that limit. Both the key and explanation give the exact difference of $5,000 - $4,600 = $400 (A). At $400 the total only equals the limit. B is the $250 extra allowance, C is $230 based on 5% of the damage payment, and D is the full $650 available for removal including the extension.",
+        "revision": "6c720082d16ca8b44e2756ef49259061906fc4beca4165f2ce4c344e35b625d6",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Additional Coverage E.1.a adds 5% only when damage plus removal expense is more than the limit. $5,000 less $4,600 leaves $400, so removal must exceed $400 (A). B is 5% of the $5,000 limit, C is 5% of the $4,600 payment, and D ($650) is the $400 plus the extra $250, the most payable, not the trigger. The 2022 form reads the same.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -87,7 +87,7 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2027-01-01",
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
       }
@@ -153,9 +153,9 @@
         }
       ],
       "review": {
-        "revision": "3d3b7bbfe83b4437db427ab9908c236d2cbc45a87e35dea2ce460e41354b3c56",
-        "reviewer": "property-policy-reader",
-        "reason": "ISO HO 00 03 05 11 covers the dwelling under A. Under D.2.b–d, completed structural repairs allow the replacement cost comparison. Insurance is $240,000 against an 80% requirement of $320,000. Three quarters of $50,000 is $37,500 (C), above the $35,000 ACV (A) and below the policy limit. B prorates ACV instead of repair cost. D divides by full replacement cost and omits the 80% factor. No initial ACV election under D.2.e is stated.",
+        "revision": "e00f7174b8a6d1afff1d1825b3e5233a625637fee204bb1d2b31878889e6da5c",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "Condition D.2.b pays the greater of ACV and the insured-to-80% share. 80% of $400,000 is $320,000, and $240,000/$320,000 x $50,000 = $37,500, which exceeds the $35,000 ACV and is under the limit, so C. A is ACV only, B applies the 75% share to ACV, and D uses 100% of replacement cost ($240,000/$400,000). Repairs are complete, so the D.2.d holdback does not apply.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -163,9 +163,479 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-17",
+      "verified_on": "2027-01-01",
       "documents": {
         "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PC-HO-003": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The basic dwelling form does not insure theft of property. It covers only damage burglars do to the building.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Perils Insured Against",
+          "quote": "By pilferage, theft, burglary or larceny, but we will be liable for damage to the building covered caused by burglars"
+        },
+        {
+          "claim": "The broad dwelling form covers burglar damage but not theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 02 07 14, Perils Insured Against, paragraph 9",
+          "quote": "This peril means damage to covered property caused by burglars. This peril does not include: a. Theft of property;"
+        },
+        {
+          "claim": "The special dwelling form insures contents only for listed perils.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C",
+          "quote": "We insure for direct physical loss to the property described in Coverage C caused by a peril listed below unless the loss is excluded in the General Exclusions."
+        },
+        {
+          "claim": "In the special form the burglar damage peril excludes theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C, Damage By Burglars",
+          "quote": "This peril does not include: (1) Theft of property;"
+        },
+        {
+          "claim": "Under the open perils building coverage of the special form, theft of property that is not part of the building is also excluded.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, A. Coverages A and B",
+          "quote": "Theft of property not part of a covered building or structure;"
+        },
+        {
+          "claim": "The dwelling form covers fair rental value for a location rented to others, which fits rental property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Coverage D, paragraph 1",
+          "quote": "we cover the fair rental value of that part of the Described Location rented to others or held for rental by you"
+        },
+        {
+          "claim": "Theft coverage is an addition to a dwelling policy, not part of it. Off-premises theft is not built in.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A",
+          "quote": "may be extended, for an additional premium, to provide On and Off-Premises Coverage for the perils of Theft and Vandalism and Malicious Mischief"
+        },
+        {
+          "claim": "The Broad Theft endorsement adds theft for owner-occupied dwellings, so owner occupancy alone does not provide it.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.1.d",
+          "quote": "Use Broad Theft Coverage Endorsement DP 04 72."
+        },
+        {
+          "claim": "The Limited Theft endorsement adds theft for other dwellings.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2.c",
+          "quote": "Use Limited Theft Coverage Endorsement DP 04 73."
+        },
+        {
+          "claim": "A dollar limit on theft of jewelry is a homeowners form provision.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The manual sets theft rules for dwellings the owner does not live in, so the forms are used for rental property.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2",
+          "quote": "Non-Owner-Occupied Dwellings, Co-op Or Condo Units; And Apartments Occupied By Tenant (Other Than Named Insured)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9b870cfc0979c415c64b6660579cf0c499aa80e60b36c782963fa70a2db472a1",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "PC-HO-003: read all three ISO 07 14 forms in the Rate Bureau filing. DP 00 01 excludes pilferage, theft, burglary or larceny under vandalism; DP 00 02 peril 9 and the DP 00 03 Coverage C burglar peril cover burglar damage but not theft of property; DP 00 03 contents are named perils with no theft peril. That gives B. A fails because no form has a theft peril on or off premises. D fails because occupancy is only an eligibility test for the theft endorsement. C fails because $1,500 is the HO 00 03 05 11 jewelry theft sublimit, paragraph 3.e. Rule 510 of the multistate manual adds theft by DP 04 72 or DP 04 73 for an additional premium; the only deletion of that rule in the cited manual is North Carolina's. National item, so no state rule applies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0",
+        "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open": "e026af709ec17e0f68fba63a84a0623520a64e3f1caf3b5988d3be25c517c5c2",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PC-HO-011": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 form limits property usually kept at another residence of an insured to the greater of 10% of Coverage C or $1,000.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 2.a",
+          "quote": "Our limit of liability for personal property usually located at an \"insured's\" residence, other than the \"residence premises\", is 10% of the limit of liability for Coverage C, or $1,000, whichever is greater."
+        },
+        {
+          "claim": "Property owned or used by an insured is covered anywhere in the world.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 1",
+          "quote": "We cover personal property owned or used by an \"insured\" while it is anywhere in the world."
+        },
+        {
+          "claim": "The 2022 form raises the dollar figure to $1,500.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 2.a",
+          "quote": "is 10% of the limit of liability for Coverage C, or $1,500, whichever is greater."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0c1ea178443d0aa9804b4d62697f3275237824780039b1c990256dccdc5c8e85",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 2.a limits property usually located at another residence of an insured to the greater of 10% of Coverage C or $1,000, so A. B fails because the property is covered, C because there is no flat $2,500, and D states neither figure. The exceptions (main home under repair, newly acquired principal residence) do not describe a vacation home. The 2022 form changes only the dollar floor to $1,500.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PC-HO-012": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 form limits money, bank notes, precious metals and coins to $200. The limit is not tied to a named peril.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.a",
+          "quote": "$200 on money, bank notes, bullion, gold other than goldware, silver other than silverware, platinum other than platinumware, coins, medals, scrip, stored value cards and smart cards."
+        },
+        {
+          "claim": "The 2011 securities limit is $1,500, so B describes other property.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.b",
+          "quote": "$1,500 on securities, accounts, deeds, evidences of debt, letters of credit, notes other than bank notes"
+        },
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 form limits money, bank notes, precious metals and coins to $300. The limit is not tied to a named peril.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.a",
+          "quote": "$300 on money, bank notes, bullion, gold other than goldware, silver other than silverware, platinum other than platinumware, coins, medals, scrip, stored value cards and smart cards."
+        },
+        {
+          "claim": "The 2022 securities limit is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.b",
+          "quote": "$2,000 on securities, accounts, deeds, evidences of debt, letters of credit, notes other than bank notes"
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "07ff94c242e8a04198ce11ee6dfdc4982cbc04c19772a3acdd4cff9cfbabd882",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.a caps money, bank notes, coins and precious metals at $200 per loss with no peril named, so A. B ($1,500) is the 3.b securities and 3.e jewelry theft figure, C ($2,500) is the firearms and silverware theft figure, and D ($500) is not a special limit for this category. HO 00 03 03 22 3.a, 3.b and 3.e show $300, $2,000 and $2,000, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PC-HO-013": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2011 theft limit for firearms and related equipment is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$2,500 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2011 theft limit for silverware is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$2,500 for loss by theft of silverware,"
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 theft limit for firearms is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$3,000 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2022 theft limit for silverware is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$3,000 for loss by theft of silverware,"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b96169a12591c471bfe12641160b8051789c6cd3f30693d5f0c249757ab78345",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.e limits theft of jewelry, watches, furs and precious stones to $1,500, so C. A ($2,500) is the limit for firearms (3.f) and silverware (3.g). B ($500) and D ($1,000) are not limits for this property in the 2011 form. HO 00 03 03 22 3.e to 3.g show $2,000 for jewelry and $3,000 for the other two.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PC-HO-014": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The 2011 theft limit for firearms and related equipment is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$2,500 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2011 theft limit for silverware is $2,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.g",
+          "quote": "$2,500 for loss by theft of silverware,"
+        },
+        {
+          "claim": "The 2011 theft limit for jewelry, watches, furs and precious stones is $1,500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The 2022 theft limit for firearms is $3,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.f",
+          "quote": "$3,000 for loss by theft of firearms and related equipment."
+        },
+        {
+          "claim": "The 2022 theft limit for jewelry is $2,000.",
+          "url": "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 03 22",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$2,000 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "afc355185bab7bbb8213356f1cc904ba3cfa1c8e48015a1dccab9a44240c9c3b",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Coverage C 3.f limits theft of firearms and related equipment to $2,500, so C. D ($1,500) is the jewelry theft limit in 3.e. A ($5,000) and B ($500) appear nowhere in that list for firearms. Silverware in 3.g is also $2,500, and the 2022 form shows $3,000 for both and $2,000 for jewelry.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://assets.alm.com/e5/5a/d90f82c641f9843c1b6605dd9f94/ho-00-03-03-22-homeowners-3-special-form.pdf": "65cf028c3c6a6058acd8466a25b64854e716c669a5dcfb59c76ce8e01edae34f"
+      }
+    },
+    "PC-HO-030": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "Trees, shrubs and plants are covered only for listed perils. Fire, vandalism and theft are listed. Windstorm is not.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.3",
+          "quote": "We cover trees, shrubs, plants or lawns, on the \"residence premises\", for loss caused by the following Perils Insured Against: a. Fire or Lightning; b. Explosion; c. Riot or Civil Commotion; d. Aircraft; e. Vehicles not owned or operated by a resident of the \"residence premises\"; f. Vandalism or Malicious Mischief; or g. Theft."
+        },
+        {
+          "claim": "The total limit is 5% of the dwelling limit and the limit for any one tree, shrub or plant is $500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.3",
+          "quote": "We will pay up to 5% of the limit of liability that applies to the dwelling for all trees, shrubs, plants or lawns. No more than $500 of this limit will be paid for any one tree, shrub or plant."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "48c740d2bfb68e8f3fc45be076da31d29aa0e86d3bd680bc39a33655717e677e",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Additional Coverage E.3 pays up to 5% of the dwelling limit and no more than $500 for any one tree, shrub or plant, so D. C ($250) and A ($1,000) are not the per-plant cap. B ($1,500) is the 2022 figure and the stem names the 2011 form. Windstorm is not in the listed perils, as the explanation says.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    },
+    "PC-HO-031": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The coverage is limited to $500.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.6.a",
+          "quote": "Credit Card, Electronic Fund Transfer Card Or Access Device, Forgery And Counterfeit Money a. We will pay up to $500 for:"
+        },
+        {
+          "claim": "No deductible applies.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.6.a, final paragraph",
+          "quote": "This coverage is additional insurance. No deductible applies to this coverage. b. We do not cover: (1) Use of a credit card"
+        },
+        {
+          "claim": "The $500 limit can be increased.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open",
+          "edition": "ISO Homeowners Policy Program Manual, multistate general rules, 2nd Edition 5-11, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 504, paragraph A",
+          "quote": "The limit of $500 may be increased. An additional rate is to be charged."
+        },
+        {
+          "claim": "The increase is made by endorsement HO 04 53.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open",
+          "edition": "ISO Homeowners Policy Program Manual, multistate general rules, 2nd Edition 5-11, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 504, paragraph C",
+          "quote": "Use Credit Card, Electronic Fund Transfer Card Or Access Device, Forgery And Counterfeit Money Coverage Increased Limit Endorsement HO 04 53."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "5306165c3ad3d4d4fadfd2d60e2d5f80392cedfd51aaa4382f8a1ca834e20a7a",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Additional Coverage E.6.a pays up to $500 with no deductible, so A. B, C and D are not the limit in the form. Rule 504 of the multistate manual confirms the basic $500 and that endorsement HO 04 53 raises it, so the higher figures need an endorsement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open": "1b707d5a842e1a65269f630880bebab19720c5481c7c52f7f7e9af0f2fe3f13a"
+      }
+    },
+    "PC-HO-032": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The form pays up to $1,000 for the insured's share of an assessment by an association of property owners.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.7.a",
+          "quote": "We will pay up to $1,000 for your share of loss assessment charged during the policy period against you, as owner or tenant of the \"residence premises\", by a corporation or association of property owners."
+        },
+        {
+          "claim": "The assessment must result from a direct loss of a type the policy would cover.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.7.a",
+          "quote": "The assessment must be made as a result of direct loss to property, owned by all members collectively, of the type that would be covered by this policy if owned by you"
+        },
+        {
+          "claim": "The $1,000 figure is the most paid for one loss.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Additional Coverages, E.7.a, final paragraph",
+          "quote": "The limit of $1,000 is the most we will pay with respect to any one loss, regardless of the number of assessments."
+        },
+        {
+          "claim": "A higher amount is added by endorsement.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open",
+          "edition": "ISO Homeowners Policy Program Manual, multistate general rules, 2nd Edition 5-11, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 511, paragraph A.2",
+          "quote": "The policy may be endorsed to provide a single additional amount of insurance to be applied to one or more assessments"
+        },
+        {
+          "claim": "The endorsement is the Supplemental Loss Assessment Coverage form.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open",
+          "edition": "ISO Homeowners Policy Program Manual, multistate general rules, 2nd Edition 5-11, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 511, paragraph C",
+          "quote": "Use Supplemental Loss Assessment Coverage Endorsement HO 04 35."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "061b313521281a74d5ff65a01eb8320cdf367ffc2978319a1f2c688847ddf3c4",
+        "reviewer": "source-reader-2027-pc",
+        "reason": "HO 00 03 05 11 Additional Coverage E.7.a pays up to $1,000 and says that is the most for any one loss, so D. A, B and C are not the basic limit. Multistate Rule 511 confirms the automatic $1,000 and that endorsement HO 04 35 adds more.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a",
+        "https://www.ncdoi.gov/documents/property-and-casualty/2024-homeowner-rate-filing-rb-02-through-rb-25/open": "1b707d5a842e1a65269f630880bebab19720c5481c7c52f7f7e9af0f2fe3f13a"
       }
     }
   }

@@ -1,0 +1,106 @@
+{
+  "bank": "data/property-casualty-ga-questions.json",
+  "sources": "tools/pnc/sources.md",
+  "items": {
+    "PCGA-HO-003": {
+      "author": "evidence-collector-2027-us",
+      "citations": [
+        {
+          "claim": "The basic dwelling form does not insure theft of property. It covers only damage burglars do to the building.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Perils Insured Against",
+          "quote": "By pilferage, theft, burglary or larceny, but we will be liable for damage to the building covered caused by burglars"
+        },
+        {
+          "claim": "The broad dwelling form covers burglar damage but not theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 02 07 14, Perils Insured Against, paragraph 9",
+          "quote": "This peril means damage to covered property caused by burglars. This peril does not include: a. Theft of property;"
+        },
+        {
+          "claim": "The special dwelling form insures contents only for listed perils.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C",
+          "quote": "We insure for direct physical loss to the property described in Coverage C caused by a peril listed below unless the loss is excluded in the General Exclusions."
+        },
+        {
+          "claim": "In the special form the burglar damage peril excludes theft of property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, B. Coverage C, Damage By Burglars",
+          "quote": "This peril does not include: (1) Theft of property;"
+        },
+        {
+          "claim": "Under the open perils building coverage of the special form, theft of property that is not part of the building is also excluded.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 03 07 14, Perils Insured Against, A. Coverages A and B",
+          "quote": "Theft of property not part of a covered building or structure;"
+        },
+        {
+          "claim": "The dwelling form covers fair rental value for a location rented to others, which fits rental property.",
+          "url": "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf",
+          "edition": "ISO filing DP-2013-OFR13, Dwelling Property forms DP 00 01, DP 00 02 and DP 00 03, 07 14 editions, published by the North Carolina Rate Bureau",
+          "locator": "DP 00 01 07 14, Coverage D, paragraph 1",
+          "quote": "we cover the fair rental value of that part of the Described Location rented to others or held for rental by you"
+        },
+        {
+          "claim": "Theft coverage is an addition to a dwelling policy, not part of it. Off-premises theft is not built in.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A",
+          "quote": "may be extended, for an additional premium, to provide On and Off-Premises Coverage for the perils of Theft and Vandalism and Malicious Mischief"
+        },
+        {
+          "claim": "The Broad Theft endorsement adds theft for owner-occupied dwellings, so owner occupancy alone does not provide it.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.1.d",
+          "quote": "Use Broad Theft Coverage Endorsement DP 04 72."
+        },
+        {
+          "claim": "The Limited Theft endorsement adds theft for other dwellings.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2.c",
+          "quote": "Use Limited Theft Coverage Endorsement DP 04 73."
+        },
+        {
+          "claim": "A dollar limit on theft of jewelry is a homeowners form provision.",
+          "url": "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf",
+          "edition": "Insurance Services Office, Homeowners 3 Special Form, HO 00 03 05 11",
+          "locator": "Section I, Coverage C, paragraph 3.e",
+          "quote": "$1,500 for loss by theft of jewelry, watches, furs, precious and semiprecious stones."
+        },
+        {
+          "claim": "The manual sets theft rules for dwellings the owner does not live in, so the forms are used for rental property.",
+          "url": "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open",
+          "edition": "ISO Dwelling Policy Program Manual, multistate general rules, 2nd Edition 7-14, as filed with the North Carolina Department of Insurance",
+          "locator": "Rule 510, paragraph A.2",
+          "quote": "Non-Owner-Occupied Dwellings, Co-op Or Condo Units; And Apartments Occupied By Tenant (Other Than Named Insured)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fd80842b6a48c5c79dbeae29f24fb3b199c8b2c4e8d0e0f95211a9645e6ea7c9",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "PCGA-HO-003: read all three ISO 07 14 forms in the Rate Bureau filing. DP 00 01 excludes pilferage, theft, burglary or larceny under vandalism; DP 00 02 peril 9 and the DP 00 03 Coverage C burglar peril cover burglar damage but not theft of property; DP 00 03 contents are named perils with no theft peril. That gives B. A fails because no form has a theft peril on or off premises. D fails because occupancy is only an eligibility test for the theft endorsement. C fails because $1,500 is the HO 00 03 05 11 jewelry theft sublimit, paragraph 3.e. Rule 510 of the multistate manual adds theft by DP 04 72 or DP 04 73 for an additional premium; the only deletion of that rule in the cited manual is North Carolina's. The item states standard form wording, and nothing in the documents I read makes an exception for GA; I did not read a GA company filing.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ncrb.org/Portals/0/ncrb/personal%20lines%20services/PL%20Downloads/Dwelling%20Forms%20and%20Endorsements%20-%20Intro%202014.pdf": "68d169d4baeb57165d7cdf21ef4125a3d5c47dafe5d0c70d88cd1d53b38c17a0",
+        "https://www.ncdoi.gov/documents/property-and-casualty/2025-dwelling-part-3-rb-02-through-rb-05/open": "e026af709ec17e0f68fba63a84a0623520a64e3f1caf3b5988d3be25c517c5c2",
+        "https://swyfftmarketingpro.com/wp-content/uploads/2019/11/Homeowners-3-Special-Form-HO-00-03-05-11.pdf": "1a34b0bfb9e9aeec1ba0f1a50a9ced3a9e1f035d322eb9041cdcd6841740f18a"
+      }
+    }
+  }
+}

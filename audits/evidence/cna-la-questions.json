@@ -1,0 +1,236 @@
+{
+  "bank": "data/cna-la-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNALA-BNS-076": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Unlicensed staff may give drugs only where state law permits and under a licensed nurse, so this aide may not hand over the pills, before or after telling the nurse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "Where a state lets an aide give medication, it takes separate training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Giving someone medication to take by mouth is administering it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(B)(1)",
+          "quote": "a medication aide may administer prescription medications by any of the following methods: (a) Giving medications to be taken orally;"
+        },
+        {
+          "claim": "An aide does only tasks she is competent to do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        },
+        {
+          "claim": "Medication does not belong at the bedside, so finding it there is a hazard the nurse must know about at once.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "keep medications away from the bedside"
+        },
+        {
+          "claim": "The facility, not the aide, controls how drugs are handled under its procedures, so the aide does not throw them out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(a)",
+          "quote": "A facility must provide pharmaceutical services (including procedures that assure the accurate acquiring, receiving, dispensing, and administering of all drugs and biologicals) to meet the needs of each resident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4930415663dcfddb606785afd0851fb7ad15eb61ff3f94ebbeed7cb2305efcff",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.45 lets unlicensed staff give drugs only where state law permits and under a licensed nurse, and the stem says this aide has no medication training. Ohio 4723.67(B)(1)(a) treats giving drugs to be taken orally as administering, so B and D are both administration and a later report does not cure it. Binning the drugs (A) bypasses the facility's drug procedures in 483.45(a). Leaving them and calling the nurse, C, is the only act within her role. Louisiana: I did not open a Louisiana medication rule; any Louisiana permission would turn on medication training or authorization, which the stem rules out, so the key holds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNALA-RST-011": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Enlarged handles help a poor grasp so the resident can eat independently. Plate guards help too.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.60(g)",
+          "quote": "improving poor grasp by enlarging silverware handles with foam padding, aiding residents with impaired coordination or tremor by installing plate guards, or specialized cups."
+        },
+        {
+          "claim": "Built-up handles and plate guards promote independence. A straw or a larger plate does not address grip.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Assisting resident to eat, 5",
+          "quote": "provide resident with appropriate assistive devices to promote resident independence a. plate guard b. silverware with built-up handles"
+        },
+        {
+          "claim": "Arthritis makes joints painful and stiff.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 195, Arthritis, 2.a",
+          "quote": "painful inflammation of joints i. stiff, swollen joints"
+        },
+        {
+          "claim": "Residents stay independent at meals, so the aide does not feed her at every meal.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aaed8b15f2509ac4d9883e5392373cf68f74288739ef5d2a7d03e9aed16977a0",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "CMS guidance on 483.60(g) names enlarged silverware handles for poor grasp and Virginia page 179 lists built-up handles for independence, so A. A straw (B) and a larger plate (D) do nothing for grip on silverware, and feeding her (C) ends the independence asked about. Plate guards in the explanation appear in both sources. Louisiana: choosing built-up utensils is ordinary mealtime help and does not depend on Louisiana scope rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNALA-COM-014": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Aide observations help the team change the care plan, so they are shared, not kept back.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "The Interdisciplinary Care Plan, documentation notes",
+          "quote": "The nurse aide serves as the “eyes and ears” of the rest of the health care team. Observations help the team make the necessary changes in the resident’s care plan."
+        },
+        {
+          "claim": "Observations are reported to help the team.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "The Role of the Nurse Aide",
+          "quote": "Report observations to help the healthcare team determine if priorities and goals are met"
+        },
+        {
+          "claim": "The team includes a registered nurse and a nurse aide.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.21(b)(2)(ii)",
+          "quote": "Prepared by an interdisciplinary team, that includes but is not limited to— (A) The attending physician. (B) A registered nurse with responsibility for the resident. (C) A nurse aide with responsibility for the resident."
+        },
+        {
+          "claim": "The team reviews and revises the plan, so an aide does not rewrite it or make a permanent change alone.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.21(b)(2)(iii)",
+          "quote": "Reviewed and revised by the interdisciplinary team after each assessment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4afdc4518105247381c371afcccd64612ef1ee19143184d14260a32de5e1ff5c",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The North Carolina module says aide observations help the team change the care plan, so the aide shares it, B. 42 CFR 483.21(b)(2) has the interdisciplinary team, including an RN and an aide, prepare and revise the plan, which excludes rewriting it alone (A) and a permanent unreported move (D). Keeping it to herself (C) is the opposite of the reporting role. Louisiana: 483.21(b) sets the care plan team for certified facilities in Louisiana, and no aide scope rule could let one aide rewrite it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf": "93f378686dad048a1d3775fed5bbb1321f2ce3de092d22e58e1fa3d3d89c9165",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNALA-COM-012": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "An objective report states what was seen or smelled.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Objective Information",
+          "quote": "Objective Information – information based on what is factually seen, heard, touched or smelled."
+        },
+        {
+          "claim": "Facts are reported, not opinions or guesses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 3.g",
+          "quote": "document only facts, not opinions"
+        },
+        {
+          "claim": "Dark urine and strong smelling urine are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 149, Urinary system, F.6",
+          "quote": "report the following to the appropriate licensed nurse a. cloudy urine b. dark or rust-colored urine c. strong, offensive smelling urine"
+        },
+        {
+          "claim": "Changes are reported throughout the day, so a report is prompt.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 1",
+          "quote": "throughout the day report changes in condition to the appropriate staff per facility policy"
+        },
+        {
+          "claim": "An aide may do only trained tasks. The listed duties do not include diagnosis.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Scope of Practice (page 4)",
+          "quote": "Scope of Practice – the tasks for which a nurse aide is trained, thus, allowed to do."
+        },
+        {
+          "claim": "An aide stays inside the scope of practice.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 308, Professional conduct, 7",
+          "quote": "do not perform tasks outside your scope of practice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d07127b3049a2bc393d97f368168ecfbe51489b9b7ae8094623b8a9bc243c895",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "CNALA-COM-012 (LA): Indiana's curriculum defines objective information as what is factually seen, heard, touched or smelled, and Virginia's says to record only facts, not opinions, and to report dark or strong smelling urine to the licensed nurse. Option A gives only the color and odor. B names an infection, which is a diagnosis: Indiana limits an aide to trained tasks, its duties list (not exhaustive) is daily care with no diagnosing, and Virginia says not to go outside the scope of practice. C guesses at a cause (low intake). D is a vague judgment plus a decision about testing. Objective reporting is general nurse aide training, and nothing in the item depends on a state rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    }
+  }
+}

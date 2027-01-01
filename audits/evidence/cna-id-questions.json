@@ -1,0 +1,84 @@
+{
+  "bank": "data/cna-id-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAID-RST-011": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Enlarged handles help a poor grasp so the resident can eat independently. Plate guards help too.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.60(g)",
+          "quote": "improving poor grasp by enlarging silverware handles with foam padding, aiding residents with impaired coordination or tremor by installing plate guards, or specialized cups."
+        },
+        {
+          "claim": "Built-up handles and plate guards promote independence. A straw or a larger plate does not address grip.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Assisting resident to eat, 5",
+          "quote": "provide resident with appropriate assistive devices to promote resident independence a. plate guard b. silverware with built-up handles"
+        },
+        {
+          "claim": "Arthritis makes joints painful and stiff.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 195, Arthritis, 2.a",
+          "quote": "painful inflammation of joints i. stiff, swollen joints"
+        },
+        {
+          "claim": "Residents stay independent at meals, so the aide does not feed her at every meal.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a879cfa0a831a6f774c1babf75bf8f577124409f47cf2355f292fc5077ded313",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "CMS guidance on 483.60(g) names enlarged silverware handles for poor grasp and Virginia page 179 lists built-up handles for independence, so A. A straw (B) and a larger plate (D) do nothing for grip on silverware, and feeding her (C) ends the independence asked about. Plate guards in the explanation appear in both sources. Idaho: choosing built-up utensils is ordinary mealtime help and does not depend on Idaho scope rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAID-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fbfbba8192ccdad9d538303fa09312c370b69e38b0c4baf541cbf9c0b54dffb5",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Idaho: hearing aid care is basic personal care and I see no delegation or scope rule in Idaho that could change it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    }
+  }
+}

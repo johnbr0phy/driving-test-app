@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What is the passing score for Platform App Builder?",
-    a: "You need 73 percent on the current exam, which was refreshed in August 2026 to match the Summer '26 release. Older guides that say 63 or 68 percent describe earlier versions. Aim for 80 percent on these practice tests before you book.",
+    a: "You need 73 percent on the current exam, which is aligned to the Summer '26 release. Older guides that say 63 or 68 percent describe earlier versions. Aim for 80 percent on these practice tests before you book.",
   },
   {
     q: "What is on the Platform App Builder exam?",
@@ -177,7 +177,7 @@ export default function SalesforceAppBuilderLandingPage() {
           <div className="flex flex-col md:flex-row items-center gap-8 md:gap-16">
             <div className="flex-1">
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">
-                Built on the 2026 Exam Guide
+                Built on the Current Exam Guide (Summer &apos;26)
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
                 Salesforce publishes the section weighting for Platform App Builder. Every practice test follows it, with the largest share on Flow, formulas and validation, then data modeling, access and reports, Lightning pages and deployment.

@@ -59,3 +59,7 @@ Checked 1 November 2026.
   used. Relative atomic masses and constants are given in each stem, as UTME papers do.
 - Checked for overlap against neet, jeemain, mhtcet, jambphys, jambbio and every other bank on disk
   (stem similarity with the same key, and shared numbers); repeats were rewritten.
+
+## Official recheck for 2027
+
+- JAMB, 2027 activity schedule at https://www.jamb.gov.ng/news and the IBASS syllabus PDF https://ibass.jamb.gov.ng/static/media/new%20chemistry%20syllabus.25c24aa179ca0b233009.pdf, fetched 2027-01-01: JAMB dates the 2027 UTME 15 to 25 March 2027, registration 7 December 2026 to 17 January 2027; our page and facts are silent. The current IBASS Chemistry syllabus (file dated October 2026) was read and differs from the copy our page was built on: it lists Air and Water as topics, puts nuclear chemistry inside Atomic Structure and Bonding, and no longer has astronomical chemistry. Our landing and facts list astronomical chemistry and omit air and water. JAMB's public pages read today do not print the 40 questions per subject, 180 in all or 2 hours; those remain guides' figures. Our Chemistry landing states them as plain fact. Repair 2027-01-01: Added the 2027 UTME dates and matched the 18 topics to the current JAMB syllabus.

@@ -92,3 +92,7 @@ used the same figures.
 Fees, score-transfer costs, state-specific licensing rules, retake waits and anything about the
 test itself; current-affairs items; specific drug doses. Part 2 (Skills) and the integrated EPPP
 are not modelled.
+
+## Official recheck for 2027
+
+- Association of State and Provincial Psychology Boards, EPPP Candidate Handbook (November 2026), https://asppb.net/wp-content/uploads/The-EPPP-Candidate-Handbook_FINAL-November-2026-1.pdf, and https://asppb.net/future-eppp-content-areas-2027/, fetched 2027-01-01: Part 1 225 items (175 scored), 4 hours 15 minutes, weights 10/13/11/12/16/15/7/16, recommended pass 500, integrated EPPP in Q4 2027, retakes of Part 1 until March 31, 2028. Current page and notice both match.

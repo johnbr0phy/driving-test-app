@@ -134,3 +134,7 @@ Fees, state classification rules, training hours, lead action levels (in transit
 2025 WPI sample items, figure and drawing items, metric-only versions of the calculations
 (the real exam prints US and metric units side by side; the bank uses US units), and the
 operator's own state reporting forms.
+
+## Official recheck for 2027
+
+- - Missouri DNR operator exams page, https://dnr.mo.gov/water/business-industry-other-entities/professional-certifications-training/drinking-wastewater-operator/exams, WPI Class I Need-to-Know Criteria (2025), https://gowpi.org/wp-content/uploads/2025/06/Water-Treatment-Class-1.pdf, and NC DEQ FAQ (70 percent), fetched 2027-01-01: WPI exams live in Missouri from January 1, 2027; 31/16/26/15/12 of 100. No change needed.

@@ -122,3 +122,7 @@ from a different angle with a different answer; and the s 26(2) orientation item
 months before expiry), the midnight-on-the-14th-day surrender rule and the earliest new card (21
 days before expiry) were checked on the Tasmania Police renewing page on 2026-11-23; s 104(2)
 was checked in the Act.
+
+## Official recheck for 2027
+
+- Tasmanian Legislation, Firearms Act 1996 current version 23 December 2026, https://www.legislation.tas.gov.au/view/whole/html/inforce/current/act-1996-023 ; TasTAFE 11357NAT course page and Tasmania Police course enrolment page, fetched 2027-01-01: adds workplace protection orders (No. 34 of 2026, 23 December 2026); Strengthening Firearms Security amendments still not in force. Unchanged; recheck when those are proclaimed.

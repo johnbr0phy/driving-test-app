@@ -115,3 +115,7 @@ the unstructured data multi-select (awsaif), the JSON semi-structured item (gcdl
 - No prices, fees, tool version numbers or GDPR deadlines.
 - Performance-based questions are modelled as matching, ordering and typed-number items, not
   as simulations.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/data/, fetched 2027-01-01 in a browser. DA0-002 (V2), maximum 90 questions, 90 minutes, 675 on 100 to 900, domains 20/22/24/20/14%, English and Japanese. CompTIA estimates retirement in 2028. The bank, config, facts and landing match.

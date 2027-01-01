@@ -72,3 +72,7 @@ respiratory 4; digestive, renal and endocrine 4; neurological, musculoskeletal a
 peri-operative, A&E, oncology and palliative 3; life-span and mental health nursing 4; first aid
 3; anatomy and physiology 4; nutrition 2; public health and primary health care 3; microbiology 3;
 pharmacology 3. Pools are four times those counts (200 in all).
+
+## Official recheck for 2027
+
+- Nursing Council of Hong Kong, Candidates' Handbook for Licensing Examinations (September 2018), https://www.nchk.org.hk/filemanager/en/pdf/Candidates_Handbook_for_Nursing_Council_Licensing_Exam_eng.pdf, fetched 2027-01-01: 200 marks, pass 100, Paper A 40 (1 h), B(I) 60 (1.5 h), B(II) 40 + 40 + 20 (2.5 h). RN(G) syllabus reference guide (March 2025) read the same day. Unchanged.

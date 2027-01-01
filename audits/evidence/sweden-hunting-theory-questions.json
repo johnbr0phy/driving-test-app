@@ -1,0 +1,104 @@
+{
+  "bank": "data/sweden-hunting-theory-questions.json",
+  "sources": "tools/next100/sejakt/sources.md",
+  "items": {
+    "SEJAKT-LAG-033": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Skjutvapen som inte används ska förvaras i säkerhetsskåp eller lika säkert utrymme",
+          "url": "https://data.riksdagen.se/dokument/sfs-2026-408.html",
+          "edition": "SFS 2026:408, read 2027-01-01",
+          "locator": "12 kap. 2 §",
+          "quote": "När ett skjutvapen inte används ska det förvaras i ett säkerhetsskåp eller i något annat lika säkert förvaringsutrymme."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7d3faf045b3c28c32a57d00cddf4fefd6f3672d1d49c746eed96a40ce476848f",
+        "reviewer": "source-reader-2027-world",
+        "reason": "12 kap. 2 § vapenlagen (2026:408), i kraft sedan 1 juni 2026, kräver säkerhetsskåp eller lika säkert utrymme. Ett låst förråd, ett fodral under sängen och en garderob når inte den nivån. Undantaget för effektbegränsade vapen gäller inte ett jaktgevär.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://data.riksdagen.se/dokument/sfs-2026-408.html": "819447028e6571b683d5041063f5386520901d04b3799bddd159b39f648be76e"
+      }
+    },
+    "SEJAKT-LAG-034": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Utlåning får ske vid enstaka tillfällen",
+          "url": "https://data.riksdagen.se/dokument/sfs-2026-408.html",
+          "edition": "SFS 2026:408, read 2027-01-01",
+          "locator": "9 kap. 3 §",
+          "quote": "vid enstaka tillfällen låna ut vapnet om 1. utlåningen sker för samma ändamål som långivarens tillstånd avser"
+        },
+        {
+          "claim": "Högst två veckor",
+          "url": "https://data.riksdagen.se/dokument/sfs-2026-408.html",
+          "edition": "SFS 2026:408, read 2027-01-01",
+          "locator": "9 kap. 3 § 2",
+          "quote": "utlåningen sker under högst två veckor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd4643b890b469409f3d19600e042fad268abaa6438e6160c36142b34ce5c356",
+        "reviewer": "source-reader-2027-world",
+        "reason": "9 kap. 3 § tillåter utlåning vid enstaka tillfällen under högst två veckor för samma ändamål. Tre dagar är kortare än maximum, och en månad och ett jaktår är längre. Jag läste 9 kap. 1-12 §§ och fann ingen längre utlåning för enskilda.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://data.riksdagen.se/dokument/sfs-2026-408.html": "819447028e6571b683d5041063f5386520901d04b3799bddd159b39f648be76e"
+      }
+    },
+    "SEJAKT-LAG-035": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Polismyndigheten prövar tillståndsfrågor enligt vapenlagen",
+          "url": "https://data.riksdagen.se/dokument/sfs-2026-408.html",
+          "edition": "SFS 2026:408, read 2027-01-01",
+          "locator": "1 kap. 11 §",
+          "quote": "Polismyndigheten prövar frågor om tillstånd, godkännande, auktorisation, återkallelse och inlösen enligt denna lag."
+        },
+        {
+          "claim": "Innehav av skjutvapen kräver tillstånd enligt samma lag",
+          "url": "https://data.riksdagen.se/dokument/sfs-2026-408.html",
+          "edition": "SFS 2026:408, read 2027-01-01",
+          "locator": "2 kap. 1 §",
+          "quote": "inneha skjutvapen, ammunition, ljuddämpare eller vapenmagasin (innehavstillstånd)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "50938fb441edde10f6cdb028bc5f22ddeee72e67575087f12eb3b018ded1d118",
+        "reviewer": "source-reader-2027-world",
+        "reason": "1 kap. 11 § ger Polismyndigheten prövningen av tillstånd, och 2 kap. 1 § omfattar innehav av skjutvapen. Naturvårdsverket, länsstyrelsen och Jägareförbundet har ingen sådan roll i paragrafen.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://data.riksdagen.se/dokument/sfs-2026-408.html": "819447028e6571b683d5041063f5386520901d04b3799bddd159b39f648be76e"
+      }
+    }
+  }
+}

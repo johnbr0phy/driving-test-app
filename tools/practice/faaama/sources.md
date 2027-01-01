@@ -247,3 +247,7 @@ Checked 2026-11-27. The [FAA Aviation Mechanic Airman Certification Standards][a
 [alerts]: https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_25.1322-1.pdf
 
 FUL-003 clarification, fetched 2026-11-27. FAA Helicopter Flying Handbook, FAA-H-8083-21B, chapter 4, Fuel Systems, hand primer description and primer nozzle diagram. The manual pump supplies the cylinder intake ports before starting a carbureted piston helicopter. https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch04.pdf
+
+## Official recheck for 2027
+
+- FAA, https://www.faa.gov/training_testing/testing/acs/amt_acs_companion_guide.pdf, the testing matrix https://www.faa.gov/training_testing/testing/testing_matrix and the November 2026 ATCA, fetched 2027-01-01: AMA 100 questions, 2 hours, 70, blueprint unchanged; practical test projects changed (Airframe active since July 20, 2026); new PSI platform January 26, 2027.

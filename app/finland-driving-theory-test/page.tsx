@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the Finnish category B theory test?",
-    a: "The theory test (teoriakoe) is taken on a tablet at an Ajovarma service point and has three parts: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions. You have 30 minutes. Each part has its own pass mark: at least 11 of 15, 43 of 50 and 4 of 5, as set by Traficom. Failing any one part fails the test.",
+    a: "The theory test (teoriakoe) is taken as a supervised group session at a Traficom service point and has three parts: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions. You have 30 minutes. Each part has its own pass mark: at least 11 of 15, 43 of 50 and 4 of 5, as set by Traficom. Failing any one part fails the test.",
   },
   {
     q: "Can I take the Finnish theory test in English?",
@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real test questions?",
-    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act (Tieliikennelaki) and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Most sign questions show the Finnish sign, and traffic situations are described in words. It is free practice, not affiliated with Traficom, Ajovarma or A-Katsastus, and it does not book or replace your test.",
+    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act (Tieliikennelaki) and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Most sign questions show the Finnish sign, and traffic situations are described in words. It is free practice, not affiliated with Traficom or its service providers, and it does not book or replace your test.",
   },
 ];
 
@@ -246,7 +246,7 @@ export default function FinlandDrivingTheoryLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Aim well above the pass mark</h3>
               <p>
-                The real test fails you if any one part is below its minimum, so there is little room for error. Aim for 45 or more in every mock test, drill the questions you missed, then take all four tests back to back before you book at Ajovarma.
+                The real test fails you if any one part is below its minimum, so there is little room for error. Aim for 45 or more in every mock test, drill the questions you missed, then take all four tests back to back before you book with the service provider in your area.
               </p>
             </div>
           </div>

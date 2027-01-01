@@ -1,0 +1,48 @@
+{
+  "bank": "data/au-first-aid-questions.json",
+  "sources": "tools/intl/aufirstaid/sources.md",
+  "items": {
+    "AUFIRSTAID-CPR-007": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "ANZCOR suggests the two-thumb encircling technique for infants, for depth and less fatigue",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 3, infants",
+          "quote": "ANZCOR suggests that chest compression for an infant be performed with the two-thumb encircling technique (Figure 6) as it results in consistently greater chest compression depth and less fatigue"
+        },
+        {
+          "claim": "The recommendation covers infants under 1 year",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 3, infants",
+          "quote": "For infants under 1 year of age, ANZCOR suggests"
+        },
+        {
+          "claim": "The heel of one hand is the fallback when depth cannot be reached, so no other listed option is the suggested technique",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 3, infants",
+          "quote": "ANZCOR suggests that chest compression for an infant using the heel of one hand (Figure 7) may be considered if the rescuer is unable to achieve optimal compression depth using the two-thumb encircling technique"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "585eecb292a853e67f0d90bbc94cd148a7c5b936755efa703a3391e9b940b90c",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Guideline 6 s 3.1 names the two-thumb encircling technique for infants, for depth and less fatigue, with the heel of one hand as fallback. Interlocked hands is not the infant method, one thumb is half the technique with no encircling, and a fist appears nowhere.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions": "6817217b8c69e74cd70866412196d5cc66816d09cc10a0b31eb490faea2e5c8d"
+      }
+    }
+  }
+}

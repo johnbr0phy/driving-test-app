@@ -80,3 +80,7 @@ all?").
 Grepped the GED, SAT, PSAT, ACT, AP Psychology and US civics banks for the same facts. Rewritten to avoid
 repeating them: the Emancipation Proclamation's scope (GED), the Marshall Plan's goal (GED), the Great
 Compromise and two senators (civics), the Federal-Aid Highway Act (civics), the Nineteenth Amendment (GED).
+
+## Official recheck for 2027
+
+- College Board, https://apcentral.collegeboard.org/courses/ap-united-states-history/exam, the course page and https://apcentral.collegeboard.org/courses/ap-history-exam-updates, fetched 2027-01-01: 55 questions in 55 minutes for 40 percent, Periods 1 and 9 at 4 to 6 percent, Period 2 at 6 to 8, Periods 3 to 8 at 10 to 17; short-answer and long essay formats change from May 2027 and course content does not. Multiple choice and our notice match. No change needed.

@@ -151,3 +151,7 @@ a different fact or angle. Final run: 14 flags, all on different facts or differ
   ss 458(1)(a) and 461(1). AUSEC-TER-003 against the National Terrorism Threat Advisory System page.
 - NSW legislation (legislation.nsw.gov.au) still showed a bot check in a browser on 2026-11-23 and was
   not read. No item states a NSW rule; the landing says the questions are not based on NSW law.
+
+## Official recheck for 2027
+
+- 

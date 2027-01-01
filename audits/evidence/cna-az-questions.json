@@ -1,0 +1,130 @@
+{
+  "bank": "data/cna-az-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAAZ-BNS-076": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Unlicensed staff may give drugs only where state law permits and under a licensed nurse, so this aide may not hand over the pills, before or after telling the nurse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "Where a state lets an aide give medication, it takes separate training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Giving someone medication to take by mouth is administering it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(B)(1)",
+          "quote": "a medication aide may administer prescription medications by any of the following methods: (a) Giving medications to be taken orally;"
+        },
+        {
+          "claim": "An aide does only tasks she is competent to do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        },
+        {
+          "claim": "Medication does not belong at the bedside, so finding it there is a hazard the nurse must know about at once.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "keep medications away from the bedside"
+        },
+        {
+          "claim": "The facility, not the aide, controls how drugs are handled under its procedures, so the aide does not throw them out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(a)",
+          "quote": "A facility must provide pharmaceutical services (including procedures that assure the accurate acquiring, receiving, dispensing, and administering of all drugs and biologicals) to meet the needs of each resident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "86d98501598f242cb570dcda094555c68a3af19472163f8be0e68401712d8a1b",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.45 lets unlicensed staff give drugs only where state law permits and under a licensed nurse, and the stem says this aide has no medication training. Ohio 4723.67(B)(1)(a) treats giving drugs to be taken orally as administering, so B and D are both administration and a later report does not cure it. Binning the drugs (A) bypasses the facility's drug procedures in 483.45(a). Leaving them and calling the nurse, C, is the only act within her role. Arizona: I did not open a Arizona medication rule; any Arizona permission would turn on medication training or authorization, which the stem rules out, so the key holds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAAZ-EMH-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Wandering is answered with a safe place to walk and redirection to an activity.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 243, Responses to wandering or pacing, b",
+          "quote": "appropriate responses to wandering or pacing i. provide safe place for wandering/pacing ii. maintain toileting schedule iii. offer snacks iv. redirect to other activities"
+        },
+        {
+          "claim": "Staff walk with the resident.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 39, Alternatives to restraints",
+          "quote": "take resident for walk"
+        },
+        {
+          "claim": "Federal rules bar involuntary seclusion and verbal abuse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(1)",
+          "quote": "Not use verbal, mental, sexual, or physical abuse, corporal punishment, or involuntary seclusion;"
+        },
+        {
+          "claim": "Locking her in her room is involuntary seclusion.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Section 483.12(a)(1), Definitions",
+          "quote": "“Involuntary seclusion” is defined as separation of a resident from other residents or from her/his room or confinement to her/his room (with or without roommates) against the resident’s will"
+        },
+        {
+          "claim": "Restraints may not be used for convenience, so tying her in a chair is wrong.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(2)",
+          "quote": "Ensure that the resident is free from physical or chemical restraints imposed for purposes of discipline or convenience and that are not required to treat the resident’s medical symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "69951cfcb37bae4ed6d1a47274143bcdd7fc127b27e3b1a5bc3e376f6a28cd86",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 243 answers wandering with a safe place to walk and redirection to activities, and page 39 lists taking the resident for a walk, so D. Tying her to a chair (A) is a restraint for convenience barred by 483.12(a)(2), locking her in (B) meets the CMS definition of involuntary seclusion, and scolding (C) is not among the responses and risks verbal abuse under 483.12(a)(1). Arizona: the federal seclusion and restraint bars bind certified facilities in Arizona; a state rule can add protection, not permit A or B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    }
+  }
+}

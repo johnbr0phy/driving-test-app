@@ -49,3 +49,7 @@ The third independent review passed: 120/120 answer agreement and 8/30 options-o
 ## Basics lesson links
 
 Checked the JAMB Literature in English syllabus again on 2026-11-28. Sections 2 and 5 cover narrative technique, theme and interpretation of unseen extracts. The Basics links identify which of the existing lessons can help with each original question.
+
+## Official recheck for 2027
+
+- JAMB, 2027 activity schedule at https://www.jamb.gov.ng/news and the IBASS syllabus PDF https://ibass.jamb.gov.ng/static/media/Literature%20in%20English%20UTME%20Syllabus.dab3e42b457733fcd5d9.pdf, fetched 2027-01-01: JAMB dates the 2027 UTME 15 to 25 March 2027, registration 7 December 2026 to 17 January 2027; our page and facts are silent. JAMB has replaced the syllabus PDF: the address our facts box links to now returns an empty app page. The new PDF (file dated October 2026) has the same five areas and the same selected plays, novels and poems as our notes, prints no topic weights, and our practice format is openly Tigertest's own. Repair 2027-01-01: Added the 2027 UTME dates and the new link to the JAMB syllabus.

@@ -102,3 +102,7 @@ No archive, cache or proxy service was used.
 - Facts that differ between states: every legal rule is stated for New South Wales only.
 - Fact-and-answer pairs already used in the Queensland (`aufirearmsqld`), New Zealand
   (`nzfirearms`) and Canadian (`capal`, `crfsc`) firearms banks were checked and avoided.
+
+## Official recheck for 2027
+
+- NSW Legislation, Firearms Act 1996 No 46, https://legislation.nsw.gov.au/view/whole/html/inforce/current/act-1996-046 , read 2027-01-01: current version for 1 July 2026 to date; ss 8, 21, 31A, 40 checked; Terrorism and Other Legislation Amendment Act 2025 Sch 2 items (firearm caps, reclassification) still not commenced. Unchanged.

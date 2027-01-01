@@ -80,3 +80,7 @@ Cluj Ghid admitere 2026 PDF ("răspunsuri multiopționale", 2 hours, calculator 
 every figure on the landing, in the FAQ and in the WIRING examFacts block matches. All 200 items
 read in Romanian; keys and numbers rechecked; locked all-number items put the key in an end slot
 9 times out of 18. No overlap with rorezid, rocpi, rotaxi or rodrpciv.
+
+## Official recheck for 2027
+
+- UMF Carol Davila admission rules 2026 (Senate, 2026-01-22) and UMF Cluj Ghid de admitere 2026 (https://cdn.umfcluj.ro/uploads/2026/07/GHID-ADMITERE-2026.pdf), fetched 2027-01-01: Bucharest 100 questions (60 and 40), 2 hours 30 minutes, one right answer, minimum grade 5; Cluj 2 hours. Match the page; no 2027 rules found yet for either.

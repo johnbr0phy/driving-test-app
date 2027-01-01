@@ -104,3 +104,7 @@ Toolbox talks, https://www.sitesafe.org.nz/help-and-advice/guides-resources/tool
 - 2026-11-30: wrong options rewritten to match the key's shape in NZSS-LAW-006, LAW-016, MEN-007,
   PER-028, PLT-013, PRA-006, PRA-014, RSK-005 and RSK-016. No key changed. RSK-005 checked against
   the Working at Height toolbox talk, .../toolbox-talks/working-at-height/ (fetched 2026-11-30).
+
+## Official recheck for 2027
+
+- Site Safe Foundation Passport - Building Construction course page, https://www.sitesafe.org.nz/training/course/passport-building-construction/ (unchanged), and WorkSafe, changes to the health and safety law, https://www.worksafe.govt.nz/about-us/news-and-media/changes-to-the-health-and-safety-law/ , fetched 2027-01-01: HSWA amendments (critical risk focus, notifiable injuries and illnesses) in effect from 1 April 2027; bank states the law before that date.

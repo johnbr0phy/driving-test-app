@@ -193,3 +193,7 @@ Replaced because no source could be opened (same category and id):
 Not separately confirmed but kept: the tetanus-status wound question (ADU-032), whose key is a
 check, not a figure. The flumazenil seizure caution was removed from PHA-013's explanation
 (Wikipedia: flumazenil does not reverse opioids, now stated instead).
+
+## Official recheck for 2027
+
+- 2027-01-01: PNMC licensing exams, registration, examination boards, notifications and public notices pages and the Amendment Act 2023 read; no change. Source: https://pnmc.gov.pk/licensing-exams/

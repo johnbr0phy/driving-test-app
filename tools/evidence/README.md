@@ -42,7 +42,11 @@ python3 -I tools/evidence/verify.py source "$bank" \
    necessary condition, the reason competing answers fail, and every additional
    assertion in the explanation. Cite the operative rule, including exceptions.
    Do not use a syllabus listing a topic as proof of the rule.
-2. **Check the text.** The URL must occur in the exam's `tools/**/sources.md`. Use
+2. **Check the text.** The URL must occur in the exam's `tools/**/sources.md`.
+   An entry may name its own list in an optional `sources` field. That question is then bound
+   to that list in place of the bank's: its URLs must occur there, and any edit to it voids the
+   question's review. Use this for a few corrected questions in a bank whose shared list
+   already backs many reviews, such as `tools/dmv/sources.md`. Use
    the final public URL of an official handbook, statute, standard or other primary
    text. Record the date read in that file. For legacy banks without a source list,
    research the primary materials first and create the list under the bank's

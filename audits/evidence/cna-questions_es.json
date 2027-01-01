@@ -1,0 +1,1210 @@
+{
+  "bank": "data/cna-questions_es.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNA-BNS-022": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Restraints need a written physician order stating duration and circumstances, and must protect physical safety. Emergencies are excepted. No family request, nurse approval or aide assessment meets this rule.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm",
+          "edition": "42 U.S.C. 1395i-3, 2024 edition",
+          "locator": "Section 1395i-3(c)(1)(A)(ii)",
+          "quote": "Restraints may only be imposed— (I) to ensure the physical safety of the resident or other residents, and (II) only upon the written order of a physician that specifies the duration and circumstances under which the restraints are to be used (except in emergency circumstances specified by the Secretary until such an order could reasonably be obtained)."
+        },
+        {
+          "claim": "Restraints cannot be used for discipline or convenience and must treat a medical symptom.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(2)",
+          "quote": "Ensure that the resident is free from physical or chemical restraints imposed for purposes of discipline or convenience and that are not required to treat the resident’s medical symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8415cb7a259fe942256ea5593b71434df3fc6ee07520be23786b1f563f546da1",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 USC 1395i-3(c)(1)(A)(ii) allows a restraint only on a physician's written order stating duration and circumstances, so A is right. A family request (B), charge nurse approval (C) and an aide's assessment (D) are none of them that order. The statute carries the emergency exception the stem sets aside, and 42 CFR 483.12(a)(2) supports the medical symptom, discipline and convenience statements. Spanish read on its own: \"Orden escrita del médico\" and \"centro de enfermería especializada\" carry the federal terms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm": "a7bc4317c1599ac0f8f38e12cca711baad4cadc28f1cd636d56b7f0c55d8f78a",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-BNS-055": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "A family member asking about a resident is referred to the nurse, so the aide neither explains nor sends him elsewhere.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 27, I.A.7",
+          "quote": "Refer family members requesting information about a resident to the nurse"
+        },
+        {
+          "claim": "Private information about a resident goes only to authorized people.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "Definition list, Confidentiality",
+          "quote": "Confidentiality – not disclosing or telling information that is personal or private about a resident, except to authorized people"
+        },
+        {
+          "claim": "Clinical records are confidential, so handing over the chart without authorization violates a resident right.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm",
+          "edition": "42 U.S.C. 1395i-3, 2024 edition",
+          "locator": "Section 1395i-3(c)(1)(A)(iv)",
+          "quote": "The right to confidentiality of personal and clinical records"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8606596746a398915b14964ae30d537e8e03431d13da88cf32d69bec277e7862",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Indiana lesson 27 tells the aide to refer family asking about a resident to the nurse, which is D. Explaining the diagnosis (A) is the information the aide must refer, the lab (B) is not the named contact, and opening the chart (C) breaches the confidentiality of clinical records in 1395i-3(c)(1)(A)(iv). Spanish read on its own: \"Remitirlo a la enfermera\" is the referral.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf": "a8ffd85709f44d86dc1a76b1e3009ee58624f5e91842af7cbfbf462b643cc99e",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm": "a7bc4317c1599ac0f8f38e12cca711baad4cadc28f1cd636d56b7f0c55d8f78a"
+      }
+    },
+    "CNA-BNS-057": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Draw a single line through the error and initial it. Erasing and white-out are wrong.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Unit I, Reporting and documentation, 3.i",
+          "quote": "do not erase or use white-out, draw a single line through and initial any error"
+        },
+        {
+          "claim": "The correction is one line, with initials, and the original entry stays readable.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 29, documentation rule 9",
+          "quote": "draw a single line through the error, print word “error” above entry and initial and date the correction"
+        },
+        {
+          "claim": "The chart is a legal document.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_L_Communication_with_the_Health_Care_Team_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "S-5, Recording",
+          "quote": "Becomes part of the medical record ─ Legal document"
+        },
+        {
+          "claim": "Records must be kept from loss or destruction, so a page may not be torn out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.70(h)(3)",
+          "quote": "The facility must safeguard medical record information against loss, destruction, or unauthorized use;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "caa5d31f4386c6a115f1a8de4193341d46084264994994c84b7a165633a3377e",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The Virginia and Indiana curricula both teach one line through the error plus initials, C. Virginia forbids white-out (A) and erasing (D), and 42 CFR 483.70(h)(3) requires records to be kept from loss or destruction, which rules out tearing the page (B). The stem says paper chart, so electronic correction rules do not interfere. Spanish read on its own: \"expediente en papel\" and \"una sola línea\" keep both conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_L_Communication_with_the_Health_Care_Team_Teaching_Guide_2.0_cf.pdf": "e18ec7fff7b6fbd6d47ae80db2adcce22bd50ddba8fbe35fca036884ecacba24",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-BNS-064": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Eating less than 70% of meals is reported, so half of each meal is reported now.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 177, Eating and hydration, D.1",
+          "quote": "Observations nurse aide should report concerning eating and nutrition 1. eats less than 70% of meals"
+        },
+        {
+          "claim": "Nutrition maintains skin, helps prevent pressure sores and aids healing.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 14, I.A",
+          "quote": "Helps maintain skin & tissues 4. Helps prevent pressure sores 5. Increases energy level 6. Aids in resisting illness 7. Aids in the healing process"
+        },
+        {
+          "claim": "Too little food or fluid raises the risk of pressure ulcers.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 15, E. Nutrition",
+          "quote": "Individuals who do not eat enough of the right foods or drink enough of the right liquids are at greater risk for pressure ulcers because their bodies do not have the energy they need"
+        },
+        {
+          "claim": "Protein supports tissue repair.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 14, I.B.4, Proteins",
+          "quote": "Promote growth and tissue repair"
+        },
+        {
+          "claim": "Threats meant to frighten a resident or change behavior are mental abuse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 63, Definition of abuse, b",
+          "quote": "The intent of the activity is to threaten or intimidate, to cause sorrow, or fear, to humiliate, change behavior or ridicule."
+        },
+        {
+          "claim": "Freedom from abuse is a resident right.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm",
+          "edition": "42 U.S.C. 1395i-3, 2024 edition",
+          "locator": "Section 1395i-3(c)(1)(A)(ii)",
+          "quote": "The right to be free from physical or mental abuse"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2b909fc844fea79e391cebebc6023313ab2d40e69e0daeaf4ee2ecc2b89b16d2",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 177 has the aide report a resident who eats under 70% of meals; half is under that, so B. Threatening sores (A) is intimidation under its abuse definition, waiting for a sore (C) is late because intake itself is reportable, and removing the tray with nothing offered (D) leaves the low intake unreported. Indiana lessons 14 and 15 support the nutrition and skin statements. Spanish read on its own: \"solo la mitad\" and \"llagas\" match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm": "a7bc4317c1599ac0f8f38e12cca711baad4cadc28f1cd636d56b7f0c55d8f78a"
+      }
+    },
+    "CNA-BNS-065": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "One ounce is 30 mL.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 109, Unit on measuring intake, A.2.c",
+          "quote": "milliliter (ml) b. ounce (oz) c. 1 oz = 30 ml"
+        },
+        {
+          "claim": "Intake is converted to milliliters, totalled and recorded.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 109, Unit on measuring intake, A.3",
+          "quote": "convert all fluid measurements into milliliters b. add together all fluid taken into the body c. at end of shift record all fluid intake per facility policy"
+        },
+        {
+          "claim": "Accurate recorded figures give the nurse what is needed to assess the resident.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Procedure 2, Final Steps, rationale 10",
+          "quote": "Provides nurse with necessary information to properly assess resident’s condition and needs."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8*30",
+          "result": "240",
+          "unit": "mL",
+          "target": "answer"
+        },
+        {
+          "expression": "8*30",
+          "result": "240",
+          "unit": "mL",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "fa54d6fd994636a17d991ba70ccb25ce3d65d869f12722ed8dfe3e604e61094a",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 109 sets 1 oz = 30 ml and records intake in milliliters. I recomputed 8 x 30 = 240 mL, A. 120 (B) is 4 oz, 80 (C) uses 10 mL an ounce and 480 (D) is 16 oz. Spanish read on its own: \"ingesta\" and the 8 onzas figure match.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b"
+      }
+    },
+    "CNA-COM-007": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "For a visually impaired resident, tell her where each food is by clock position.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Eating and hydration, G.9",
+          "quote": "for a visually impaired resident identify the location of foods on the plate using the numbers on a clock-face"
+        },
+        {
+          "claim": "The clock layout is the taught method.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 14, Visually impaired, 3",
+          "quote": "Position their food on the plate according to hands of a clock. Explain where food items are on plate"
+        },
+        {
+          "claim": "The aide keeps the resident independent at meals, so an able resident is not fed.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        },
+        {
+          "claim": "Foods are not mixed.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Guidelines for feeding resident, 6",
+          "quote": "do not mix foods unless requested by resident"
+        },
+        {
+          "claim": "Items are described by clock position and not moved around without permission.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 15, Communicating with visually impaired, 7-8",
+          "quote": "use face of a clock to describe location of items 8. only move items with permission"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "36ff8774aef5bf90ab44481cc028d63430bae2b97ab20c31af045025d2061b08",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 179 tells the aide to identify foods by clock-face numbers for a visually impaired resident, B. Feeding her (A) conflicts with keeping independence at meals, foods are not mixed unless she asks (C), and page 15 says items are moved only with permission, which rules out D. Spanish read on its own: \"posiciones del reloj\" is the clock method.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b"
+      }
+    },
+    "CNA-COM-012": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "An objective report states what was seen or smelled.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Objective Information",
+          "quote": "Objective Information – information based on what is factually seen, heard, touched or smelled."
+        },
+        {
+          "claim": "Facts are reported, not opinions or guesses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 3.g",
+          "quote": "document only facts, not opinions"
+        },
+        {
+          "claim": "Dark urine and strong smelling urine are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 149, Urinary system, F.6",
+          "quote": "report the following to the appropriate licensed nurse a. cloudy urine b. dark or rust-colored urine c. strong, offensive smelling urine"
+        },
+        {
+          "claim": "Changes are reported throughout the day, so a report is prompt.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 13, Reporting and documentation, 1",
+          "quote": "throughout the day report changes in condition to the appropriate staff per facility policy"
+        },
+        {
+          "claim": "An aide may do only trained tasks. The listed duties do not include diagnosis.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 1, key terms, Scope of Practice (page 4)",
+          "quote": "Scope of Practice – the tasks for which a nurse aide is trained, thus, allowed to do."
+        },
+        {
+          "claim": "An aide stays inside the scope of practice.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 308, Professional conduct, 7",
+          "quote": "do not perform tasks outside your scope of practice"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b6d109488b2c85a696caaebe5033038405269bbc23c4848a13e2223b83fdc7b",
+        "reviewer": "source-reader-2027-p2",
+        "reason": "CNA-COM-012 (ALL): Indiana's curriculum defines objective information as what is factually seen, heard, touched or smelled, and Virginia's says to record only facts, not opinions, and to report dark or strong smelling urine to the licensed nurse. Option A gives only the color and odor. B names an infection, which is a diagnosis: Indiana limits an aide to trained tasks, its duties list (not exhaustive) is daily care with no diagnosing, and Virginia says not to go outside the scope of practice. C guesses at a cause (low intake). D is a vague judgment plus a decision about testing. Judged in Spanish: the stem, options and explanation say the same as the English, oportunos means timely, and A is the only purely observed statement.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-EMH-008": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Allow time and wait while the resident does the task herself.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 72, Strategies to promote client independence, d-f",
+          "quote": "allow client/resident time to do for self e. develop the patience to wait for client/resident to do for self"
+        },
+        {
+          "claim": "Residents do as much as they can. Doing it for them works against keeping their abilities.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "S-6, Importance of Basic Restorative Care",
+          "quote": "encourages residents to do as much as they can, as long as they can, as often as they can"
+        },
+        {
+          "claim": "The aide promotes as much independence as possible.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "S-11, Support Resident During Activities",
+          "quote": "Promote as much independence by residents as possible during an activity"
+        },
+        {
+          "claim": "The resident chooses what to wear, so clothes are not chosen without asking.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 58, Resident rights, 3.a",
+          "quote": "encourage client/resident to make choices during personal care i. when to bathe/shower ii. what to wear"
+        },
+        {
+          "claim": "Care must respect dignity.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.10(a)(1)",
+          "quote": "treat each resident with respect and dignity and care for each resident in a manner and in an environment that promotes maintenance or enhancement of his or her quality of life"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b49999393f0ac80b2265a8f0fcd68f2138bc2f8f967a1bca05e3f733f919aa9b",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 72 says allow the resident time to do for self and be patient, which is B. Dressing her quickly (A) and telling her to wait (C) both stop her doing what she can, and page 58 gives the resident the choice of what to wear, against D. Spanish read on its own: \"ayudarla solo lo necesario\" matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf": "b6452480b2f632756c038a99400b6e82a55d3ff7bac491ea81b2a90ed5cc2b2a",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-EMH-018": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Explain, respect the refusal and report it.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 2, G. Resident Care, 2-4",
+          "quote": "Explain procedures 3. Respect refusal in care 4. Report refusal in care"
+        },
+        {
+          "claim": "Residents may refuse care and choose when to shower.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 58, Resident rights, 3",
+          "quote": "right to refuse care, medication a. encourage client/resident to make choices during personal care i. when to bathe/shower"
+        },
+        {
+          "claim": "The aide offers to return later.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 210, Guidelines to Modify the Nurse Aide’s Behavior, A.5",
+          "quote": "offer to come back at a later time"
+        },
+        {
+          "claim": "Carrying out a task the resident refused is battery, so insisting or bringing a second aide is wrong.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "S-5, Assault and Battery",
+          "quote": "Example – performing a procedure or task that resident refused"
+        },
+        {
+          "claim": "Abuse covers willful intimidation or punishment that harms a resident.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.5, Abuse",
+          "quote": "Abuse is the willful infliction of injury, unreasonable confinement, intimidation, or punishment with resulting physical harm, pain or mental anguish."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e43ccd0cc880e1dbca02be33c4d9a652a84f901c3211f95d01d2fca57492e0d",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Indiana lesson 2 says respect and report a refusal and Virginia page 210 says offer to come back later, which together make D. Insisting (A) or bringing a second aide (B) pushes on with refused care, which North Carolina lists as battery, and C omits the report. Spanish read on its own: \"Respetar su negativa\" matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf": "a8ffd85709f44d86dc1a76b1e3009ee58624f5e91842af7cbfbf462b643cc99e",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-EMH-019": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Step out of reach, never grab the resident, call for help and stay calm.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 21, H. Violence",
+          "quote": "Step out of reach 2. Block blows with open hand or forearm 3. Do not strike back or grab resident 4. Call for help 5. Stay calm"
+        },
+        {
+          "claim": "Leave the resident to calm down if safe, and do not press on with care.",
+          "url": "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf",
+          "edition": "Indiana State Department of Health, Nurse Aide Curriculum, revised November 19, 2015",
+          "locator": "Lesson 22, V.A.2, Combative",
+          "quote": "leave resident alone to de-escalate (calm)– but only if safe, report to nurse"
+        },
+        {
+          "claim": "Care stops when the resident resists it.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 210, Guidelines to Modify the Nurse Aide’s Behavior, A.8",
+          "quote": "stop when client/resident resists what you are doing"
+        },
+        {
+          "claim": "A restraint needs a written physician order.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm",
+          "edition": "42 U.S.C. 1395i-3, 2024 edition",
+          "locator": "Section 1395i-3(c)(1)(A)(ii)(II)",
+          "quote": "only upon the written order of a physician that specifies the duration and circumstances under which the restraints are to be used"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "89236ac7bc58aa61c1d8a184ce44cea5cf988537486a1849628d4d7dd7952300",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Indiana lesson 21 lists step out of reach, do not grab, call for help and stay calm, which is D. Holding his arms (A) is grabbing, a vest (B) is a restraint needing a physician's written order under 1395i-3, and finishing the care close to him (C) conflicts with Virginia page 210, stop when the resident resists. Spanish read on its own: \"golpea\" is a little stronger than strikes at, without effect on the key.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/health/files/Indiana_Nurse_Aide_Curriculum.pdf": "f13ab71433040883353d6de9cd7b21a365903a1ca877fba99d4d70e0b6c72c7b",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/html/USCODE-2024-title42-chap7-subchapXVIII-partA-sec1395i-3.htm": "a7bc4317c1599ac0f8f38e12cca711baad4cadc28f1cd636d56b7f0c55d8f78a"
+      }
+    },
+    "CNA-RST-016": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Every attempt at independence is praised.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 72, Strategies to promote client independence, a",
+          "quote": "praise every attempt at independence"
+        },
+        {
+          "claim": "Progress goes to the licensed nurse, so it is not kept private.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 72, Strategies to promote client independence, k",
+          "quote": "report progress and/or needs of independence to the appropriate licensed nurse"
+        },
+        {
+          "claim": "Residents do as much as they can, so the aide does not go back to feeding her.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "S-6, Importance of Basic Restorative Care",
+          "quote": "encourages residents to do as much as they can, as long as they can, as often as they can"
+        },
+        {
+          "claim": "The care plan is written by the nurse. The aide contributes by reporting.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 12, Person-centered care plan, 2-3",
+          "quote": "written by the nurse (RN or LPN) 3. nurse aide contributes by reporting signs and symptoms he/she observes"
+        },
+        {
+          "claim": "The plan is revised by the interdisciplinary team, which includes other professionals the resident needs, not by an aide alone.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.21(b)(2)(iii)",
+          "quote": "Reviewed and revised by the interdisciplinary team after each assessment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b76f1a6a253329db7d1b5eff8150c49fd5ba0131407059d0e66e95b1afbee892",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 72 says praise every attempt and report progress to the licensed nurse, A. Feeding her again (B) undoes what she can do, staying silent (C) skips the report, and the plan is written by the nurse and revised by the team under 483.21(b)(2)(iii), not changed by the aide (D). Spanish read on its own: \"informar el avance\" matches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_G_Basic_Restorative_Care_Teaching_Guide_2.0_cf.pdf": "b6452480b2f632756c038a99400b6e82a55d3ff7bac491ea81b2a90ed5cc2b2a",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-TEAM-006": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The aide refuses the tip each time.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "Teaching Tip E14",
+          "quote": "Nurse aide refuses the tip each time."
+        },
+        {
+          "claim": "The refusal is polite. Care does not depend on money, so a tip can look like favoritism.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "Teaching Tip E14",
+          "quote": "Care is based on need, not race, creed, color, age or financial resources ─ Tact and courtesy are important when refusing tip"
+        },
+        {
+          "claim": "Unauthorized gifts and extra money are listed as exploitation, whether shared, approved by the resident or reported later.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 67, Actions that constitute exploitation, e-f",
+          "quote": "unauthorized receipt of gifts or gratuities f. accepting money beyond normal compensation"
+        },
+        {
+          "claim": "Aides do not accept money or gifts.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 306, Workplace conduct, F",
+          "quote": "Do not give or accept money or gifts from residents"
+        },
+        {
+          "claim": "Relationships with families stay professional.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 308, Professional conduct, 11",
+          "quote": "do not get personally or sexually involved with residents or their family members or friends"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18bbfbb5fc0862325493053c47d2bab315d40c9f2e6ef1259936adc214e41838",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "North Carolina tip E14 has the aide refuse the tip each time with courtesy, B. Virginia page 306 bars accepting money and page 67 lists gratuities as exploitation, which covers sharing it (A), resident approval (C) and telling the nurse afterwards (D). Spanish read on its own: \"propina\" and \"con cortesía\" match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_E_Law_and_Ethics_Teaching_Guide_2.0_cf.pdf": "a8ffd85709f44d86dc1a76b1e3009ee58624f5e91842af7cbfbf462b643cc99e",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-TEAM-016": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "After 24 consecutive months without paid nursing work, the aide must complete a new training and competency evaluation program or a new competency evaluation program. A fee, old certificate or supervised work does not satisfy it.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(e)(6), Required retraining",
+          "quote": "there has been a continuous period of 24 consecutive months during none of which the individual provided nursing or nursing-related services for monetary compensation, the individual must complete a new training and competency evaluation program or a new competency evaluation program."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6ae6626990f659fca161268c1b2e553b5944d8d07546690fb2878beebdcf7812",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.35(e)(6) requires a new training and competency evaluation program or a new competency evaluation after 24 consecutive months without paid nursing services, D. It offers no late fee (A), old certificate (B) or thirty supervised days (C) as a substitute. Spanish read on its own: \"24 meses seguidos\" and \"con pago\" keep both conditions.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-BNS-076": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Unlicensed staff may give drugs only where state law permits and under a licensed nurse, so this aide may not hand over the pills, before or after telling the nurse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "Where a state lets an aide give medication, it takes separate training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Giving someone medication to take by mouth is administering it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(B)(1)",
+          "quote": "a medication aide may administer prescription medications by any of the following methods: (a) Giving medications to be taken orally;"
+        },
+        {
+          "claim": "An aide does only tasks she is competent to do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        },
+        {
+          "claim": "Medication does not belong at the bedside, so finding it there is a hazard the nurse must know about at once.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "keep medications away from the bedside"
+        },
+        {
+          "claim": "The facility, not the aide, controls how drugs are handled under its procedures, so the aide does not throw them out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(a)",
+          "quote": "A facility must provide pharmaceutical services (including procedures that assure the accurate acquiring, receiving, dispensing, and administering of all drugs and biologicals) to meet the needs of each resident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ff5600c8761a1a2b1c4f2ec6e11b734375db03b65cea5e808198b99432b2b8d0",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.45 lets unlicensed staff give drugs only where state law permits and under a licensed nurse, and the stem says this aide has no medication training. Ohio 4723.67(B)(1)(a) treats giving drugs to be taken orally as administering, so B and D are both administration and a later report does not cure it. Binning the drugs (A) bypasses the facility's drug procedures in 483.45(a). Leaving them and calling the nurse, C, is the only act within her role. Spanish read on its own: \"sin capacitación en medicamentos\" keeps the deciding condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-TEAM-001": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Florida lets an aide give medication only after extra training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Ohio is another state that lets certified medication aides do it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(A)",
+          "quote": "a medication aide who holds a current, valid medication aide certificate issued under this chapter may administer prescription medications to the residents of nursing homes and residential care facilities"
+        },
+        {
+          "claim": "Federal rules allow it only where state law permits, so delegation or a later nurse signature does not make up for missing training.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "A nurse may delegate only what the aide can do properly and safely, so the untrained aide declines.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 8, Delegation, C.1",
+          "quote": "nurse aide can properly and safely perform task"
+        },
+        {
+          "claim": "Medication is kept away from the bedside because it can poison someone.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "measures to prevent poisoning a. keep cleaning chemicals in locked cabinet b. check drawers for hoarded food that may have spoiled c. keep medications away from the bedside"
+        },
+        {
+          "claim": "Drugs stay locked so that other people, including other residents, cannot take them.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(h)(1)",
+          "quote": "the facility must store all drugs and biologicals in locked compartments under proper temperature controls, and permit only authorized personnel to have access to the keys."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9cab34075f29159ddceced850018a948e283bd8085e2e307cca52a5bcb6c9789",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 8 lets a nurse delegate only what the aide can do properly and safely, and the stem says this aide has no medication training, so she declines, A. Delegation alone (B) or a later nurse signature (C) does not supply the training, and pills left at the bedside (D) conflict with Virginia page 36 and the locked storage in 483.45(h)(1). Ohio 4723.67 and Florida 464.2035 show some states do allow trained aides; Florida's section covers home health and county detention patients, which the explanation does not misstate. Spanish read on its own: \"sin capacitación en medicamentos\" keeps the deciding condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-TEAM-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "A nurse may delegate only a task the aide can do properly and safely. Delegation alone is not enough.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 8, Delegation, C.1-2",
+          "quote": "nurse aide can properly and safely perform task 2. resident health, safety and welfare will not be jeopardized"
+        },
+        {
+          "claim": "The aide may not pass the task to another aide.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 8, Delegation",
+          "quote": "NA may not reassign a task that has been delegated to her/him"
+        },
+        {
+          "claim": "A state delegation rule says the same: no redelegation.",
+          "url": "https://sdlegislature.gov/api/Rules/20:48:04.01:01.html",
+          "edition": "South Dakota Administrative Rules, effective November 27, 2022",
+          "locator": "20:48:04.01:01",
+          "quote": "A nursing assistant may not redelegate a delegated task."
+        },
+        {
+          "claim": "Competence is a condition of delegation. Resident consent is not among the criteria and does not replace it.",
+          "url": "https://sdlegislature.gov/api/Rules/20:48:04.01:01.html",
+          "edition": "South Dakota Administrative Rules, effective November 27, 2022",
+          "locator": "20:48:04.01:01(5)",
+          "quote": "The licensed nurse verifies that the nursing assistant is competent to perform the nursing task"
+        },
+        {
+          "claim": "Nurse aides must be competent in what they do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "66f024a71119e575c1a1da306ff2b4af2d15a2a258292b453d24b70696ce2a42",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 8 allows delegation only when the aide can properly and safely perform the task, and the stem says she was never trained, so B. Nurse delegation alone (A) fails that test, the same page and South Dakota 20:48:04.01:01 bar passing a delegated task to another aide (C), and resident consent (D) is not a delegation criterion and does not give competence. Spanish read on its own: \"nunca fue capacitada\" keeps the deciding condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://sdlegislature.gov/api/Rules/20:48:04.01:01.html": "190e5649d3ebcab86926d50b490fe367abe700add560cbb16194d9cdeb013cd8",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d0ba5094d12824a1561ecb11713a158502c81c066b88ae419607cc6c0ec9a08",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Spanish read on its own: \"Apagarlo y guardarlo en su estuche\" matches, and \"estuche con etiqueta\" is the labeled container.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-COM-014": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Aide observations help the team change the care plan, so they are shared, not kept back.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "The Interdisciplinary Care Plan, documentation notes",
+          "quote": "The nurse aide serves as the “eyes and ears” of the rest of the health care team. Observations help the team make the necessary changes in the resident’s care plan."
+        },
+        {
+          "claim": "Observations are reported to help the team.",
+          "url": "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf",
+          "edition": "North Carolina Nurse Aide I Curriculum, July 2024",
+          "locator": "The Role of the Nurse Aide",
+          "quote": "Report observations to help the healthcare team determine if priorities and goals are met"
+        },
+        {
+          "claim": "The team includes a registered nurse and a nurse aide.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.21(b)(2)(ii)",
+          "quote": "Prepared by an interdisciplinary team, that includes but is not limited to— (A) The attending physician. (B) A registered nurse with responsibility for the resident. (C) A nurse aide with responsibility for the resident."
+        },
+        {
+          "claim": "The team reviews and revises the plan, so an aide does not rewrite it or make a permanent change alone.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.21(b)(2)(iii)",
+          "quote": "Reviewed and revised by the interdisciplinary team after each assessment"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0a248636a8dd69d050b66ca06acdd93a50c64e6a2ccbbae28136b457458e3d62",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The North Carolina module says aide observations help the team change the care plan, so the aide shares it, B. 42 CFR 483.21(b)(2) has the interdisciplinary team, including an RN and an aide, prepare and revise the plan, which excludes rewriting it alone (A) and a permanent unreported move (D). Keeping it to herself (C) is the opposite of the reporting role. Spanish read on its own: \"plan de cuidados\" and the team sentence match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://info.ncdhhs.gov/dhsr/hcpr/curriculum/pdf/2024/2_0_Teaching_Guide/Module_M_The_Interdisciplinary_Care_Plan_Teaching_Guide_2.0_cf.pdf": "93f378686dad048a1d3775fed5bbb1321f2ce3de092d22e58e1fa3d3d89c9165",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-EMH-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Wandering is answered with a safe place to walk and redirection to an activity.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 243, Responses to wandering or pacing, b",
+          "quote": "appropriate responses to wandering or pacing i. provide safe place for wandering/pacing ii. maintain toileting schedule iii. offer snacks iv. redirect to other activities"
+        },
+        {
+          "claim": "Staff walk with the resident.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 39, Alternatives to restraints",
+          "quote": "take resident for walk"
+        },
+        {
+          "claim": "Federal rules bar involuntary seclusion and verbal abuse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(1)",
+          "quote": "Not use verbal, mental, sexual, or physical abuse, corporal punishment, or involuntary seclusion;"
+        },
+        {
+          "claim": "Locking her in her room is involuntary seclusion.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Section 483.12(a)(1), Definitions",
+          "quote": "“Involuntary seclusion” is defined as separation of a resident from other residents or from her/his room or confinement to her/his room (with or without roommates) against the resident’s will"
+        },
+        {
+          "claim": "Restraints may not be used for convenience, so tying her in a chair is wrong.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(2)",
+          "quote": "Ensure that the resident is free from physical or chemical restraints imposed for purposes of discipline or convenience and that are not required to treat the resident’s medical symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f6fb3666a528271b8506db95ce4a548becb3a14899f827df74805f8a1249a0e0",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 243 answers wandering with a safe place to walk and redirection to activities, and page 39 lists taking the resident for a walk, so D. Tying her to a chair (A) is a restraint for convenience barred by 483.12(a)(2), locking her in (B) meets the CMS definition of involuntary seclusion, and scolding (C) is not among the responses and risks verbal abuse under 483.12(a)(1). Spanish read on its own: \"aislamiento involuntario\" is involuntary seclusion.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    },
+    "CNA-RST-011": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Enlarged handles help a poor grasp so the resident can eat independently. Plate guards help too.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.60(g)",
+          "quote": "improving poor grasp by enlarging silverware handles with foam padding, aiding residents with impaired coordination or tremor by installing plate guards, or specialized cups."
+        },
+        {
+          "claim": "Built-up handles and plate guards promote independence. A straw or a larger plate does not address grip.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Assisting resident to eat, 5",
+          "quote": "provide resident with appropriate assistive devices to promote resident independence a. plate guard b. silverware with built-up handles"
+        },
+        {
+          "claim": "Arthritis makes joints painful and stiff.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 195, Arthritis, 2.a",
+          "quote": "painful inflammation of joints i. stiff, swollen joints"
+        },
+        {
+          "claim": "Residents stay independent at meals, so the aide does not feed her at every meal.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e6ef963ee1fe774bbf801f71635d9ff711aa17eb41c52e71d5d7d225a08fec2",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "CMS guidance on 483.60(g) names enlarged silverware handles for poor grasp and Virginia page 179 lists built-up handles for independence, so A. A straw (B) and a larger plate (D) do nothing for grip on silverware, and feeding her (C) ends the independence asked about. Plate guards in the explanation appear in both sources. Spanish read on its own: \"mangos engrosados\" is built-up handles.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNA-RST-014": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Training uses a bathroom schedule that is followed consistently.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 2-4",
+          "quote": "establish schedule for use of bathroom, at least q2h 3. explain training schedule to resident 4. follow schedule consistently"
+        },
+        {
+          "claim": "Fluids are encouraged, so a 500 mL limit is wrong.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 12",
+          "quote": "encourage or increase fluid intake, if permitted"
+        },
+        {
+          "claim": "The aide is encouraging about progress and accidents.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 277, Guidelines for bladder training, 16",
+          "quote": "be positive with success and understanding of accidents"
+        },
+        {
+          "claim": "A resident in retraining may wear a product for leaks, and the goal is still continence, so briefs do not replace the toilet.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.25(e), bladder rehabilitation",
+          "quote": "may wear incontinence products for episodic urine leakage, and has a goal to maintain his/her highest level of continence and decrease urine leakage."
+        },
+        {
+          "claim": "A catheter needs a clinical reason, which an accident during training is not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.25(e)(2)(i)",
+          "quote": "is not catheterized unless the resident’s clinical condition demonstrates that catheterization was necessary;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8bb80c2325423da48c78ce88fdd9017712178993f6dbf71aa8f2119688e2673d",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 276 builds bladder training on a bathroom schedule followed consistently, B. Keeping her in briefs (A) replaces the scheduled trips, 500 mL a day (C) contradicts encouraging fluids, and 483.25(e)(2)(i) allows a catheter only for a clinical condition, not for accidents (D). Spanish read on its own: \"reentrenamiento de la vejiga\" and \"sonda\" are right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNA-RST-015": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Dry well between the toes. Aides do not cut calluses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Guidelines of foot care, a-b",
+          "quote": "nurse aide may not cut toenails, corns or calluses b. always dry feet thoroughly, including between the toes"
+        },
+        {
+          "claim": "Residents with diabetes may not feel injuries.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "How can diabetes affect my feet?",
+          "quote": "When you lose feeling in your feet, you may not feel a pebble inside your sock or a blister on your foot, which can lead to cuts and sores."
+        },
+        {
+          "claim": "Look between the toes for sores.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Check your feet every day",
+          "quote": "Also check between your toes."
+        },
+        {
+          "claim": "Breaks in the skin between toes are among the findings the aide watches for.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Observations during foot care, 3",
+          "quote": "breaks or tears in the skin (including between toes)"
+        },
+        {
+          "claim": "Changes are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 142, Foot care procedure, y",
+          "quote": "report any observations of changes in resident’s condition or behavior to appropriate licensed nurse F. Foot care"
+        },
+        {
+          "claim": "Soaking dries the skin and hot water is unsafe.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Do not soak your feet because your skin will get too dry."
+        },
+        {
+          "claim": "Moisture between toes can lead to infection, so thick lotion there is wrong.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Skin between the toes tends to stay moist. Powder will keep the skin dry to help prevent an infection"
+        },
+        {
+          "claim": "Cutting calluses can damage skin and cause infection.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Smooth corns and calluses gently",
+          "quote": "Cutting and over-the counter corn removal products can damage your skin and cause an infection"
+        },
+        {
+          "claim": "Hot water can burn feet that have lost feeling.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Protect your feet from hot and cold",
+          "quote": "Protect your feet from hot and cold If you have nerve damage from diabetes, you may burn your feet and not know you did."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e035b6566bf19013b34d00e076a2eab747089864290694e77998d5bbc9eb2b31",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 143 requires drying between the toes and watching for breaks there, and NIDDK says check between the toes, so B. NIDDK says do not soak and use warm, not hot, water, against A; no lotion between the toes because moistness may cause infection, against C; and Virginia bars aides from cutting calluses, against D. Spanish read on its own: \"secar bien\" and \"entre los dedos\" match.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems": "975767a97673f95ee96918a938854f32f11d4863e1043dff85ba20b216c3cd3d"
+      }
+    }
+  }
+}

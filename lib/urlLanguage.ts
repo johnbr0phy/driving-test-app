@@ -72,6 +72,7 @@ export const COUNTRY_HOME_LANGUAGES: { path: string; lang: string }[] = [
   { path: "/se", lang: "sv" },
   { path: "/gr", lang: "el" },
   { path: "/dk", lang: "da" },
+  { path: "/kr", lang: "ko" },
   { path: "/jp", lang: "ja" },
   { path: "/no", lang: "nb" },
   { path: "/hu", lang: "hu" },

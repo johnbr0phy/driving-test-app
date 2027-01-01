@@ -2034,7 +2034,7 @@
     "difficulty": 3,
     "format": "single",
     "stem": "In API version 66.0 and earlier, whose object and field permissions does Apex enforce by default?",
-    "explanation": "In these versions, including the Summer '25 release the exam tests, Apex runs in system mode by default, ignoring the user's object permissions and field-level security unless code checks them. From API version 67.0 the default is user mode.",
+    "explanation": "In these versions, Apex runs in system mode by default, ignoring the user's object permissions and field-level security unless code checks them. From API version 67.0 the default is user mode.",
     "options": [
       "The org's admin user's",
       "The class author's",
@@ -2678,7 +2678,7 @@
     "difficulty": 2,
     "format": "single",
     "stem": "In API version 66.0 and earlier, how does a class with no sharing keyword usually run when a trigger calls it?",
-    "explanation": "In these versions, including the Summer '25 release the exam tests, such a class usually runs without sharing unless it is an Aura or LWC controller or is called from a with sharing class. From API version 67.0 the default is with sharing. Salesforce recommends always declaring it.",
+    "explanation": "In these versions, such a class usually runs without sharing unless it is an Aura or LWC controller or is called from a with sharing class. From API version 67.0 the default is with sharing. Salesforce recommends always declaring it.",
     "options": [
       "It fails to compile",
       "Without sharing",

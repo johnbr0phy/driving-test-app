@@ -106,3 +106,7 @@ no provider is named in any question. Checked 2026-11-23.
 ## Official recheck for 2027
 
 - NZQA, November 2025 first aid review summary and skill standards 41052 and 41053, fetched 2027-01-01: old unit standards expire 31 December 2027; 1 credit each; simulated incidents; ANZCOR guidelines.
+
+## Evidence sources read 2027-01-01
+
+- Hato Hone St John, choking: https://www.stjohn.org.nz/first-aid/first-aid-library/choking/ (Hato Hone St John first aid library, read 2027-01-01)

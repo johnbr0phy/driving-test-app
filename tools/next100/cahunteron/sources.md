@@ -180,3 +180,8 @@ rewrite of every stem and option) was not used, since its new wording had not be
 ## Official recheck for 2027
 
 - Ontario, O. Reg. 121/26 https://www.ontario.ca/laws/regulation/r26121, O. Reg. 665/98 as consolidated, ERO 019-9441 and the ministry's hunter education page, fetched 2027-01-01: digital tags and labels, and 15-year-old apprentices in two cases, in force January 1, 2027. All tag and apprentice keys re-read and unchanged; CAHON-LIC-016 explanation and landing updated. Repair 2027-01-01: Updated the apprentice age and digital tag rules that took effect on January 1, 2027.
+
+## Evidence sources read 2027-01-01
+
+- Ontario Gazette, 16 May 2026, O. Reg. 121/26 (s. 13 in force January 1, 2027): https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf (Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01)
+- Ontario, Hunter Apprenticeship Safety Program: https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program (2026 Ontario Hunting Regulations Summary, read 2027-01-01)

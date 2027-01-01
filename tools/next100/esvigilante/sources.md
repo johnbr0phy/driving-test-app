@@ -111,3 +111,7 @@ Spanish practice.
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): The page and facts show the 2027 rules and calls, and the self-protection question covers the new Directriz Básica. Source: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301
+
+## Evidence sources read 2027-01-01
+
+- Ley 39/2015, BOE texto consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 (BOE consolidated text, read 2027-01-01)

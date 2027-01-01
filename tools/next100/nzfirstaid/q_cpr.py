@@ -27,7 +27,7 @@ Q = [
  "ANZCOR places compressions on the lower half of the sternum, the centre of the chest."),
 ("For compressions on a child, which method does ANZCOR accept?",
  "One or two hands", ["Two fingers only", "Two thumbs only", "A closed fist"],
- "ANZCOR says one or two hands are acceptable for a child, depending on size. For an infant it suggests the two-thumb encircling technique."),
+ "ANZCOR says either a one-hand or a two-hand technique can be used for compressions on a child. For an infant it suggests the two-thumb encircling technique."),
 ("What should happen to the chest between compressions?",
  "Let it rise fully", ["Keep some pressure on", "Hold it down a second", "Push it up with your hand"],
  "ANZCOR asks for complete recoil after each compression so the heart can refill. Leaning on the chest reduces blood flow."),

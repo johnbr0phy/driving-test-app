@@ -783,3 +783,4 @@ import "./iepplhum";
 import "./innismva";
 import "./iepplops";
 import "./krhist";
+import "./iepplcom";

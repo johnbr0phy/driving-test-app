@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplcom: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 PPL Communication questions. The pass mark is 75% of the available marks. On each Tigertest paper, aim for 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P40 Communication" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   krhist: {
     answer:
       "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",

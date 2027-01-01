@@ -183,6 +183,11 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iePcomVhf: "Stations, Q codes and VHF",
+    iePcomVox: "Numbers and call signs",
+    iePcomRtf: "Radio checks and readbacks",
+    iePcomAts: "Airfield calls and weather",
+    iePcomEmg: "Radio failure and emergencies",
     krhAnc: "Prehistory and ancient states",
     krhGor: "Goryeo",
     krhEar: "Early Joseon",

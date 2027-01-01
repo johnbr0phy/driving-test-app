@@ -1,0 +1,29 @@
+{
+  "outline": "IAA P40 Communication, EASA AMC1 FCL.210 and FCL.215 section 4, VFR Communications, aeroplane PPL column, Aircrew November 2026 pp. 231-232.",
+  "distribution": "Each practice paper draws one item from each of the twenty topics. The weights are for revision.",
+  "caseShareMin": 0,
+  "appliedShareMin": 0.6,
+  "method": "Count pilot applications manually by paper. The clinical keyword detector misses calls, radio faults and instructions.",
+  "topics": [
+    {"name":"Station names and ATS terms","segment":"VHF","min":10,"max":10},
+    {"name":"Q codes and radio bearings","segment":"VHF","min":10,"max":10},
+    {"name":"VHF coverage and channel spacing","segment":"VHF","min":10,"max":10},
+    {"name":"Message priority and language","segment":"VHF","min":10,"max":10},
+    {"name":"Letters, numbers and levels","segment":"VOX","min":10,"max":10},
+    {"name":"Time, routes and channel names","segment":"VOX","min":10,"max":10},
+    {"name":"Speaking and correcting errors","segment":"VOX","min":10,"max":10},
+    {"name":"Aircraft call signs","segment":"VOX","min":10,"max":10},
+    {"name":"Making and transferring calls","segment":"RTF","min":10,"max":10},
+    {"name":"Radio checks and listening watch","segment":"RTF","min":10,"max":10},
+    {"name":"Readbacks and acknowledgements","segment":"RTF","min":10,"max":10},
+    {"name":"Standard words in exchanges","segment":"RTF","min":10,"max":10},
+    {"name":"Taxi and runway calls","segment":"ATS","min":10,"max":10},
+    {"name":"Circuit and landing calls","segment":"ATS","min":10,"max":10},
+    {"name":"En route calls and position reports","segment":"ATS","min":10,"max":10},
+    {"name":"Aerodrome weather and broadcasts","segment":"ATS","min":10,"max":10},
+    {"name":"Lost contact and blind calls","segment":"EMG","min":10,"max":10},
+    {"name":"VFR failure and visual signals","segment":"EMG","min":10,"max":10},
+    {"name":"Distress calls and silence","segment":"EMG","min":10,"max":10},
+    {"name":"Urgency and emergency messages","segment":"EMG","min":10,"max":10}
+  ]
+}

@@ -117,7 +117,7 @@ export const config = {
   matcher: [
     "/", "/tests",
     "/ca", "/uk", "/ie", "/au", "/nz", "/in", "/ph", "/my", "/sg", "/hk", "/ae", "/za", "/ng", "/ke", "/pk", "/sa",
-    "/es", "/pt", "/br", "/ro", "/se", "/gr", "/jp", "/kr", "/dk", "/no", "/hu", "/be", "/fi", "/mt", "/de", "/it", "/fr", "/ch", "/pl", "/nl", "/at",
+    "/es", "/pt", "/mx", "/br", "/ro", "/se", "/gr", "/kr", "/jp", "/dk", "/no", "/hu", "/be", "/fi", "/mt", "/de", "/it", "/fr", "/ch", "/pl", "/nl", "/at",
     "/claims-adjuster-practice-test", "/title-insurance-agent-practice-test",
     "/real-estate-broker-practice-test", "/real-estate-practice-test",
     "/life-health-insurance-practice-test", "/property-casualty-insurance-practice-test",

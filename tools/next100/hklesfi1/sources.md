@@ -122,3 +122,12 @@ and PDPO direct marketing facts were rewritten. No money figures, no officeholde
   industry qualification for Type 1, 4 and 8 representatives (Paper 9 for Types 2 and 5, Paper 12
   for Type 9...), checked 2026-11-05 (link above); the landing sentence now says Paper 7 with a
   product paper such as 8, 9 or 12.
+
+## Accreditation to principals (HKLE1-LIC-008), 2027-01-01
+- SFC Licensing Handbook, July 2025, read 2027-01-01:
+  https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf
+  Para 7.11.4: a licensed representative can act only for the licensed corporation(s) they are
+  accredited to, their principal(s). Footnote 22: an individual has to be attached to a licensed
+  corporation and cannot apply to be licensed independently. Fee table, addition of accreditation
+  (SFO s.122): one fee per application whatever the number of new principals, so a representative
+  can have more than one. The explanation said "one principal"; corrected, key unchanged.

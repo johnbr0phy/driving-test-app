@@ -62,3 +62,16 @@ test("Japan provisional licence has four official-length forms and a playable gu
   assert.equal(samples.length, 4);
   for (const q of samples) assert.ok(visible.some(v => v.id === q.id));
 });
+
+test("native country catalogs show local driving and translated international practice in the right country", () => {
+  const { TestCatalogStatic } = require("../components/TestCatalogStatic.tsx");
+  const links = (region, lang) => elements(TestCatalogStatic({region, lang, localOnly: true}))
+    .map(node => node.props.href).filter(Boolean);
+  const japan = links("JP", "ja");
+  const korea = links("KR", "ko");
+  assert.ok(japan.includes("/jp/karimen"));
+  assert.ok(japan.includes("/jp/it-passport"));
+  assert.ok(japan.includes("/jp/jdla-g"));
+  assert.ok(korea.includes("/ko/moui-gosa/az-900"));
+  assert.ok(!korea.includes("/jp/karimen"));
+});

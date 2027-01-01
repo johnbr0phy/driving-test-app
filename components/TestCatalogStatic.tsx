@@ -31,6 +31,9 @@ export function TestCatalogStatic({
 }) {
   const brazilian = region === "BR" && lang === "pt";
   const headings = lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
+  // A popular English-only exam must not displace all the available native
+  // practice links in the six slots on the Japanese and Korean homepages.
+  const native = (region === "JP" && lang === "ja") || (region === "KR" && lang === "ko");
   const local = (t: { id: string }) => regionOfTest(t.id) === region || regionOfTest(t.id) === "GLOBAL";
   const groups = orderGroupsForRegion(
     searchTestGroups("")
@@ -45,8 +48,21 @@ export function TestCatalogStatic({
       </div>
       <div className="columns-1 gap-8 sm:columns-2 lg:columns-3">
         {groups.map((group) => {
-          const tests = [...group.tests].sort((a, b) => (popularity[b.id] ?? 0) - (popularity[a.id] ?? 0));
-          const heading = lang === "ja" && group.title === "IT certifications"
+          const tests = [...group.tests].sort((a, b) => {
+            if (native) {
+              const localFirst = Number(regionOfTest(b.id) === region) - Number(regionOfTest(a.id) === region);
+              const languageFirst = Number(b.languages.includes(lang)) - Number(a.languages.includes(lang));
+              if (localFirst || languageFirst) return localFirst || languageFirst;
+            }
+            return (popularity[b.id] ?? 0) - (popularity[a.id] ?? 0);
+          });
+          const heading = lang === "ja" && group.title === "Japan driving tests"
+            ? "運転免許"
+            : lang === "ko" && group.title === "IT certifications"
+            ? "IT 자격증"
+            : lang === "ko" && group.title === "Business and project management"
+            ? "경영 및 프로젝트 관리"
+            : lang === "ja" && group.title === "IT certifications"
             ? "IT資格"
             : headings?.[group.title] ?? group.title;
           const shown = tests.slice(0, PER_GROUP);
@@ -69,7 +85,7 @@ export function TestCatalogStatic({
                 {more > 0 && (
                   <li>
                     <Link prefetch={false} href={`/tests#${groupAnchor(group.title)}`} className="text-sm font-medium text-brand-dark hover:underline">
-                      {lang === "ja" ? `ほか${more}件` : brazilian ? `Ver mais ${more}` : lang === "hu" ? `További ${more} teszt` : `+${more} more`}
+                      {lang === "ja" ? `ほか${more}件` : lang === "ko" ? `외 ${more}개 더 보기` : brazilian ? `Ver mais ${more}` : lang === "hu" ? `További ${more} teszt` : `+${more} more`}
                     </Link>
                   </li>
                 )}

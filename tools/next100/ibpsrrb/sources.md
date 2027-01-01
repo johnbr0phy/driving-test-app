@@ -87,3 +87,7 @@ another bank (reverse alphabet, GARDEN, MARKET, BANK/LOAN, the 360 m train, 2 : 
   answer as rajpolice), T1-041 (35% of 840, also in sbiclerk), T1-051 (√624 approximation, sbiclerk),
   T1-072 (12 and 18 days, ssccgl and ibpspo), T2-041 (45% of 620, sbiclerk), T2-077 (240 m train at
   54 km/h, delhipolice).
+
+## Official recheck for 2027
+
+- 2027-01-01: IBPS, CRP RRBs-XV notification, https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf: Reasoning 40/25 minutes, Numerical 40/20 minutes, 0.25 penalty, cutoff in both tests; Main examination December 2026/January 2027. Corrigenda change only vacancies and the registration date. Format unchanged; landing Main date corrected.

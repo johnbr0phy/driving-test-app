@@ -89,3 +89,7 @@ All checked 2026-11-01.
   ibpspo, ctet, rrbgroupd, sscgd, sscchsl, sscmts, uppolice, ibpsclerk, jnvst and the batch's sbiclerk, sbipo,
   ibpsrrb, biharpolice, delhipolice, mppolice, phcse as they stood) and about 90 items were rewritten where the same
   fact and answer or the same numbers appeared.
+
+## Official recheck for 2027
+
+- 

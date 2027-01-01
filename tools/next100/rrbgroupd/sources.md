@@ -72,3 +72,7 @@ Calendar items computed: 1 January 2026 is a Thursday, so 26 January 2026 is a M
 5 April 2026 a Sunday. Constitution Articles 52, 360 and Rajya Sabha age 30 against the Constitution of India text
 (legislative.gov.in). First passenger train Bori Bunder to Thane, 16 April 1853; North Eastern Railway headquarters
 Gorakhpur (indianrailways.gov.in zone list). Science to NCERT class 9 and 10.
+
+## Official recheck for 2027
+
+- 

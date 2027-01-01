@@ -59,3 +59,7 @@ were rewritten. At review (1 November 2026) the bank was compared again against 
 US school banks (appsych, apush, apbio, apworld, aplang, apcalcab, aphug, sat, act, psat, ged, praxis) and the
 Philippines banks (phcse, phlet, LTO); 25 more items that shared a fact and answer, a number set or a worked
 example with another bank were rewritten.
+
+## Official recheck for 2027
+
+- 2027-01-01: NTA, CUET (UG) 2026 Information Bulletin, https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/202601031633478370.pdf, and Test 501 syllabus: 50 compulsory questions, 60 minutes, +5/-1, 13 mediums. Matches; no 2027 bulletin yet.

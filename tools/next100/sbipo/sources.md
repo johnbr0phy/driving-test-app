@@ -59,3 +59,7 @@ banks (ibpspo, ibpsclerk, ssccgl, sscchsl, sscgd, sscmts, rrbntpc, rrbgroupd, ct
 batch 2 banks present); a manual grep of numbers and sentence rules against all v2 banks led to rewriting
 about 30 items that shared numbers or sentences with ibpspo, ibpsclerk, sbiclerk, rrbntpc, rrbgroupd,
 uppolice, ssccgl, sscchsl, biharpolice and ibpsrrb. Every puzzle was brute-forced for a unique solution.
+
+## Official recheck for 2027
+
+- 2027-01-01: SBI, Probationary Officers advertisement CRPD/PO/2026-27/09, https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1, and Prelims booklet: 40/30/30 questions, 20 minutes each, 100 marks, five options, 1/4 penalty, no sectional cut-off, about 10 times vacancies. Matches; no 2027 advertisement yet.

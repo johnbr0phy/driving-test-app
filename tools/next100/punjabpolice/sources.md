@@ -154,3 +154,7 @@ tract, Murree. No district or division counts (they change: new districts were c
   Crimes Act" (PECA 2016). Remaining items (Excel SUM, .docx, Ctrl+click, LAN, PDF) are standard
   software documentation facts; keys unchanged.
 
+
+## Official recheck for 2027
+
+- 2027-01-01: Punjab Police (Pakistan), constable advertisement closing 18.01.2027, https://punjabpolice.gov.pk/system/files?file=Add_job.pdf: age 18 to 22, Matric 50%, 1.6 km run, written test, interview; no question count, time, subjects or pass mark published. Matches.

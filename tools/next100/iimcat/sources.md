@@ -62,3 +62,7 @@ directly). All fetched 2026-11-15.
 - Current affairs, office-holders and facts that change; QA and DILR use made-up data only.
 - Numbers or stems already used in the other India banks (the build warns on a shared stem or a
   shared set of numbers with ssccgl, ibpspo, sbipo, sbiclerk, ibpsclerk, rrbntpc and the rest).
+
+## Official recheck for 2027
+
+- IIM CAT website, CAT 2026 FAQ, https://iimcat.ac.in/per/g06/pub/32842/ASM/WebPortal/1/1/XML/faq.xml, fetched 2027-01-01: 2 hour test, fixed section order, +3/-1, no negative marks on non-MCQ questions, on-screen calculator. CAT 2026 is now past (29 November 2026); no CAT 2027 notice. The press release and bulletin PDFs on cdn.digialm.com refused access, so 40 minutes per section and score validity were not re-read. Landing wording moved to the past tense.

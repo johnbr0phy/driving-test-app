@@ -98,3 +98,7 @@ file from jkssb.nic.in itself (docs.google.com/viewer?url=...), so the text belo
   explained in scoreNote and on the landing, not applied. The type test (20 points) is not modelled.
 - English only: the syllabus has a General English unit and no Urdu or Hindi unit. The paper's language for the
   other units was not confirmed from a board document, so the copy does not state it.
+
+## Official recheck for 2027
+
+- 2027-01-01: JKSSB, Advertisements 13 of 2026 (https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf) and 18 of 2026: Junior Assistant posts, 80-mark OMR test plus 20-mark type test, one-fourth negative marking, syllabus to be notified separately; syllabus notice of 23.12.2025 still 4 units of 20 in 80 minutes. Scheme unchanged; landing should mention the new advertisements.

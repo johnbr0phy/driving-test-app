@@ -54,3 +54,7 @@ coaching-institute question banks. No item is shared with the SSC CGL, RRB NTPC 
   wrong answer, none for a blank. So marks are no longer 1 per question (the 35/35 split above is
   the XV-era summary). examFacts, the landing, the v2 config (composite now weights sections
   30/30/40) and docs updated; no question changed.
+
+## Official recheck for 2027
+
+- IBPS, CRP PO/MT-XVI detailed notification (30 June 2026), https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf, fetched 2027-01-01: Prelims 30/35/35 questions, 30/30/40 marks, 20 minutes each, 60 minutes, one fourth negative marking, cut-offs set by IBPS. No 2027 cycle notice on the home page. Unchanged.

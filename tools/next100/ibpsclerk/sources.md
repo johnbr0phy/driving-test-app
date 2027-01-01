@@ -78,3 +78,7 @@ tested the same fact with the same numbers or names was rewritten.
 ## Unverified
 - The CSA-XV (2025) notification itself was not read; its pattern is from secondary summaries.
 - The exact Prelims days (10 and 11 October 2026) are from secondary reports of the IBPS calendar.
+
+## Official recheck for 2027
+
+- 2027-01-01: IBPS, CRP CSA-XVI notification, https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf: 30/35/35 questions, 20 minutes each, 0.25 penalty, cutoff in each of three tests, Main marks only for merit; corrigendum of 23.12.2026 changes vacancies only. Matches; no CSA-XVII notification yet.

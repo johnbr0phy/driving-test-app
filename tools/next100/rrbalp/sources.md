@@ -80,3 +80,7 @@ recomputed while writing; the build asserts that each sorted numeric key is the 
   fetched). Conflict noted: that careerindia article still lists General Awareness/Current Affairs in CBT 1, and
   oliveboard does too, apparently from older cycles; most guides (testbook, competitivecracker, indiangovtnews,
   rrbrailway) say it was removed. CompetitiveCracker's 20/25/20 split adds up to 65, not 75, so it is not used.
+
+## Official recheck for 2027
+
+- 

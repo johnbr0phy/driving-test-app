@@ -70,3 +70,7 @@ The Supreme Court of India supplies the public interest litigation guidelines. T
 - [Code of Criminal Procedure, 1973, India Code archive](https://indiacode.gov.in/server/api/core/bitstreams/f40e830f-5fd8-4220-87f9-88a60b35d3de/content), fetched 2026-12-18. F038, F040, F043, F044, F049, F051, F052, F055.
 - [Bharatiya Sakshya Adhiniyam, 2023, India Code, 6 October 2025](https://indiacode.gov.in/server/api/core/bitstreams/fa0f7526-d871-41f2-a644-2a42952211f5/content), fetched 2026-12-18. F077, F078, F079, F080, F081, F082, F083, F084, F085, F086, F087, F088, F089, F090, F091, F092.
 - [Code of Civil Procedure, 1908, India Code as on 10 January 2026](https://indiacode.gov.in/server/api/core/bitstreams/fc9dad3f-97a9-4216-843b-934665693468/content), fetched 2026-12-18. F057, F058, F059, F060, F061, F062, F063, F064, F065, F066, F067, F068, F069, F070, F071, F072, F073, F074, F075, F076, F118.
+
+## Official recheck for 2027
+
+- Bar Council of India Trust, Syllabus for All India Bar Exam-XXII (13 October 2026), https://www.allindiabarexamination.com/img/SyllabusAIBE-XXIIExam.pdf, and Examination Guidelines for AIBE, fetched 2027-01-01: 19 subjects, 100 questions, same counts; bare Acts without notes or comments allowed. Unchanged.

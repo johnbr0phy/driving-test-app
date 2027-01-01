@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplops: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Operational Procedures questions. The pass mark is 75%. Aim for 15 correct answers on each Tigertest paper.",
+    rows: [
+      { label: "Exam", value: "P60 Operational Procedures" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   innismva: {
     answer:
       "The English NISM Series V-A exam tests the knowledge needed to distribute mutual funds in India. It has 100 multiple-choice questions in two hours. Each correct answer earns one mark. You need 50 marks to pass, with no deduction for a wrong answer.",

@@ -183,6 +183,11 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    iePopOps: "Operating rules and noise",
+    iePopRunway: "Runway safety and surface conditions",
+    iePopFire: "Fire, smoke and evacuation",
+    iePopWind: "Windshear and wake turbulence",
+    iePopLanding: "Forced and precautionary landings",
     innismvaInvesting: "Goals and Investment Risk",
     innismvaFunds: "How Mutual Funds Work",
     innismvaStructure: "Fund Structure and Roles",

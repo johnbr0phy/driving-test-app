@@ -143,4 +143,6 @@ export const groupTitlesKO: Record<string, string> = {
   "Graduate school admissions": "대학원 입학시험",
   "English language tests": "영어 능력 시험",
   "IT certifications": "IT 자격증",
+  "Business and project management": "경영 및 프로젝트 관리",
+  "International doctor, nurse and pharmacist licensing exams": "해외 의사·간호사·약사 면허시험",
 };

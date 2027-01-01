@@ -47,3 +47,5 @@ practice exam, which stays as it was: the added questions (IDs `NAILAR-X...`) ar
 sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. The independent state-fit review of the list is
 recorded in its `review` field; while that is null the list is unreviewed.
+
+- Read 2027-01-01: 17 CAR 54-203 (codeofarrules.arkansas.gov) still sets a grade of 70 for the written and state law examinations.

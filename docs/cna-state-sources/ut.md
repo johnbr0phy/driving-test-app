@@ -36,4 +36,4 @@ From the official pages below, read 2026-12-12.
 
 ## Official recheck for 2027
 
-- 
+- Read 2027-01-01: https://www.utahcnaregistry.com/media/asygondd/3rd-edition-handbook-v4-32026.pdf (State Exam Handbook, 3rd edition v4, March 2026). 75 questions, 2 hours, 75 percent, five skills in 45 minutes at 80 percent, three attempts. All match.

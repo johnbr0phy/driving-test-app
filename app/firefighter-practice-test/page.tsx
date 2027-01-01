@@ -81,7 +81,7 @@ const jsonLd = {
           name: "How many questions are on the Firefighter I written test and what is the pass mark?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on the certifying agency. Many states give about 100 multiple-choice questions and require 70 percent, but the count, time limit and pass mark are set by each agency, so check with yours. Every mock test here has 50 questions and uses a 70 percent pass line.",
+            text: "It depends on the certifying agency. Iowa and Missouri, for example, give 100 multiple-choice questions in two hours and require 70 percent, but the count, time limit and pass mark are set by each agency, so check with yours. Every mock test here has 50 questions and uses a 70 percent pass line.",
           },
         },
         {
@@ -285,7 +285,7 @@ export default function FirefighterLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the Firefighter I written test and what is the pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It depends on the certifying agency. Many states give about 100 multiple-choice questions and require 70 percent, but the count, time limit and pass mark are set by each agency, so check with yours. Every mock test here has 50 questions and uses a 70 percent pass line.
+              It depends on the certifying agency. Iowa and Missouri, for example, give 100 multiple-choice questions in two hours and require 70 percent, but the count, time limit and pass mark are set by each agency, so check with yours. Every mock test here has 50 questions and uses a 70 percent pass line.
             </p>
           </div>
           <div>

@@ -60,3 +60,7 @@ Tigertest bank (the ssccgl, rrbntpc, ibpspo and ctet banks were checked for over
 ## Official recheck for 2027
 
 - SSC, Constable (GD) Examination 2026 notice, read from the Khowai district government copy at https://cdn.s3waas.gov.in/s3e5841df2166dd424a57127423d276bbe/uploads/2025/12/17646730408096.pdf (ssc.gov.in timed out), fetched 2027-01-01: 80 questions x 2 marks, 4 x 20, 60 minutes, 0.25 negative marking, minimums 30/25/20%, 13 regional languages. No 2027 notice on the SSC regional sites. Unchanged.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://cdn.s3waas.gov.in/s3e5841df2166dd424a57127423d276bbe/uploads/2025/12/17646730408096.pdf#page=16 . The SSC notice of December 1 2025 for the 2026 examination, on a government district site, gives 80 questions of 2 marks in four parts of 20, 60 minutes, 0.25 off a wrong answer, minimums of 30, 25 and 20 percent and no calculators. All match. ssc.gov.in itself timed out, so whether a 2027 notice is out was not seen there.

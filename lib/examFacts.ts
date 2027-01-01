@@ -2596,10 +2596,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   publicadjuster: {
     answer:
-      "There is no national public adjuster exam. Each state that licenses public adjusters sets its own exam through a vendor such as Pearson VUE, Prometric or PSI, with a general part on property insurance and loss adjustment and a part on that state's law. Tennessee's exam, for example, has 50 scored questions in 1 hour with a scaled score of 70 to pass, and Massachusetts has 100 scored questions in 2 hours.",
+      "There is no national public adjuster exam. Each state that licenses public adjusters sets its own exam through a vendor such as Pearson VUE, Prometric or PSI, with a general part on property insurance and loss adjustment and a part on that state's law. Tennessee's exam, for example, has 50 scored questions in 1 hour with a scaled score of 70 to pass, and Massachusetts has 100 scored questions.",
     rows: [
       { label: "Questions", value: "Set by each state: 50 in Tennessee, 60 in Indiana, 100 in Massachusetts and California" },
-      { label: "Time", value: "Set by each state: 1 hour in Tennessee, 2 hours in Massachusetts, 2 hours 30 minutes in California" },
+      { label: "Time", value: "Set by each state: 1 hour in Tennessee, 2 hours 30 minutes in California" },
       { label: "Pass mark", value: "Set by each state; a scaled 70 in Tennessee" },
     ],
     basedOn: "the public adjuster exam outlines of Indiana, Massachusetts, California, Tennessee and Mississippi and the NAIC Public Adjuster Licensing Model Act, checked December 2026",
@@ -6549,12 +6549,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   foodhandler: {
     answer:
-      "Most accredited food handler course tests have 40 multiple-choice questions, need 75% to pass and have no time limit. They cover personal hygiene, contamination and allergens, time and temperature, and cleaning. Whether you need a card depends on your state and county; cards usually last two to three years.",
+      "Each food handler course sets its own test. ServSafe's, for example, has 40 questions, needs 75% to pass and has no time limit. The tests cover personal hygiene, contamination and allergens, time and temperature, and cleaning. Whether you need a card, and how long it lasts, depends on your state and county.",
     rows: [
-      { label: "Questions", value: "About 40 (typical)" },
-      { label: "Passing score", value: "75% (typical)" },
-      { label: "Time limit", value: "Usually none" },
-      { label: "Card valid", value: "2 to 3 years in most places" },
+      { label: "Questions", value: "40 (ServSafe)" },
+      { label: "Passing score", value: "75% (ServSafe); set by each course" },
+      { label: "Time limit", value: "None (ServSafe)" },
+      { label: "Card valid", value: "Set by your state or county" },
     ],
     basedOn: "the FDA Food Code",
     source: { name: "FDA Food Code", url: "https://www.fda.gov/food/retail-food-protection/fda-food-code" },
@@ -6573,22 +6573,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   insurance: {
     answer:
-      "A combined life, accident and health insurance producer exam usually has about 150 scored questions with 2 to 3 hours, and most states pass at 70%. It has a general portion shared by every state and a shorter state law portion. Stand-alone life-only or health-only exams are shorter.",
+      "A combined life, accident and health insurance producer exam is set by each state. Indiana's, for example, has 150 questions in 3 hours with a passing score of 70, and Mississippi's has 115 scored questions. It has a general portion shared by every state and a shorter state law portion. Stand-alone life-only or health-only exams are shorter.",
     rows: [
-      { label: "Questions", value: "About 150 (combined exam)" },
-      { label: "Time", value: "2 to 3 hours" },
-      { label: "Passing score", value: "70% in most states" },
+      { label: "Questions", value: "Varies by state (Indiana 150; Mississippi 115 scored)" },
+      { label: "Time", value: "Varies by state (3 hours in Indiana)" },
+      { label: "Passing score", value: "Set by each state (70 in Indiana)" },
       { label: "Given by", value: "Pearson VUE, PSI or Prometric, by state" },
     ],
     basedOn: "the general portion of state producer exams",
   },
   pnc: {
     answer:
-      "A combined property and casualty producer exam typically has 100 to 150 scored questions with 2 to 3 hours, and most states pass at 70%. It has a general portion (policy basics, homeowners and dwelling forms, personal auto, commercial lines) and a state law portion. Each state sets the exact count and time.",
+      "A combined property and casualty producer exam is set by each state. Indiana's, for example, has 150 questions in 3 hours with a passing score of 70, and Mississippi's has 90 scored questions. It has a general portion (policy basics, homeowners and dwelling forms, personal auto, commercial lines) and a state law portion. Each state sets the exact count and time.",
     rows: [
-      { label: "Questions", value: "100 to 150 scored" },
-      { label: "Time", value: "2 to 3 hours" },
-      { label: "Passing score", value: "70% in most states" },
+      { label: "Questions", value: "Varies by state (Indiana 150; Mississippi 90 scored)" },
+      { label: "Time", value: "Varies by state (3 hours in Indiana)" },
+      { label: "Passing score", value: "Set by each state (70 in Indiana)" },
       { label: "Given by", value: "Pearson VUE, PSI or Prometric, by state" },
     ],
     basedOn: "the general portion of state producer exams",
@@ -6762,14 +6762,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   lifeguard: {
     answer:
-      "Lifeguard certification has a written exam and in-water skills scenarios, and most courses require 80% or higher on the written exam. Courses also have swim prerequisites, such as a 300-yard continuous swim and a timed brick retrieval, and most require you to be at least 15. Certification, including CPR and AED, usually lasts two years.",
+      "Lifeguard certification has a written exam and in-water skills scenarios, and the American Red Cross requires 80% or higher on its 50-question final exam. Courses also have swim prerequisites, such as the American Red Cross sequence of a 150-yard swim, two minutes treading water and a 50-yard swim, and most require you to be at least 15. Certification, including CPR and AED, usually lasts two years.",
     rows: [
-      { label: "Passing score", value: "80% on the written exam (typical)" },
+      { label: "Passing score", value: "80% on the final written exam (American Red Cross)" },
       { label: "Also required", value: "In-water skills and swim prerequisites" },
       { label: "Minimum age", value: "15 for most courses" },
       { label: "Valid for", value: "2 years" },
     ],
-    basedOn: "the material every major lifeguard program teaches",
+    basedOn: "the material every major lifeguard program teaches and the American Red Cross lifeguarding pages, checked January 2027",
+    source: { name: "American Red Cross: Lifeguard preparation", url: "https://www.redcross.org/take-a-class/lifeguarding/lifeguard-preparation" },
   },
   cosmetology: {
     answer:
@@ -6981,11 +6982,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ausa: {
     answer:
-      "The South Australia learner's theory test at Service SA has 50 questions: 8 give-way diagram questions, which you must all get right, then 42 multiple-choice questions on the road rules and safe driving, of which you need 32. You can sit it from age 16, or instead complete the online myLs course and its 30-question test (27 correct to pass). All questions come from The Driver's Handbook. Learners then hold the permit for at least 12 months if under 25, log 75 supervised hours including 15 at night, and pass the Hazard Perception Test and a practical test before P1.",
+      "The South Australia learner's theory test at Service SA has 50 questions: 8 give-way diagram questions, which you must all get right, then 42 multiple-choice questions on the road rules and safe driving, of which you need 32. You can sit it from age 16, or instead complete the online myLs course. All questions come from The Driver's Handbook. Learners then hold the permit for at least 12 months if under 25, log 75 supervised hours including 15 at night, and pass the Hazard Perception Test and a practical test before P1.",
     rows: [
       { label: "Questions", value: "50 at Service SA (8 give way + 42 multiple choice)" },
       { label: "Passing score", value: "All 8 give-way questions and 32 of 42" },
-      { label: "Online option", value: "myLs course and test: 27 of 30 to pass" },
+      { label: "Online option", value: "myLs course, instead of the test at Service SA" },
       { label: "Minimum age", value: "16 for a learner's permit" },
       { label: "Handbook", value: "The Driver's Handbook (February 2026 edition)" },
       { label: "Next steps", value: "12 months on L (under 25), 75 logged hours, Hazard Perception Test, VORT or CBT&A" },
@@ -7040,15 +7041,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpr: {
     answer:
-      "Most CPR, AED and first aid written exams require 84% to pass, which is 21 of 25 on a typical 25-question exam. They cover scene safety, adult, child and infant CPR, AED use, choking and basic first aid. Certification also needs a hands-on skills check and usually lasts two years.",
+      "CPR, AED and first aid courses each set their own written exam. The American Heart Association's Basic Life Support (BLS) course requires at least 84% on the exam. The exams cover scene safety, adult, child and infant CPR, AED use, choking and basic first aid. Certification also needs a hands-on skills check and usually lasts two years, as AHA BLS cards do.",
     rows: [
-      { label: "Questions", value: "About 25 (typical)" },
-      { label: "Passing score", value: "84% (21 of 25)" },
+      { label: "Questions", value: "Set by the course provider" },
+      { label: "Passing score", value: "84% for AHA Basic Life Support" },
       { label: "Also required", value: "Hands-on skills session" },
       { label: "Valid for", value: "2 years (typical)" },
     ],
-    basedOn: "current resuscitation guidelines",
-    source: { name: "ILCOR", url: "https://www.ilcor.org" },
+    basedOn: "the 2025 resuscitation guidelines and the American Heart Association BLS course FAQ, checked January 2027",
+    source: { name: "American Heart Association: BLS course FAQ", url: "https://cpr.heart.org/en/-/media/CPR-Files/2025-documents-for-cpr-heart-edits-posting/Courses-Kits/2025-Guidelines-FAQ-BLS-ILT.pdf" },
   },
   osha: {
     answer:
@@ -7280,11 +7281,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   capal: {
     answer:
-      "The Canadian Firearms Safety Course (CFSC) is the RCMP course you must pass before applying for a Possession and Acquisition Licence (PAL) for non-restricted firearms. After classroom instruction from a provincially designated instructor you take a written test, usually 50 questions and mostly multiple choice, and a practical handling test, and you need 80% on each. Anyone 12 or older can take it; the PAL itself is for adults 18 and over and lasts 5 years.",
+      "The Canadian Firearms Safety Course (CFSC) is the RCMP course you must pass before applying for a Possession and Acquisition Licence (PAL) for non-restricted firearms. After classroom instruction from a provincially designated instructor you take a written test, usually 50 questions and mostly multiple choice, and a practical handling test. Course providers say you need 80% on each; the RCMP does not publish the pass mark. Anyone 12 or older can take it; the PAL itself is for adults 18 and over and lasts 5 years.",
     rows: [
       { label: "Written test", value: "Usually 50 questions, mostly multiple choice" },
       { label: "Practical test", value: "Handling and PROVE on common actions" },
-      { label: "Pass mark", value: "80% on each test" },
+      { label: "Pass mark", value: "80% on each test (course providers)" },
       { label: "Course delivered by", value: "Instructors designated by each province's Chief Firearms Officer" },
       { label: "Minimum age", value: "12 for the course, 18 for a PAL" },
       { label: "Licence", value: "PAL, valid 5 years; 28-day minimum wait for new applicants" },
@@ -7471,7 +7472,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Delivered by", value: "Registered training organisations (RTOs)" },
       { label: "Assessment", value: "Trainer observes you; written, oral and practical tasks" },
       { label: "Pass mark", value: "None; competency-based (80% here is a readiness line)" },
-      { label: "Practical tasks", value: "Fit hard hat, eye and hearing protection, hi-vis; report two hazards" },
+      { label: "Practical tasks", value: "Fit hard hat, eye and hearing protection, hi-vis; report hazards" },
       { label: "Card", value: "Recognised in every state and territory" },
       { label: "Lapses", value: "In most states after 2 years without construction work" },
       { label: "Issued by", value: "The state or territory regulator, or the RTO on its behalf" },
@@ -8341,16 +8342,16 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jelec: {
     answer:
-      "The journeyman electrician exam is a state or city licensing exam on the National Electrical Code, electrical theory and calculations, taken after a set amount of supervised work, often about 8,000 hours or a completed apprenticeship. There is no single national version: many places use the ICC national journeyman exam of about 80 multiple-choice questions in 4 hours, open book with the NEC, and 70 percent is the most common passing score. Most exams now test the 2023 NEC, but each state sets its own edition, eligibility and pass mark.",
+      "The journeyman electrician exam is a state or city licensing exam on the National Electrical Code, electrical theory and calculations, taken after a set amount of supervised work or a completed apprenticeship. There is no single national version: many places use the ICC national journeyman exam of 80 multiple-choice questions in 4 hours, open book with the NEC, which ICC has offered with a 70 or 75 percent pass mark since December 1, 2026. Each state sets its own NEC edition, eligibility and pass mark; the ICC exams in its October 2026 bulletin use the 2020 NEC.",
     rows: [
-      { label: "Questions", value: "About 80 multiple choice (varies by state)" },
+      { label: "Questions", value: "80 multiple choice (ICC national exam); varies by state" },
       { label: "Time", value: "About 4 hours" },
-      { label: "Passing score", value: "Usually 70% (some states 75%)" },
+      { label: "Passing score", value: "70% or 75%, set by your state or city (ICC offers both)" },
       { label: "Format", value: "Open book with the NEC in most states" },
-      { label: "Code edition", value: "The edition your state adopted, often 2023 NEC" },
+      { label: "Code edition", value: "The edition your state adopted (2020 NEC for the ICC exams)" },
       { label: "Given by", value: "State boards via ICC, PSI or Prometric" },
     ],
-    basedOn: "NFPA 70, National Electrical Code 2023, and state journeyman exam bulletins, checked October 2026",
+    basedOn: "NFPA 70, National Electrical Code 2023, and the ICC National Contractor Bulletin (revised October 12, 2026), checked January 2027",
     source: { name: "NFPA 70: National Electrical Code", url: "https://www.nfpa.org/codes-and-standards/nfpa-70-standard-development/70" },
   },
   barber: {
@@ -8369,12 +8370,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ffi: {
     answer:
-      "Firefighter I is the entry-level firefighter certification, defined by the job performance requirements in NFPA 1010 (2024), which replaced NFPA 1001. Candidates usually finish a fire academy course, then pass a written exam and a practical skills exam given by their state fire training agency or another accredited certifying body. The written test is multiple choice; many agencies use about 100 questions and a 70 percent pass mark, but each sets its own count, time limit and passing score.",
+      "Firefighter I is the entry-level firefighter certification, defined by the job performance requirements in NFPA 1010 (2024), which replaced NFPA 1001. Candidates usually finish a fire academy course, then pass a written exam and a practical skills exam given by their state fire training agency or another accredited certifying body. The written test is multiple choice; Iowa and Missouri, for example, use 100 questions, two hours and a 70 percent pass mark, but each agency sets its own count, time limit and passing score.",
     rows: [
       { label: "Standard", value: "NFPA 1010 (2024), Firefighter I" },
       { label: "Format", value: "Written multiple choice plus a skills exam" },
-      { label: "Questions", value: "Set by the agency, often about 100" },
-      { label: "Pass mark", value: "Set by the agency, often 70%" },
+      { label: "Questions", value: "Set by the agency (100 in Iowa and Missouri)" },
+      { label: "Pass mark", value: "Set by the agency (70% in Iowa and Missouri)" },
       { label: "Given by", value: "State fire training agency or accredited body" },
       { label: "Usually taken", value: "At the end of a fire academy course" },
       { label: "Often paired with", value: "Hazmat awareness and operations" },
@@ -9485,7 +9486,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Sections", value: "General Awareness 40, Mathematics 30, Reasoning 30" },
       { label: "Negative marking", value: "1/3 mark per wrong answer" },
       { label: "Qualifying marks", value: "UR and EWS 40%, OBC and SC 30%, ST 25%" },
-      { label: "Next stage", value: "CBT 2, then a typing or aptitude test where the post needs one" },
+      { label: "Next stage", value: "CBT 2, then document verification and medical; the 2026 graduate notice (CEN 06/2026) has no typing test" },
       { label: "Given by", value: "Railway Recruitment Boards (RRBs)" },
     ],
     basedOn: "the RRB NTPC notices CEN 05/2024 and 06/2024, the same pattern as CEN 06/2025 and 07/2025",
@@ -13563,7 +13564,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "Not published; about 70% (guides say); 70% is Tigertest's target" },
       { label: "Languages", value: "English or Arabic (guides say)" },
       { label: "Before the test", value: "Basic course at a SIRA-accredited training centre" },
-      { label: "Minimum age", value: "18" },
+      { label: "Minimum age", value: "18 in the regulation; SIRA lists 21 to 60 for the security guard card" },
       { label: "Licence", value: "Valid two years; renew at least 30 days before expiry" },
       { label: "Run by", value: "SIRA, Dubai" },
     ],

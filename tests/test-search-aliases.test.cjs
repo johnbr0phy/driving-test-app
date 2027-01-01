@@ -7,6 +7,10 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["ab-900", "US", "ab900"],
+  ["AB900", "UK", "ab900"],
+  ["copilot agent administration fundamentals", "CA", "ab900"],
+  ["Microsoft 365 Copilot and Agent Administration Fundamentals", "US", "ab900"],
   ["CASA CADA", "AU", "aucada"],
   ["CADA", "AU", "aucada"],
   ["CASA CADA aerodynamics", "AU", "aucada"],

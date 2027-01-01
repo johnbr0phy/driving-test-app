@@ -183,6 +183,13 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ab900Services: "Microsoft 365 services",
+    ab900Security: "Identity and threat protection",
+    ab900Grounding: "Copilot data access",
+    ab900Purview: "Microsoft Purview controls",
+    ab900Sharing: "Search and oversharing",
+    ab900Billing: "Copilot access, billing and adoption",
+    ab900Agents: "Agents and prompts",
     cadaAir: "Aerofoils, Lift and Drag",
     cadaManoeuvres: "Forces, Turns and Loads",
     cadaPower: "Power and Performance",

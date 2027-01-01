@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ab900: {
+    answer:
+      "Microsoft AB-900 is the exam for Microsoft 365 Certified Copilot and Agent Administration Fundamentals. It covers Microsoft 365 services, data protection and day-to-day management of Copilot and agents. Microsoft allows 45 minutes for the proctored assessment.",
+    rows: [
+      { label: "Exam", value: "Microsoft AB-900" },
+      { label: "Level", value: "Fundamentals" },
+      { label: "Assessment time", value: "45 minutes" },
+      { label: "Passing score", value: "700 on Microsoft's scale of 1 to 1,000" },
+    ],
+    basedOn: "Microsoft's English AB-900 skills outline effective October 14, 2026, credential page and scoring guidance, checked January 1, 2027",
+    source: { name: "Microsoft AB-900 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900" },
+  },
   aucada: {
     answer:
       "CADA is the Civil Aviation Safety Authority's aerodynamics exam for an Australian commercial pilot licence in aeroplanes. You have 90 minutes and need at least 70% of the marks. CASA uses multiple choice and typed whole numbers.",

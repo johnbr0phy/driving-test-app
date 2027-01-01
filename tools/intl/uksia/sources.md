@@ -29,3 +29,7 @@
 - Counter-terrorism content (threat levels, Run Hide Tell, HOT, Four Cs, 100/200/400 m, 15 m radios, SCaN, ACT, Anti-Terrorist Hotline) as listed in Unit 1 LO9 indicative content; threat level definitions per MI5 https://www.mi5.gov.uk/threat-levels
 
 All 200 questions are original. Nothing copied from awarding body sample papers, past papers or commercial mock tests.
+
+## Official recheck for 2027
+
+- SIA, consultation notice (28 August 2026), specifications page and licence application page, plus Pearson's door supervisor specification, fetched 2027-01-01: current specifications still date from April 2021, final new ones due winter 2026, new qualifications launching later in 2027, licence £204. Exams 72, 50, 20 and 30 questions in 110, 75, 30 and 45 minutes. Repair 2027-01-01: Updated when the new SIA qualifications are due: later in 2027, not spring.

@@ -129,3 +129,6 @@ Source tags in the fact sheet identify the documents below and give the relevant
 
 Primary passages for the revised questions were checked on 2026-12-20.
 UK National Cyber Security Centre, Understanding cyber insurance policies, services frequently included in policies, fetched 2026-12-20. https://www.ncsc.gov.uk/collection/cyber-insurance-what-you-need-to-know/understanding-cyber-insurance-policies
+## Official recheck for 2027
+
+- CII, IF2 unit page, syllabus and indicative content for exams from 1 January to 31 December 2027, fetched 2027-01-01: 100 MCQs, 2 hours, standard pass mark 70%, counts 36, 31, 2, 21, 2, 5, 3. The bank already follows this edition, and only wording differs from 2026.

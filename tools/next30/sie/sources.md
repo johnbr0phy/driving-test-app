@@ -35,3 +35,7 @@ copied. Checked 2026-10-30.
 ## Deliberately avoided
 - Dollar figures that change (FINRA gift limit, contribution limits, simplified arbitration threshold),
   RMD ages, Reg A Tier 2 dollar cap (the item asks only about the 12-month cap structure).
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 75 scored and 5 unscored items, 1 hour 45 minutes, pass 70, sections 12, 33, 23 and 7, cost $100. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

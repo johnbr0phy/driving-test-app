@@ -74,3 +74,7 @@ Primary passages for the revised questions were checked on 2026-12-20.
 Bundesministerium der Justiz und für Verbraucherschutz, Versicherungsvertragsgesetz, § 154 Abs. 2 Modellrechnung, fetched 2026-12-20. https://www.gesetze-im-internet.de/vvg_2008/VVG.pdf
 
 - VVG § 154 Abs. 2, Modellrechnung. Statutory text reproduced at https://dejure.org/gesetze/VVG/154.html, checked on 2026-12-21 against https://www.gesetze-im-internet.de/vvg_2008/__154.html (Federal Ministry of Justice).
+
+## Official recheck for 2027
+
+- BWV, exam page with the notice on the Altersvorsorgereformgesetz and the question distribution chart, and § 10 EStG, fetched 2027-01-01: 118 questions, 70 in 90 minutes and 48 in 70 minutes, pass at 50% in four areas and 30% in the fifth, framework of March 2025 still current, new allowance questions from June 2027. Re-check before that sitting.

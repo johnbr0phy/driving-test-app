@@ -163,3 +163,7 @@ key (availability percentages, restore counts, row counts) is asserted by `build
   scenario and answer (pretexting by a help desk caller, SaaS customer duties, fictitious
   employee payroll control, report dating, referential integrity, COBIT EDM, lessons-learned
   phase) were replaced.
+
+## Official recheck for 2027
+
+- - AICPA Uniform CPA Examination Blueprints, effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf, and the summary of revisions approved September 16, 2026, fetched 2027-01-01: 4 hours, 82 multiple choice and 6 simulations at 60/40, areas 35-45, 35-45 and 15-25 percent. The blockchain revision is already stated. New: AICPA limits COBIT testing to content common to COBIT 2019 and COBIT 7 from July 1 to December 31, 2027, and COBIT 7 replaces COBIT 2019 on January 1, 2028. Our page lists COBIT 2019 without this. CPAISC-FRM-020 is right through June 30, 2027. Repair 2027-01-01: Moved the page to the AICPA Blueprints in force from January 1 2027 and added the COBIT 7 dates.

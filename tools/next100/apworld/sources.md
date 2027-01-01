@@ -100,3 +100,7 @@ Columbian Exchange source (maize and potatoes in Europe, horses on the Plains, s
 here covers maize and cassava in Africa, sweet potatoes in China and sugar in the Caribbean. No item asks
 a question the APUSH bank asks (mercantilism appears in both, as a definition here and through the
 Navigation Acts there).
+
+## Official recheck for 2027
+
+- College Board, https://apcentral.collegeboard.org/courses/ap-world-history/exam, the course page and https://apcentral.collegeboard.org/courses/ap-history-exam-updates, fetched 2027-01-01: 55 questions in 55 minutes for 40 percent, Units 1, 2, 7, 8 and 9 at 8 to 10 percent, Units 3 to 6 at 12 to 15; short-answer and long essay formats change from May 2027 and course content does not. Multiple choice and our notice match. No change needed.

@@ -124,3 +124,7 @@ The test covers each numbered topic but samples individual tasks. It omits fees,
 
 Primary passages for the revised questions were checked on 2026-12-20.
 - [17 CFR 240.17a-3(a)(17)(i)(A), SEC joint account records](https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-17a-3.pdf). GovInfo, April 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.
+
+## Official recheck for 2027
+
+- - FINRA Regulatory Notice 26-18, https://www.finra.org/rules-guidance/notices/26-18, and the Series 99 page, fetched 2027-01-01: retake waits 15 and 60 calendar days from January 19, 2027 (30 and 180 before). Exam unchanged: 35 plus 15 questions, 1 hour 30 minutes, 68 to pass. Repair 2027-01-01: Added the shorter retake waits that apply from January 19 2027.

@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "CPA REG Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free CPA Exam REG practice: 200 original multiple-choice questions on the AICPA's 2026 Taxation and Regulation blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam REG practice: 200 original multiple-choice questions on the AICPA's 2027 Taxation and Regulation blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Taxation and Regulation (REG) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 REG blueprint. Four 50-question mock tests weighted like the real section's five content areas, and six training sets covering ethics and tax procedures, business law, property and gross income, deductions and credits, C corporations, and S corporations, partnerships and exempt organizations.";
+  "Free practice for the Taxation and Regulation (REG) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's REG blueprint, checked against the 2027 edition. Four 50-question mock tests weighted like the real section's five content areas, and six training sets covering ethics and tax procedures, business law, property and gross income, deductions and credits, C corporations, and S corporations, partnerships and exempt organizations.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA REG section?",
-    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2026 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%). From January 1, 2027, Area IV explicitly includes digital assets in the examples for calculating and classifying capital gains.",
+    a: "Taxation and Regulation (REG) is one of the three Core sections of the Uniform CPA Examination. The AICPA's 2027 blueprint splits it into five content areas: ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), federal taxation of individuals (22 to 32%) and federal taxation of entities (23 to 33%). Area IV now explicitly includes digital assets in the examples for calculating and classifying capital gains.",
   },
   {
     q: "How many questions are on REG and what score do I need?",
@@ -171,7 +171,7 @@ export default function CpaRegLandingPage() {
                 Built on the AICPA&apos;s REG Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of REG&apos;s five content areas a range. Each mock test here sits at the middle of those ranges, so federal taxation of individuals and of entities make up 28 of every 50 questions. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint gives each of REG&apos;s five content areas a range. Each mock test here sits at the middle of those ranges, so federal taxation of individuals and of entities make up 28 of every 50 questions. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

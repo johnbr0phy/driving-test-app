@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "CPA BAR Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free CPA Exam BAR practice: 200 original multiple-choice questions on the AICPA's 2026 Business Analysis and Reporting blueprint, four 50-question mock tests, every answer explained.";
+  "Free CPA Exam BAR practice: 200 original multiple-choice questions on the AICPA's 2027 Business Analysis and Reporting blueprint, four 50-question mock tests, every answer explained.";
 const description =
-  "Free practice for the Business Analysis and Reporting (BAR) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's 2026 BAR blueprint. Four 50-question mock tests weighted like the real section's three content areas, and six training sets covering financial and cost analysis, budgeting, capital structure and investment decisions, intangibles, revenue and stock compensation, business combinations and consolidation, derivatives, leases and SEC reporting, and state and local governments.";
+  "Free practice for the Business Analysis and Reporting (BAR) Discipline section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA's BAR blueprint, checked against the 2027 edition. Four 50-question mock tests weighted like the real section's three content areas, and six training sets covering financial and cost analysis, budgeting, capital structure and investment decisions, intangibles, revenue and stock compensation, business combinations and consolidation, derivatives, leases and SEC reporting, and state and local governments.";
 
 export const metadata: Metadata = {
   title,
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the CPA BAR section?",
-    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2026 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). From January 1, 2027, the state and local government task on other postemployment benefits explicitly covers plans with and without a trust.",
+    a: "Business Analysis and Reporting (BAR) is one of the three Discipline sections of the Uniform CPA Examination, and you take one Discipline section along with the three Core sections. The AICPA's 2027 blueprint splits BAR into three content areas: business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%). The state and local government task on other postemployment benefits now explicitly covers plans with and without a trust.",
   },
   {
     q: "How many questions are on BAR and what score do I need?",
@@ -169,7 +169,7 @@ export default function CpaBarLandingPage() {
                 Built on the AICPA&apos;s BAR Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA&apos;s 2026 blueprint gives each of BAR&apos;s three content areas a range, and the 2027 blueprint changes the wording of only one government task. Each mock test here gives business analysis 22 of 50 questions, technical accounting 20 and state and local governments 8, inside every range. Task-based simulations are not modelled.
+                The AICPA&apos;s 2027 blueprint gives each of BAR&apos;s three content areas a range. It changed the wording of only one government task. Each mock test here gives business analysis 22 of 50 questions, technical accounting 20 and state and local governments 8, inside every range. Task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

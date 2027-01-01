@@ -85,3 +85,7 @@ revocation window, no imprisonment without knowledge of a rule or order, 60 days
 review, noon of the 30th day for registrations all confirmed. Registration by notification is not
 in the amended act (replaced by registration by filing), so S63-SEC-007 now tests filing.
 Duplicates against series-7, sie and nmls rewritten: S63-COM-018, -019, -025, S63-ETH-012, -027.
+
+## Official recheck for 2027
+
+- - NASAA Series 63 outline page, Exam FAQ and https://www.nasaa.org/exams/general-exam-information/, fetched 2027-01-01: 60 scored and 5 pretest questions, 75 minutes, 43 correct to pass, subjects 3, 3, 7, 8, 5, 7, 12 and 15, fee $147. No remote testing from January 4, 2027. Exam questions on adviser advertising change on January 11, 2027 (model rules 102(a)(4)-1, 203(a)-2, 411(c)-1, USA 2002 502(b)). Repair 2027-01-01: Added NASAA's January 11 2027 update of the adviser advertising questions.

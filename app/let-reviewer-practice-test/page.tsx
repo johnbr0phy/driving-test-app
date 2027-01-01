@@ -191,7 +191,7 @@ export default function LetReviewerLandingPage() {
                 Built on the PRC Table of Specifications
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The PRC splits each part of the LET into areas with fixed weights. Below is each area&apos;s share of the overall elementary rating, combining those weights with the 40% General Education and 60% Professional Education split, and every mock exam here keeps close to it. These weights come from the PRC&apos;s 2022 enhanced table of specifications. The Board amended that table in 2025 (Board Resolution No. 11, s. 2025); guides report the same Professional Education areas, but check prc.gov.ph for the current version. Review centers and teacher education instructors can set Tigertest as class practice at{" "}
+                The PRC splits each part of the LET into areas with fixed weights. Below is each area&apos;s share of the overall elementary rating, combining those weights with the 40% General Education and 60% Professional Education split, and every mock exam here keeps close to it. These weights come from the PRC&apos;s enhanced table of specifications. The Board amended that table in 2025 (Board Resolution No. 11, s. 2025) to add the teacher standards domains, and the area weights stayed the same. Review centers and teacher education instructors can set Tigertest as class practice at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which topics the class misses most.
               </p>

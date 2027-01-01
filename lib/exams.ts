@@ -10389,7 +10389,7 @@ const cpaisc: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your ISC section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpaisc",
   },
 };
@@ -10475,7 +10475,7 @@ const cpabar: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your BAR section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpabar",
   },
 };
@@ -42340,7 +42340,7 @@ const cpafar: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit FAR.",
     ],
-    sourceLine: "Based on the AICPA's 2026 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpafar",
   },
 };
@@ -42413,7 +42413,7 @@ const cpareg: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your REG section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpareg",
   },
 };
@@ -44003,7 +44003,7 @@ const cpaaud: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit AUD.",
     ],
-    sourceLine: "Based on the AICPA's 2026 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
+    sourceLine: "Based on the AICPA's 2027 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
     analyticsKey: "cpaaud",
   },
 };
@@ -45646,7 +45646,7 @@ const ukif1: ExamConfig = {
       "Finish the remaining topics and retake a test to check your progress.",
       "All steps complete. Revisit missed questions or retake a practice test.",
     ],
-    sourceLine: "Based on the CII IF1 syllabus for examinations in 2026. Each practice test is half the length of the official exam.",
+    sourceLine: "Based on the CII IF1 syllabus for examinations in 2027. Each practice test is half the length of the official exam.",
     analyticsKey: "ukif1",
   },
 };

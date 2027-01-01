@@ -59,7 +59,7 @@ const faq = [
   },
   {
     "q": "Which outline and laws do these questions follow?",
-    "a": "The bank follows the seven-domain CSLB outline in the March 2026 guide, effective for examinations from December 1, 2021. Questions use rules in force when checked on November 29, 2026. Announced January 2027 changes are tracked separately."
+    "a": "The bank follows the seven-domain CSLB outline in the March 2026 guide, effective for examinations from December 1, 2021. Questions use rules checked on January 1, 2027. New for 2027: under SB 342, a contractor on a public works, commercial, institutional or qualifying multi-unit contract can sue for pay for work done while licensed, if licensed when the contract was signed. Homeowners can still recover everything paid to an unlicensed contractor. SB 1263 sets which licenses can remove debris after a disaster."
   },
   {
     "q": "How much practice is free?",

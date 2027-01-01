@@ -29,3 +29,7 @@ Checked 2026-10-30.
 
 All 224 items are original. Monospace CLI output is rendered with KaTeX `\texttt` (helpers `cmd()` and `cli()` in
 `tools/ccna/helpers.py`), since RichText has no code block.
+
+## Official recheck for 2027
+
+- Cisco, CCNA Exam v1.1 (200-301) topics, https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301-CCNA-v1.1.pdf, v2.0 topics, https://learningcontent.cisco.com/documents/marketing/exam-topics/200-301_CCNA_v2.0_Exam_Topics_PDF.pdf, and https://blogs.cisco.com/learning/stay-on-track-get-certified-before-the-ccna-refresh, fetched 2027-01-01: 120 minutes; v1.1 weights 20/20/25/10/15/10 tested through February 2, 2027; v2.0 weights 25/25/20/20/10 from February 3, 2027. Page is right for v1.1 and states the switch; bank stays v1.1 until then.

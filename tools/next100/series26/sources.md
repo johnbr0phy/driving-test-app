@@ -57,3 +57,7 @@ The practice sets cover selected supervisory decisions in all three functions. F
 Rules were checked as of December 16, 2026. FINRA's version selectors show upcoming versions of 3130 on December 21, 1240 on January 1, 2027, 1210 on January 19, 2027 and 2210 on February 1, 2027. Recheck those sections on the respective dates. Business gift questions use 3220 as amended March 30, 2026.
 
 Primary passages for the revised questions were checked on 2026-12-20.
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series26, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 110 scored and 10 unscored items, 2 hours 45 minutes, pass 70, functions 16, 49 and 45. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format. Repair 2027-01-01: Reworded two questions on the yearly compliance certification so they name FINRA Rule 3130 instead of a wrong date.

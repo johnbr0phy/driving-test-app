@@ -316,3 +316,7 @@ https://digital.gov/s3/files/m-files/rpa-playbook.pdf
 
 - Federal RPA Community of Practice, RPA Playbook, read 2026-12-21. https://digital.gov/s3/files/m-files/rpa-playbook.pdf
   IMACMA1-TEC-016, IMACMA1-TEC-017
+
+## Official recheck for 2027
+
+- - IMA, CMA handbook examinations page, https://www.imaglobal.org/learn/course/the-cma-handbook/the-cma-examinations/cma-examinations, and Content Specification Outlines 2024, fetched 2027-01-01: 100 questions in 3 hours plus 1 hour of case-based questions, 50% gate, weights 15/20/20/15/15/15. Pass score 360 of 500 and 75/25 split from https://kochi.imanet.org/grading-system. No change.

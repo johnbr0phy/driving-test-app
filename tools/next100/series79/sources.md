@@ -215,3 +215,7 @@ https://www.law.cornell.edu/cfr/text/17/240.14e-5
 
 - Code of Federal Regulations, Title 17, read 2026-12-21. https://www.law.cornell.edu/cfr/text/17/240.14e-5
   SERIES79-TND-007
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series79, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 75 scored and 5 unscored items, 2 hours 30 minutes, pass 73, functions 37, 20 and 18. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

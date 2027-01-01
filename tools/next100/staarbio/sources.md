@@ -62,3 +62,7 @@ words or given as tables.
   text entry and short constructed responses are not modelled, and 2-point scoring is not modelled, so the
   score is percent correct, not a scale score.
 - No item uses B.5C or B.7D (not assessed). No item asks about the test itself.
+
+## Official recheck for 2027
+
+- Texas Education Agency, https://tea.texas.gov/data-reports/student-assessment-overview/house-bill-8-student-assessment, https://tea.texas.gov/data-reports/staar/biology-blueprint-2026.pdf, the Spring 2026 Biology conversion table and the STAAR Test Administrator Manual, fetched 2027-01-01: 33 to 35 questions, 40 points, four strands, 26 to 30 one-point and 5 to 7 two-point items, Approaches 3550. STAAR stays through 2026-27 and the new program starts in 2027-28. Page and bank blueprint match.

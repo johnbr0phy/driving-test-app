@@ -303,7 +303,7 @@ export default function PncLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then book the state portion</h3>
               <p>
-                Tigertest tracks your accuracy by content area. Most states pass at 70 percent, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 85 percent with room to spare, then spend your last week on your state&apos;s own license law, which this site covers for 12 states.
+                Tigertest tracks your accuracy by content area. Most states pass at 70 percent, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 85 percent with room to spare, then spend your last week on your state&apos;s own license law, which this site covers in its state versions.
               </p>
             </div>
           </div>

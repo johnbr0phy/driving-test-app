@@ -115,3 +115,7 @@ Securities Act Sections 5 and 11; the LULD plan and market-wide circuit breakers
 ## Copyright check
 FINRA does not publish a Series 24 question catalog; the outline's sample items were read only to
 see the item style and none of their facts or wording is reused.
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series24, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 150 scored and 10 unscored items, 3 hours 45 minutes, pass 70, functions 9, 45, 32, 32 and 32, cost $235. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

@@ -174,3 +174,7 @@ sample test, commercial review course or app item was used. Checked 2026-11-16.
 - Not used: ASU 2025-06's new internal-use software threshold (not yet testable); highly
   inflationary economies and the private company goodwill alternative (not confirmed in a
   primary text read for this build); ESG-specific COSO guidance (not loaded).
+
+## Official recheck for 2027
+
+- - AICPA Uniform CPA Examination Blueprints, effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf, and the summary of revisions approved September 16, 2026, fetched 2027-01-01: 4 hours, 50 multiple choice and 7 simulations at 50/50, areas 40-50, 35-45 and 10-20 percent. The only 2027 revision, OPEB plans with and without a trust, is already stated. Gap, not an error: the bank has no OPEB question. Repair 2027-01-01: Moved the page to the AICPA Blueprints in force from January 1 2027.

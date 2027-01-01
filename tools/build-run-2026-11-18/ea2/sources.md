@@ -124,3 +124,7 @@ review course, book or app item was used, reworded or adapted. Checked 2026-11-1
   key person premiums, net 1231 loss, related-party loss, grantor trust income, automatic
   revocation, plus earlier-dropped 351, 357(c), 311, E&P, liquidation, start-up cost, MACRS
   life, mid-quarter, like-kind and 1245 items) were replaced with other facts.
+
+## Official recheck for 2027
+
+- - PSI Candidate Information Bulletin for the IRS SEE (revised October 9, 2026), https://test-takers.psigov.us/api/content/bulletin/12238, fetched 2027-01-01: window to February 28, 2027, no testing in March and April; 85 scored of 100, 3.5 hours, 500 to pass; Part 2 domains of 30, 37 and 18. No change.

@@ -157,3 +157,7 @@ and `data/philippines-nle-questions.json` (Bronfenbrenner microsystem, Kubler-Ro
 hoarding, schizoaffective, brief psychotic, avoidant, ODD, selective mutism, major neurocognitive,
 illness anxiety, bipolar II, halo, central tendency, 360-degree, realistic job preview, Herzberg
 hygiene, equity, negative skew, median, Rorschach, debriefing, the Mental Health Act consent rule).
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/24%20-%20AUG2026%20PSYCHOMETRICIANS%20-%20Tacloban.pdf, fetched 2027-01-01: August 26 and 27. The August 2026 program (Developmental 20, Abnormal 20, Industrial-Organizational 20, Assessment 40, three hours each over two days) and RA 10029 (75%, none under 60%) match. The page openly says item counts are guides' figures and that the 2023 table text is not posted. No change.

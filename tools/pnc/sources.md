@@ -14,3 +14,7 @@ Read the ISO HO 00 03 05 11 form linked above for the national items and their i
 
 - PC-HO-009 (Arizona and Vermont), Section I, Coverage B.1 and B.2.b, page 3. The exclusion for rentals to people who are not tenants of the dwelling has an exception for use solely as a private garage.
 - PC-HO-029 (Vermont), Section I, Additional Coverages E.1.a, page 5. The extra 5% for debris removal applies when the damage payment and removal expense together exceed the damaged property's limit.
+
+## Official recheck for 2027
+
+- 

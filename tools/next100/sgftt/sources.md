@@ -62,3 +62,7 @@ test was not opened) or any commercial app. Diagrams are described in words.
   learner restricted areas and times (293).
 - Para 201's "most countries in Europe adopt a left-hand drive system" is used as printed
   (steering wheel on the left).
+
+## Official recheck for 2027
+
+- Singapore Police Force, fee notice of 13 March 2026 and Final Theory of Driving handbook (published 2.1.2026), fetched 2027-01-01: fee S$7.20, then S$8.00 from 13 March 2027; same handbook edition as the bank.

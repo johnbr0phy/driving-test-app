@@ -148,3 +148,7 @@ Official IDOI pages (https://idoi.illinois.gov/producers/licensescertificationsf
 | healthProvisions | 12 | 3 | 15 |
 | healthPolicyTypes | 14 | 7 | 21 |
 | Total | 88 | 62 | 150 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, Illinois Insurance Content Outlines #121402 (10/2026) and Candidate Handbook #121400 (August 2026), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121402.pdf, fetched 2027-01-01: 2027 edition, Life 50+31, A&H 50+39, times 75/50 and 75/55 minutes, $92, 70 to pass. Topics compared with the 2026 edition: no change.

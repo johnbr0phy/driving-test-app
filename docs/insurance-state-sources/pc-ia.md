@@ -132,3 +132,7 @@ Checked and left alone: PC-POL-024 and PC-POL-025 (insurer cancellation pro rata
 | pcLiability | 10 | 2 | 12 |
 | pcOther | 4 | 1 | 5 |
 | Total | 91 | 59 | 150 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, Iowa Insurance Content Outlines #121601 (11/2026) and Candidate Handbook #121600, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121601.pdf, fetched 2027-01-01: 2027 edition, Property 50+31, Casualty 50+33, 2 hours each. Counts unchanged; Builders Risk and Cyber First-Party Coverage added as subtopics.

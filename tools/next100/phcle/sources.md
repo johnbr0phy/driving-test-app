@@ -180,3 +180,7 @@ Still unconfirmed (not in the bank, landing or examFacts):
 - G.R. No. 280455, Meking v. Remulla (November 11, 2025, en banc, https://lawphil.net/judjuris/juri2025/nov2025/pdf/gr_280455_2025.pdf):
   upholds the circular and confirms the inconsistent provisions of Rule 112 are deemed repealed.
 - The circular itself (doj.gov.ph) refused automated reading on 2026-12-30, so the figure rests on the opinion.
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/Crim%20Program%20of%20Exam%20August%202026.pdf, fetched 2027-01-01: February 12 to 14 and August 2 to 4. The August 2026 program (six subjects over three days, 20/15/20/15/20/10, 8:00 to 11:30 and 1:30 to 4:00), the Board's subject table (100 items) and RA 11131 section 17 (75%, no grade under 60%, two-year retake at 80%) match. No change.

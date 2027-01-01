@@ -84,3 +84,7 @@ Each PDF below was downloaded from assets.publishing.service.gov.uk and read as 
   building control procedure, competence and the higher-risk regime.
 - Figures due to change with the Future Homes Standard that differ between editions (notional dwelling
   specification, primary energy factors).
+
+## Official recheck for 2027
+
+- MHCLG, Building Circular 01/2026, Approved Documents collection, 2026 edition of Part L volume 1 and the 2026 amendments to Part B, fetched 2027-01-01: new Parts L and F from 24 March 2027, 24 September 2027 for higher-risk building work, earlier work protected if started before 24 March 2028; Part B changes in effect since 30 September 2026. Re-check Part L and F items in March.

@@ -107,7 +107,7 @@ const jsonLd = {
           name: "Is the CCTV qualification changing?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The SIA began a review of all licence-linked qualifications in November 2025 and published a draft public space surveillance specification in August 2026. Until new specifications are in force, courses follow the February 2021 specification that these questions are built on. Ask your training provider which version your course uses.",
+            text: "The SIA began a review of all licence-linked qualifications in November 2025 and published a draft public space surveillance specification in August 2026. It says new qualifications will launch later in 2027. Until new specifications are in force, courses follow the February 2021 specification that these questions are built on. Ask your training provider which version your course uses.",
           },
         },
         {
@@ -306,7 +306,7 @@ export default function UksiacctvLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the CCTV qualification changing?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The SIA began a review of all licence-linked qualifications in November 2025 and published a draft public space surveillance specification in August 2026. Until new specifications are in force, courses follow the February 2021 specification that these questions are built on. Ask your training provider which version your course uses.
+              The SIA began a review of all licence-linked qualifications in November 2025 and published a draft public space surveillance specification in August 2026. It says new qualifications will launch later in 2027. Until new specifications are in force, courses follow the February 2021 specification that these questions are built on. Ask your training provider which version your course uses.
             </p>
           </div>
           <div>

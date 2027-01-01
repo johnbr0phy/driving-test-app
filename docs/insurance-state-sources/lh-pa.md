@@ -128,3 +128,7 @@ National items that state a rule Pennsylvania also uses: life grace (ICL 410(b))
 - Pennsylvania mandated benefits (mammography, serious mental illness, newborns): the outline cites them, but their statute text (40 P.S. 764b-764g, 771-775) was not retrieved from an official source in this session, so no item rests on them.
 - Annuity suitability (Act 48 of 2018) and viatical settlement rules: official text not retrieved.
 - The age 19 limit for children on family policies in ICL 617(A)(3): federal ACA dependent coverage to age 26 applies to major medical, so no item asks it.
+
+## Official recheck for 2027
+
+- - PSI, Pennsylvania Insurance booklet, https://test-takers.psiexams.com/api/content/bulletin/7282, and 16-03 outline, https://proctor2.psionline.com/media/programs/PAINS/16-03xx.pdf, fetched 2027-01-01: 150 items, 170 minutes, 70%, regulation 21%, test centers only since December 7, 2026. No change.

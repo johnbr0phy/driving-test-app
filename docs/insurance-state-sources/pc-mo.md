@@ -106,3 +106,7 @@ Checked and left on the national text: 25/50/25 split-limit reading (PC-AUTO-005
 | pcLiability | 8 | 2 | 10 |
 | pcOther | 5 | 2 | 7 |
 | Total | 100 | 40 | 140 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, Missouri Insurance Content Outlines #122601 (11/2026) and Handbook #122600 (March 2026), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/122601.pdf, fetched 2027-01-01: Series 55 Property and Casualty, 40 Missouri scored items, 3 hours, 70 to pass. Edition from February 3, 2027 compared with the February 1, 2026 edition: identical producer outlines.

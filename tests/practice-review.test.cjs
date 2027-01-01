@@ -48,7 +48,7 @@ test("a date or a notice alone cannot grant a label", () => {
 
 test("translated and state reviews do not inherit the English or family label", () => {
   process.env.PRACTICE_REVIEWS_2027 = JSON.stringify({
-    ...JSON.parse(practiceReviews()), "sat:es": "updated", "insurance-fl:fr": "reviewed",
+    ...JSON.parse(practiceReviews()), "sat:en": undefined, "sat:es": "updated", "insurance-fl:fr": "reviewed",
   });
   const { PracticeReview } = require("../components/exam/PracticeReview");
   const show = (examId, lang) => renderToStaticMarkup(React.createElement(PracticeReview, { examId, lang }));

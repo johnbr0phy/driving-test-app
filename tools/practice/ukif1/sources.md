@@ -108,3 +108,7 @@ All sources below were fetched 2026-11-27. The questions are original. Item refe
 - MKT 023 and 026: International Underwriting Association, About the IUA, company market and differences from Lloyd's and the ABI. https://www.iua.co.uk/IUA_Member/About/IUA_Background/IUANew/About.aspx?hkey=067cefda-3920-41e8-a2a5-66b435e2b7ed
 - MKT 024: Lloyd's Market Association, Who we are, advocacy for managing agents and members' agents. https://lmalloyds.com/who-we-are/
 - MKT 025: Association of British Insurers, About us, representation of insurance and long-term savings providers. https://www.abi.org.uk/about-us
+
+## Official recheck for 2027
+
+- CII, IF1 syllabus and indicative content for 2027 (published October 2026) and unit page, fetched 2027-01-01 and compared with the 2026 editions: same 14 outcomes and question counts (9, 2, 8, 14, 9, 5, 11, 2, 7, 4, 15, 6, 4, 4), 100 MCQs, 2 hours, standard pass mark 70%. Wording edits only, so the bank also fits the 2027 edition. Repair 2027-01-01: Moved the page to the CII 2027 syllabus, whose outcomes and weights match our questions.

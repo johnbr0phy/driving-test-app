@@ -98,3 +98,7 @@ Not picked (not wrong, room or duplicates): LH-REG-001, LH-REG-004 to LH-REG-013
 | Total | 139 | 11 | 150 |
 
 Key letters on the whole form: A 39, B 37, C 38, D 36.
+
+## Official recheck for 2027
+
+- - PSI, New Hampshire Insurance bulletin, https://test-takers.psiexams.com/api/content/bulletin/12113, and 12-63 outline, https://proctor2.psionline.com/programs/nhins/lifeacchealth.pdf, fetched 2027-01-01: 150 items, 2.5 hours, regulation 7%, test centers only for 12-61 and 12-63 since July 6, 2026. No change.

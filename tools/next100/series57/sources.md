@@ -62,3 +62,7 @@ The outline targets entry-level traders. The bank samples decisions in each numb
 Primary passages for the revised questions were checked on 2026-12-20.
 - [17 CFR 242.611(b)(1), SEC Regulation NMS, order protection rule](https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol5/pdf/CFR-2025-title17-vol5-sec242-611.pdf). GovInfo, April 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.
 - [17 CFR 240.13h-1(a)(7)(i), SEC large trader identification thresholds](https://www.govinfo.gov/content/pkg/CFR-2025-title17-vol4/pdf/CFR-2025-title17-vol4-sec240-13h-1.pdf). GovInfo, April 1, 2025 edition. Checked 2026-12-20 against the eCFR through 2026-12-17.
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series57, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 50 scored and 5 unscored items, 1 hour 45 minutes, pass 70, functions 41 and 9. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

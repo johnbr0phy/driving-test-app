@@ -147,3 +147,7 @@ used, reworded or adapted. Checked 2026-11-18.
   refund 3 years or 2 years, Form 8275, contingent fee in Tax Court, conflict consent, records in
   a fee dispute, 7525 civil scope) are asked here from other angles; a TFRP liability item that
   matched ea2 was replaced with the TFRP assessment period rule.
+
+## Official recheck for 2027
+
+- - PSI Candidate Information Bulletin for the IRS SEE (revised October 9, 2026), https://test-takers.psigov.us/api/content/bulletin/12238, fetched 2027-01-01: window to February 28, 2027, no testing in March and April; 85 scored of 100, 3.5 hours, 500 to pass; Part 3 domains of 26, 25, 20 and 14. No change.

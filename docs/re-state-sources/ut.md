@@ -140,3 +140,7 @@ Training sets: set 1 (property and ownership) 25, set 2 (contracts and agency) 2
 - db.realestate.utah.gov: purchase-contract.pdf (REPC) and real-estate-recovery-fund.pdf.
 
 Build: `python3 -I tools/statefamily/build.py realestate`, from `tools/realestate/states/ut.json` (national picks as nationalId rows, then 50 Utah items). Scratch generator: /root/tt-work/re-states/ut/gen.py.
+
+## Official recheck for 2027
+
+- - Pearson VUE, Utah Real Estate Content Outlines #094502 (11/2026) and Candidate Handbook #094500, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/094502.pdf, fetched 2027-01-01: outline effective January 1, 2027, 50 scored plus 10 pretest state items, 80 plus 5 national, 4 hours, 70 to pass. Our item split fits every section range.

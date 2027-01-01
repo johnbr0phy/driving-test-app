@@ -148,3 +148,7 @@ Written against `data/ptcb-questions.json` (no grapefruit/simvastatin, nitroglyc
 insulin storage, metronidazole-alcohol, laminar hood cleaning items; different calculation numbers)
 and the sibling Philippine banks `tools/next100/phnle` (dengue, DOTS, cold chain, BCG left to it)
 and `tools/next100/phmedtech` (laboratory microbiology and parasitology).
+
+## Official recheck for 2027
+
+- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/April%2018%20and%2019%202026%20Exam%20Program%20(Pharmacy)%20revised.pdf, fetched 2027-01-01: April 17 and 18 and October 25 and 26. The revised April 2026 program (six subjects, 20/15/17.5/15/17.5/15, 1.5 to 2 hours each, basic calculator only) and RA 10918 (75%, none under 50%) match. No change.

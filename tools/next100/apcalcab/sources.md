@@ -78,3 +78,7 @@ RK4 solver (the `chk` field of each item), and every distractor is checked to di
   and in the config labels. Exam date Monday, May 10, 2027.
 - AP Students calculator policy (https://apstudents.collegeboard.org/exam-policies-guidelines/calculator-policies):
   built-in Desmos graphing calculator in Bluebook, available only in Section I Part B and Section II Part A. Confirmed.
+
+## Official recheck for 2027
+
+- College Board, https://apcentral.collegeboard.org/courses/ap-calculus-ab/exam and the course page, fetched 2027-01-01: from the May 2027 exam 42 questions in 1 hour 40 minutes, Part A 29 in 62 minutes, Part B 13 in 38 minutes, 6 free-response questions in 90 minutes, eight unit ranges. Page, modules and bank already follow it.

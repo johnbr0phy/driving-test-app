@@ -1276,11 +1276,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   mpje: {
     answer:
-      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and the result is reported as pass or fail. It tests federal and state law together; this practice test covers the federal part.",
     rows: [
       { label: "Questions", value: "120 (100 scored, 20 unscored pretest)" },
       { label: "Time", value: "2.5 hours" },
-      { label: "Passing score", value: "Scaled 75 on a 0 to 100 scale (not a percentage)" },
+      { label: "Result", value: "Pass or fail; NABP does not report a scaled score" },
       { label: "Outline", value: "New MPJE Content Outline from March 1, 2027" },
       { label: "This practice test", value: "Federal pharmacy law; state rules are not included" },
     ],
@@ -4561,6 +4561,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Final exam", value: "At least 5 multiple-choice questions per hour, 300 or more" },
       { label: "Passing score", value: "70% correct, each part tested separately" },
       { label: "Given by", value: "CTEC approved education providers" },
+      { label: "New from January 1, 2027", value: "Before the final you must declare, under penalty of perjury, that you completed the course without help from others" },
       { label: "Tax year covered", value: "2025 returns in this practice" },
       { label: "Register within", value: "18 months of finishing the course" },
       { label: "Also required", value: "Live Scan, IRS PTIN and a $5,000 surety bond" },
@@ -5357,9 +5358,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaisc: {
     answer:
-      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
+      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Focus on how accounting systems interact with blockchain. The task on designing controls for blockchain risks has been removed." },
+      { label: "COBIT", value: "COBIT 2019 is tested through June 30, 2027. From July 1 to December 31, 2027 only content shared by COBIT 2019 and COBIT 7 is tested, and COBIT 7 takes over on January 1, 2028." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "82, in two testlets of 41" },
       { label: "Task-based simulations", value: "6" },
@@ -5373,7 +5375,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpabar: {
     answer:
-      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, with only one task reworded for 2027, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
+      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027, which reworded only one task, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Study other postemployment benefits for both types of plans, those administered through a trust and those without a trust." },
       { label: "Section time", value: "4 hours" },
@@ -6595,7 +6597,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "As of December 2026, 27 states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois and Arizona; others require only training or no test. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
     rows: [
-      { label: "States with an exam", value: "About a dozen" },
+      { label: "States with an exam", value: "27, with Virginia joining on July 1, 2027" },
       { label: "Core topics", value: "Acts, ID, journal and seal, ethics, commission" },
       { label: "State rules", value: "Fees, terms and remote notarization vary" },
       { label: "Given by", value: "Your state's commissioning office" },
@@ -9639,9 +9641,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jambeng: {
     answer:
-      "Use of English is the compulsory subject of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects 40. Each subject is scored out of 100, so the total is out of 400. The syllabus has three sections: Comprehension and Summary (including a cloze passage and a prescribed reading text that changes by cycle), Lexis and Structure, and Oral Forms. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Use of English is the compulsory subject of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Use of English has 60 questions in JAMB's syllabus; guides give the whole UTME as 180 objective questions in 2 hours, with 40 in each of the other three subjects. Each subject is scored out of 100, so the total is out of 400. The syllabus has three sections: Comprehension and Summary (including a cloze passage and a prescribed reading text that changes by cycle), Lexis and Structure, and Oral Forms. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "60 in Use of English (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Comprehension and Summary, Lexis and Structure, Oral Forms" },
@@ -9649,7 +9652,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked October 2026. Section question counts are guides' figures, not JAMB's",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Use of English syllabus, read 1 January 2027, which prints the 60 questions by section. The 180 total and 2 hours are guides' figures",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   appsych: {
@@ -11321,7 +11324,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Run by", value: "PRC, Board for Professional Teachers" },
       { label: "Elementary parts", value: "General Education 150 items, Professional Education 150 items" },
       { label: "Time", value: "GenEd 2 hours (8 to 10 a.m.), ProfEd 3 hours (11 a.m. to 2 p.m.)" },
-      { label: "Weights (elementary)", value: "General Education 40%, Professional Education 60% (with a specialization, guides report 20/40/40)" },
+      { label: "Weights (elementary)", value: "General Education 40%, Professional Education 60% (with a specialization, 20/40/40)" },
       { label: "Pass mark", value: "General average 75%, no part below 50%" },
       { label: "Biggest area", value: "Curriculum, methods and educational technology, 45 of 150 ProfEd items" },
       { label: "Not modelled here", value: "Secondary and elementary specialization subjects" },
@@ -12116,6 +12119,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "Mathematics is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most science, engineering and social science courses. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Mathematics included, 40. Each subject is scored out of 100, so the total is out of 400. The syllabus has five sections: Number and Numeration, Algebra, Geometry and Trigonometry, Calculus, and Statistics. Candidates may not bring a calculator; guides say the CBT has a basic on-screen one. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Mathematics (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Number and Numeration, Algebra, Geometry and Trigonometry, Calculus, Statistics" },
@@ -12123,7 +12127,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked November 2026. Question counts are guides' figures; JAMB publishes no count per topic",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Mathematics syllabus, read 1 January 2027, and UTME guides. Question counts are guides' figures; JAMB publishes no count per topic",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   wasscemath: {
@@ -12143,9 +12147,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jambbio: {
     answer:
-      "Biology is one of the subjects in JAMB's Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most medical, health, agricultural and life-science courses. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects, Biology included, has 40. Each subject is scored out of 100, so the total is out of 400. The Biology syllabus has five sections: Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, and Evolution. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Biology is one of the subjects in JAMB's Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most medical, health, agricultural and life-science courses. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects, Biology included, has 40. Each subject is scored out of 100, so the total is out of 400. The Biology syllabus has five sections: Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, and Evolution. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Biology (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, Evolution" },
@@ -12153,14 +12158,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked November 2026. JAMB publishes no split of the 40 questions by topic",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Biology syllabus, read 1 January 2027, and UTME guides. The question counts and the 2 hours are guides' figures; JAMB publishes no split by topic",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   jambchem: {
     answer:
-      "Chemistry is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for courses such as medicine, pharmacy and engineering. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, including Chemistry, 40. Each subject is scored out of 100, so the total is out of 400. The JAMB Chemistry syllabus has 18 topics, from separation of mixtures and the mole to electrolysis, metals, organic compounds and astronomical chemistry. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Chemistry is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for courses such as medicine, pharmacy and engineering. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, including Chemistry, 40. Each subject is scored out of 100, so the total is out of 400. The JAMB Chemistry syllabus has 18 topics, from separation of mixtures and the mole to electrolysis, metals, organic compounds and chemistry in industry. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Chemistry (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, four-option multiple choice" },
       { label: "Syllabus", value: "18 topics, physical, inorganic and organic chemistry" },
@@ -12168,7 +12174,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB UTME Chemistry syllabus (copy for the 2026/2027 cycle), the JAMB website and UTME guides, checked November 2026",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Chemistry syllabus, read 1 January 2027, and UTME guides. The question counts and the 2 hours are guides' figures",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   vidyagyan: {
@@ -12201,20 +12207,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer: "JAMB Literature in English is a UTME subject for applicants whose chosen courses require it. The current IBASS syllabus covers drama, prose, poetry, general literary terms and appreciation of unseen extracts, as well as prescribed plays, novels and poems. Tigertest offers 120 original literary-skills questions, four drills and two 40-question practice tests. It does not cover prescribed-book knowledge or reproduce JAMB past questions. Read the current prescribed texts separately.",
     rows: [
       { label: "Exam owner", value: "Joint Admissions and Matriculation Board (JAMB), Nigeria" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Practice format", value: "Two 40-question tests, four literary-skills drills" },
       { label: "Practice timer", value: "30 minutes per test, chosen by Tigertest" },
       { label: "Practice score", value: "Percentage correct on the literary skills covered" },
       { label: "Not covered", value: "Knowledge of the prescribed books and poems" },
       { label: "Price", value: "All drills and both practice tests are free" },
     ],
-    basedOn: "JAMB's current IBASS Literature in English syllabus, fetched 17 November 2026; no effective year or topic weights printed. Practice weights and timer are Tigertest choices",
-    source: { name: "JAMB IBASS Literature syllabus", url: "https://ibass.jamb.gov.ng/static/media/Literature.f24a00818658eb8ecbd0.pdf" },
+    basedOn: "JAMB's current IBASS Literature in English syllabus and 2027 UTME schedule, read 1 January 2027; no effective year or topic weights printed. Practice weights and timer are Tigertest choices",
+    source: { name: "JAMB IBASS Literature syllabus", url: "https://ibass.jamb.gov.ng/static/media/Literature%20in%20English%20UTME%20Syllabus.dab3e42b457733fcd5d9.pdf" },
   },
   jambphys: {
     answer:
-      "Physics is one of the subjects candidates for science, engineering and medical courses take in the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Guides that reproduce the JAMB brochure give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Physics included, has 40. Each subject is scored out of 100, so the total is out of 400. The Physics syllabus runs from measurement, motion and energy through heat, waves and light to electricity, magnetism, modern physics, electronics, and fibre optics and lasers. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Physics is one of the subjects candidates for science, engineering and medical courses take in the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Guides that reproduce the JAMB brochure give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Physics included, has 40. Each subject is scored out of 100, so the total is out of 400. The Physics syllabus runs from measurement, motion and energy through heat, waves and light to electricity, magnetism, modern physics and introductory electronics. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Physics (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, four-option multiple choice" },
       { label: "Syllabus", value: "Mechanics, heat, waves and optics, electricity and magnetism, modern physics and electronics" },
@@ -12222,7 +12230,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and UTME Physics syllabus guides that reproduce the IBASS brochure, checked November 2026. Question counts are guides' figures; JAMB publishes no topic weights",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Physics syllabus, read 1 January 2027, and UTME guides. Question counts are guides' figures; JAMB publishes no topic weights",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   wassceeng: {
@@ -12340,7 +12348,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpafar: {
     answer:
-      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
+      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "The state and local government references now include National Council on Governmental Accounting statements and interpretations." },
       { label: "Time", value: "4 hours" },
@@ -12356,7 +12364,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpareg: {
     answer:
-      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
+      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Practice calculating and classifying capital gains on digital asset sales, including whether the gain is short-term or long-term." },
       { label: "Section time", value: "4 hours" },
@@ -12389,6 +12397,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 65 is the Uniform Investment Adviser Law Examination, written by NASAA and administered by FINRA. It has 130 scored multiple-choice questions plus 10 unscored pretest questions in 180 minutes, and you pass by answering at least 92 of the 130 scored questions correctly. Most states require it, or an approved professional designation such as the CFP, before registering an investment adviser representative. No firm sponsorship is needed. Its four sections are economic factors (15%), investment vehicles (25%), client recommendations and strategies (30%), and laws, regulations and ethics (30%).",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "130 scored, plus 10 unscored" },
       { label: "Time", value: "180 minutes" },
       { label: "Passing score", value: "92 of 130 correct" },
@@ -12405,6 +12414,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 63 is the Uniform Securities Agent State Law Examination, written by NASAA and administered by FINRA. It has 65 multiple-choice questions, 60 scored and 5 unscored, in 75 minutes, and you pass by answering at least 43 of the 60 scored questions correctly. Most states require it before an agent of a broker-dealer can register there. It tests the Uniform Securities Act of 1956 as amended by NASAA, NASAA's model rules and statements of policy, and federal and FINRA rules on agents, ethics and customer communications, with ethical practices the largest subject at 25%.",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "60 scored, plus 5 unscored" },
       { label: "Time", value: "75 minutes" },
       { label: "Passing score", value: "43 of 60 correct" },
@@ -12451,6 +12461,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 66 is the Uniform Combined State Law Examination, written by NASAA and administered by FINRA. It has 110 multiple-choice questions, 100 scored and 10 unscored, in 150 minutes, and you pass by answering at least 73 of the 100 scored questions correctly. Passed with the Series 7, its corequisite, it lets a state register a person as both an agent of a broker-dealer and an investment adviser representative. NASAA's outline has four sections: laws, regulations and ethics 45%, client recommendations and strategies 30%, investment vehicles 17% and economic factors 8%.",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "100 scored, plus 10 unscored" },
       { label: "Time", value: "150 minutes" },
       { label: "Passing score", value: "73 of 100 correct" },
@@ -12708,7 +12719,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaaud: {
     answer:
-      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
+      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Review how to judge the reliability of evidence, choose a sampling method and audit fair value measurements and disclosures for securities." },
       { label: "Time", value: "4 hours" },
@@ -13226,11 +13237,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Awarding body", value: "Chartered Insurance Institute" },
       { label: "Exam length", value: "100 multiple-choice questions in two hours" },
       { label: "Standard pass mark", value: "70%" },
-      { label: "Practice syllabus", value: "1 January to 31 December 2026" },
+      { label: "Practice syllabus", value: "1 January to 31 December 2027" },
       { label: "Practice format", value: "Four 50-question tests" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
-    basedOn: "CII IF1 examination syllabus for 2026 and unit assessment information, checked November 2026",
+    basedOn: "CII IF1 examination syllabus for 2027 and unit assessment information, checked January 2027",
     source: { name: "Chartered Insurance Institute, IF1", url: "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-insurance-legal-and-regulatory-if1/" },
   },
   hklesfi7: {

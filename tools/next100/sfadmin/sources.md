@@ -73,3 +73,7 @@ custom validation rules in the order of execution. All from Salesforce Help and 
 60 per test like the real scored count: 9/9/6/6/6/10/9/5 (largest remainder of
 15/15/10/10/10/17/15/8 percent of 60). Three tests; pools 30/30/20/20/20/33/30/17 = 200, so 20
 items (the last of each pool) are training-only. Pass line 68%, 41 of 60.
+
+## Official recheck for 2027
+
+- Salesforce Certified Platform Administrator Exam Guide, https://help.salesforce.com/s/articleView?id=005298966&type=1, fetched 2027-01-01 in a browser. Questions align to Summer '25; 60 multiple-choice questions plus up to five unscored, 105 minutes, 68% (English and Japanese); sections 15/15/10/10/10/17/15/8%. This confirms the format and weights that were previously taken from study guides. The Agentforce items use later names (subagents, Agent Script), so the edition does not match and there is no 2027 label yet.

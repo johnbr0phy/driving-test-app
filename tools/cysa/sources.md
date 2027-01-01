@@ -28,3 +28,7 @@ Writers: tools/cysa/BRIEF.md. Rebuild with `python3 -I tools/cysa/build.py`, val
 UTC offsets (T1-015, reworded 2026-12-30 after two student reports of typing 1320): RFC 3339, sections 4.1
 and 4.2 (https://www.rfc-editor.org/rfc/rfc3339.txt), read 2026-12-30. The answer box strips the colon, so 1320 is
 accepted as well as 13.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/cybersecurity-analyst/v4/, fetched 2027-01-01 in a browser. CS0-004 (V4) launched 2026-06-23; maximum of 85 questions, 165 minutes, 750 on 100 to 900; domains 34/26/24/16%. English CS0-003 retired 2026-12-22 and localized V3 exams end 2027-03-23; landing and facts wording updated from the future tense. The bank, config, facts and landing match.

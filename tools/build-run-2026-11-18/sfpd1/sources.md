@@ -168,3 +168,7 @@ were read as Salesforce's own PDFs on resources.docs.salesforce.com:
 (many-to-many model, before-save flow for same-record updates, Close Date validation rule,
 roll-up calculations, Full sandbox copy, upsert on an external ID, master-detail cascade delete,
 before-save flow before validation) were rewritten from the developer's side.
+
+## Official recheck for 2027
+
+- Salesforce Certified Platform Developer Exam Guide, https://help.salesforce.com/s/articleView?id=005298965&type=1, fetched 2027-01-01 in a browser. Questions align to the Summer '25 release; 60 multiple-choice questions plus up to five unscored, 105 minutes, 68%; sections 27/28/25/20%. This confirms the format and weights. SFPD1-T2-037 and SFPD1-D-007 test API 67.0 defaults from Summer '26, after the release the exam is aligned to, so there is no 2027 label yet.

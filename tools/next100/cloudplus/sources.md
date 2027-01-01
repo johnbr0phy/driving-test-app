@@ -132,3 +132,7 @@ angle (PaaS responsibilities, RPO and RTO scenarios, the archive tier, community
 retire, replatform, horizontal scaling, tracing, off-site backups, incremental backups, ISO 27001
 in place of PCI DSS, CVSS prioritisation, JSON, data types, multicloud, shared responsibility,
 NAT, token authentication, object storage, the docker port mapping and the CIDR count).
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/cloud/, fetched 2027-01-01 in a browser. CV0-004 (V4) launched 2024-09-24; maximum of 90 questions, 90 minutes, 750 on 100 to 900; domains 23/19/17/19/10/12%. Retirement is only estimated for 2027. No CV0-005 launch date is given. The bank, config, facts and landing match.

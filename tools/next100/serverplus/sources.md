@@ -85,3 +85,7 @@ capacity, rack units, IOPS, backup sets, MTTR) carry their arithmetic in the exp
 - No item on SK0-006 draft content, and no question about the exam itself (count, time, pass
   mark), which are on the landing and in `lib/examFacts.ts` only.
 - Degaussing is never offered as a way to sanitize SSDs (NIST SP 800-88 Rev. 2).
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/server/, fetched 2027-01-01 in a browser. SK0-005 (V5) launched 2021-05-18; maximum of 90 questions, 90 minutes, 750 on 100 to 900; domains 18/30/24/28%. The SK0-006 beta runs to 2027-02-04 with launch in summer 2027 (CompTIA blog, November 17, 2026); no SK0-005 retirement date. The landing says this. The bank, config, facts and landing match.

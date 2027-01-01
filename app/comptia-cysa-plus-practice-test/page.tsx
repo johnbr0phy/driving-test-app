@@ -37,7 +37,7 @@ const faqs = [
   },
   {
     q: "Should I study for CS0-003 or CS0-004?",
-    a: "CS0-004 launched on June 23, 2026 and the English CS0-003 exam retires on December 22, 2026. If your exam is after that date, or you have not booked yet, study for CS0-004. Most of the analyst skills carry over between the two.",
+    a: "Study for CS0-004. It launched on June 23, 2026, and the English CS0-003 exam retired on December 22, 2026. Translated CS0-003 exams stay available until March 23, 2027, so check the exam code if you booked one of those. Most of the analyst skills carry over between the two.",
   },
   {
     q: "Is this practice test the same format as the real exam?",

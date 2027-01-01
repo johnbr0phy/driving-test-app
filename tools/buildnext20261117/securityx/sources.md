@@ -55,3 +55,7 @@ Further primary definitions checked 2026-11-17:
 - RFC4033, https://www.rfc-editor.org/rfc/rfc4033 — DNSSEC trust anchors and signed data; Engineering031.
 
 The old OWASP Java-specific JWT page returned404; RFC7519 supplied the claims definitions instead. An attempted RFC8446 fetch timed out; the fetched OWASP TLS guidance supports the included TLS distinctions. The direct NIST homomorphic-encryption glossary route was unavailable; the PEC project page was read instead.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/securityx/, fetched 2027-01-01 in a browser. CAS-005 (V5) launched 2024-12-17; maximum of 90 questions, 165 minutes, pass or fail only, no scaled score; domains 20/27/31/22%. Retirement is only estimated for 2027. Our practice states that it omits interactive performance tasks. The bank, config, facts and landing match.

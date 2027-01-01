@@ -101,3 +101,9 @@ Independent readers checked nine California notary fee questions against the 202
 A blind read flagged the timing options for the motorcycle question, missing context in the fee and equipment questions and a clue in the deposition totals. The revisions passed a fresh read. The final options-only review found 3 correct choices out of 14, all among 9 guesses. No surface clue identified a key. One blind answer used the earlier $44 deposition total. The Secretary of State confirms the $59 maximum from January 1, 2027.
 
 Four English pages now qualify for Updated. The shared state facts changed only for California notary. All 251 previously reviewed state fact entries matched their prior values. The DMV warnings remain pending separate verification.
+
+## Browser pass, January 1, 2027
+
+Official pages that rejected automated fetches were opened in a normal browser. The CSV holds each result; counts above this section are from December 26.
+
+- **Batch 1.** Seven CompTIA exams (Security+, CySA+, Network+, Server+, Cloud+, PenTest+, SecurityX) and Salesforce Platform App Builder match their owner pages. Salesforce Platform Administrator and Platform Developer match on format and weights, but their guides align to Summer '25 and the banks test later behaviour, so both are confirmed changed. Translated pages were not checked and have no label.

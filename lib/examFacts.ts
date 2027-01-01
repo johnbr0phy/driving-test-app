@@ -4370,16 +4370,16 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   sfappbuilder: {
     answer:
-      "The Salesforce Certified Platform App Builder exam has 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, and you need 73% to pass. It was refreshed in August 2026 to the Summer '26 release, with Business Logic and Process Automation 32%, Data Modeling and Management 20%, Salesforce Fundamentals 18%, User Interface 17% and App Deployment 13%. Older guides that give 63% or 68% to pass describe earlier versions.",
+      "The Salesforce Certified Platform App Builder exam has 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, and you need 73% to pass. The current exam guide is aligned to the Summer '26 release, with Business Logic and Process Automation 32%, Data Modeling and Management 20%, Salesforce Fundamentals 18%, User Interface 17% and App Deployment 13%. Older guides that give 63% or 68% to pass describe earlier versions.",
     rows: [
       { label: "Questions", value: "60 scored, plus up to 5 unscored" },
       { label: "Time", value: "105 minutes" },
       { label: "Passing score", value: "73%" },
       { label: "Largest section", value: "Business Logic and Process Automation, 32%" },
-      { label: "Exam guide", value: "Refreshed in August 2026 (Summer '26)" },
+      { label: "Exam guide", value: "Aligned to the Summer '26 release" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "the Salesforce Certified Platform App Builder exam guide (Summer '26), checked November 2026",
+    basedOn: "the Salesforce Certified Platform App Builder exam guide (Summer '26), checked January 2027",
     source: { name: "Trailhead: Salesforce Certified Platform App Builder", url: "https://trailhead.salesforce.com/credentials/platformappbuilder" },
   },
   sfpd1: {
@@ -9234,12 +9234,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cysa: {
     answer:
-      "The CompTIA CySA+ exam (CS0-004) has a maximum of 85 questions in 165 minutes, multiple choice and performance-based, and you need 750 on a 100 to 900 scale to pass. It covers Security Operations 34%, Vulnerability Management 26%, Incident Response and Management 24% and Reporting and Communication 16%. CS0-004 launched on June 23, 2026; the English CS0-003 exam retires on December 22, 2026.",
+      "The CompTIA CySA+ exam (CS0-004) has a maximum of 85 questions in 165 minutes, multiple choice and performance-based, and you need 750 on a 100 to 900 scale to pass. It covers Security Operations 34%, Vulnerability Management 26%, Incident Response and Management 24% and Reporting and Communication 16%. CS0-004 launched on June 23, 2026; the English CS0-003 exam retired on December 22, 2026, and translated CS0-003 exams end on March 23, 2027.",
     rows: [
       { label: "Questions", value: "Up to 85" },
       { label: "Time", value: "165 minutes" },
       { label: "Passing score", value: "750 on a 100 to 900 scale" },
-      { label: "Exam code", value: "CS0-004 (CS0-003 until Dec 22, 2026)" },
+      { label: "Exam code", value: "CS0-004" },
       { label: "Valid for", value: "3 years" },
       { label: "Given by", value: "CompTIA, at Pearson VUE or online" },
     ],

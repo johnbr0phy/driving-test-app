@@ -67,3 +67,7 @@ Pass score: not stated in any source read.
 - Parish-by-parish jurisdiction lists in R.S. 35:191(D) to (V).
 - Ex officio notary sections (R.S. 35:391 to 418).
 - Detailed self-proving testament rules (C.C.P. art. 2887), as new and procedural.
+
+## Official recheck for 2027
+
+- 2027-01-01: https://www.sos.la.gov/notary/get-exam-information fetched 2027-01-01. The Secretary of State now says exam items are based on the 2026 edition of the Official Study Guide, which may be used in the testing room, with a four-hour computer sitting at LSU Baton Rouge and a scaled score of 70 of 100 to pass. Our study source row still names the 2025 edition; the time and pass mark are official figures our page does not show. The rest of the format row matches R.S. 35:191.1.

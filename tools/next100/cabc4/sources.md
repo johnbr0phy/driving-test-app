@@ -19,3 +19,7 @@ ICBC, Getting your commercial driver's licence, fetched 2026-12-21.
 https://www.icbc.com/driver-licensing/types-licences/Get-your-commercial-driver-licence
 
 ICBC lists the chapters to study. We did not find official topic weights, a Class 4 question count or a numeric pass mark in the guide. Our four sets and four 35-question tests use an editorial split and raw scores. They cover both restricted and unrestricted Class 4, including buses that require the unrestricted licence. Air brake questions concern vehicles so equipped. The separate air brake endorsement, road test, practical inspection and sign illustrations are outside this simulation. The hours questions concern drivers subject to the standard rules in British Columbia, with no claim that every taxi or local trip has the same logging duties.
+
+## Official recheck for 2027
+
+- - ICBC, Driving Commercial Vehicles, MV2677 (102026), fetched 2027-01-01 from https://www.icbc.com/driver-licensing/documents/drive_commercial_veh_full.pdf: same edition; Class 4 study chart, seat limits (10 restricted, 25 unrestricted, driver included), English multiple-choice tests plus a signs test, learner's licence one year, 13 hours driving and 14 hours on duty all match. Unchanged.

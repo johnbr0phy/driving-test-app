@@ -37,3 +37,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 - Exam administration details (booking, retakes).
 - Name-change options and $6 SOS fee from the FAQ.
 - Dishonored-check revocation (SG 18-103(e)(6)).
+
+## Official recheck for 2027
+
+- 2027-01-01: https://regs.maryland.gov/us/md/exec/comar/01.02.08.16 fetched 2027-01-01. COMAR 01.02.08.16 still requires at least 20 multiple-choice questions, 4 choices each with one correct, 80 percent to pass and immediate scoring. The statute (18-102) still requires the course for initial and renewal applicants and the exam for initial applicants. All match.

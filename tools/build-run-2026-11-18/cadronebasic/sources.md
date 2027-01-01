@@ -125,3 +125,7 @@ was used or reworded, and no school is named. Checked 2026-11-18.
 - Anything about the exam itself (question count, pass mark, retake wait) beyond the landing.
 - Advanced, Level 1 Complex and BVLOS rules except as the boundary of basic operations.
 - Microdrone best-practice guidance worded as law.
+
+## Official recheck for 2027
+
+- - Transport Canada, Small Basic Exam page and TP 15263 (Fourth Edition, 03/2025), read 2027-01-01: 35 questions, 90 minutes, 65%, age 14, 24-hour wait. CARs Part IX on Justice Laws (sections 900.18 to about 901.27, current to 2026-12-07): latest amendments there are SOR/2025-226 and earlier; 122 m, 30 m and 12 hours unchanged. SOR/2026-278 (Canada Gazette Part II, in force 2026-12-30) rewrites 103.02(3)(b), 103.03 and Part II, which now states it does not apply to remotely piloted aircraft; no answer affected. NPA 2026-005 (Remote ID) is still a proposal. Unchanged.

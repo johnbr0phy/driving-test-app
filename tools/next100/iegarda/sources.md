@@ -86,3 +86,7 @@ on for numerical reasoning, since publicjobs lists a calculator among things a c
 ## Basics lesson links
 
 Checked the official Garda selection flowchart again on 2026-11-28. It identifies verbal and numerical reasoning at the online selection stage. The links from questions to reading and numeracy lessons are Tigertest teaching choices based on the reasoning in those original passages and tables.
+
+## Official recheck for 2027
+
+- publicjobs, Garda Trainee 2026, https://www.publicjobs.ie/en/information-hub/garda-trainee; An Garda Siochana selection flowchart https://garda.ie/!NMQGI6, 2026 FAQ and 2024 booklet https://garda.ie/!FZP7RQ; fetched 2027-01-01: same Stage 1 tests, ranking, eligibility and timescale; no count, time or pass mark published; no 2027 competition notice. Unchanged.

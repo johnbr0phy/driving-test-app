@@ -202,3 +202,7 @@ Out-of-state and overseas vocational guides support technique and hair science o
 | BARBERKS-FAC-003 | Adapted from BARBER-FAC-003 | [Student information sheet, E, Massage](https://files.eric.ed.gov/fulltext/ED112217.pdf) |
 | BARBERKS-FAC-002 | Adapted from BARBER-FAC-002 | [Intervention, massage techniques](https://pmc-oa-opendata.s3.amazonaws.com/PMC11765054.1/PMC11765054.1.txt) |
 | BARBERKS-FACE-012 | New | [Student information sheet H, High-frequency apparatus, item 2](https://files.eric.ed.gov/fulltext/ED112217.pdf) |
+
+## Official recheck for 2027
+
+- 2027-01-01: https://provexam.com/test-information/kansas-board-of-barbering/bulletin.pdf fetched 2027-01-01. Prov bulletin version 1.11 (effective October 31, 2026, revised December 31, 2026 for a testing site only) states 110 questions with 10 unscored, 90 minutes, passing score 80, English and Spanish, weights 35/10/40/15. The Board page states the 25-question, 30-minute rules test and 80 percent on each. All match.

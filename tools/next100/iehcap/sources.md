@@ -148,3 +148,7 @@ weight figures (reform pending), carcase supply limits under S.I. 22/2020, Secti
 trophy measurement, the Hoffman pyramid arithmetic, and Northern Ireland, Scottish and English rules
 (the manual lists them in an appendix; Ireland's law only here). Educational safety and wildlife-law
 content only. Not affiliated with the Deer Alliance, NPWS or Coillte.
+
+## Official recheck for 2027
+
+- Deer Alliance, https://www.deeralliance.ie/certification, and An Garda Siochana, Commissioner's Guidelines on the Firearms Act (November 2026, replacing September 2018), https://www.garda.ie/en/about-us/online-services/firearms-licensing/garda-commissioner-s-guidelines-firearms-act-1925-2026.pdf, fetched 2027-01-01: HCAP written test 50 questions, 40 to pass, unchanged. Certificate applications now go to the Superintendent of the Community Engagement Area, so the HCAP-LAW-023 explanation needed correcting. NPWS still lists three approved courses.

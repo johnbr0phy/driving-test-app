@@ -36,3 +36,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 - Passport card question (conflict above).
 - Exam booking, retakes and other exam admin.
 - Credible witness oath fee, journal destruction method, suspension handling (covered enough elsewhere; kept to 60 items).
+
+## Official recheck for 2027
+
+- 2027-01-01: https://sos.oregon.gov/business/notary/Documents/notary-commission-app-exam.pdf fetched 2027-01-01. The current application and exam form (8/25) still says to miss no more than four of the twenty questions, open book, with unlimited retakes; the Notary Guide confirms online, open book and the question types, and the course within 6 months still applies. All figures match. The form moved: the two source links on our page that use the old address are now 404.

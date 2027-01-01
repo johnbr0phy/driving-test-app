@@ -134,3 +134,7 @@ The searchable layer of RT3170 misreads some letters. The printed pages were che
 
 - Network Rail RT3170 Guide to Personal Track Safety, Issue 11. https://www.tectraining.co.uk/doc/3170-Personel-track-safety-handbook-Issue-11.pdf
   UKPTS-ELE-023
+
+## Official recheck for 2027
+
+- 

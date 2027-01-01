@@ -42,3 +42,7 @@ WINOT-ID-026 follows [Wis. Stat. 140.07(2)(b)](https://docs.legis.wisconsin.gov/
 - Apostille and authentication procedures (Secretary of State and DFI roles).
 - Stamp replacement timing tied to the expiration date: handbook wording unclear.
 - Tutorial chapters 2 to 5 and 7: pages did not load.
+
+## Official recheck for 2027
+
+- 

@@ -70,3 +70,7 @@ only licence needs the A&S and Ethics modules (varies by province; left as "vari
   Insurance (OLHI); Assuris; OSFI.
 
 No amounts that change yearly (contribution limits, YMPE, thresholds) and no fees are used.
+
+## Official recheck for 2027
+
+- - Insurance Council of BC, About the LLQP exam, read 2027-01-01: 75 minutes, 35 questions scored out of 30, Ethics 25 scored out of 20, pass 60%. Newfoundland and Labrador LLQP memo of 12 November 2026 (https://www.gov.nl.ca/gs/files/CNA-Exams-Memo-2027-LLQP.pdf) and FSRA's LLQP page, same day: 60% per module, four modules. Unchanged. The AMF page refused plain fetch and was not read.

@@ -189,3 +189,7 @@ NIC lists commercial textbooks as references. Those were not available, so publi
 | NAILAR-ENH-018 |  | [Onycholysis](https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt) |
 | NAILAR-ENH-019 | NAIL-CON-011 | [Introduction](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage) |
 | NAILAR-ENH-020 |  | [Gel polish section](https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt); [Nail cosmetics and skin cancer](https://pmc-oa-opendata.s3.amazonaws.com/PMC7105659.1/PMC7105659.1.txt) |
+
+## Official recheck for 2027
+
+- 2027-01-01: https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf fetched 2027-01-01. Only the bulletin edition we cite is stale: Prov now publishes AR CIB 2026.12.31, version 1.21, revised December 31, 2026, and our facts say version 1.18, revised December 21, 2026. Versions 1.19 to 1.21 changed testing sites only. Exam content is unchanged: 125 questions, 10 unscored, weights 35/52/13 percent, same languages, no time or pass mark stated for this exam. The grade of 70 we attribute to the state rules was not re-read.

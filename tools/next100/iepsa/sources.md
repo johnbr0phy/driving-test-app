@@ -224,3 +224,7 @@ Written against `data/sia-door-supervisor-questions.json`, `data/security-guard-
 guarding items, which were replaced with different facts; nothing above 0.78 remains. Law items
 are Irish only (the 2004 Act, the 2022 and 2024 regulations, the Criminal Law Act 1997 and the
 Non-Fatal Offences Against the Person Act 1997).
+
+## Official recheck for 2027
+
+- QQI, 4N20604 award page and specification, https://qsdocs.qqi.ie//sites/docs/AwardsLibraryPdf/4N20604_AwardSpecifications_English.pdf, fetched 2027-01-01: status Active, theory 50% and skills demonstration 50%, must pass both, grade bands 50/65/80. PSA news page read the same day: consultation on a separate event security licence (11 December 2026), not in force. Unchanged.

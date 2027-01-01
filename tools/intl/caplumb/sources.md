@@ -26,3 +26,7 @@ Copper type colour code (K green, L blue, M red, DWV yellow); NPT 1 in 16 taper;
 Provincial matters are written as "varies": permits and inspections, trench and confined-space limits, septic setbacks, backflow tester certification and test intervals, grey water fixtures, dishwasher air gap vs high loop.
 
 All 200 questions are original. Nothing was copied from Red Seal sample questions, provincial study guides or commercial question banks.
+
+## Official recheck for 2027
+
+- - Red Seal, plumber exam weightings, exam information and exam preparation guide, fetched 2027-01-01: 125 four-option questions, four hours, 70%, weights 11/10/26/19/13/13/8. SkilledTradesBC plumber page (https://skilledtradesbc.ca/plumber), same day: 2023 RSOS and National Plumbing Code 2020 for interprovincial exams; OPSN 2026 028 (9 December 2026) covers the gas code for level exams only. Unchanged. The National Plumbing Code text itself was not re-read.

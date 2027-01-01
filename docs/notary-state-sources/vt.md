@@ -34,3 +34,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 - Exam administration and application processing times.
 - Late renewal penalty amounts (not stated).
 - Apostille procedure details.
+
+## Official recheck for 2027
+
+- 2027-01-01: https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/notary_public/notary_public_administrative_rules.pdf fetched 2027-01-01. The rules (February 26, 2025) still require an Office-approved exam and at least one hour of continuing education per two-year renewal plus one for a special endorsement; the application instructions (February 2026) place the Jurisprudence Examination inside the online application. No count, time or pass mark is published and our page states none. All match.

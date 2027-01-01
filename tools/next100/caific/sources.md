@@ -427,3 +427,7 @@ https://www.osc.ca/sites/default/files/2025-03/ni_20250303_81-101F3_unofficial-c
 
 - CIRO Mutual Fund Dealer Rules, Schedule 2iii, read 2026-12-21. https://fcaa.gov.sk.ca/public/CKeditorUpload/CSA_Staff_Notice/25304/Schedule_2iii_-_Mutual_Fund_Dealer_Rules.pdf
   CAIFIC-REG-002
+
+## Official recheck for 2027
+
+- - IFSE Institute, home page, read 2027-01-01: closing notice only; investment funds and exempt market students are sent to CSI, LLQP students to SeeWhy Learning. The former CIFC outline, weights and pass mark are no longer online, so they could not be rechecked. Nothing on our page contradicts the notice.

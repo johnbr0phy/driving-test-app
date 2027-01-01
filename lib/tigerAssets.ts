@@ -191,6 +191,7 @@ const BORROWED_SETS: Record<string, (typeof TIGER_EXAM_IDS)[number]> = {
   praxis5422: "lsat",
   faaiar: "faapvt",
   faaadx: "faapvt",
+  jpkarimen: "driving",
   jpjdla: "aws",
   nold: "driving",
   pecivilwr: "osha",

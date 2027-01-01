@@ -277,14 +277,14 @@
       "state": "UT",
       "questionId": "LHUT-UTREG-004",
       "category": "insuranceRegulation",
-      "question": "A Utah producer spends premium money that belongs to an insurer. What crime is this under the Insurance Code?",
-      "optionA": "Theft",
-      "optionB": "Forgery",
-      "optionC": "Twisting",
-      "optionD": "Rebating",
+      "question": "A Utah producer collects a $1,000 premium. The insurer is due $850 and the other $150 is his commission. Bank charges aside, what is the most he may put in the premium trust account?",
+      "optionA": "$1,000",
+      "optionB": "$850",
+      "optionC": "$850, or $1,000 if the insurer agrees in writing",
+      "optionD": "$1,500, with $500 of his own as a safety cushion",
       "correctAnswer": "A",
       "correctIndex": 0,
-      "explanation": "Utah Code 31A-23a-409(6) says a licensee who diverts trust money to personal use without a lawful right is guilty of theft. Twisting and rebating are unfair marketing practices.",
+      "explanation": "Utah Code 31A-23a-409 bars mixing trust funds with the producer's own money, but it exempts a premium payment that belongs partly to him as commission. It also exempts amounts needed for bank charges, not a general cushion. Diverting the insurer's $850 to his own use would be theft.",
       "sourceQuestionId": "LHUT-UTREG-004"
     }
   },
@@ -294,14 +294,14 @@
       "state": "UT",
       "questionId": "LHUT-UTREG-005",
       "category": "insuranceRegulation",
-      "question": "Which sale counts as controlled business for a Utah producer?",
-      "optionA": "A policy on a longtime client",
-      "optionB": "A policy on a next-door neighbor",
-      "optionC": "A policy on a referred customer",
-      "optionD": "A policy on the producer's employer",
+      "question": "A Utah producer writes these four policies. Which one is controlled business?",
+      "optionA": "A policy on his largest client",
+      "optionB": "A policy on his closest friend",
+      "optionC": "A policy on a competing producer",
+      "optionD": "A policy on his office assistant",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Utah Code 31A-23a-502(1) defines controlled business as insurance on the producer, close relatives, the producer's employer, employees or organization. Ordinary clients are not included.",
+      "explanation": "Utah Code 31A-23a-502 counts insurance on the producer, his relatives within the second degree, his employer, his employees and his organization. Clients, friends and competitors with no such tie are not on the list.",
       "sourceQuestionId": "LHUT-UTREG-005"
     }
   },
@@ -311,10 +311,10 @@
       "state": "UT",
       "questionId": "LHUT-UTREG-006",
       "category": "insuranceRegulation",
-      "question": "An unlicensed person who gives no advice refers a customer to a Utah producer. When may that person be paid?",
-      "optionA": "If the pay is a share of commission",
+      "question": "An unlicensed person who gives no advice refers a customer to a Utah producer. Under the referral rule in the Utah Insurance Code, when may that person be paid?",
+      "optionA": "Only if the insurer approves it",
       "optionB": "Only after a policy is issued",
-      "optionC": "If the pay does not depend on a sale",
+      "optionC": "Only if pay is not tied to a sale",
       "optionD": "Only after the first renewal",
       "correctAnswer": "C",
       "correctIndex": 2,
@@ -345,14 +345,14 @@
       "state": "UT",
       "questionId": "LHUT-UTREG-008",
       "category": "insuranceRegulation",
-      "question": "What must an insurer do with a new policy form before using it in Utah?",
-      "optionA": "Publish it in a newspaper",
-      "optionB": "File it with the commissioner",
-      "optionC": "Test it for one year",
-      "optionD": "Have the NAIC approve it",
+      "question": "An insurer has a new life policy form ready for Utah. When may it first sell the form?",
+      "optionA": "Once the commissioner approves the form",
+      "optionB": "Once the commissioner gets the full filing",
+      "optionC": "Thirty days after the commissioner gets it",
+      "optionD": "As soon as a public hearing is held",
       "correctAnswer": "B",
       "correctIndex": 1,
-      "explanation": "Utah Code 31A-21-201(1) bars using or selling a form until it is filed with the commissioner, unless an exemption applies. The commissioner can later prohibit an unfair or misleading form.",
+      "explanation": "Utah Code 31A-21-201 bars selling a form until it is filed, and it counts as filed when the commissioner receives the form, the fee and the transmittal forms. Prior approval is not the normal rule, though the commissioner may require it after a hearing and can prohibit a form at any time.",
       "sourceQuestionId": "LHUT-UTREG-008"
     }
   },
@@ -362,14 +362,14 @@
       "state": "UT",
       "questionId": "LHUT-UTREG-009",
       "category": "insuranceRegulation",
-      "question": "Which claim practice is unfair in Utah even if an insurer does it only once?",
-      "optionA": "Taking too long to answer a claim letter",
-      "optionB": "Taking too long to explain a claim denial",
-      "optionC": "Asking twice for the same proof of loss details",
-      "optionD": "Denying a claim on an application it secretly altered",
+      "question": "A Utah insurer did each of these things to an insured only once. Under section 31A-26-303 of the Insurance Code alone, which one is an unfair claim settlement practice?",
+      "optionA": "Ignoring letters about a claim on either coverage",
+      "optionB": "Denying a claim on two coverages without saying why",
+      "optionC": "Forcing a lawsuit by a low offer on one coverage",
+      "optionD": "Stalling a clear claim to gain on another coverage",
       "correctAnswer": "D",
       "correctIndex": 3,
-      "explanation": "Under Utah Code 31A-26-303(2), relying on a secretly altered application is an unfair practice by itself. The slow or repetitive acts in subsection (3) count when they become a general business practice.",
+      "explanation": "Section 31A-26-303(2) makes it unfair, even once, to hold up a clear claim under one coverage to influence settlement under another. Ignoring letters, unexplained denials and low offers that force lawsuits fall under subsection (3), which requires a general business practice. Department rules can treat some single acts as unfair too.",
       "sourceQuestionId": "LHUT-UTREG-009"
     }
   },
@@ -403,7 +403,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-REG-014",
-      "sourceQuestionId": "LH-REG-014"
+      "sourceQuestionId": "LH-REG-014",
+      "question": "An insurer declines Mia partly because of a consumer report. Under the Fair Credit Reporting Act, what must the insurer give her?",
+      "optionA": "The reporting agency's name and contact details",
+      "optionB": "A full copy of the report from its own file",
+      "optionC": "The agency's written reasons for the denial",
+      "optionD": "Thirty days to correct the report first",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The insurer must give notice of the decision and the agency's name, address and phone number. Mia then has the right to get a free copy from the agency and dispute errors. The agency did not make the decision, so it cannot give the reasons."
     }
   },
   {
@@ -419,7 +427,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-GEN-003",
-      "sourceQuestionId": "LH-GEN-003"
+      "sourceQuestionId": "LH-GEN-003",
+      "question": "An insurer covers 100,000 similar, independent lives and expects 200 deaths a year, spread evenly. By June 30, 130 have died by chance. If each person's risk has not changed, about how many deaths should it expect from July to December?",
+      "optionA": "100",
+      "optionB": "70",
+      "optionC": "130",
+      "optionD": "115",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Half of a normal year's 200 deaths is 100. The law of large numbers says results for a large group come close to the underlying rate. It does not say a bad half-year will be followed by a good one, or that the bad one will repeat."
     }
   },
   {
@@ -443,7 +459,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-GEN-006",
-      "sourceQuestionId": "LH-GEN-006"
+      "sourceQuestionId": "LH-GEN-006",
+      "question": "A warehouse uses several ways to manage fire risk. Which step is risk reduction?",
+      "optionA": "Installing sprinklers",
+      "optionB": "Buying fire insurance",
+      "optionC": "Choosing a higher deductible",
+      "optionD": "Closing its fuel storage business",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Reduction makes a loss less likely or less severe, as sprinklers do. Insurance transfers the cost to another party, a higher deductible retains more of it, and giving up the activity is avoidance."
     }
   },
   {
@@ -451,7 +475,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-GEN-010",
-      "sourceQuestionId": "LH-GEN-010"
+      "sourceQuestionId": "LH-GEN-010",
+      "question": "Utah requires a party to an insurance contract to have legal capacity. Which of these people can contract for a life policy on his or her own?",
+      "optionA": "A 16-year-old who has not told his parents",
+      "optionB": "A 15-year-old with her parents' written consent",
+      "optionC": "A 15-year-old who pays with his own wages",
+      "optionD": "A man under a court-ordered legal disability, on a clear day",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Utah Code 31A-21-103 sets the age at 16 for a person otherwise competent and not under a legal disability. It asks for no parental consent at 16, and it gives no exception for consent or wages at 15."
     }
   },
   {
@@ -467,7 +499,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-GEN-016",
-      "sourceQuestionId": "LH-GEN-016"
+      "sourceQuestionId": "LH-GEN-016",
+      "question": "Hal deliberately leaves an old wrist fracture off his life application. Had the insurer known, it would have issued the same policy at the same price. What is this?",
+      "optionA": "Misrepresentation, because the form was incomplete",
+      "optionB": "Not concealment, because the fact was immaterial",
+      "optionC": "Concealment, because he hid it on purpose",
+      "optionD": "Concealment, but only if he dies within two years",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Concealment needs a material fact, one that would have changed the insurer's underwriting, as well as a deliberate failure to reveal it. Misrepresentation also concerns a material fact. This fracture would have changed nothing."
     }
   },
   {
@@ -508,7 +548,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-002",
-      "sourceQuestionId": "LH-LIFE-002"
+      "sourceQuestionId": "LH-LIFE-002",
+      "question": "Nora signs a consent form for each of these would-be buyers of insurance on her life. Which one has an insurable interest under Utah law?",
+      "optionA": "A neighbor who owes her $5,000",
+      "optionB": "An investor who will pay all the premiums",
+      "optionC": "A lifelong friend she names in her will",
+      "optionD": "The company she retired from last year",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Utah lists an employer's retired employees among its insurable interests, though the amount is limited. The others have no family tie and no substantial interest in Nora staying alive: a debtor is not a creditor, and consent or paying premiums does not create an interest."
     }
   },
   {
@@ -516,7 +564,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-003",
-      "sourceQuestionId": "LH-LIFE-003"
+      "sourceQuestionId": "LH-LIFE-003",
+      "question": "Dan, 40, earns $90,000 a year, spends $30,000 of it on himself and will retire at 65. Ignoring interest and raises, what is his human life value?",
+      "optionA": "$2,250,000",
+      "optionB": "$1,500,000",
+      "optionC": "$2,400,000",
+      "optionD": "$3,600,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Only the family's share of his future earnings counts: $60,000 a year for the 25 years until he is 65, or $1,500,000. Using his full $90,000 would include what he spends on himself. The years that count are those left to work, not his present age of 40."
     }
   },
   {
@@ -524,7 +580,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-004",
-      "sourceQuestionId": "LH-LIFE-004"
+      "sourceQuestionId": "LH-LIFE-004",
+      "question": "Rosa's family would need $300,000 at her death. That includes her $12,000 car loan. She has $50,000 of group life and $30,000 in savings. How much more cover is needed?",
+      "optionA": "$220,000",
+      "optionB": "$250,000",
+      "optionC": "$232,000",
+      "optionD": "$208,000",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The needs approach subtracts what the family would already have: $300,000 less $50,000 and $30,000 leaves $220,000. The car loan is already part of the total need, so it is not counted again."
     }
   },
   {
@@ -540,7 +604,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-006",
-      "sourceQuestionId": "LH-LIFE-006"
+      "sourceQuestionId": "LH-LIFE-006",
+      "question": "Four estates hold only farmland and cash. Whose heirs have the largest estate liquidity need for life insurance to cover?",
+      "optionA": "$9 million land, $2 million cash, $1.5 million costs",
+      "optionB": "$3 million land, $100,000 cash, $600,000 costs",
+      "optionC": "$1 million land, $20,000 cash, $60,000 costs",
+      "optionD": "$12 million land, $3 million cash, $3.2 million costs",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The need is the final costs that cash on hand cannot pay. Here $600,000 of costs less $100,000 of cash leaves $500,000 short. The $12 million farm is only $200,000 short, the $1 million farm $40,000, and the $9 million farm has enough cash."
     }
   },
   {
@@ -548,7 +620,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-008",
-      "sourceQuestionId": "LH-LIFE-008"
+      "sourceQuestionId": "LH-LIFE-008",
+      "question": "With her consent, a firm buys key person life insurance on its sales chief. When she dies, who should receive the proceeds?",
+      "optionA": "Her estate, because she was the insured",
+      "optionB": "The firm, because it bore the loss",
+      "optionC": "Her husband, because she consented",
+      "optionD": "The firm and her husband, in equal shares",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Key person insurance protects the business against lost income when a key employee dies, so the firm is both owner and beneficiary. Coverage meant for her family would be a personal or employee benefit instead."
     }
   },
   {
@@ -564,7 +644,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-010",
-      "sourceQuestionId": "LH-LIFE-010"
+      "sourceQuestionId": "LH-LIFE-010",
+      "question": "Five shareholders fund a buy-sell plan with one life policy per insured for each policyowner. They change from a cross-purchase plan to an entity purchase plan. How many fewer policies do they need?",
+      "optionA": "20",
+      "optionB": "15",
+      "optionC": "10",
+      "optionD": "5",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "In a cross purchase each of the 5 owners insures the other 4, which takes 20 policies. In an entity purchase the business itself insures each owner, which takes 5. The plan needs 15 fewer."
     }
   },
   {
@@ -572,7 +660,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-011",
-      "sourceQuestionId": "LH-LIFE-011"
+      "sourceQuestionId": "LH-LIFE-011",
+      "question": "A firm lends its vice president the premiums for a whole life policy she owns. The policy secures the loan, and the death proceeds repay it. What do federal tax rules call this?",
+      "optionA": "Policy loan",
+      "optionB": "Executive bonus plan",
+      "optionC": "Split-dollar arrangement",
+      "optionD": "Key person insurance",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Split dollar includes an arrangement where one party lends the premiums, secured by the policy, and recovers them from its proceeds. A policy loan is taken against the cash value, a bonus is not repaid, and key person insurance protects the firm's own income."
     }
   },
   {
@@ -580,7 +676,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-014",
-      "sourceQuestionId": "LH-LIFE-014"
+      "sourceQuestionId": "LH-LIFE-014",
+      "question": "Ellen owns and pays for a policy on her husband Jim, who consented to it. They divorce, and Jim asks the insurer to cancel it. What should the insurer do?",
+      "optionA": "Keep it, because Ellen is the owner",
+      "optionB": "Cancel it, because Jim is the insured",
+      "optionC": "Cancel it, because insurable interest ended",
+      "optionD": "Transfer it to Jim, because of the divorce",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "A person other than the insured can own a policy, which is called third-party ownership, and the policy's rights belong to that owner. In Utah, insurable interest must exist when the policy takes effect, not at payout, so the divorce does not end the policy."
     }
   },
   {
@@ -596,7 +700,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-019",
-      "sourceQuestionId": "LH-LIFE-019"
+      "sourceQuestionId": "LH-LIFE-019",
+      "question": "Ray's doctor certifies that he will likely die within a year. His life insurer pays him a $50,000 accelerated benefit. He spends $20,000 on medical bills and $30,000 on a family trip. How much is federally taxable?",
+      "optionA": "$30,000",
+      "optionB": "$0",
+      "optionC": "$50,000",
+      "optionD": "$20,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "An accelerated benefit paid to a terminally ill insured is treated like a death benefit, which is generally free of federal income tax. How he spends it does not matter. The rule tying tax-free treatment to care costs applies to chronically ill insureds."
     }
   },
   {
@@ -604,7 +716,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-007",
-      "sourceQuestionId": "LH-LIFE-007"
+      "sourceQuestionId": "LH-LIFE-007",
+      "question": "Priya, 45, wants a policy that builds money she can borrow for retirement income at 65. Which fits best?",
+      "optionA": "Return of premium term",
+      "optionB": "Guaranteed universal life at the minimum premium",
+      "optionC": "Convertible term to age 65",
+      "optionD": "20-pay whole life",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Whole life builds cash value the owner can borrow from, and with 20-pay the premiums end at 65. Return of premium term and convertible term have no cash value to borrow. Guaranteed universal life paid at the minimum may have little or none."
     }
   },
   {
@@ -620,7 +740,8 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-013",
-      "sourceQuestionId": "LH-LIFE-013"
+      "sourceQuestionId": "LH-LIFE-013",
+      "explanation": "Nonqualified deferred compensation can favor selected executives because it is not subject to qualified plan nondiscrimination rules, and the employer may hold life insurance to help pay for it. A qualified pension plan cannot discriminate in favor of a few top executives."
     }
   },
   {
@@ -644,7 +765,13 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-LIFE-020",
-      "sourceQuestionId": "LH-LIFE-020"
+      "sourceQuestionId": "LH-LIFE-020",
+      "question": "A widow who is not disabled gets Social Security benefits until her youngest child turns 16. At what age can she usually first get widow's benefits?",
+      "optionA": "55",
+      "optionB": "65",
+      "optionC": "60",
+      "optionD": "62",
+      "explanation": "Under 42 USC 402(e), widow's benefits can start at age 60, or from age 50 with a qualifying disability. Benefits for caring for a child generally stop when the youngest child turns 16, unless the child is disabled."
     }
   },
   {
@@ -652,7 +779,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-001",
-      "sourceQuestionId": "LH-TYPE-001"
+      "sourceQuestionId": "LH-TYPE-001",
+      "question": "To cover his mortgage, Sam bought decreasing term with a $300,000 death benefit. Ten years on, the benefit is $210,000. What has most likely happened to his yearly premium?",
+      "optionA": "It fell along with the benefit",
+      "optionB": "It rose as he got older",
+      "optionC": "It stayed the same",
+      "optionD": "It fell, but by less than the benefit",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "With decreasing term the face amount goes down over the term while the premium stays level. It is often sold as mortgage protection, because the amount owed goes down too."
     }
   },
   {
@@ -676,7 +811,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-004",
-      "sourceQuestionId": "LH-TYPE-004"
+      "sourceQuestionId": "LH-TYPE-004",
+      "question": "Tom bought convertible term at 30. Now 45 and diabetic, he converts it to whole life within the conversion period. What is his new premium usually based on?",
+      "optionA": "His age now, but not his health",
+      "optionB": "His age at 30, but not his health",
+      "optionC": "His age now and his diabetes",
+      "optionD": "His age at 30 and his diabetes",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Converting within the allowed period requires no health information, so diabetes does not affect the rate. The new premium is usually based on his current, or attained, age."
     }
   },
   {
@@ -692,7 +835,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-008",
-      "sourceQuestionId": "LH-TYPE-008"
+      "sourceQuestionId": "LH-TYPE-008",
+      "question": "Dr. Chen, 40, wants coverage for life with the last premium due before she turns 62. Which policy fits?",
+      "optionA": "Straight life",
+      "optionB": "Life paid-up at 65",
+      "optionC": "20-pay life",
+      "optionD": "20-year level term",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "With 20-pay life, premiums stop after 20 years, when she is 60, and the coverage lasts for life. Life paid-up at 65 charges premiums until 65, straight life charges them for life, and the term policy ends at 60."
     }
   },
   {
@@ -708,7 +859,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-013",
-      "sourceQuestionId": "LH-TYPE-013"
+      "sourceQuestionId": "LH-TYPE-013",
+      "question": "Kim's universal life policy has the level death benefit option, a $200,000 face amount and $30,000 of cash value. On about what amount is this month's cost of insurance charge based?",
+      "optionA": "$230,000",
+      "optionB": "$200,000",
+      "optionC": "$30,000",
+      "optionD": "$170,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The charge is based on the net amount at risk, which is the death benefit less the cash value. Under the level option the death benefit is the $200,000 face amount, so the charge is based on about $170,000. Under the increasing option the death benefit would be $230,000, and the amount at risk would be $200,000."
     }
   },
   {
@@ -732,7 +891,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-019",
-      "sourceQuestionId": "LH-TYPE-019"
+      "sourceQuestionId": "LH-TYPE-019",
+      "question": "Ivan's indexed universal life policy has $50,000 of cash value. He put 80% of it in an account tied to the S&P 500. How much of his cash value is invested in the stocks of that index?",
+      "optionA": "$50,000",
+      "optionB": "$0",
+      "optionC": "$40,000",
+      "optionD": "$10,000",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The index is only used to work out how much interest the insurer credits, within certain limits. The cash value is not invested directly in the market. In variable universal life, by contrast, cash value goes into investment accounts that can lose value."
     }
   },
   {
@@ -740,7 +907,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-TYPE-021",
-      "sourceQuestionId": "LH-TYPE-021"
+      "sourceQuestionId": "LH-TYPE-021",
+      "question": "Ed and Jo will leave everything to each other, then to their children. They want one policy to pay when estate tax is most likely due. When should it pay?",
+      "optionA": "When the first of them dies",
+      "optionB": "Half at each death",
+      "optionC": "When the second one dies",
+      "optionD": "When the older of them dies",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Property passing to a surviving spouse is generally deducted from the taxable estate, so tax is more likely at the second death. Survivorship life pays at that death, while joint life pays at the first."
     }
   },
   {
@@ -807,7 +982,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-003",
-      "sourceQuestionId": "LH-PROV-003"
+      "sourceQuestionId": "LH-PROV-003",
+      "question": "Maria owns a policy on her adult son Ben's life. Ben's wife is the revocable beneficiary. Who can change the beneficiary?",
+      "optionA": "Ben, because his life is insured",
+      "optionB": "Ben's wife, because she is named now",
+      "optionC": "Maria, because she is the policyowner",
+      "optionD": "Maria and Ben, but only together",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The right to change a revocable beneficiary belongs to the policyowner. Being the insured or the current beneficiary does not give Ben or his wife that right, and the beneficiary's consent is not needed."
     }
   },
   {
@@ -832,7 +1015,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-006",
-      "sourceQuestionId": "LH-PROV-006"
+      "sourceQuestionId": "LH-PROV-006",
+      "question": "An insured applies for a policy loan to buy a car. With the commissioner's approval, how long may her Utah life insurer put off granting it?",
+      "optionA": "Up to 30 days",
+      "optionB": "Up to one year",
+      "optionC": "Up to two years",
+      "optionD": "Up to six months",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Utah Code 31A-22-420(5) lets the insurer, with the approval of the commissioner, defer a policy loan for up to six months after the application. The exception is a loan used to pay premium to the insurer, which may not be deferred. A car loan does not fall under that exception."
     }
   },
   {
@@ -840,7 +1031,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-008",
-      "sourceQuestionId": "LH-PROV-008"
+      "sourceQuestionId": "LH-PROV-008",
+      "question": "An insured dies three years after issue, and the insurer learns he hid a heart condition. The insurer:",
+      "optionA": "Owes the full death benefit",
+      "optionB": "Owes only a refund of premiums",
+      "optionC": "Owes nothing, because of concealment",
+      "optionD": "Owes half the death benefit",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Under Utah Code 31A-22-403, an individual life policy cannot be contested once it has been in force for two years in the insured's lifetime. A false health answer found after that no longer defeats the claim. Unpaid premiums are still a ground for contest."
     }
   },
   {
@@ -856,7 +1055,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-010",
-      "sourceQuestionId": "LH-PROV-010"
+      "sourceQuestionId": "LH-PROV-010",
+      "question": "An insured dies by suicide three years after his Utah life policy was issued. He had never increased the coverage and had no loans. What does the insurer owe?",
+      "optionA": "The full death benefit",
+      "optionB": "Only the premiums paid",
+      "optionC": "Only the cash value",
+      "optionD": "Nothing",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Under Utah Code 31A-22-404, suicide is not a defense to a claim once the policy has been in force for two years. Within those two years the insurer would owe at least the premiums paid, less items such as loans."
     }
   },
   {
@@ -865,7 +1072,14 @@
       "state": "UT",
       "questionId": "LHUT-PROV-011",
       "sourceQuestionId": "LH-PROV-011",
-      "explanation": "Utah Code 31A-22-423 lets the owner return an individual life policy within 10 days after delivery for a full refund, or 30 days for a replacement. No premium is forfeited during the free look."
+      "explanation": "Utah Code 31A-22-423 gives 10 days after delivery to return an individual life policy for any reason, or 30 days for a replacement. The policy is void from the date of issuance and the premium paid is refunded.",
+      "question": "Omar's new Utah life policy, not a replacement, is delivered May 1. On May 9 he returns it with a written note that gives no reason. What is he entitled to?",
+      "optionA": "A refund of all the premium he paid",
+      "optionB": "A refund less the insurer's issue costs",
+      "optionC": "Only the policy's cash value",
+      "optionD": "Nothing, because he gave no reason",
+      "correctAnswer": "A",
+      "correctIndex": 0
     }
   },
   {
@@ -873,7 +1087,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-013",
-      "sourceQuestionId": "LH-PROV-013"
+      "sourceQuestionId": "LH-PROV-013",
+      "question": "Tom's policy names his wife as primary beneficiary and his two children as contingent. She dies first, leaving all she owns to her sister. Who gets the proceeds when Tom dies?",
+      "optionA": "The sister, under the wife's will",
+      "optionB": "Tom's estate, under his own will",
+      "optionC": "The two children, in the wife's place",
+      "optionD": "The sister and the two children",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Contingent beneficiaries are paid when the primary beneficiary dies before the insured. Tom's wife did not outlive him, so she had no proceeds to leave to her sister, and a living beneficiary keeps the money out of his estate."
     }
   },
   {
@@ -881,7 +1103,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-014",
-      "sourceQuestionId": "LH-PROV-014"
+      "sourceQuestionId": "LH-PROV-014",
+      "question": "Ken named his ex-wife as irrevocable beneficiary of the policy he owns. He now wants to name his new wife instead. What is true?",
+      "optionA": "He can never change it",
+      "optionB": "He can change it if his ex-wife agrees in writing",
+      "optionC": "He can change it once the policy is two years old",
+      "optionD": "He can change it alone, because he is the owner",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Irrevocable means the owner cannot make the change alone, not that it can never be made. The irrevocable beneficiary's written consent is needed. In Utah an owner acting alone can change only a beneficiary who was not named irrevocably."
     }
   },
   {
@@ -897,7 +1127,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-016",
-      "sourceQuestionId": "LH-PROV-016"
+      "sourceQuestionId": "LH-PROV-016",
+      "question": "An insured and primary beneficiary die together, order unknown. Under the Uniform Simultaneous Death Act, proceeds are paid:",
+      "optionA": "As if the beneficiary survived the insured",
+      "optionB": "As if the insured survived the beneficiary",
+      "optionC": "Equally to the estates of the insured and beneficiary",
+      "optionD": "To the insured's estate in every case",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The Act treats the insured as the survivor, so the primary beneficiary has no claim. A living contingent beneficiary is next in line, so the money does not always go to the insured's estate. Utah Code 75-2-702 works the same way: a person not shown to have outlived the other by 120 hours is treated as having died first."
     }
   },
   {
@@ -913,7 +1151,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-020",
-      "sourceQuestionId": "LH-PROV-020"
+      "sourceQuestionId": "LH-PROV-020",
+      "question": "Al stops paying on his $100,000 whole life policy and chooses reduced paid-up insurance. The policy has $38,000 of cash value and a $9,500 loan. At his age, paid-up coverage costs $475 per $1,000. What is his new face amount?",
+      "optionA": "$80,000",
+      "optionB": "$90,500",
+      "optionC": "$70,500",
+      "optionD": "$60,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The loan is taken from the cash value first, leaving $28,500. At $475 per $1,000, that buys $60,000 of paid-up coverage. Ignoring the loan gives $80,000, and taking the loan from that face amount instead gives $70,500."
     }
   },
   {
@@ -921,7 +1167,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-PROV-023",
-      "sourceQuestionId": "LH-PROV-023"
+      "sourceQuestionId": "LH-PROV-023",
+      "question": "Faye chooses paid-up additions as her whole life dividend option. What does each dividend do?",
+      "optionA": "Raises the policy's face amount",
+      "optionB": "Prepays part of a future premium",
+      "optionC": "Ends premiums but lowers the face amount",
+      "optionD": "Adds one year of term coverage",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Each dividend buys a small amount of extra life insurance that is already paid for, so the face amount grows. Using dividends toward premiums and buying one-year term are separate options. Ending premiums for a lower face amount is reduced paid-up, a nonforfeiture option."
     }
   },
   {
@@ -929,7 +1183,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-001",
-      "sourceQuestionId": "LH-ANN-001"
+      "sourceQuestionId": "LH-ANN-001",
+      "question": "Ana, 45, owns an annuity. Her father Luis, 70, is the annuitant, and her son, 20, is beneficiary. Whose age sets the lifetime payments?",
+      "optionA": "Ana's",
+      "optionB": "Luis's",
+      "optionC": "Her son's",
+      "optionD": "Ana's and Luis's jointly",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The annuitant's age and life expectancy are used to work out the annuity payments. Ana owns the contract and her son would receive any death benefit, but neither role sets the payments."
     }
   },
   {
@@ -937,7 +1199,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-002",
-      "sourceQuestionId": "LH-ANN-002"
+      "sourceQuestionId": "LH-ANN-002",
+      "question": "Nia, 45, is paying into a nonqualified deferred annuity and plans to start income at 65. How is the interest it earns before then treated?",
+      "optionA": "It is taxed each year as it is earned",
+      "optionB": "It is paid out to her every year",
+      "optionC": "It is tax-free, even when paid out",
+      "optionD": "It builds up with no current tax",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The years between the first premium and the first income payment are the accumulation period. Money builds up tax-deferred then, and the earnings are taxed later when paid out."
     }
   },
   {
@@ -945,7 +1215,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-003",
-      "sourceQuestionId": "LH-ANN-003"
+      "sourceQuestionId": "LH-ANN-003",
+      "question": "Vi, 66, buys a single premium immediate annuity on March 1, 2027. What is the latest date her payments can begin?",
+      "optionA": "March 1, 2028",
+      "optionB": "April 1, 2027",
+      "optionC": "When she turns 70",
+      "optionD": "Any later date she chooses",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "An immediate annuity is bought with a single premium and starts paying no later than one year after purchase. Payments may begin sooner, such as the next month. An annuity that lets income wait for many years is a deferred annuity."
     }
   },
   {
@@ -953,7 +1231,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-004",
-      "sourceQuestionId": "LH-ANN-004"
+      "sourceQuestionId": "LH-ANN-004",
+      "question": "Kay is a Utah producer with a life license and no securities license. Which annuity can she not sell?",
+      "optionA": "An indexed annuity tied to the S&P 500",
+      "optionB": "An immediate annuity with fixed payments",
+      "optionC": "A variable annuity invested only in bonds",
+      "optionD": "A deferred annuity with a first-year bonus rate",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "In Utah a producer needs FINRA licensure for variable contracts, including variable annuities, whatever they are invested in. An indexed annuity is a type of fixed annuity, even though its returns follow a market index."
     }
   },
   {
@@ -969,7 +1255,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-006",
-      "sourceQuestionId": "LH-ANN-006"
+      "sourceQuestionId": "LH-ANN-006",
+      "question": "Ann and Bob each chose life income with a 10-year period certain. Ann dies after 4 years of payments, Bob after 14. What do their beneficiaries receive?",
+      "optionA": "Ann's gets 10 more years; Bob's gets nothing",
+      "optionB": "Ann's gets 10 more years; Bob's gets 10",
+      "optionC": "Ann's gets 6 more years; Bob's gets nothing",
+      "optionD": "Ann's gets 6 more years; Bob's gets 10",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The 10 guaranteed years run from the start of payments, not from the death. Ann's beneficiary receives the 6 years that remain. Bob outlived the guarantee, so his payments end when he dies."
     }
   },
   {
@@ -1025,7 +1319,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-013",
-      "sourceQuestionId": "LH-ANN-013"
+      "sourceQuestionId": "LH-ANN-013",
+      "question": "An owner paid $40,000 in premiums and surrenders a whole life policy for $55,000. How much is taxable?",
+      "optionA": "$55,000 as ordinary income",
+      "optionB": "$15,000 as long-term capital gain",
+      "optionC": "$55,000 as long-term capital gain",
+      "optionD": "$15,000 as ordinary income",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "At surrender, only the gain above the premiums paid is taxed: $55,000 - $40,000 = $15,000. The IRS treats that gain as ordinary income, not as a capital gain."
     }
   },
   {
@@ -1049,7 +1351,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-019",
-      "sourceQuestionId": "LH-ANN-019"
+      "sourceQuestionId": "LH-ANN-019",
+      "question": "A 45-year-old leaving her job takes a $50,000 401(k) distribution payable to herself, planning a rollover. What happens?",
+      "optionA": "Nothing is withheld if she redeposits within 60 days",
+      "optionB": "$10,000 is withheld; she has 60 days",
+      "optionC": "$10,000 is withheld; she has 90 days",
+      "optionD": "Nothing is withheld; she has 90 days",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The plan must withhold 20% of a rollover distribution paid to her ($50,000 x 20% = $10,000), even if she plans a rollover. She has 60 days to redeposit, and must use other funds to replace the $10,000 if she wants to roll over the full amount. A direct rollover to an IRA or new plan avoids the withholding."
     }
   },
   {
@@ -1074,7 +1384,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HLTH-002",
-      "sourceQuestionId": "LH-HLTH-002"
+      "sourceQuestionId": "LH-HLTH-002",
+      "question": "Leo's employer pays 60% of his disability income premiums and does not count that as his pay. Leo pays 40% with after-tax money. He is disabled and receives $2,000 a month. How much is federally taxable each month?",
+      "optionA": "$1,200",
+      "optionB": "$2,000",
+      "optionC": "$0",
+      "optionD": "$800",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Only the share of the benefit that comes from the employer's untaxed premiums is income: 60% of $2,000 is $1,200. If Leo had paid the whole premium with after-tax money, none of it would be taxed."
     }
   },
   {
@@ -1122,7 +1440,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HLTH-009",
-      "sourceQuestionId": "LH-HLTH-009"
+      "sourceQuestionId": "LH-HLTH-009",
+      "question": "A 58-year-old roofer with diabetes applies for an ACA-compliant individual major medical plan during open enrollment. Which fact may the insurer use to set her premium?",
+      "optionA": "Her age",
+      "optionB": "Her diabetes",
+      "optionC": "Her job as a roofer",
+      "optionD": "Her hospital bills last year",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "For any one ACA individual plan, the premium may vary only by age, tobacco use, location and whether it covers an individual or a family. Health, past claims and occupation are not on the list, and the insurer may not exclude her preexisting condition."
     }
   },
   {
@@ -1130,7 +1456,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HLTH-011",
-      "sourceQuestionId": "LH-HLTH-011"
+      "sourceQuestionId": "LH-HLTH-011",
+      "question": "A disability insurer raises rates for every policy in Gail's class, but by contract hers cannot change. Which renewability provision does she have?",
+      "optionA": "Guaranteed renewable",
+      "optionB": "Conditionally renewable",
+      "optionC": "Optionally renewable",
+      "optionD": "Noncancelable",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Under a noncancelable policy the insurer cannot change any provision on its own, including the premium rate. A guaranteed renewable policy also stays in force, but its rates can be raised by class."
     }
   },
   {
@@ -1229,7 +1563,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HPRV-006",
-      "sourceQuestionId": "LH-HPRV-006"
+      "sourceQuestionId": "LH-HPRV-006",
+      "question": "Iris disclosed an old back injury when she bought a Utah disability policy that excludes all preexisting conditions. Three years later, the injury first disables her. What does the insurer owe?",
+      "optionA": "Nothing, because the policy excludes the injury",
+      "optionB": "Nothing, because she knew of the injury",
+      "optionC": "Full benefits, because two years have passed",
+      "optionD": "Full benefits, because she was honest about it",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Under Utah Code 31A-22-609(2), a disability that starts more than two years after issue cannot be denied as preexisting unless the policy excluded the condition by name or specific description. A blanket exclusion of all preexisting conditions does neither. Her honesty is not the test: an exclusion naming her back injury would still apply."
     }
   },
   {
@@ -1245,7 +1587,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HPRV-010",
-      "sourceQuestionId": "LH-HPRV-010"
+      "sourceQuestionId": "LH-HPRV-010",
+      "question": "Paul told a Utah disability insurer he was 45, but he was 40. He paid $400 a month; the right premium for his $2,000 monthly benefit was $320. He is now disabled. What does the policy pay each month?",
+      "optionA": "$2,000, with no refund",
+      "optionB": "$1,600, with a refund",
+      "optionC": "$2,500, with no refund",
+      "optionD": "$2,000, with a refund",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "When age is misstated, Utah law pays what the premium paid would have bought at the correct age. That can raise a benefit as well as cut it. At 40, $320 buys $2,000 a month, so $400 buys $2,500. The extra premium goes into the larger benefit and is not handed back."
     }
   },
   {
@@ -1261,7 +1611,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HPRV-019",
-      "sourceQuestionId": "LH-HPRV-019"
+      "sourceQuestionId": "LH-HPRV-019",
+      "question": "Which of the following is required of individual and group major medical plans under the Affordable Care Act?",
+      "optionA": "Dependent coverage until at least age 30",
+      "optionB": "Preexisting condition cover after a 12-month wait",
+      "optionC": "No lifetime limits on essential benefits",
+      "optionD": "Premiums that ignore tobacco use",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Individual and group plans may not set a lifetime dollar limit on essential health benefits. Plans that cover children must do so until age 26, not 30. Preexisting condition exclusions are banned outright, not limited to 12 months. Individual and small group premiums may be higher for tobacco use."
     }
   },
   {
@@ -1286,7 +1644,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-001",
-      "sourceQuestionId": "LH-HTYP-001"
+      "sourceQuestionId": "LH-HTYP-001",
+      "question": "Raj earns $6,000 a month and has $1,400 a month of group disability cover. An insurer limits his total disability benefits to 60% of earnings. What is the most it will add?",
+      "optionA": "$3,600",
+      "optionB": "$2,200",
+      "optionC": "$4,600",
+      "optionD": "$2,760",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "The limit is 60% of $6,000, or $3,600. The $1,400 of group cover counts toward it, which leaves $2,200. Disability cover is meant to replace a portion of earned income."
     }
   },
   {
@@ -1294,7 +1660,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-002",
-      "sourceQuestionId": "LH-HTYP-002"
+      "sourceQuestionId": "LH-HTYP-002",
+      "question": "Erin's disability policy pays $3,000 a month to age 65 after a 90-day elimination period. Its recurrent disability period is six months. At 45 she returns to work after a year-long claim, but two months later the same illness disables her for four months. What does it pay for those four months?",
+      "optionA": "$0",
+      "optionB": "$3,000",
+      "optionC": "$6,000",
+      "optionD": "$12,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "A relapse from the same cause soon after recovery counts as a continuation of the first disability, so the elimination period is not served again. All four months are paid, for $12,000. Taking off another 90 days would leave only $3,000, which is the result for a new and unrelated disability."
     }
   },
   {
@@ -1318,7 +1692,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-005",
-      "sourceQuestionId": "LH-HTYP-005"
+      "sourceQuestionId": "LH-HTYP-005",
+      "question": "Dr. Poe, a dentist who owns her practice, is disabled. Which cost is a business overhead expense policy most likely to cover?",
+      "optionA": "Her usual monthly pay",
+      "optionB": "Interest on her dental chair loan",
+      "optionC": "Pay for her husband, hired last week",
+      "optionD": "Toothbrushes she buys to resell",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Overhead coverage includes interest on debt for equipment the business already owned. Policies may exclude the insured's own pay, pay for family members who were not already working there full time, and goods bought for sale."
     }
   },
   {
@@ -1326,7 +1708,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-006",
-      "sourceQuestionId": "LH-HTYP-006"
+      "sourceQuestionId": "LH-HTYP-006",
+      "question": "A firm owns a key person disability policy on Dee, an engineer it pays $9,000 a month. Dee is disabled, and the policy pays $12,000 a month. How much of that benefit belongs to the firm?",
+      "optionA": "$3,000, after Dee's pay",
+      "optionB": "$4,800, after 60% goes to Dee",
+      "optionC": "$12,000",
+      "optionD": "$0",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Key person benefits are payable to the policy's owner, here the firm, to make up for income it loses without Dee. They are not her wage replacement. That is the job of disability income insurance that covers her own earnings."
     }
   },
   {
@@ -1334,7 +1724,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-007",
-      "sourceQuestionId": "LH-HTYP-007"
+      "sourceQuestionId": "LH-HTYP-007",
+      "question": "Dr. Shah adds a future increase option to her disability policy at 32. At 38 she has a chronic illness but is not disabled. What does the option let her do?",
+      "optionA": "Buy more coverage despite her health",
+      "optionB": "Have benefits rise yearly during a claim",
+      "optionC": "Stop premiums until she recovers",
+      "optionD": "Collect part benefits if her income falls",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "The option lets an insured buy additional disability coverage at set future dates whatever her physical condition. Yearly rises during a claim come from a cost-of-living rider, and premium relief from a waiver of premium."
     }
   },
   {
@@ -1342,7 +1740,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-008",
-      "sourceQuestionId": "LH-HTYP-008"
+      "sourceQuestionId": "LH-HTYP-008",
+      "question": "Dust at Tina's plant gives her a lung disease. She first becomes too ill to work while on vacation, and workers' compensation accepts her claim. What does her nonoccupational disability policy pay?",
+      "optionA": "Full benefits once workers' compensation ends",
+      "optionB": "The gap between workers' compensation and her pay",
+      "optionC": "Nothing for this disability",
+      "optionD": "Full benefits, because she fell ill off the job",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "A nonoccupational policy does not cover disability from an injury or sickness that workers' compensation covers. What matters is that the sickness is covered there, not where she was when it stopped her working."
     }
   },
   {
@@ -1366,7 +1772,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-011",
-      "sourceQuestionId": "LH-HTYP-011"
+      "sourceQuestionId": "LH-HTYP-011",
+      "question": "The Lees can pay routine bills and a share of large ones. They fear one $300,000 illness of any kind. Which coverage fits best?",
+      "optionA": "Major medical",
+      "optionB": "Hospital indemnity",
+      "optionC": "Hospital expense",
+      "optionD": "Dread disease",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Major medical covers most types of medical expense up to a high maximum, after a deductible and with coinsurance. Hospital expense plans are limited to hospital services, hospital indemnity pays a set amount per day, and dread disease policies cover only named illnesses."
     }
   },
   {
@@ -1374,7 +1788,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-012",
-      "sourceQuestionId": "LH-HTYP-012"
+      "sourceQuestionId": "LH-HTYP-012",
+      "question": "Lisa's plan has a $1,000 deductible and 80/20 coinsurance. She has already paid $400 toward the deductible. What does she pay on a new $3,600 covered bill?",
+      "optionA": "$720",
+      "optionB": "$1,520",
+      "optionC": "$1,200",
+      "optionD": "$1,320",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Lisa first pays the $600 left on her deductible. She then pays 20% of the remaining $3,000, which is another $600, for a total of $1,200. Charging the full $1,000 deductible again would ignore the $400 she has already paid."
     }
   },
   {
@@ -1382,7 +1804,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-013",
-      "sourceQuestionId": "LH-HTYP-013"
+      "sourceQuestionId": "LH-HTYP-013",
+      "question": "Joe's plan has 80/20 coinsurance and a $3,000 out-of-pocket maximum. He has already paid $1,200 this year, including his full deductible. A $40,000 covered bill arrives. What does he pay?",
+      "optionA": "$8,000",
+      "optionB": "$3,000",
+      "optionC": "$6,800",
+      "optionD": "$1,800",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "His 20% share would be $8,000, but the yearly maximum stops him at $3,000. The $1,200 he already paid counts toward it, so he pays $1,800 more and the plan pays the rest."
     }
   },
   {
@@ -1390,7 +1820,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-015",
-      "sourceQuestionId": "LH-HTYP-015"
+      "sourceQuestionId": "LH-HTYP-015",
+      "question": "Ben's hospital indemnity policy pays $200 a day, starting with the third day of a stay. He stays 7 days and owes $3,000 in bills. What does it pay?",
+      "optionA": "$1,400",
+      "optionB": "$1,000",
+      "optionC": "$3,000",
+      "optionD": "$600",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Days 3 through 7 are 5 paid days, and 5 days at $200 is $1,000. Hospital indemnity pays its stated daily amount without regard to the actual bills, so the $3,000 does not matter."
     }
   },
   {
@@ -1438,7 +1876,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-022",
-      "sourceQuestionId": "LH-HTYP-022"
+      "sourceQuestionId": "LH-HTYP-022",
+      "question": "Two insurers sell Medicare supplement Plan G at different premiums. How do their basic benefits compare?",
+      "optionA": "They are identical",
+      "optionB": "The costlier plan has more basic benefits",
+      "optionC": "They differ by insurer and state",
+      "optionD": "Only their Plan A core benefits match",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Medigap plans are standardized, so Plan G has the same basic benefits from every insurer that sells it. The match covers the whole plan, not only the benefits it shares with Plan A. Price is the difference to compare. Massachusetts, Minnesota and Wisconsin standardize Medigap in their own way."
     }
   },
   {
@@ -1446,7 +1892,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-023",
-      "sourceQuestionId": "LH-HTYP-023"
+      "sourceQuestionId": "LH-HTYP-023",
+      "question": "Maria enrolled in Part B at 65 four months ago and now seeks a Medicare supplement. The insurer:",
+      "optionA": "May deny her for preexisting conditions",
+      "optionB": "May require a medical exam first",
+      "optionC": "Must accept her regardless of health",
+      "optionD": "Must accept her, but may charge more for her health",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "The Medigap open enrollment period lasts 6 months, starting when a person is 65 or older and has Part B. During it, an insurer cannot refuse her, use medical underwriting or charge her more because of her health. After it ends, an insurer may be able to deny her a policy because of her health."
     }
   },
   {
@@ -1462,7 +1916,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-025",
-      "sourceQuestionId": "LH-HTYP-025"
+      "sourceQuestionId": "LH-HTYP-025",
+      "question": "Walt, who is married, must spend down his assets before Medicaid will pay for his nursing home. Which step can delay his eligibility?",
+      "optionA": "Giving his wife his share of their home",
+      "optionB": "Selling his car at its market price",
+      "optionC": "Paying the nursing home from savings",
+      "optionD": "Giving each grandchild a tax-free $10,000",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Giving assets away for less than fair market value can make a person ineligible for a period, even when no gift tax is due. Moving the home to a spouse is exempt, and a market-price sale gives nothing away. Paying for care is the usual way to spend down."
     }
   },
   {
@@ -1470,7 +1932,15 @@
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HTYP-026",
-      "sourceQuestionId": "LH-HTYP-026"
+      "sourceQuestionId": "LH-HTYP-026",
+      "question": "Grace's doctor certifies today that she will need substantial help with two tasks for 120 days. Which pair meets the functional test of a tax-qualified LTC policy?",
+      "optionA": "Cooking and shopping",
+      "optionB": "Driving and paying bills",
+      "optionC": "Cleaning and taking medicine",
+      "optionD": "Bathing and dressing",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "The test is needing substantial help for at least 90 days with two or more activities of daily living: eating, toileting, transferring, bathing, dressing and continence. Cooking, driving, cleaning and managing money or medicine are not on that list."
     }
   },
   {

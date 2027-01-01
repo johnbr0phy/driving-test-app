@@ -2,6 +2,60 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "aucada",
+      "region": "AU",
+      "name": "CASA CPL Aerodynamics (Aeroplane) CADA",
+      "owner": "Civil Aviation Safety Authority",
+      "engine": "v1",
+      "siblings": [
+        "auppla",
+        "faapvt",
+        "iepplflight"
+      ],
+      "search": [
+        "CASA CADA",
+        "CPL aerodynamics",
+        "Australian commercial pilot aeroplane aerodynamics"
+      ],
+      "notDuplicate": "CADA is a separate CASA commercial aeroplane examination. Australia’s PPLA covers private flying. The Irish PPL Principles of Flight paper follows a different regulator and syllabus."
+    },
+    {
+      "id": "ab900",
+      "region": "GLOBAL",
+      "name": "Microsoft AB-900 Copilot and Agent Administration Fundamentals",
+      "owner": "Microsoft",
+      "engine": "v1",
+      "siblings": [
+        "ab650",
+        "ms700",
+        "sc900"
+      ],
+      "search": [
+        "AB-900",
+        "Microsoft 365 Copilot and Agent Administration Fundamentals",
+        "AB900"
+      ],
+      "notDuplicate": "AB-900 assesses foundational Microsoft 365 administration and Copilot governance. AB-650 is a distinct role certification and MS-700 is specific to Teams."
+    },
+    {
+      "id": "prompca",
+      "region": "GLOBAL",
+      "name": "Prometheus Certified Associate (PCA)",
+      "owner": "Cloud Native Computing Foundation and The Linux Foundation",
+      "engine": "v1",
+      "siblings": [
+        "kcna",
+        "kcsa",
+        "linuxplus"
+      ],
+      "search": [
+        "Prometheus Certified Associate",
+        "Prometheus PCA",
+        "CNCF PCA"
+      ],
+      "notDuplicate": "PCA assesses Prometheus, PromQL, telemetry and alerting. KCNA and KCSA cover broader Kubernetes concepts and security."
+    },
+    {
       "id": "ai103",
       "name": "Microsoft AI-103 Developing AI Apps and Agents on Azure",
       "owner": "Microsoft",

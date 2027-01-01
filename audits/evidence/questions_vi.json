@@ -1922,42 +1922,42 @@
       }
     },
     "TX-033": {
-      "author": "dmv-es-collector",
+      "author": "dmv-evidence-collector-dec31",
       "citations": [
-        {
-          "claim": "TxDOT stopped keeping the driver report form CR-2 in 2017 and no longer provides it.",
-          "url": "https://www.txdot.gov/data-maps/crash-reports-records.html",
-          "edition": "Current web page, read 2026-12-24",
-          "locator": "Crash reports and records, retention paragraph",
-          "quote": "TxDOT no longer has any Driver’s Crash Reports in its custodial records and no longer hosts or provides copies of the CR-2 form."
-        },
         {
           "claim": "The written report at $1,000 is made by the investigating officer.",
           "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm",
-          "edition": "Current code, read 2026-12-24",
+          "edition": "Current code, read 2027-01-01",
           "locator": "Section 550.062(a)",
           "quote": "A law enforcement officer who in the regular course of duty investigates a motor vehicle collision shall make a written report of the collision if the collision resulted in injury to or the death of a person or damage to the property of any one person to the apparent extent of $1,000 or more."
         },
         {
-          "claim": "The driver report section is a former section.",
+          "claim": "The officer files it within 10 days.",
           "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm",
-          "edition": "Current code, read 2026-12-24",
-          "locator": "Section 550.065(a)(1)(B)",
-          "quote": "former Section 550.061 or 601.004 before September 1, 2017"
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 550.062(b)",
+          "quote": "must be filed electronically with the department not later than the 10th day after the date of the collision."
         },
         {
-          "claim": "The officer reports to TxDOT within 10 days.",
-          "url": "https://www.txdot.gov/data-maps/crash-reports-records.html",
-          "edition": "Current web page, read 2026-12-24",
-          "locator": "Crash reports and records",
-          "quote": "to submit a written report of that crash to TxDOT not later than the tenth day after the date of the crash."
+          "claim": "The department is the Texas Department of Transportation.",
+          "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm",
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 550.0601",
+          "quote": "\"department\" means the Texas Department of Transportation."
+        },
+        {
+          "claim": "The driver report section is a former section.",
+          "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm",
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 550.065(a)(1)(B)",
+          "quote": "former Section 550.061 or 601.004 before September 1, 2017"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "9d8c8c2c9c2b9860026990960c642cecaf911ffce8501bd0cda5e07c0c754a7c",
-        "reviewer": "dmv-reader-0101-2",
-        "reason": "550.062(a) and (b) put the written report on the investigating officer at $1,000 damage to one person's property, filed with TxDOT within 10 days. The driver's report section 550.061 is a former section and TxDOT no longer keeps or provides Form CR-2, so D fails; no rule puts it on insurers. Officer, 10 days, $1,000 and CR-2 statements match.",
+        "revision": "546a53bc9274e7b7300f8808f46e7ce8eb74f2836647a98f4591b23a9946cf5c",
+        "reviewer": "dmv-reader-0101-10",
+        "reason": "Read all of Texas Transportation Code chapter 550 as served 2027-01-01 (file hash matches the packet; newest amendments shown took effect September 1, 2025, and no later effective date or alternate version appears). Sec. 550.062(a) makes the officer who investigates in the regular course of duty write the report when there is injury, death or apparent damage of $1,000 or more to any one person's property; (b) has it filed with the department by the 10th day after the collision; 550.0601 names TxDOT. Over $1,000 to one person's property meets (a), so C follows and A is wrong. B: no section gives an insurer any report duty; insurers appear only in 550.023 (driver names the insurer) and 550.065 (release and redaction of reports). D: no section makes drivers file a written report with the state or within 10 days; 550.061 is no longer in the chapter and is called former in 550.065(a)(1)(B). Driver duties are to stop, give information and aid, leave a written notice on an unattended vehicle (550.024), and give immediate notice by the quickest means (550.026). 550.067 only lets a city require a driver report by ordinance; the stem gives no ordinance and that section has no 10-day term, so D is not defensible. Vietnamese: stem, four options in the same order and explanation match the English; 'từ $1,000 trở lên đối với tài sản của một người' keeps the threshold, and Sở Giao thông Vận tải Texas is TxDOT.",
         "math": "none",
         "official": true,
         "question": true,
@@ -1965,9 +1965,8 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-31",
+      "verified_on": "2027-01-01",
       "documents": {
-        "https://www.txdot.gov/data-maps/crash-reports-records.html": "efd47ef154e17b9b4fc4aa6a8d4ba90d0a8cf44cf76474c1f26bd85409197a9e",
         "https://tcss.legis.texas.gov/resources/TN/htm/TN.550.htm": "065e1a520758c0374db467d0d886feb187652d0795cf7a0c308d4dc0e0aa9b0b"
       }
     },

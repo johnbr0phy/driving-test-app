@@ -31,15 +31,10 @@ test("booking notices keep each cutoff and the source check date separate", () =
   assert.match(EXAM_FACTS.phnle.rows.find(row => row.label === "2027 PRC dates").value, /May 17–18 and November 20–21/);
 });
 
-test("held DMV corrections link to official guidance only in the affected states", () => {
-  for (const [code, languages] of Object.entries({ CA: ["en","es","vi","ko","zh"], VA: ["en","es","vi","ko","zh"], NH: ["en","es"], CO: ["en","es"] })) {
-    for (const lang of languages) {
-      const html = renderToStaticMarkup(DmvRuleChange({code, lang}));
-      assert.ok(html.includes('lang="' + lang + '"'));
-      assert.match(html, /https:\/\/[^/]+\.gov\/.*2027/);
-    }
+test("states whose 2027 answers are corrected no longer carry a warning", () => {
+  for (const code of ["CA", "VA", "NH", "CO", "TX"]) {
+    for (const lang of ["en", "es", "vi", "ko", "zh"]) assert.equal(DmvRuleChange({code, lang}), null);
   }
-  assert.equal(DmvRuleChange({code: "TX", lang: "en"}), null);
 });
 
 test("2027 application, fee and sitting changes stay scoped to the right event", () => {

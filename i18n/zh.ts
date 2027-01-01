@@ -185,6 +185,12 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    prompcaSignals: "Observability concepts",
+    prompcaFundamentals: "Prometheus fundamentals",
+    prompcaSelectors: "PromQL selectors and rates",
+    prompcaOperators: "PromQL operators and aggregation",
+    prompcaInstrumentation: "Instrumentation and exporters",
+    prompcaAlerting: "Alerting and dashboards",
     ai103Planning: "Planning and Managing Azure AI",
     ai103Agents: "Generative Apps and Agents",
     ai103Vision: "Computer Vision",

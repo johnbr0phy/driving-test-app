@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  prompca: {
+    answer:
+      "The Prometheus Certified Associate (PCA) exam covers how to collect, query and act on monitoring data. The Linux Foundation gives you 90 minutes for 60 multiple-choice questions. The passing score is 75%.",
+    rows: [
+      { label: "Questions", value: "60 multiple choice" },
+      { label: "Time limit", value: "90 minutes" },
+      { label: "Passing score", value: "75%" },
+      { label: "Delivery", value: "Online with remote proctoring" },
+    ],
+    basedOn: "the CNCF PCA curriculum and The Linux Foundation's multiple-choice exam instructions and FAQ, checked January 2027",
+    source: { name: "The Linux Foundation, Prometheus Certified Associate", url: "https://training.linuxfoundation.org/certification/prometheus-certified-associate/" },
+  },
   ai103: {
     answer:
       "AI-103 is the exam for Microsoft Certified Azure AI Apps and Agents Developer Associate. It tests how you build and manage AI applications on Azure using Python and Microsoft Foundry.",

@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["Prometheus Certified Associate", "US", "prompca"],
+  ["Prometheus PCA", "GB", "prompca"],
+  ["CNCF PCA", "US", "prompca"],
   ["AI-103", "US", "ai103"],
   ["Microsoft AI-103", "GB", "ai103"],
   ["AI103", "IN", "ai103"],

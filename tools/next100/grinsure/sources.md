@@ -98,3 +98,7 @@ not match it, and the landing says so. Checked 2026-11-07 unless noted.
 ## Official recheck for 2027
 
 - Τράπεζα της Ελλάδος, notice of 16 December 2026 (https://www.bankofgreece.gr/enimerosi/grafeio-typoy/anazhthsh-enhmerwsewn/enhmerwseis?announcement=fba362c3-f619-4bda-bc48-16e2c8034bea), certification page (https://www.bankofgreece.gr/kiries-leitourgies/epopteia/epopteia-idiwtikhs-asfalishs/eksetaseis-pistopoihshs-epaggelmatikwn-gnwsewn/) and Act 153/2/2019 on bankofgreece.gr, read 2027-01-01: new question file and study list for agents and brokers in force from 16 December 2026; still at least 60 questions and 90% to pass. 2027 exams: Heraklion 20 February, Athens 27-28 February, Ioannina 3 April, Thessaloniki 24-25 April.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Page updated 2027-01-01 to say the Bank replaced its question file for agents and brokers on 16 December 2026. The new file and the longer law list were not compared with our questions, so there is no badge.

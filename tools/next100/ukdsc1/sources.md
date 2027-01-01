@@ -55,3 +55,7 @@ Every question in this bank is original, written from the primary law, official 
 ## Official recheck for 2027
 
 - DMQ, DSC1 page, https://dmq.org.uk/qualifications/deer-stalking-qualification-1/, and https://dmq.org.uk/who-are-dmq/, fetched 2027-01-01: written 50 questions, 40 to pass; visual 20 images, 16; hygiene 40 questions, 32; safety and shooting modules. Format unchanged. DMQ's 11 members include the British Deer Society, not the Deer Initiative, so our 'run by' wording needed correcting. legislation.gov.uk returned 503, so deer law was not rechecked.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Awarding body wording corrected 2027-01-01. legislation.gov.uk was down, so the Scottish deer law questions were not rechecked and there is no badge.

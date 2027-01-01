@@ -170,3 +170,7 @@ was defensible.
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Three trapping questions added from Art. 29a BayJG, matching the syllabus text in force since January 1 2027. Source: https://www.gesetze-bayern.de/Content/Document/BayJFPO/true

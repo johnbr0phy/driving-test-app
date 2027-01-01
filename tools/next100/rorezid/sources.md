@@ -106,3 +106,7 @@ Edupedu registration article above). rezidentiat.ms.ro not reached again.
 ## Official recheck for 2027
 
 - Ministry of Health, Central Residency Commission, fetched 2027-01-01: methodology (Monitorul Oficial 840 of 5.X.2026, rezidentiat.ms.ro/20261115/20261115-metodologie-mo.pdf), 2026 medicine topic list (rezidentiat.ms.ro/20261115/tematici/rezidentiat-M-2026.pdf) and candidate instructions of the same commission hosted by UMF Cluj (cdn.umfcluj.ro/uploads/2026/11/REZIDENTIAT-2026_Instructiuni-candidati.pdf): 200 questions, 4 hours, 25% single at 4 points, 75% multiple at 5 points, 950 maximum, 60% pass rule, same bibliography. Format unchanged; the 15 November 2026 session has been held.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now says the November 15 2026 session has been held. Source: https://rezidentiat.ms.ro/20261115/20261115-metodologie-mo.pdf

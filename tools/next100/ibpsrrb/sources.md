@@ -91,3 +91,7 @@ another bank (reverse alphabet, GARDEN, MARKET, BANK/LOAN, the 360 m train, 2 : 
 ## Official recheck for 2027
 
 - 2027-01-01: IBPS, CRP RRBs-XV notification, https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf: Reasoning 40/25 minutes, Numerical 40/20 minutes, 0.25 penalty, cutoff in both tests; Main examination December 2026/January 2027. Corrigenda change only vacancies and the registration date. Format unchanged; landing Main date corrected.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Main exam window corrected to December 2026 or January 2027. Source: https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf

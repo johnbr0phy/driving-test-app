@@ -21,3 +21,7 @@ Each state's sources are in [the state notes](../../docs/cna-state-sources/).
 ## Official recheck for 2027
 
 - 2027-01-01: Credentia, 2024 NNAAP knowledge and oral examination content outline, https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline. ADL 22%, basic nursing 35%, self-care/independence 7%, emotional/mental health 8%, spiritual/cultural 2%, communication 7%, client rights 8%, legal/ethical 5%, care team 6%. Conclusion: our 61/13/26 split and 39/14/8 detail are out of date.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Mocks, training sets and the page reweighted to the 2024 NNAAP outline (daily living 22, basic nursing 35), the time corrected to 2 hours and Credentia named as the exam owner. Source: https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline

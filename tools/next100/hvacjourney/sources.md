@@ -89,3 +89,7 @@ to one of these numbers would be caught by the yearly review.
 ## Official recheck for 2027
 
 - 2027-01-01: https://codes.iccsafe.org/codes/i-codes/2027-icodes fetched 2027-01-01. ICC now lists the 2027 International Mechanical Code and 2027 International Fuel Gas Code, so our statements that 2024 is the current model code are stale. The Maryland example still matches the PSI bulletin updated 9/1/2024 (100 questions, 240 minutes, 70 percent, open book). There is no single national owner; each board adopts its own edition, so the bank can stay on the 2024 text if labelled as such.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page says the 2027 model codes are out and that these questions follow the 2024 text. Source: https://codes.iccsafe.org/codes/i-codes/2027-icodes

@@ -1040,25 +1040,25 @@ const cna: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // NNAAP outline: Physical Care 61% (ADL 14, basic nursing 39, restorative 8),
-  // Psychosocial 13% (emotional 11, spiritual/cultural 2), Role 26%
-  // (communication 8, rights 7, legal/ethical 3, team 8).
+  // NNAAP 2024 outline: Physical Care 64% (ADL 22, basic nursing 35, self-care 7),
+  // Psychosocial 10% (mental health 8, spiritual/cultural 2), Role 26%
+  // (communication 7, rights 8, legal/ethical 5, team 6).
   blueprint: {
-    activitiesDailyLiving: 8,
-    basicNursingSkills: 19,
-    restorativeSkills: 4,
-    emotionalMentalHealth: 5,
+    activitiesDailyLiving: 11,
+    basicNursingSkills: 18,
+    restorativeSkills: 3,
+    emotionalMentalHealth: 4,
     spiritualCultural: 1,
-    communication: 4,
+    communication: 3,
     clientRights: 4,
-    legalEthical: 1,
-    healthCareTeam: 4,
+    legalEthical: 3,
+    healthCareTeam: 3,
   },
   trainingSets: [
-    { setNumber: 1, id: 1101, name: "Daily Living & Restorative Skills", categories: ["activitiesDailyLiving","restorativeSkills"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 1102, name: "Basic Nursing Skills", categories: ["basicNursingSkills"], size: 76, weightLabel: "19 of 50 test questions", partNames: ["Infection Control, Safety & Emergencies", "Vital Signs, Observation & Care Procedures"] },
-    { setNumber: 3, id: 1103, name: "Psychosocial Care & Communication", categories: ["emotionalMentalHealth","spiritualCultural","communication"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 4, id: 1104, name: "Client Rights, Ethics & Teamwork", categories: ["clientRights","legalEthical","healthCareTeam"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 1, id: 1101, name: "Daily Living & Restorative Skills", categories: ["activitiesDailyLiving","restorativeSkills"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 1102, name: "Basic Nursing Skills", categories: ["basicNursingSkills"], size: 72, weightLabel: "18 of 50 test questions", partNames: ["Infection Control, Safety & Emergencies", "Vital Signs, Observation & Care Procedures"] },
+    { setNumber: 3, id: 1103, name: "Psychosocial Care & Communication", categories: ["emotionalMentalHealth","spiritualCultural","communication"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 1104, name: "Client Rights, Ethics & Teamwork", categories: ["clientRights","legalEthical","healthCareTeam"], size: 40, weightLabel: "10 of 50 test questions" },
   ],
   categoryLabels: {
     activitiesDailyLiving: "Activities of Daily Living",
@@ -1851,7 +1851,7 @@ const realestate: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Study your state's law, then schedule your exam.",
     ],
-    sourceLine: "Weighted to the Pearson VUE national salesperson outline (2025), which matches PSI's. Your state portion is separate.",
+    sourceLine: "Weighted to the Pearson VUE national salesperson outline (2025). PSI weighs some topics differently. Your state portion is separate.",
     analyticsKey: "realestate",
   },
 };
@@ -22004,7 +22004,7 @@ const accalw: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your ACCA LW exam.",
     ],
-    sourceLine: "Based on ACCA's LW Global syllabus and study guide for September 2026 to August 2027, the CISG, UNCITRAL texts and UK company legislation. Original questions; not affiliated with ACCA.",
+    sourceLine: "Based on ACCA's LW Global syllabus and study guide for September 2026 to June 2027, the CISG, UNCITRAL texts and UK company legislation. Original questions; not affiliated with ACCA.",
     analyticsKey: "accalw",
   },
 };
@@ -43690,10 +43690,10 @@ const ccaf: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // Claude Certified Architect: Foundations. Domain weights as study guides report them, checked
-  // 2026-11-06 (the official exam guide could not be read): agentic architecture 27%, Claude Code
+  // Claude Certified Architect: Foundations. Domain weights from Anthropic's exam guide version 1.2,
+  // read 2027-01-01: agentic architecture 27%, Claude Code
   // 20%, prompts and structured output 20%, tools and MCP 18%, context and reliability 15%, scaled
-  // to 50: 14/10/10/9/7. The real exam is reported as 60 scenario questions in 120 minutes with
+  // to 50: 14/10/10/9/7. The real exam has 60 scenario questions in 120 minutes with
   // 720/1000 to pass; 70% is a practice target, since a scaled score has no published percentage.
   blueprint: {
     ccafAgentic: 14,

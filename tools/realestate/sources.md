@@ -88,3 +88,7 @@ The 60 remaining echo rows predate the shortening and were left as they were.
 ## Official recheck for 2027
 
 - 2027-01-01: Pearson VUE national outline 094401 (effective March 1, 2025), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/094401.pdf: 80 scored + 5 pretest, sales items 11/9/11/16/10/9/7/7. PSI Georgia bulletin 4672 (7/1/2026): 11 areas, contracts 19%, agency 13%. Conclusion: Pearson VUE weights unchanged; our claim that PSI matches them is wrong.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page no longer says the PSI outline matches Pearson VUE, and gives PSI counts as 80 to 100. Source: https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/094401.pdf

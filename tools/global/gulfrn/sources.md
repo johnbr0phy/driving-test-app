@@ -54,3 +54,7 @@ All 200 items are original; none copied from any bank or recall collection.
 ## Official recheck for 2027
 
 - SCFHS SNLE Examination Content Guideline (September 2025 file), https://scfhs.org.sa/sites/default/files/2025-09/SNLE%20Applicant%20Guide%20.pdf, fetched 2027-01-01: 200 questions, 2 x 120 min, pass 500, weights 20/40/30/10; replaces the 2024 guide with the same figures. Qatar DHP page and nurse blueprint same day: 150 questions, 50%, 30/61/44/15. Edition name updated, no figure changed.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now names the 2025 SNLE guide. Source: https://scfhs.org.sa/sites/default/files/2025-09/SNLE%20Applicant%20Guide%20.pdf

@@ -252,7 +252,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Illinois requires permit holders under 18 to hold their permit for at least 9 months before testing.",
       "Drivers under 18 cannot drive between 10:00 PM (11:00 PM on weekends) and 6:00 AM.",
-      "All Illinois drivers must pass a vision screening at each license renewal."
+      "Illinois drivers must pass a vision screening when they renew a license in person at a DMV."
     ],
     neighboringSlugs: ["indiana", "wisconsin", "iowa", "missouri", "kentucky"],
     onlineTestInfo: ""

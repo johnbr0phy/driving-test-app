@@ -51,3 +51,7 @@ Rechecked the NCERT elementary learning outcomes on 2026-11-28 when linking exis
 ## Official recheck for 2027
 
 - 2027-01-01: VidyaGyan (Shiv Nadar Foundation), 2027-28 Main Exam District Chart, https://vidyagyan.in/sites/default/files/2026-12/Main-Exam-District-Chart-6th-and-7th-February-2027.pdf: 6 and 7 February 2027, 2-hour sessions, four sections, single choice on OMR, Class 5 level syllabus. Newer than the 2026-27 notice; landing wording needs updating.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the notice for the February 2027 main exam. Source: https://vidyagyan.in/sites/default/files/2026-12/Main-Exam-District-Chart-6th-and-7th-February-2027.pdf

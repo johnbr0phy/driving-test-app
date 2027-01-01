@@ -1292,7 +1292,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
     rows: [
       { label: "Questions", value: "Varies by state; 100 in Ohio, Indiana and Alabama" },
-      { label: "Time", value: "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana" },
+      { label: "Time", value: "Varies by state; 2 hours in Ohio, Alabama and Indiana" },
       { label: "Pass mark", value: "Set by each state; 70% in Ohio and Alabama" },
     ],
     basedOn: "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
@@ -3055,9 +3055,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Subtests", value: "Essay, English Language Skills, Reading, Mathematics" },
       { label: "Questions", value: "About 30 ELS, 30 Reading, 35 Mathematics, plus 1 essay" },
       { label: "Time", value: "40 min ELS, 55 min Reading, 1 h 40 min Mathematics, 50 min essay" },
-      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest" },
+      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest; at most 63% correct for ELS, 70% for Reading and 63% for Mathematics" },
     ],
-    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, checked December 2026",
+    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, and the Florida Department of Education score table effective January 1, 2027, checked January 2027",
     source: { name: "FTCE/FELE: General Knowledge Test (GK) (082)", url: "https://www.fl.nesinc.com/testPage.asp?test=GK" },
   },
   texescore: {
@@ -3176,13 +3176,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cble: {
     answer:
-      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in spring and fall (the next exam is May 5, 2027). References such as the HTSUS and Title 19 of the Code of Federal Regulations are available inside the exam platform, and candidates may also bring their own on paper.",
     rows: [
       { label: "Questions", value: "80 multiple choice" },
       { label: "Time", value: "4.5 hours" },
       { label: "Pass mark", value: "75%" },
-      { label: "When", value: "Twice a year, fourth Wednesday of April and October" },
-      { label: "References", value: "Approved paper references only (HTSUS, 19 CFR and CBP documents)" },
+      { label: "When", value: "Twice a year, usually the fourth Wednesday of April and October (next: May 5, 2027)" },
+      { label: "References", value: "Provided in the exam platform; your own paper copies allowed" },
     ],
     basedOn: "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
     source: { name: "CBP: Customs Broker License Exam notice of examination", url: "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination" },
@@ -4687,12 +4687,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   coc: {
     answer:
-      "The Certified Outpatient Coder (COC) exam, formerly CPC-H, is AAPC's certification exam for coders who work on the facility side of hospital outpatient departments and ambulatory surgery centers. It has 100 multiple-choice questions, at least 70 of which must be answered, in one four-hour sitting, and an overall score of 70% passes, so more than 30 wrong answers fails. Approved books are the current AMA CPT Professional Edition and current ICD-10-CM and HCPCS Level II books, and a calculator is built into the testing platform. The sections are surgery and modifiers 22 questions, ICD-10-CM 15, payment methodologies 13, CPT 13, cases 10, medical terminology 7, anatomy 7, HCPCS Level II 7, coding guidelines 3 and compliance 3. It is taken online with a live remote proctor or at a testing center.",
+      "The Certified Outpatient Coder (COC) exam, formerly CPC-H, is AAPC's certification exam for coders who work on the facility side of hospital outpatient departments and ambulatory surgery centers. It has 100 multiple-choice questions, at least 70 of which must be answered, in one four-hour sitting, and an overall score of 70% passes, so more than 30 wrong answers fails. Approved books are the AMA CPT Professional Edition and ICD-10-CM and HCPCS Level II books from the current or preceding year, and a calculator is built into the testing platform. The sections are surgery and modifiers 22 questions, ICD-10-CM 15, payment methodologies 13, CPT 13, cases 10, medical terminology 7, anatomy 7, HCPCS Level II 7, coding guidelines 3 and compliance 3. It is taken online with a live remote proctor or at a testing center.",
     rows: [
       { label: "Questions", value: "100 multiple choice, at least 70 answered" },
       { label: "Time", value: "4 hours, one sitting" },
       { label: "Pass mark", value: "70% overall" },
-      { label: "Code books", value: "CPT Professional, ICD-10-CM, HCPCS Level II (current year)" },
+      { label: "Code books", value: "CPT Professional, ICD-10-CM, HCPCS Level II (current or preceding year)" },
       { label: "Biggest section", value: "Surgery and modifiers, 22 questions" },
       { label: "Where", value: "Online with a live remote proctor or at a testing center" },
       { label: "Run by", value: "AAPC" },
@@ -4905,13 +4905,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hvacjourney: {
     answer:
-      "The HVAC or mechanical journeyman exam is the written exam a state or city gives before it licenses a journeyman to install and service heating, ventilation, air conditioning and refrigeration systems under a licensed contractor. There is no national exam: each board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code edition it has adopted, often with the Fuel Gas Code. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes with 70% to pass and covers electrical, piping, refrigeration, heating, air distribution and safety. ICC's current model code is the 2024 IMC; many boards still use the 2018 or 2021 edition.",
+      "The HVAC or mechanical journeyman exam is the written exam a state or city gives before it licenses a journeyman to install and service heating, ventilation, air conditioning and refrigeration systems under a licensed contractor. There is no national exam: each board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code edition it has adopted, often with the Fuel Gas Code. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes with 70% to pass and covers electrical, piping, refrigeration, heating, air distribution and safety. ICC's newest model code is the 2027 IMC; many boards still use the 2018, 2021 or 2024 edition, and these questions follow the 2024 text.",
     rows: [
       { label: "Questions", value: "Varies by state (Maryland HVACR Journeyman: 100)" },
       { label: "Time", value: "Varies (Maryland: 240 minutes)" },
       { label: "Passing score", value: "Varies, often 70%" },
       { label: "Format", value: "Usually open book on the adopted IMC edition" },
-      { label: "Current model code", value: "2024 International Mechanical Code and Fuel Gas Code" },
+      { label: "Model code used here", value: "2024 International Mechanical Code and Fuel Gas Code (ICC has since published 2027 editions)" },
       { label: "Given by", value: "State and city licensing boards via PSI, Prometric or ICC" },
     ],
     basedOn: "The 2024 IMC and IFGC on ICC's free public-access site and Maryland's PSI HVACR candidate bulletin (updated 9/1/2024), checked November 2026",
@@ -5294,10 +5294,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   }
 },
   osssc: {
-    answer: "OSSSC CRE-2025 advertisement IIE-120/2025-3219 covers RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS recruitment. Its Stage I written paper has 100 questions in 90 minutes: mathematics 20, general studies 20, English 20, Odia 15, computer knowledge 15 and logical reasoning 10, at minimum HSC standard. Stage II is a qualifying basic-computer practical; this is distinct from OSSC, Odisha Police and OSSSC CRE-2025(II).",
+    answer: "OSSSC CRE-2025 advertisement IIE-120/2025-3219 covered RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS recruitment. Its Stage I written paper has 100 questions in 90 minutes: mathematics 20, general studies 20, English 20, Odia 15, computer knowledge 15 and logical reasoning 10, at minimum HSC standard. Stage II is a qualifying basic-computer practical; this is distinct from OSSC, Odisha Police and OSSSC CRE-2025(II). CRE-2026, advertised on 30 December 2026, gives Junior Assistant posts a different 180-question, 3-hour paper.",
     rows: [
       { label: "Official written paper", value: "100 MCQs, 100 marks, 90 minutes" },
       { label: "Official marking", value: "+1 correct, −0.25 wrong, 0 blank; not reproduced by this practice score" },
+      { label: "CRE-2026 Junior Assistant", value: "Different paper: 180 questions, 3 hours, English 40, Odia 35, general knowledge 35, mathematics 35, computer skills 35" },
       { label: "Computer practical", value: "Stage II: 50 marks, 60 minutes, 40% qualifying; excluded here" },
       { label: "Practice scope", value: "Two 85-question English-language tests; Odia, current affairs and practical excluded" },
       { label: "Practice score", value: "Percentage correct only; no negative marking or normalization, no selection prediction" },
@@ -6404,15 +6405,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cna: {
     answer:
-      "The CNA written exam (NNAAP, used by most states) has 70 multiple-choice questions, 60 scored, in about 90 minutes, and most states pass at roughly 70%. You must also pass a separate hands-on skills evaluation. Physical care skills are 61% of the exam, psychosocial care 13% and the role of the nurse aide 26%.",
+      "The CNA written exam (NNAAP, used by most states) has 70 multiple-choice questions, 60 scored, in up to 2 hours, and most states pass at roughly 70%. You must also pass a separate hands-on skills evaluation. Physical care skills are 64% of the exam, psychosocial care 10% and the role of the nurse aide 26%.",
     rows: [
       { label: "Questions", value: "70 (60 scored)" },
-      { label: "Time", value: "About 90 minutes" },
+      { label: "Time", value: "2 hours (Credentia)" },
       { label: "Passing score", value: "About 70% in most states" },
       { label: "Also required", value: "Hands-on skills evaluation" },
     ],
-    basedOn: "the NNAAP written exam outline",
-    source: { name: "NCSBN (NNAAP)", url: "https://www.ncsbn.org" },
+    basedOn: "the 2024 NNAAP content outline published by Credentia, checked January 2027",
+    source: { name: "Credentia: 2024 NNAAP content outline", url: "https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline" },
   },
   ptcb: {
     answer:
@@ -6558,9 +6559,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   realestate: {
     answer:
-      "The real estate salesperson exam has a national portion of 80 scored questions on Pearson VUE (plus 5 unscored) and a similar count on PSI, plus a state portion of 30 to 50 questions. Most states allow 2 to 4 hours for both and pass the national portion at 70 to 75%. About 7 of the 80 national questions are pure math.",
+      "The real estate salesperson exam has a national portion of 80 scored questions on Pearson VUE (plus 5 unscored) and 80 to 100 on PSI, depending on the state, plus a state portion of 30 to 50 questions. Most states allow 2 to 4 hours for both and pass the national portion at 70 to 75%. About 7 of the 80 national questions are pure math.",
     rows: [
-      { label: "National portion", value: "80 scored questions" },
+      { label: "National portion", value: "80 scored on Pearson VUE; 80 to 100 on PSI" },
       { label: "State portion", value: "30 to 50 questions" },
       { label: "Time", value: "About 2 to 4 hours total" },
       { label: "Passing score", value: "70 to 75% (national portion)" },
@@ -7165,7 +7166,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Deer Stalking Certificate Level 1 (DSC1) is the entry qualification for stalking wild deer in Britain, run by Deer Management Qualifications (DMQ). The written assessment is 50 multiple-choice questions and you need 40 correct (80%). There is a separate 40-question large game hygiene paper, 32 correct to pass, and a practical rifle shooting test on a range and in the field.",
     rows: [
-      { label: "Who runs it", value: "Deer Management Qualifications (DMQ), with the British Deer Society and Deer Initiative" },
+      { label: "Who runs it", value: "Deer Management Qualifications (DMQ), whose members include the British Deer Society" },
       { label: "Written paper", value: "50 multiple-choice questions, 40 correct to pass (80%)" },
       { label: "Hygiene paper", value: "40 questions, 32 correct to pass" },
       { label: "Law covered", value: "Deer Act 1991 (England and Wales), Deer (Scotland) Act 1996" },
@@ -8023,7 +8024,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Biggest area", value: "Adult nursing, about 40%" },
       { label: "Set by", value: "Each Gulf health authority" },
     ],
-    basedOn: "Qatar DHP's qualifying examination page and blueprint and the SCFHS SNLE Applicant Guide (2024), checked October 2026",
+    basedOn: "Qatar DHP's qualifying examination page and blueprint and the SCFHS SNLE Examination Content Guideline (2025), checked January 2027",
     source: { name: "Qatar DHP: Qualifying Examination", url: "https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx" },
   },
   inrto: {
@@ -8515,10 +8516,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   pcoc: {
     answer:
-      "The Pleasure Craft Operator Card (PCOC) is the most common proof of competency needed to operate a recreational boat with any motor in Canada, electric trolling motors included. You earn it by passing a test of 50 multiple-choice questions with a course provider accredited by Transport Canada, scoring at least 75 percent (38 of 50). The card is valid for life. Operators under 16 have horsepower limits and no one under 16 may operate a personal watercraft.",
+      "The Pleasure Craft Operator Card (PCOC) is the most common proof of competency needed to operate a recreational boat with any motor in Canada, electric trolling motors included. You earn it by passing a multiple-choice test with a course provider accredited by Transport Canada, scoring at least 75 percent. The federal regulation sets out 36 questions, while course providers describe a test of 50. The card is valid for life. Operators under 16 have horsepower limits and no one under 16 may operate a personal watercraft.",
     rows: [
-      { label: "Questions", value: "50 multiple choice" },
-      { label: "Pass mark", value: "75% (38 of 50)" },
+      { label: "Questions", value: "36 in the federal regulation; providers describe 50" },
+      { label: "Pass mark", value: "75%" },
       { label: "Time", value: "Up to 75 minutes online, set by the provider" },
       { label: "Who needs it", value: "Operators of any motorized pleasure craft" },
       { label: "Valid for", value: "Life, no renewal" },
@@ -8526,7 +8527,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Study material", value: "Transport Canada Safe Boating Guide (TP 511E)" },
       { label: "Run by", value: "Transport Canada-accredited course providers" },
     ],
-    basedOn: "Transport Canada's proof of competency rules and the Small Vessel Regulations, checked October 2026",
+    basedOn: "Transport Canada's proof of competency rules and the Small Vessel Regulations, checked January 2027",
     source: { name: "Transport Canada: Proof of competency for recreational boaters", url: "https://tc.canada.ca/en/marine-transportation/marine-safety/proof-competency-recreational-boaters" },
   },
   cask: {
@@ -9589,18 +9590,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
 
   uppolice: {
     answer:
-      "The UP Police Constable written exam is set by the Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) for Constable Civil Police and equivalent posts. It has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours: General Knowledge 38, General Hindi 37, Numerical and Mental Ability 38, and Mental Aptitude, IQ and Reasoning 37. Guides disagree on negative marking (0.5 or 0.25 mark per wrong answer, or none); check the notification. The latest recruitment, Advt. 07/2025 for 32,679 posts, held its written exam on 8 to 10 June 2026; candidates who clear it go on to document verification and physical tests.",
+      "The UP Police Constable written exam is set by the Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) for Constable Civil Police and equivalent posts. It has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours, on General Knowledge, General Hindi, Numerical and Mental Ability, and Mental Aptitude, IQ and Reasoning. The December 2026 notice sets minimum marks of 30% (unreserved), 25% (EWS and OBC) and 20% (SC and ST) and mentions no deduction for wrong answers. It advertises 2,060 constable posts and 894 in the Special Security Force; candidates who clear it go on to document verification and physical tests.",
     rows: [
       { label: "Questions", value: "150 objective (2 marks each, 300 marks)" },
       { label: "Time", value: "2 hours" },
-      { label: "Subjects", value: "GK 38, General Hindi 37, Numerical Ability 38, Reasoning 37" },
-      { label: "Negative marking", value: "Not confirmed: guides report 0.5, 0.25 or none; check your notice" },
-      { label: "Latest exam", value: "8 to 10 June 2026 (Advt. 07/2025, 32,679 posts)" },
+      { label: "Subjects", value: "General Knowledge, General Hindi, Numerical Ability, Reasoning (no official split)" },
+      { label: "Negative marking", value: "None mentioned in the December 2026 notice" },
+      { label: "Minimum marks", value: "30% unreserved, 25% EWS and OBC, 20% SC and ST" },
+      { label: "Latest notice", value: "10 December 2026; applications to 10 January 2027" },
       { label: "Next stages", value: "Document verification and physical tests" },
       { label: "Given by", value: "UP Police Recruitment and Promotion Board (UPPRPB)" },
     ],
-    basedOn: "the UPPRPB constable recruitment of 2025 (Advt. 07/2025) as reported by exam guides, checked October 2026",
-    source: { name: "UP Police Recruitment and Promotion Board", url: "https://uppbpb.gov.in" },
+    basedOn: "the UPPRPB constable notice PRPB-B-18/2026 of 10 December 2026, checked January 2027",
+    source: { name: "UP Police Recruitment and Promotion Board", url: "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf" },
   },
 
   ibpsclerk: {
@@ -10362,17 +10364,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Language", value: "Greek" },
       { label: "Tigertest mock tests", value: "3 x 60 questions in Greek, 54 to pass" },
     ],
-    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019 on the certification of professional knowledge for insurance distribution, Law 4583/2018 and the Bank's 2026 exam schedule as reported by the insurance press, checked November 2026",
+    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019 on the certification of professional knowledge for insurance distribution, Law 4583/2018 and the Bank's notice of 16 December 2026 on the new question file for agents and brokers, checked January 2027",
     source: { name: "Bank of Greece Act 153/2/2019 (text on taxheaven, in Greek)", url: "https://www.taxheaven.gr/circulars/30155/153-2-2019" },
   },
   grsecurity: {
     answer:
-      "To work in private security in Greece you need a work permit (άδεια εργασίας) from the Hellenic Police under Law 2518/1997, and for a Category A permit (guarding, close protection, cash transport, events and port or airport screening) a vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. You first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. The exam has a theory part, a written test of 20 equivalent multiple-choice questions drawn electronically from the published list of topics, and a practical part, an oral test in groups of three before a three-member committee; both are compulsory. The final grade runs from 1 to 20 and 10 or more is a pass. The exam is in Greek. The work permit then lasts five years and is renewed at least one month before it expires.",
+      "To work in private security in Greece you need a work permit (άδεια εργασίας) from the Hellenic Police under Law 2518/1997, and for a Category A permit (guarding, close protection, cash transport, events and port or airport screening) a vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. You first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. The exam has a theory part, a written test of 20 equivalent multiple-choice questions drawn electronically from the published list of topics, and a practical part, an oral test in groups of two or three before two examiners; both are compulsory. The final grade runs from 1 to 20 and 10 or more is a pass. The exam is in Greek. The work permit then lasts five years and is renewed at least one month before it expires.",
     rows: [
       { label: "Certified by", value: "ΕΟΠΠΕΠ (Greece)" },
       { label: "Before the exam", value: "KEMEA Basic Training Programme, 105 hours" },
       { label: "Theory part", value: "20 multiple-choice questions, drawn from the published list" },
-      { label: "Practical part", value: "Oral test in groups of three before a committee" },
+      { label: "Practical part", value: "Oral test in groups of two or three before two examiners" },
       { label: "Pass mark", value: "Final grade 10 of 20 or more" },
       { label: "Language", value: "Greek" },
       { label: "Work permit", value: "Hellenic Police, valid five years" },
@@ -10510,7 +10512,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   rorezid: {
     answer:
-      "Romania's national residency entrance exam (concursul de Rezidențiat) is run by the Ministry of Health through the Central Residency Commission at six university centres: Bucharest, Cluj-Napoca, Craiova, Iasi, Targu Mures and Timisoara. The 2026 session is on Sunday 15 November 2026, with the same model and reading list as 2025. Each domain (Medicine, Dentistry, Pharmacy) sits one national multiple-choice test of 200 questions in 4 hours, in Romanian: a quarter are single-answer questions (one correct of five, 4 points) and three quarters are multiple-answer questions (two to four correct of five, 5 points), for a maximum of 950 points. Candidates learn their score on the spot. You pass with at least 60% of the highest score achieved nationally in your domain, and residency places are chosen in score order. For Medicine the syllabus covers set chapters of Kumar and Clark's Clinical Medicine, Lawrence's General Surgery and Surgical Specialties and Sinopsis de medicina.",
+      "Romania's national residency entrance exam (concursul de Rezidențiat) is run by the Ministry of Health through the Central Residency Commission at six university centres: Bucharest, Cluj-Napoca, Craiova, Iasi, Targu Mures and Timisoara. The 2026 session was held on Sunday 15 November 2026, with the same model and reading list as 2025. Each domain (Medicine, Dentistry, Pharmacy) sits one national multiple-choice test of 200 questions in 4 hours, in Romanian: a quarter are single-answer questions (one correct of five, 4 points) and three quarters are multiple-answer questions (two to four correct of five, 5 points), for a maximum of 950 points. Candidates learn their score on the spot. You pass with at least 60% of the highest score achieved nationally in your domain, and residency places are chosen in score order. For Medicine the syllabus covers set chapters of Kumar and Clark's Clinical Medicine, Lawrence's General Surgery and Surgical Specialties and Sinopsis de medicina.",
     rows: [
       { label: "Run by", value: "Ministry of Health, Central Residency Commission" },
       { label: "2026 session", value: "Sunday 15 November 2026" },
@@ -10537,7 +10539,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass valid for", value: "2 years" },
       { label: "Tigertest tests", value: "3 x 55 questions, 87% target" },
     ],
-    basedOn: "KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force in November 2026 and the KAV's category B exam requirements as quoted by driving schools, checked November 2026",
+    basedOn: "KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force on 1 January 2027 and the KAV's category B exam requirements, checked January 2027",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://www.vizsgakozpont.hu/" },
   },  hukreszmoto: {
     answer:
@@ -10551,7 +10553,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Then", value: "Handling and road riding tests" },
       { label: "Tigertest tests", value: "3 x 55 questions, 87% target" },
     ],
-    basedOn: "KAV curriculum and exam requirements for categories A2 (2020), A after A1/A2 (2023) and AM (2023), Government Decree 326/2011 Annex 7 and the KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force in November 2026, checked November 2026",
+    basedOn: "KAV curriculum and exam requirements for categories A2 (2023), A after A1/A2 (2023) and AM (2023), Government Decree 326/2011 Annex 7 and the KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force on 1 January 2027, checked January 2027",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://www.vizsgakozpont.hu/" },
   },
   hugki: {
@@ -10567,7 +10569,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Card valid for", value: "5 years, code 95 on the licence" },
       { label: "Tigertest tests", value: "4 x 40 questions, 75% target" },
     ],
-    basedOn: "the KAV-published GKI curriculum and exam requirements (in force 17 March 2025), Decree 24/2005 GKM and EU Regulations 561/2006 and 165/2014, checked November 2026",
+    basedOn: "the KAV-published GKI curriculum and exam requirements (in force 5 November 2026), Decree 24/2005 GKM and EU Regulations 561/2006 and 165/2014, checked November 2026",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://vizsgakozpont.hu/" },
   },
   huelsoseg: {
@@ -10961,7 +10963,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   iimcat: {
     answer:
-      "CAT 2026, the Common Admission Test of the Indian Institutes of Management, is a 120-minute computer-based test held on Sunday, 29 November 2026 in three sessions, convened this year by IIM Indore. It has three sections in a fixed order, Verbal Ability and Reading Comprehension, Data Interpretation and Logical Reasoning, and Quantitative Ability, with exactly 40 minutes for each and no switching between sections. A correct answer earns 3 marks; a wrong multiple-choice answer loses 1 mark, while non-MCQ questions, where you type the answer, carry no penalty. An on-screen calculator is available, CAT has no defined syllabus, and the IIMs do not publish the number of questions. The score is valid until 31 December 2027, and each IIM sets its own cut-offs and selection process.",
+      "CAT 2026, the Common Admission Test of the Indian Institutes of Management, is a 120-minute computer-based test, last held on Sunday, 29 November 2026 in three sessions and convened by IIM Indore. It has three sections in a fixed order, Verbal Ability and Reading Comprehension, Data Interpretation and Logical Reasoning, and Quantitative Ability, with exactly 40 minutes for each and no switching between sections. A correct answer earns 3 marks; a wrong multiple-choice answer loses 1 mark, while non-MCQ questions, where you type the answer, carry no penalty. An on-screen calculator is available, CAT has no defined syllabus, and the IIMs do not publish the number of questions. The score is valid until 31 December 2027, and each IIM sets its own cut-offs and selection process.",
     rows: [
       { label: "Duration", value: "120 minutes" },
       { label: "Sections", value: "VARC, DILR and QA, in a fixed order, 40 minutes each" },
@@ -11410,7 +11412,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   phnapolcom: {
     answer:
-      "The PNP Entrance Examination (PNPE) is given nationwide by the National Police Commission (NAPOLCOM), the latest confirmed sitting was on April 19, 2026, when 9,224 examinees passed it. It is an objective, multiple-choice paper with three hours allotted (8:00 to 11:00 A.M.) on four areas: general information and uprightness (the Constitution, R.A. 6975 and R.A. 8551, the criminal justice system, values), verbal reasoning, quantitative reasoning and logical reasoning. Passing confers the police eligibility needed for appointment as Patrolman or Patrolwoman. Civilian applicants must have a bachelor's degree and be 21 to 30 years old on exam day. NAPOLCOM does not publish the number of items or the passing score; guides say 70%.",
+      "The PNP Entrance Examination (PNPE) is given nationwide by the National Police Commission (NAPOLCOM), the latest confirmed sitting was on October 18, 2026, and its results are on the NAPOLCOM website. It is an objective, multiple-choice paper with three hours allotted (8:00 to 11:00 A.M.) on four areas: general information and uprightness (the Constitution, R.A. 6975 and R.A. 8551, the criminal justice system, values), verbal reasoning, quantitative reasoning and logical reasoning. Passing confers the police eligibility needed for appointment as Patrolman or Patrolwoman. Civilian applicants must have a bachelor's degree and be 21 to 30 years old on exam day. NAPOLCOM does not publish the number of items or the passing score; guides say 70%.",
     rows: [
       { label: "Run by", value: "National Police Commission (NAPOLCOM)" },
       { label: "Format", value: "Objective multiple choice" },
@@ -11422,12 +11424,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Civilian applicants", value: "Bachelor's degree, age 21 to 30 on exam day" },
       { label: "Passing gives", value: "Police eligibility for Patrolman/Patrolwoman" },
     ],
-    basedOn: "NAPOLCOM's PNP Entrance and Promotional Examinations Announcement (June 30, 2024 exam) and NAPOLCOM's April 2026 results release, checked November 2026",
+    basedOn: "NAPOLCOM's PNP Entrance and Promotional Examinations Announcement (June 30, 2024 exam) and NAPOLCOM's October 2026 results page, checked January 2027",
     source: { name: "National Police Commission", url: "https://www.napolcom.gov.ph/" },
   },
   phnat: {
     answer:
-      "The Nursing Aptitude Test (NAT) is an admission test that Philippine colleges of nursing give to applicants for the Bachelor of Science in Nursing. Each school runs its own: Central Philippine University schedules it after its college aptitude test, West Visayas State University counts it toward its admission rating, and Filamer Christian University requires it of BS Nursing applicants. There is no national syllabus, date or passing score, and each school sets its own schedule, fee and cut-off. Examinees describe four subtests: verbal ability, numerical facility, science and health information, and a mental ability test. It is not the Nurse Licensure Examination, which graduates take after the degree.",
+      "The Nursing Aptitude Test (NAT) is an admission test that Philippine colleges of nursing give to applicants for the Bachelor of Science in Nursing. Each school runs its own: Central Philippine University schedules it after its college aptitude test, West Visayas State University counts it for 40% of its admission ranking, and Filamer Christian University requires it of BS Nursing applicants. There is no national syllabus, date or passing score, and each school sets its own schedule, fee and cut-off. Examinees describe four subtests: verbal ability, numerical facility, science and health information, and a mental ability test. It is not the Nurse Licensure Examination, which graduates take after the degree.",
     rows: [
       { label: "Run by", value: "Each college of nursing (school-run, not national)" },
       { label: "For", value: "Applicants to the BS Nursing program" },
@@ -11437,8 +11439,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Schedule and fee", value: "Announced by each school each admission season" },
       { label: "Tigertest mock tests", value: "4 x 50 questions, 70% target" },
     ],
-    basedOn: "Admission advisories of Central Philippine University (SY 2026-2027), West Visayas State University and Filamer Christian University, and an examinee report of the test's four subtests, checked November 2026",
-    source: { name: "Central Philippine University College of Nursing", url: "https://cpu.edu.ph/news/cpu-college-of-nursing-announces-application-deadline-for-incoming-bsn-students-sy-2026-2027/" },
+    basedOn: "Admission advisories of Central Philippine University (SY 2027-2028), West Visayas State University and Filamer Christian University, and an examinee report of the test's four subtests, checked January 2027",
+    source: { name: "Central Philippine University College of Nursing", url: "https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/" },
   },
   afpsat: {
     answer:
@@ -11474,17 +11476,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   phinsurance: {
     answer:
-      "The Insurance Commission (IC) licensing exam for traditional life agents is the written qualifying exam a person must pass before the IC issues a license to sell traditional life insurance in the Philippines. Under the Amended Insurance Code (R.A. 10607), no one may act as an insurance agent or receive a commission without a license from the Insurance Commissioner, and applicants must pass a written examination. The life insurer you will represent registers you for the exam and endorses your license application; the IC runs it on paper and online. The IC does not publish the format on a page we could check: review guides report 50 multiple-choice and true or false items in about one hour, with 70% to pass. An agent's license is renewed every three years.",
+      "The Insurance Commission (IC) licensing exam for traditional life agents is the written qualifying exam a person must pass before the IC issues a license to sell traditional life insurance in the Philippines. Under the Amended Insurance Code (R.A. 10607), no one may act as an insurance agent or receive a commission without a license from the Insurance Commissioner, and applicants must pass a written examination. The life insurer you will represent registers you for the exam and endorses your license application; the IC runs it on computer at its Head Office and District Offices (On-Site ACE), and has also run it online. The IC does not publish the format on a page we could check: review guides report 50 multiple-choice and true or false items in about one hour, with 70% to pass. An agent's license is renewed every three years.",
     rows: [
       { label: "Run by", value: "Insurance Commission (attached to the Department of Finance)" },
       { label: "Who registers you", value: "The life insurance company you will represent" },
       { label: "Questions", value: "About 50, multiple choice and true or false (guides report)" },
       { label: "Time", value: "About 1 hour (guides report)" },
       { label: "Pass mark", value: "70% (guides report; not published by the IC)" },
-      { label: "Format", value: "Paper at IC venues or online (Online ACE)" },
+      { label: "Format", value: "On computer at IC offices (On-Site ACE) or online (Online ACE)" },
       { label: "License", value: "Renewed every 3 years (Insurance Code, Section 307)" },
     ],
-    basedOn: "Amended Insurance Code (R.A. 10607) Sections 307 and 312, and IC Circular Letters 2021-01, 2021-08 and 2024-21, checked November 2026",
+    basedOn: "Amended Insurance Code (R.A. 10607) Sections 307 and 312, and IC Circular Letters 2024-21, 2025-13 and 2026-12, checked January 2027",
     source: { name: "Republic Act No. 10607 (Lawphil)", url: "https://lawphil.net/statutes/repacts/ra2013/ra_10607_2013.html" },
   },
   phrebroker: {
@@ -11497,8 +11499,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "Average 75%, no subject below 50% (R.A. 9646 Sec. 15)" },
       { label: "Run by", value: "PRC, Professional Regulatory Board of Real Estate Service" },
     ],
-    basedOn: "the PRC exam program for the 22 April 2025 Real Estate Brokers Licensure Examination and R.A. 9646, checked November 2026",
-    source: { name: "PRC: Real Estate Brokers Licensure Examination program (April 2025)", url: "https://prc.gov.ph/sites/default/files/041025%20EXAM%20PROGRAM%20REAL%20ESTATE%20BROKERS_Rev1.pdf" },
+    basedOn: "the PRC exam program for the 16 April 2026 Real Estate Brokers Licensure Examination and R.A. 9646, checked January 2027",
+    source: { name: "PRC: Real Estate Brokers Licensure Examination program (April 2026)", url: "https://www.prc.gov.ph/sites/default/files/exam%20program%20REB%202026%20revised.pdf" },
   },
   ppsc: {
     answer:
@@ -11573,7 +11575,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Step 1 length", value: "3 hours 30 minutes (June 2025 sitting)" },
       { label: "Pass mark", value: "60% in each step, no negative marking" },
       { label: "Step 2", value: "Clinical Skills Examination, 20 OSCE stations" },
-      { label: "Next Step 1", value: "8 November 2026 (PMDC notice of 5 October 2026)" },
+      { label: "Latest Step 1", value: "8 November 2026, results declared; check pmdc.pk for the next date" },
     ],
     basedOn: "PM&DC NRE (Medical) Standards, Structure and Syllabus 2024 and PMDC press releases and notices, checked November 2026",
     source: { name: "Pakistan Medical and Dental Council", url: "https://pmdc.pk/" },
@@ -11624,7 +11626,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   zasaps: {
     answer:
-      "The South African Police Service (SAPS) recruits entry-level police trainees through advertised intakes; the 2026/2027 advertisement (reference TRA26/27) closes on 13 November 2026. Applicants must be South African citizens aged 18 to 35 at the closing date, hold a Grade 12 certificate, be proficient in English and one other official language and have no criminal convictions or pending cases. Every applicant faces fitness, psychometric and integrity testing, a medical evaluation and an interview, and vetting that includes fingerprint verification; trainees then attend a SAPS Training Academy. SAPS does not publish the number of questions, the time or a pass mark for the written assessment; guides describe literacy, numeracy and reasoning questions. Applying costs nothing. Tigertest practises the literacy, numeracy and reasoning part with four 50-question mock tests and a 70% target.",
+      "The South African Police Service (SAPS) recruits entry-level police trainees through advertised intakes; the 2026/2027 advertisement (reference TRA26/27) closed on 13 November 2026. Applicants must be South African citizens aged 18 to 35 at the closing date, hold a Grade 12 certificate, be proficient in English and one other official language and have no criminal convictions or pending cases. Every applicant faces fitness, psychometric and integrity testing, a medical evaluation and an interview, and vetting that includes fingerprint verification; trainees then attend a SAPS Training Academy. SAPS does not publish the number of questions, the time or a pass mark for the written assessment; guides describe literacy, numeracy and reasoning questions. Applying costs nothing. Tigertest practises the literacy, numeracy and reasoning part with four 50-question mock tests and a 70% target.",
     rows: [
       { label: "Run by", value: "South African Police Service (SAPS)" },
       { label: "Assessments", value: "Fitness, psychometric and integrity testing, medical, interview, vetting" },
@@ -11645,7 +11647,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Questions", value: "Set by the training centre; not published by PSIRA" },
       { label: "Pass mark", value: "Not published; 70% is Tigertest's target" },
       { label: "Grades covered", value: "E, D and C (Tigertest's grouping of the course topics)" },
-      { label: "Before registering", value: "Prescribed training at a PSIRA-accredited centre" },
+      { label: "Before registering", value: "Pre-register on ePSiRA, then prescribed training at a PSIRA-accredited centre" },
       { label: "Minimum age", value: "18" },
       { label: "Citizenship", value: "South African citizen or permanent resident" },
       { label: "Run by", value: "PSIRA-accredited training centres; registration by PSIRA" },
@@ -12647,17 +12649,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ccaf: {
     answer:
-      "Claude Certified Architect: Foundations is Anthropic's technical certification for solution architects who design and build agent systems with Claude. Anthropic says it covers Claude Code, the Claude Agent SDK, the Claude API and Model Context Protocol, and that every exam is proctored and identity-verified. Study guides report 60 scenario questions in 120 minutes with 720 out of 1,000 to pass, and five weighted domains. Tigertest could not read Anthropic's own exam guide, and guides disagree on the fee and on who can sit it, so confirm those with Anthropic.",
+      "Claude Certified Architect: Foundations is Anthropic's technical certification for solution architects who design and build agent systems with Claude. Anthropic says it covers Claude Code, the Claude Agent SDK, the Claude API and Model Context Protocol, and that every exam is proctored and identity-verified. The exam guide lists 60 scenario-based multiple-choice questions in 120 minutes, a scaled score of 720 on a 100 to 1,000 scale to pass, and five weighted domains. The fee is $125 USD, the certification is valid for 12 months, and exams are for members of the Claude Partner Network.",
     rows: [
-      { label: "Questions", value: "60 scenario questions (reported by guides)" },
-      { label: "Time", value: "120 minutes (reported by guides)" },
-      { label: "Passing score", value: "720 of 1,000, scaled (reported by guides)" },
-      { label: "Largest domain", value: "Agentic Architecture & Orchestration, 27% (reported by guides)" },
-      { label: "Fee and access", value: "Guides disagree; confirm with Anthropic" },
+      { label: "Questions", value: "60 scenario questions" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing score", value: "720 of 1,000, scaled" },
+      { label: "Largest domain", value: "Agentic Architecture & Orchestration, 27%" },
+      { label: "Fee and access", value: "$125 USD; for members of the Claude Partner Network" },
       { label: "Run by", value: "Anthropic" },
     ],
-    basedOn: "Anthropic's certification pages, plus study guides for the exam format, checked November 2026",
-    source: { name: "Anthropic Academy: Claude Certified Architect", url: "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request" },
+    basedOn: "Anthropic's certification page and exam guide version 1.2, checked January 2027",
+    source: { name: "Anthropic: Claude Certified Architect, Foundations", url: "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification" },
   },
   sfadmin: {
     answer:
@@ -13582,7 +13584,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Delivery", value: "Online, at designated regional centres" },
       { label: "Questions", value: "Not published; MCQ, short and long answer" },
       { label: "Pass mark", value: "Not published; satisfy the Board of Examiners" },
-      { label: "Next series", value: "November 2026 (results 11 December 2026), then May 2027" },
+      { label: "Next series", value: "May 2027 (results 30 June 2027)" },
     ],
     basedOn: "NCK Instructions and Schedules for 2026 and 2027 Licensure Examinations and the NCK examination page, checked November 2026",
     source: { name: "Nursing Council of Kenya: Examination", url: "https://nckenya.com/examination/" },

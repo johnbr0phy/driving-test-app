@@ -102,3 +102,7 @@ file from jkssb.nic.in itself (docs.google.com/viewer?url=...), so the text belo
 ## Official recheck for 2027
 
 - 2027-01-01: JKSSB, Advertisements 13 of 2026 (https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf) and 18 of 2026: Junior Assistant posts, 80-mark OMR test plus 20-mark type test, one-fourth negative marking, syllabus to be notified separately; syllabus notice of 23.12.2025 still 4 units of 20 in 80 minutes. Scheme unchanged; landing should mention the new advertisements.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now lists Advertisements 13 and 18 of 2026. Source: https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf

@@ -23,7 +23,7 @@ const description =
 const faqs = [
   {
     q: "What is the CAT 2026 exam pattern?",
-    a: "CAT 2026 is a 120-minute computer-based test with three sections in a fixed order: Verbal Ability and Reading Comprehension (VARC), Data Interpretation and Logical Reasoning (DILR), and Quantitative Ability (QA). Each section gets exactly 40 minutes, and you cannot switch to another section while answering one. It is held on Sunday, 29 November 2026 in three sessions, convened this year by IIM Indore. The IIMs do not publish the number of questions; Tigertest's mock tests use 24, 20 and 22, which is our model, not an official figure.",
+    a: "CAT 2026 is a 120-minute computer-based test with three sections in a fixed order: Verbal Ability and Reading Comprehension (VARC), Data Interpretation and Logical Reasoning (DILR), and Quantitative Ability (QA). Each section gets exactly 40 minutes, and you cannot switch to another section while answering one. It was held on Sunday, 29 November 2026 in three sessions, convened by IIM Indore. The IIMs do not publish the number of questions; Tigertest's mock tests use 24, 20 and 22, which is our model, not an official figure.",
   },
   {
     q: "Is there negative marking in CAT?",

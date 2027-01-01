@@ -23,15 +23,15 @@ const description =
 const faqs = [
   {
     q: "What is the UP Police Constable written exam pattern?",
-    a: "The written exam has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours: General Knowledge 38, General Hindi 37, Numerical and Mental Ability 38, and Mental Aptitude, IQ and Reasoning 37. Tigertest's mock tests have 100 questions in 80 minutes, 25 per subject, so you practise at the same 0.8 minute a question.",
+    a: "The written exam has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours, on General Knowledge, General Hindi, Numerical and Mental Ability, and Mental Aptitude, IQ and Reasoning. The board's December 2026 notice sets minimum marks of 30% for unreserved candidates, 25% for EWS and OBC, and 20% for SC and ST, and gives no split between the subjects; guides report 38, 37, 38 and 37. Tigertest's mock tests have 100 questions in 80 minutes, 25 per subject, so you practise at the same 0.8 minute a question.",
   },
   {
     q: "Is there negative marking in the UP Police Constable exam?",
-    a: "Guides disagree. Most report 0.5 mark off for each wrong answer, against 2 marks for a right one; others say 0.25 or no negative marking at all for the latest recruitment, and we could not confirm it from the board's own notice, so check your notification. Even at 0.5 off, a blind guess among four options gains a little on average, and ruling out one option makes a guess clearly worth taking. Tigertest scores percent correct without any deduction.",
+    a: "The board's notice of 10 December 2026 gives 2 marks for each correct answer and mentions no deduction for wrong ones. Some guides report 0.5 or 0.25 mark off, so check the instructions on your admit card. Even at 0.5 off, a blind guess among four options gains a little on average, and ruling out one option makes a guess clearly worth taking. Tigertest scores percent correct without any deduction.",
   },
   {
     q: "When was the latest UP Police Constable exam?",
-    a: "The Uttar Pradesh Police Recruitment and Promotion Board advertised 32,679 constable and equivalent posts on 31 December 2025 (Advt. 07/2025), and the written exam was held on 8, 9 and 10 June 2026. Check uppbpb.gov.in for the next notification and its exact pattern.",
+    a: "The Uttar Pradesh Police Recruitment and Promotion Board advertised 32,679 constable and equivalent posts on 31 December 2025 (Advt. 07/2025), and the written exam was held on 8, 9 and 10 June 2026. A new notice dated 10 December 2026 advertises 2,060 constable posts and 894 in the Special Security Force, with applications from 11 December 2026 to 10 January 2027. Check uppbpb.gov.in for the exam date.",
   },
   {
     q: "Are the General Hindi questions in Hindi?",
@@ -175,7 +175,7 @@ export default function UpPoliceLandingPage() {
                 Built on the Written Exam Pattern
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The Uttar Pradesh Police Recruitment and Promotion Board sets four subjects of almost equal weight, shown below for the full 150-question paper. Every Tigertest mock keeps that balance with 25 questions per subject. Reasoning questions are text only (no figure, Venn diagram or mirror-image items), and the Hindi passage and letter-writing questions are not modelled. Guides report that wrong answers may cost marks in the real exam, so practise deciding when a guess is worth it.
+                The Uttar Pradesh Police Recruitment and Promotion Board sets four subjects for the full 150-question paper. Its notice gives no split between them; the counts below are those guides report. Every Tigertest mock keeps that balance with 25 questions per subject. Reasoning questions are text only (no figure, Venn diagram or mirror-image items), and Hindi passage questions are not modelled. The board's December 2026 notice mentions no deduction for wrong answers, but check your admit card.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

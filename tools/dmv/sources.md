@@ -394,3 +394,7 @@ Read 2026-12-29 unless noted.
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): SD-032 (stop for red lights) and SD-037 (amber, yellow or blue lights) corrected 2027-01-01 in every language. The 80 percent pass mark is official; the 25 question count was not found on an official page, so no badge.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Vision screening line corrected 2027-01-01. Our 35 questions and 28 to pass were not found on an official page, so there is no badge.

@@ -161,3 +161,7 @@ cooperative, seller's floor price) were replaced with Philippine-specific items.
 ## Official recheck for 2027
 
 - 2027-01-01: PRC 2026 program, 2027 exam schedule and R.A. 9646 Section 15 read; figures unchanged, edition newer. Source: https://www.prc.gov.ph/sites/default/files/exam%20program%20REB%202026%20revised.pdf
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated 2027-01-01 to the April 2026 PRC program. The 100, 100 and 200 item counts rest on a third-party copy of a 2011 table, so there is no badge.

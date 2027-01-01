@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on the PCOC test and what is the pass mark?",
-    a: "The current test has 50 multiple-choice questions and you need 75 percent, 38 correct answers, to pass. It replaced the older 36-question test, which some websites still describe. Online tests usually allow about 75 minutes. Each practice test here has 50 questions and uses the same 75 percent pass mark.",
+    a: "Course providers describe a test of 50 multiple-choice questions, while the federal regulation still sets out 36. Either way you need 75 percent to pass, which is 38 correct answers out of 50. Online tests usually allow about 75 minutes. Each practice test here has 50 questions and uses the same 75 percent pass mark.",
   },
   {
     q: "What does the PCOC test cover?",
@@ -156,7 +156,7 @@ export default function PcocLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Real-Length Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four practice tests of 50 questions, the length of the current test, each needing 38 correct (75%) to pass. No question appears in more than one test, and every one comes with an explanation.
+                Four practice tests of 50 questions, the length course providers describe, each needing 38 correct (75%) to pass. No question appears in more than one test, and every one comes with an explanation.
               </p>
             </div>
           </div>

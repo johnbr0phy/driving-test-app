@@ -66,3 +66,7 @@ directly). All fetched 2026-11-15.
 ## Official recheck for 2027
 
 - IIM CAT website, CAT 2026 FAQ, https://iimcat.ac.in/per/g06/pub/32842/ASM/WebPortal/1/1/XML/faq.xml, fetched 2027-01-01: 2 hour test, fixed section order, +3/-1, no negative marks on non-MCQ questions, on-screen calculator. CAT 2026 is now past (29 November 2026); no CAT 2027 notice. The press release and bulletin PDFs on cdn.digialm.com refused access, so 40 minutes per section and score validity were not re-read. Landing wording moved to the past tense.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Wording updated 2027-01-01 now that CAT 2026 has been held. The official PDFs refused access, so the 40 minutes per section could not be re-read and there is no badge.

@@ -9,7 +9,7 @@
 | Exam fee | $175 (salesperson, broker and CAM) | Bulletin "Fee"; GREC obtaining-a-license page |
 | Georgia state portion | 52 scored items: I State Laws and Rules 16, II Real Estate Practice in Georgia 21, III Finance and Closing 15 | Bulletin, "Georgia Salesperson Supplement Examination" outline |
 | National portion | PSI national salesperson outline by percent (no item count printed) | Bulletin, "National Portion Content Outline" |
-| National item count, time, pass mark | 100 scored national items, 150 minutes; 52 state items, 90 minutes; 75% on each portion | Item counts: the bulletin's sample Certification of Accuracy Statement (p. 20) shows a salesperson score of National 100, Georgia 52, total 152. Time and pass mark are not printed in the bulletin; GREC Rule 520-1-.04(3)(a) only says the passing score is set by psychometric methods. Time and 75% from course providers: Colibri, https://www.colibrirealestate.com/real-estate/georgia/exam/ ; RealEstateU, https://realestateu.com/real-estate/guides/georgia-real-estate-exam-prep |
+| National item count, time, pass mark | 152 scored items (100 national, 52 Georgia), up to 4 hours, 109 correct (72%) to pass, as GREC announced in 2019; check your PSI booking for current figures | Item counts: the bulletin's sample Certification of Accuracy Statement (p. 20) shows a salesperson score of National 100, Georgia 52, total 152. Time and pass mark are not printed in the bulletin; GREC Rule 520-1-.04(3)(a) only says the passing score is set by psychometric methods. Time and 75% from course providers: Colibri, https://grec.state.ga.us/wp-content/uploads/pdfs/About/newsarticles/2019GRECRENewsJULY.pdf ; RealEstateU, https://realestateu.com/real-estate/guides/georgia-real-estate-exam-prep |
 | Experimental items | 1 to 10 unscored items, about 10% of the form | Bulletin, "Experimental Questions" |
 | Parts scored separately | Yes (the score report subtotals each portion); the bulletin's contents list "Re-taking a Failed Portion" (the section itself is headed "Re-taking a Failed Exam"), and Florida licensees take only the Georgia portion as the "Georgia Supplement Exam" | Bulletin; GREC obtaining-a-license page (Florida resident exception) |
 | Prelicense | 75 hours (salesperson) | O.C.G.A. 43-40-8(b)(4); bulletin |
@@ -158,3 +158,7 @@ The real scored form is 100 + 52 = 152 items, over the 150 cap, so it is scaled 
 ## Official recheck for 2027
 
 - 2027-01-01: PSI Georgia bulletin 4672 (7/1/2026): $175, 75 hours, state items 16/21/15, no time or pass mark printed. GREC newsletter July 2019, https://grec.state.ga.us/wp-content/uploads/pdfs/About/newsarticles/2019GRECRENewsJULY.pdf: 152 scored (100 + 52), 4 hours, 109 of 152 (72%). Conclusion: our 75% per portion has no official source and conflicts with GREC.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Facts corrected 2027-01-01 to the only official figures found (GREC, July 2019: 152 scored, up to 4 hours, 109 correct). They are old and the PSI bulletin gives neither time nor pass mark, so there is no badge.

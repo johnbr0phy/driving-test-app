@@ -41,7 +41,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the DSC1 written test?",
-    a: "The Deer Stalking Certificate Level 1 is the entry qualification for stalking wild deer in Britain, run by Deer Management Qualifications (DMQ) with the British Deer Society and the Deer Initiative. The written assessment is multiple choice. It sits alongside a practical shooting test, a field assessment and a separate large game hygiene paper.",
+    a: "The Deer Stalking Certificate Level 1 is the entry qualification for stalking wild deer in Britain, run by Deer Management Qualifications (DMQ), whose member organisations include the British Deer Society. The written assessment is multiple choice. It sits alongside a practical shooting test, a field assessment and a separate large game hygiene paper.",
   },
   {
     q: "How many questions are on the DSC1 and what score do you need?",

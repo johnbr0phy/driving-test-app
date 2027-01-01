@@ -40,3 +40,7 @@ Second-pass review of all 200 items on 2026-11-10: no wrong keys; three wordings
 ## Official recheck for 2027
 
 - 2027-01-01: CPU 2027-2028 advisory, WVSU College of Nursing page and Filamer NAT page (February 2024) read. Source: https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the 2027-2028 admission advisory and the 40 percent ranking weight. Source: https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/

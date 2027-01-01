@@ -91,3 +91,7 @@ surgery and modifiers 11, cases 5. Pools are four times each count (200).
 ## Official recheck for 2027
 
 - AAPC, Taking the COC exam, https://www.aapc.com/certifications/coc/taking-the-coc-exam, fetched 2027-01-01: 100 questions, at least 70 answered, 4 hours, 70%, sections 7/7/3/13/3/15/7/13/22/10, unchanged. Code books may be from the preceding year, the current year or both, so our current-year-only wording needed correcting. CMS FY 2027 ICD-10-CM guidelines compared with FY 2026 by text search only, not item by item.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Code book rule updated: books from the preceding or current year are accepted. Source: https://www.aapc.com/certifications/coc/taking-the-coc-exam

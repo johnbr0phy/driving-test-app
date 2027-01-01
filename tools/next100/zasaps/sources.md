@@ -91,3 +91,7 @@ nigeria-customs, cdcfib, trcn-pqe. Thirteen items that shared a number set or a 
 ## Official recheck for 2027
 
 - 2027-01-01: 2026/2027 advertisement, police trainee page and FAQ 21 read; no newer advertisement. Source: https://www.saps.gov.za/careers/downloads/2026/trainee/Police-Trainee-Advert-2026-2027.pdf
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now says the 2026/2027 advertisement closed on November 13 2026. Source: https://www.saps.gov.za/careers/downloads/2026/trainee/Police-Trainee-Advert-2026-2027.pdf

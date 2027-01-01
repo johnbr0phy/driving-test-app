@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "Does it reproduce the preliminary or main entrance exam?",
-    a: "No. VidyaGyan has preliminary and main entrance stages. The latest accessible official subject notice, for the 2026-27 main exam, describes Class 4 to 5 language, mathematics, science, general knowledge and aptitude. We did not locate a detailed current-year blueprint. This practice develops supporting skills; the equal topic weights and 60-minute timer are Tigertest choices, not an official stage pattern.",
+    a: "No. VidyaGyan has preliminary and main entrance stages. The official notice for the 2027-28 main exam (6 and 7 February 2027) describes Class 5 level language, mathematics, science, general knowledge and aptitude, in four sections over two hours. It gives no question counts or topic weights. This practice develops supporting skills; the equal topic weights and 60-minute timer are Tigertest choices, not an official stage pattern.",
   },
   {
     q: "Is Hindi included?",
@@ -174,7 +174,7 @@ export default function VidyagyanLandingPage() {
                 Four Areas to Practise
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The latest accessible VidyaGyan subject notice names Class 4 to 5 language, mathematics, science, general knowledge and aptitude, but gives no question counts or topic weights. Each skills test here has ten questions in each of four areas; that equal split is a Tigertest choice, not an official blueprint.
+                VidyaGyan&apos;s notice for the 2027-28 main exam names Class 5 level language, mathematics, science, general knowledge and aptitude, but gives no question counts or topic weights. Each skills test here has ten questions in each of four areas; that equal split is a Tigertest choice, not an official blueprint.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

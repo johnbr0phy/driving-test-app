@@ -38,7 +38,7 @@ Q = [
  "A rain or snowfall plate under a speed limit means it applies only in that weather or on a wet surface."),
 ("This sign does not stop a car from overtaking:",
  "A bicycle", ["A slow lorry", "Another car", "A car towing a caravan"],
- "The ban does not cover a motor vehicle overtaking two-wheeled motorcycles, mopeds, bicycles, animal-drawn vehicles and handcarts, or a tram in the middle of the road."),
+ "The ban does not cover a motor vehicle overtaking two-wheeled motorcycles, mopeds, bicycles, powered scooters, animal-drawn vehicles and handcarts, or a tram, bus or trolleybus in the middle of the road."),
 ("You want to turn into a one-way street and face this sign. It means:",
  "No entry from this direction", ["No stopping at any time here", "No vehicles from either end", "Road closed for repairs"],
  "No entry marks a one-way road you must not enter from your side. The white sign with only a red border bans vehicles from both directions."),

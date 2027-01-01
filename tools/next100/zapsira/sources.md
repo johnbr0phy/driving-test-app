@@ -159,3 +159,7 @@ the documents that could be fetched directly.
 ## Official recheck for 2027
 
 - 2027-01-01: PSiRA home, training, FAQ and circular pages, the December 2025 circular and the 2021 online exam tender read. Source: https://www.psira.co.za/dmdocuments/circular/06%20January%202026%20-%20Pre-Registration%20circular%20on%20course%20reports%20approval%20updated.pdf
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Pre-registration rule added 2027-01-01. Who sets the assessment could not be confirmed on an official page, so there is no badge.

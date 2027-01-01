@@ -99,7 +99,7 @@ const jsonLd = {
           name: "Which syllabus year do these questions follow?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "They follow ACCA's LW Global syllabus for September 2026 to August 2027. ACCA's summary of syllabus changes lists no changes to LW-GLO for that year. ACCA has published a new Business Law exam for its redesigned qualification, examined from July 2027, so if you plan to sit later, check ACCA's website for the exam that applies to your date.",
+            text: "They follow ACCA's LW Global syllabus for September 2026 to June 2027. ACCA's summary of syllabus changes lists no changes to LW-GLO for that year. ACCA has published a new Business Law exam for its redesigned qualification, examined from July 2027, so if you plan to sit later, check ACCA's website for the exam that applies to your date.",
           },
         },
         {
@@ -306,7 +306,7 @@ export default function AccalwLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which syllabus year do these questions follow?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              They follow ACCA&apos;s LW Global syllabus for September 2026 to August 2027. ACCA&apos;s summary of syllabus changes lists no changes to LW-GLO for that year. ACCA has published a new Business Law exam for its redesigned qualification, examined from July 2027, so if you plan to sit later, check ACCA&apos;s website for the exam that applies to your date.
+              They follow ACCA&apos;s LW Global syllabus for September 2026 to June 2027. ACCA&apos;s summary of syllabus changes lists no changes to LW-GLO for that year. ACCA has published a new Business Law exam for its redesigned qualification, examined from July 2027, so if you plan to sit later, check ACCA&apos;s website for the exam that applies to your date.
             </p>
           </div>
           <div>

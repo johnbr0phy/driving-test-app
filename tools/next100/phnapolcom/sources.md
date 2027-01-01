@@ -179,3 +179,7 @@ afpsat was not on disk when this bank was written; the integrator should compare
 ## Official recheck for 2027
 
 - 2027-01-01: home page, exam page, October 2026 results and pages 1 to 6 of the June 2024 announcement read. Source: https://www.napolcom.gov.ph/
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The latest sitting updated to October 18 2026. Source: https://www.napolcom.gov.ph/

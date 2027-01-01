@@ -24,3 +24,7 @@ newsroom and the guideline abstracts.
 ## Official recheck for 2027
 
 - American Heart Association, newsroom pediatric and neonatal guideline release, https://newsroom.heart.org/news/updated-cpr-guidelines-released-for-pediatric-and-neonatal-emergency-care-and-resuscitation, and 2025 pediatric BLS and child choking algorithms on https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms, read 2027-01-01: two-finger infant compressions eliminated, children get 5 back blows then 5 abdominal thrusts, 30:2 single and 15:2 two rescuers, 1 breath every 2 to 3 seconds. Checked bank items match; the landing study tip needed correcting.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Infant technique and child choking lines corrected 2027-01-01 to the AHA 2025 guidelines. The 84 percent pass mark and 25 questions were not found on a public AHA page, so there is no badge.

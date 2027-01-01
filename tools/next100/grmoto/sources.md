@@ -122,3 +122,7 @@ only), and any warning-sign or sign-picture item.
 ## Official recheck for 2027
 
 - Ministerial decision Δ30/Α3/71830/2024 (Government Gazette Β' 1737, 19 March 2024, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2024/20240201737.pdf), article 22, as amended by Δ30/Α3/12668/2025 (Β' 554, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250200554.pdf) and 168561/2025 (Β' 5973, https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2025/20250205973.pdf), read 2027-01-01: first-time A1, A2 and A applicants take Questionnaire 1 (30 questions, 35 minutes) and Questionnaire 2 on motorcycles (10 questions, 15 minutes), at most one wrong answer in each; Greek, English, Albanian, Russian.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now gives the official motorcycle questionnaire (10 questions, 15 minutes, one mistake allowed), the extra car questionnaire for a first licence, and the languages. Source: https://ia37rg02wpsa01.blob.core.windows.net/fek/02/2024/20240201737.pdf

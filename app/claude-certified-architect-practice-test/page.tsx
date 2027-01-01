@@ -17,7 +17,7 @@ const title = "Claude Certified Architect Practice Test 2027 - Free CCA-F Questi
 const metaDescription =
   "Free Claude Certified Architect: Foundations practice: 200 original scenario questions on agents, Claude Code, prompts, tools and MCP, and context, four 50-question tests, every answer explained.";
 const description =
-  "Free practice for the Claude Certified Architect: Foundations exam: 200 original scenario questions written from Anthropic's public documentation across the five domains study guides report. Four 50-question practice tests, five training sets and an explanation for every answer. Not affiliated with or endorsed by Anthropic.";
+  "Free practice for the Claude Certified Architect: Foundations exam: 200 original scenario questions written from Anthropic's public documentation across the five domains in Anthropic's exam guide. Four 50-question practice tests, five training sets and an explanation for every answer. Not affiliated with or endorsed by Anthropic.";
 
 export const metadata: Metadata = {
   title,
@@ -50,15 +50,15 @@ const faqs = [
   },
   {
     q: "How many questions are on the exam and what is the passing score?",
-    a: "Study guides report 60 scenario questions in 120 minutes, with a scaled score of 720 out of 1,000 to pass. We could not read Anthropic's own exam guide, so check these with Anthropic. Each practice test here has 50 questions and a 70% practice target, which is a guide to readiness and not a conversion of the real score.",
+    a: "Anthropic's exam guide (version 1.2, December 2026) lists 60 scenario-based multiple-choice questions in 120 minutes, with a scaled score of 720 on a 100 to 1,000 scale to pass. Each exam uses 4 scenarios from a set of 6. Each practice test here has 50 questions and a 70% practice target, which is a guide to readiness and not a conversion of the real score.",
   },
   {
     q: "What does the exam cover?",
-    a: "Guides report five domains: Agentic Architecture and Orchestration 27%, Claude Code Configuration and Workflows 20%, Prompt Engineering and Structured Output 20%, Tool Design and MCP Integration 18%, and Context Management and Reliability 15%. Each practice test here keeps about the same balance.",
+    a: "Anthropic's exam guide lists five domains: Agentic Architecture and Orchestration 27%, Claude Code Configuration and Workflows 20%, Prompt Engineering and Structured Output 20%, Tool Design and MCP Integration 18%, and Context Management and Reliability 15%. Each practice test here keeps about the same balance.",
   },
   {
     q: "Who can take it and what does it cost?",
-    a: "Guides disagree. Some describe access through the Claude Partner Network and quote different fees, so Anthropic Academy is the place to confirm eligibility, price and how to book. These practice questions are free to start and open to anyone, whether or not you can sit the exam yet.",
+    a: "Anthropic says its certification exams are for members of the Claude Partner Network, which is free to join. The exam guide gives a fee of $125 USD, and the certification is valid for 12 months. You can take it in English or Japanese, online or at a Pearson test center. These practice questions are free to start and open to anyone, whether or not you can sit the exam yet.",
   },
   {
     q: "Are these real exam questions?",
@@ -155,7 +155,7 @@ export default function ClaudeArchitectLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Scored Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Four tests of 50 questions, shorter than the 60 guides report, covering all five domains with a 70% practice target. No question appears in more than one test, and every answer is explained.
+                Four tests of 50 questions, shorter than the real exam's 60, covering all five domains with a 70% practice target. No question appears in more than one test, and every answer is explained.
               </p>
             </div>
           </div>
@@ -171,7 +171,7 @@ export default function ClaudeArchitectLandingPage() {
                 Weighted to the Reported Domains
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Study guides report these five domain weights, though we could not check them against Anthropic&apos;s own exam guide. Every practice test keeps about the same balance: 14 agentic architecture, 10 Claude Code, 10 prompt engineering, 9 tools and MCP, and 7 context management questions in every 50.
+                These five domain weights come from Anthropic&apos;s own exam guide. Every practice test keeps about the same balance: 14 agentic architecture, 10 Claude Code, 10 prompt engineering, 9 tools and MCP, and 7 context management questions in every 50.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -272,7 +272,7 @@ export default function ClaudeArchitectLandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Practice for the Claude Architect Exam?</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all five reported domains.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all five exam domains.</p>
           <ExamLandingCTA dashboardHref="/claude-certified-architect/dashboard" />
         </div>
       </div>

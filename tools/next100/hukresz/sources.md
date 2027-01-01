@@ -124,3 +124,7 @@ category B general facts beyond the 3,500 kg EU definition, and anything in the 
 ## Official recheck for 2027
 
 - KRESZ, 1/1975. (II. 5.) KPM-BM decree as in force 2027-01-01 (net.jogtar.hu docid=97500001.kpm), and 682/2026. (XII. 4.) Korm. rendelet, https://njt.jog.gov.hu/jogszabaly/2026-682-20-22, fetched 2027-01-01: new 54/A to 54/C on powered scooters, 14 (1) f) and g) exceptions widened, sign 49/a added. 24/2005 GKM 14 (1): theory pass valid two years; course entry up to three months before the licence age; 326/2011 annex 7: category B from 17. KAV category B requirements (2024-10-01): 55 questions, 55 minutes, 75 points, 65 to pass. The comprehensive new KRESZ is still not in force.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the KRESZ in force on January 1 2027: a powered scooter question and the no overtaking exceptions. Source: https://njt.jog.gov.hu/jogszabaly/2026-682-20-22

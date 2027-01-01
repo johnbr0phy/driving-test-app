@@ -62,3 +62,7 @@ boating bank (`data/boating-questions.json`). Checked 2026-10-30.
 ## Official recheck for 2027
 
 - 2027-01-01: Competency of Operators of Pleasure Craft Regulations, Small Vessel Regulations (amended 2025-12-31) and the Transport Canada PCOC page and FAQ read. 75%, card for life, youth limits and equipment match; the regulation says 36 questions where we say 50.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Page corrected 2027-01-01: the regulation in force sets 36 questions while course providers describe 50. No Transport Canada page read settles which applies, so there is no badge.

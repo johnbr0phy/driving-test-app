@@ -10799,5 +10799,270 @@
       "data/ontario-psw-questions.json": "6100473ccd9e72b305fad69e62cca7490af4c93a1211fccd098d49bf841c9272",
       "app/psw-practice-test/page.tsx": "1364475e9a7e4f3c172acf440e3be4c7f6566ac9029831970137d4c50b8b5493"
     }
+  },
+  {
+    "exam": "detheorie",
+    "lang": "de",
+    "path": "/de/fuehrerschein-theorie-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.gesetze-im-internet.de/fev_2010/anlage_7.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/de-theorie-questions.json": "6d6bf64b407180a864ccad4f12058a2b9b14941869141a8e246157c5af636bd9",
+      "app/de/fuehrerschein-theorie-test/page.tsx": "d5dfe282131e79fe20ecaf99b15e59bdf3053e4eb6540284c79c54ee46a66191",
+      "lib/landings/detheorie.de.json": "e619493cfebd0af9d0e6b09c5f0159c2a99ec62a5f9aacdb47d8d1ad090c75a2"
+    }
+  },
+  {
+    "exam": "demotorrad",
+    "lang": "de",
+    "path": "/de/motorrad-fuehrerschein-theorie-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.gesetze-im-internet.de/fev_2010/anlage_7.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/de-motorrad-questions.json": "277f7615c4375a99cff8c304eb5936560cd2d1e30c47a944d8abaa6b07600800",
+      "app/de/motorrad-fuehrerschein-theorie-test/page.tsx": "e79fcda2e4029a9d33ab08034fa522bbf35191943124cdc81f0d089e89e2a76a",
+      "lib/landings/demotorrad.de.json": "1867b8c1e3f003595e5c00fda0f860ea8eccd6f33b0381d98552f907b76cbaca"
+    }
+  },
+  {
+    "exam": "attheorie",
+    "lang": "de",
+    "path": "/at/fuehrerschein-theorie-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012725",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/attheorie-questions.json": "506993b6d872584542767ea4816ff8e11c14924fc6094908d3e94a8a393962d7",
+      "app/at/fuehrerschein-theorie-test/page.tsx": "46aafd809ec1b5947aadb164bec5008c8054b3cbabf11f4826df522e35afbccd",
+      "lib/landings/attheorie.de.json": "a342ab3cf434b06613cb68e7a96db1c132a03ebe4b8e6e360cbacc543ceec82e"
+    }
+  },
+  {
+    "exam": "desbf",
+    "lang": "de",
+    "path": "/de/sportbootfuehrerschein-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.elwis.de/DE/Sportschifffahrt/Sportbootfuehrerscheine/Bewertungsschluessel/Bewertungsschluessel-node",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/de-sportbootfuehrerschein-questions.json": "97d6b5528311099bac87f159857871f0f7e0a50c1122df46c2fb62461a52cd31",
+      "app/de/sportbootfuehrerschein-test/page.tsx": "86a306159623bf8c7662e6f95f0feca089381ae1a451b1f6edff2006e77ec096",
+      "lib/landings/desbf.de.json": "14ba77fd178bad21e379c6260e999b98eb9f1198ae97e43da6582e5e1f108130"
+    }
+  },
+  {
+    "exam": "nlwft",
+    "lang": "nl",
+    "path": "/nl/wft-basis-oefenexamen",
+    "reviewed": "2027-01-01",
+    "effective": "2026-04-01",
+    "source": "https://cdfd.nl/initieel-examen-basis/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/nl-wft-basis-questions.json": "965a198eea5c1c95966878b900a447281efd650a79a63886cfd90769ded20724",
+      "app/nl/wft-basis-oefenexamen/page.tsx": "6f945d85fb91dc6e7519254c91953f4dfe0472519d6389fc95ac30187a74ace7",
+      "lib/landings/nlwft.nl.json": "9c2b5e989cf066f552af371ffe0fc62f43dca3f032691ffb53be45b356fd6235"
+    }
+  },
+  {
+    "exam": "nlwftpesz",
+    "lang": "nl",
+    "path": "/nl/wft-pe-schadeverzekering-zakelijk-oefenexamen",
+    "reviewed": "2027-01-01",
+    "effective": "2026-04-01",
+    "source": "https://cdfd.nl/pe-examen-adviseur-schadeverzekering-zakelijk/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/wft-pe-schadeverzekering-zakelijk-questions.json": "11ec540753c58ea581b84add3dc710e7bd599c8d3f2da27fe02cc0722784ee18",
+      "app/nl/wft-pe-schadeverzekering-zakelijk-oefenexamen/page.tsx": "8a654372f2fbee6be1d1aa07b5707c1e26c3acbc04f502ea0868a19daf448c80",
+      "lib/landings/nlwftpesz.nl.json": "e2c2d70443f19477046cc13223b37dcdcd6b70fce0519aae054791e14d5ae00d"
+    }
+  },
+  {
+    "exam": "nlwftsp",
+    "lang": "nl",
+    "path": "/nl/wft-schadeverzekeringen-particulier-oefenexamen",
+    "reviewed": "2027-01-01",
+    "effective": "2026-04-01",
+    "source": "https://cdfd.nl/initieel-examen-schadeverzekeringen-particulier/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/wft-schadeverzekeringen-particulier-questions.json": "310695ce84d75e14df6517c9bbfdec3edf570d3364dc3911b2dd8e65309c7306",
+      "app/nl/wft-schadeverzekeringen-particulier-oefenexamen/page.tsx": "4900fa7d6b8f005d907e25679c7ea58aff0d23d2e1965a5c98dcab11c97dddef",
+      "lib/landings/nlwftsp.nl.json": "9ae247a439d69f8293f7fd200b1d884ba5a9082f80da4502349c6d6f041a5b37"
+    }
+  },
+  {
+    "exam": "bevracht",
+    "lang": "nl",
+    "path": "/nl/theorie-examen-vrachtwagen-c-oefenen",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.vlaanderen.be/rijbewijs-c-en-d-stap-voor-stap",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/be-vrachtwagen-c-questions.json": "2d4c368b911de89b6b7011eeed86cb05e88a91c946dd52c30be87a5c71cb6905",
+      "app/nl/theorie-examen-vrachtwagen-c-oefenen/page.tsx": "215d7181109af0e4752ad81a9a845387413325f2a4e957cbd91353e977e3f2d1",
+      "lib/landings/bevracht.nl.json": "6fe8bdd99093153c1a6d6fab8077a9d517210074187900f7129d5e2545b08ac3"
+    }
+  },
+  {
+    "exam": "nolv",
+    "lang": "nb",
+    "path": "/no/loyveeksamen-varebil",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/loyveeksamen-varebil-questions.json": "c147cd73b0c811669c58f889917a1a0b15ea5479e743fdef889ff0a7488f62be",
+      "app/no/loyveeksamen-varebil/page.tsx": "3224a4589a0783a74f4ab072afb4d97be44c033be6cc66acb3a932d881c013d3",
+      "lib/landings/nolv.nb.json": "2fdae302f6a126f7a3f8a15184a0d404a2063af084e54d8d05210ccfd8779003"
+    }
+  },
+  {
+    "exam": "nold",
+    "lang": "nb",
+    "path": "/no/loyveeksamen-drosje",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/loyveeksamen-drosje-questions.json": "d772ad7bf0f3c8218a58712e2254feb7bb47056d38ba8db61d4573e4960e7895",
+      "app/no/loyveeksamen-drosje/page.tsx": "3d4aad502022e615a89864b61fd5afb11a867656f590015d42e1ca217312c7a2",
+      "lib/landings/nold.nb.json": "81163bac04c7f57790bb5ee9fb619a58c45f5aee953417965901cfe7df63a577"
+    }
+  },
+  {
+    "exam": "nojeger",
+    "lang": "nb",
+    "path": "/no/jegerproven-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/no-jegerproven-questions.json": "7d3aa5b31b1aa04b2de934fc489ef9405b9858f334cae51bc25ddccc07e5ae47",
+      "app/no/jegerproven-test/page.tsx": "6483de646853825df45cfcb1212ee9006ab5af8f05fefe2b4b03a45f99623481",
+      "lib/landings/nojeger.nb.json": "ea90b2cfeb0a05d4186ad43337bc723cb141f6173bfebab4ccfe0769c0cd1304"
+    }
+  },
+  {
+    "exam": "fihunt",
+    "lang": "fi",
+    "path": "/fi/metsastajatutkinto-harjoituskoe",
+    "reviewed": "2027-01-01",
+    "effective": "2026-01-01",
+    "source": "https://riista.fi/wp-content/uploads/2026/02/OHJE_metsastajatutkinto_2026.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/finland-hunter-exam-questions.json": "404d2b79baad826013109fdbaa37d8eeb40f8cd37bf25d73483643fd0d306d8a",
+      "app/fi/metsastajatutkinto-harjoituskoe/page.tsx": "8664ca4162888ab4dcd4ede9c653b92d8065fdeb5d89d250f7bba04da1a2112b",
+      "lib/landings/fihunt.fi.json": "aa2361488d438c98c17c4b9a001ca209ccc56fa8208f7dce1d091768631d3fe7"
+    }
+  },
+  {
+    "exam": "huvadasz",
+    "lang": "hu",
+    "path": "/hu/vadaszvizsga-teszt",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://njt.jog.gov.hu/jogszabaly/2022-19-20-7R",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hu-vadaszvizsga-questions.json": "82497e6c3aa69005c05f8a1908e97bdd63a6b5295456e3a929a827f700ca1cca",
+      "app/hu/vadaszvizsga-teszt/page.tsx": "eb152eb953eae9107266868147485154ec42ed7c64972cbe4690e1f7b2accccb",
+      "lib/landings/huvadasz.hu.json": "9b72c1ab2587c3cba31ed5248ab6281a1d8a6cbc30811b15bb20e4ba6265b570"
+    }
+  },
+  {
+    "exam": "huhajo",
+    "lang": "hu",
+    "path": "/hu/hajozasi-szabalyzat-teszt",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://vizsgakozpont.hu/hajozas/belvizi-kedvtelesi-celu-vizsgatematika-es-kerdesbank",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/huhajo-questions.json": "d129cc2dfd9670d1dd7d8925e295015a80315a68ebcb42c259a30c536c974830",
+      "app/hu/hajozasi-szabalyzat-teszt/page.tsx": "43fd3df2de69a5ba8de46fb265cf0e1eea15d9d991eff35ed0dae6cc4b16b970",
+      "lib/landings/huhajo.hu.json": "1d3c8accf5be21cf35fdfbd7aa37578113d41d8f6a8fba1015f8ed21e4ee312f"
+    }
+  },
+  {
+    "exam": "huelsoseg",
+    "lang": "hu",
+    "path": "/hu/elsosegely-vizsga-teszt",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://net.jogtar.hu/jogszabaly?docid=99200031.nm",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/hungary-first-aid-questions.json": "bd6ad99f36b8fe2205c5447936e003eb418b5078dfcd38a898e963ef8dc83d46",
+      "app/hu/elsosegely-vizsga-teszt/page.tsx": "4896ca33e7f70a5d7046a20a088ac19f01efb9cc8490a4d7751792067b2274a9",
+      "lib/landings/huelsoseg.hu.json": "8ea3168c18b5c0c6ec09fd7781bbd0c63c88b217b6bab72d9c4b4b8c499fcaa4"
+    }
+  },
+  {
+    "exam": "plteoria",
+    "lang": "pl",
+    "path": "/pl/egzamin-teoretyczny-prawo-jazdy",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://api.sejm.gov.pl/eli/acts/DU/2023/2659/text.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/pl-teoria-questions.json": "9435e59238e04c49c5323b91f15e32ea3befa922f5a2688099a4f593a087aff4",
+      "app/pl/egzamin-teoretyczny-prawo-jazdy/page.tsx": "3fd5cc5dbd44c060ac9f527ebef821a4d0c661a4e53a15ca0ca7fc6a001f12df",
+      "lib/landings/plteoria.pl.json": "8486712ca9c77463ca65f1de791fd83dc4d5b5aba9f33eb581bed9f6e2c44722"
+    }
+  },
+  {
+    "exam": "plbron",
+    "lang": "pl",
+    "path": "/pl/egzamin-na-pozwolenie-na-bron",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://api.sejm.gov.pl/eli/acts/DU/2023/1475/text.html",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/pl-bron-questions.json": "9600f415bfdea20801b9953c35dca8ce2f7d919612e17022c941a7170a10df2c",
+      "app/pl/egzamin-na-pozwolenie-na-bron/page.tsx": "a577eb1cbd3e12e170d032a6911d3f3d39408d08657d245922429ecf0ad2713f",
+      "lib/landings/plbron.pl.json": "a3d54d60768e55acbff38912996d67473d9ed9d722107743cd54e64b2b228691"
+    }
+  },
+  {
+    "exam": "rocpi",
+    "lang": "en",
+    "path": "/romania-driver-cpc-practice-test",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://www.arr.ro/Files/uploads/109-Anexele%201-8%201214-2015.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/romania-cpi-questions.json": "ebf566ada5bd88a5c5a52805a8cbee9b6f2a13f250e6bd0630df56e671e24507",
+      "app/romania-driver-cpc-practice-test/page.tsx": "8c9fa778d9ca37e0d7879deb82e4772a5f920624302445a123e12db8d96b24f1"
+    }
+  },
+  {
+    "exam": "roadmed",
+    "lang": "ro",
+    "path": "/ro/admitere-medicina-grile",
+    "reviewed": "2027-01-01",
+    "effective": "",
+    "source": "https://umfcd.ro/wp-content/uploads/2026/ADMITERE_2026/REGULAMENTUL_DE_ADMITERE/UMFCD_Regulament%20admitere%20licenta%202026_SENAT%2022.01.2026.pdf",
+    "outcome": "verified unchanged",
+    "checkedFiles": {
+      "data/romania-medicine-admission-questions.json": "0e2bcf059718477efce52e90044fe5b8bf1f82a731ba427053f18b7ca0f10991",
+      "app/ro/admitere-medicina-grile/page.tsx": "c96a03f1257a305dfa3cbc4622b4bfe7faf7c4b4ad7de7a4a42ec80a3f378026",
+      "lib/landings/roadmed.ro.json": "a9e3394f3e69de0ae68a6adedea216664192b42e34b0cbf40aaebb3166bd002f"
+    }
   }
 ]

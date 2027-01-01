@@ -125,3 +125,7 @@ English) was not opened or copied, nor any school "chestionare" site or practice
 - ARR communique confirms English theory exams for taxi and rental certificates and their
   endorsements from the 1-2 March 2025 session, in the language of the course:
   https://www.arr.ro/noutati_doc_1229_comunicat-privind-sustinerea-unor-examene-in-limba-engleza-information-about-exams-held-in-english_pg_0.htm
+
+## Official recheck for 2027
+
+- 

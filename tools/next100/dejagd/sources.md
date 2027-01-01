@@ -166,3 +166,7 @@ species and place names, with different facts. Shared facts across the syllabus 
 course book. HEG-001 (Ausschlagen mit den Hinterläufen as a Kammerschuss sign) was replaced too:
 the catalogue reads the same sign, with a crooked back, as a Weidwundschuss, so a second answer
 was defensible.
+
+## Official recheck for 2027
+
+- 

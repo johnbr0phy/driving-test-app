@@ -137,3 +137,7 @@ commercial item. The official Belgian question bank is not public.
   combined proef A 100 questions, max. 100 min, 80/100, 40/50 on one half exempts it for 3 years;
   B 8 case studies x 5, max. 80 min, 32/40; C oral 10 questions, max. 60 min, 80/100; 2 or 3
   options; sworn interpreter for other languages. All match the landing and examFacts.
+
+## Official recheck for 2027
+
+- Vlaanderen.be, Rijbewijs C en D stap voor stap (https://www.vlaanderen.be/rijbewijs-c-en-d-stap-voor-stap), be.brussels C/C1 page, GOCA brochures C-C1 and C-C1.CAP (16.11.2022) and wegcode.be news of 9 December 2026, fetched 2027-01-01: 50 questions, 50 minutes, 41; code 95 100 questions, 100 minutes, 80, cases 32 of 40 in 80 minutes, oral 80 of 100 in 60 minutes; from 1 January 2027 Flemish theory pass needed for the Flemish practical exam; new Highway Code put off to 1 January 2028. Exam unchanged.

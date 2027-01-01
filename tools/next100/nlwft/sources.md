@@ -112,3 +112,7 @@ read from https://repository.officiele-overheidspublicaties.nl/bwb/<id>/ (versio
 - Artikel 4:24a lid 3 Wft (AFM past artikel 1:75 alleen toe bij evidente misstanden) confirmed
   via the amendment text in the parliamentary record (kst-33632) and the 2021 evaluation letter.
 - Acceptgiro (abolished 2023) removed as a distractor; RIS-016, RIS-024 explanations tightened.
+
+## Official recheck for 2027
+
+- CDFD, Initieel examen Basis (https://cdfd.nl/initieel-examen-basis/), candidate brochure initial exams 2.1, toetstermen Basis from 1 April 2026 and news of 3 December 2026, fetched 2027-01-01: 42 questions, 63 points, 21 KB, 2 PG, 19 VC, 120 minutes, 68 percent, Dutch only; 2027 toetstermen in consultation, effective 1 April 2027. Unchanged until 31 March 2027.

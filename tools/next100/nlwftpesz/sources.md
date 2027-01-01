@@ -174,3 +174,7 @@ The dates below record access to the cited materials. Legal provisions use the e
 - [CCV, Certificatieschema BORG-B, versie 3.0, 2 januari 2024](https://hetccv.nl/app/uploads/2024/02/BORG-B-3.0.pdf), fetched 2026-12-18. Sections 2.3.2 and 2.3.2.2, physical security design using the BORG-A plan.
 - [CCV, Certificatieschema BORG-E, versie 3.0, 2 januari 2024](https://hetccv.nl/app/uploads/2024/02/BORG-E-3.0.pdf), fetched 2026-12-18. Sections 2.3.2 and 2.3.2.2, alarm design using the BORG-A plan.
 - [CCV, Politiekeurmerk Veilig Wonen, Handleiding Nieuwbouw 2020](https://politiekeurmerk.nl/wp-content/uploads/documents/191203-Nieuwbouw-Politiekeurmerk-Veilig-Wonen.pdf), fetched 2026-12-18. Page 7, scope of the housing burglary prevention programme.
+
+## Official recheck for 2027
+
+- CDFD, PE-examen Adviseur Schadeverzekering zakelijk (https://cdfd.nl/pe-examen-adviseur-schadeverzekering-zakelijk/), composition document 2026 and news of 3 December 2026, fetched 2027-01-01: 23 questions, 31 points, 15 KB, 8 VC, 60 minutes, 68 percent, three modules; new edition from 1 April 2027 in consultation. Unchanged until 31 March 2027.

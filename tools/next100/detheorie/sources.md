@@ -97,3 +97,7 @@ Bußgelder, Punkte, fees and the reform's new rules are not asked.
 ## Integrator note (2026-11-07)
 
 FeV Anlage 7 Nr. 1.3 (read 2026-11-06 for demotorrad) lists 14 foreign languages, while the TÜV | DEKRA page still says 12. The landing (German and English) and examFacts now say "several foreign languages" without a count.
+
+## Official recheck for 2027
+
+- BMJ gesetze-im-internet.de, FeV Anlage 7 (https://www.gesetze-im-internet.de/fev_2010/anlage_7.html), TÜV NORD theory test page, TÜV | DEKRA arge tp 21 Recherchebericht, BGBl. 2026 I Nr. 428 Art. 5 and Bundesrat KOMPAKT TOP 42 of 18 December 2026, fetched 2027-01-01: 30 questions, 110 points, 10 error points, two 5-point errors fail, 20 basic + 10 class B, guide time 45 minutes, 14 foreign languages; reform starts 1 July 2027, not in force. Unchanged. Recheck before 1 July 2027.

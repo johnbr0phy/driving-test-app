@@ -71,3 +71,7 @@ Regelverk fra [Lovdata](https://lovdata.no/) under [Norsk lisens for offentlige 
 - [Statens vegvesen, Løyveeksamen for drosje, lest 18.12.2026](https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/), fetched 2026-12-18. F014.
 - [Statens vegvesen, Ikke godkjent EU-kontroll, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/eu-kontroll/ikke-godkjent-eu-kontroll/), fetched 2026-12-18. F103.
 - [Statens vegvesen, Når kan du ta EU-kontroll?, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/eie-og-vedlikeholde/eu-kontroll/nar-kan-du-ta-eu-kontroll/), fetched 2026-12-18. F095.
+
+## Official recheck for 2027
+
+- Statens vegvesen, Løyveeksamen for drosje (https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-drosje/), plus Lovdata yrkestransportforskriften as changed by FOR-2026-12-21-3101, fetched 2027-01-01: 35 questions, 30 to pass, 60 minutes, Norwegian only; the 1 January 2027 change is fees only. Unchanged.

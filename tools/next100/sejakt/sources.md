@@ -69,3 +69,7 @@ jägarexamen a year (secondary sources).
 Not used: exact jakttider (bilaga 1, vary by county and year), dog dates in 16 § jaktförordningen
 (new wording from 2027-07-01), fees (viltvårdsavgift, älgavgift), volume limits for selling wild
 boar meat, anything from Jägarskolan or commercial apps.
+
+## Official recheck for 2027
+
+- 

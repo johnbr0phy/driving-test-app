@@ -79,3 +79,7 @@ Regelverk fra [Lovdata](https://lovdata.no/) under [Norsk lisens for offentlige 
 - [Statens vegvesen, Hvem er omfattet?, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/kjore-og-hviletid/hvem-er-omfattet/), fetched 2026-12-18. F093, F100, F107, F114.
 - [Statens vegvesen, Nasjonalt løyve for varebil, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/for-transportorer/nasjonalt-varebil-loyve/), fetched 2026-12-18. F002, F005, F007, F011, F014, F015, F017, F020, F023, F024, F025, F033, F034.
 - [Statens vegvesen, Vilkår for å få og inneha fellesskapsløyver for gods og turvogn, lest 18.12.2026](https://www.vegvesen.no/kjoretoy/yrkestransport/transportloyver-og-tillatelser/hva-er-fellesskapsloyver-for-gods-og-turvogn/vilkar-for-a-fa-og-inneha-fellesskapsloyver-for-gods-og-turvogn/), fetched 2026-12-18. F015, F017, F024, F025, F033.
+
+## Official recheck for 2027
+
+- Statens vegvesen, Løyveeksamen for varebil (https://www.vegvesen.no/forerkort/ta-forerkort/teoriprove/loyveeksamen/loyveeksamen-for-varebil/), plus Lovdata FOR-2026-12-21-3101, FOR-2026-10-02-1991, FOR-2026-11-30-2637 and FOR-2026-07-01-1458, fetched 2027-01-01: 35 questions, 30 to pass, 70 minutes; changes of 1 January 2027 do not affect the bank; driving and rest time from 2,500 kg in Norway starts 1 April 2027. Unchanged.

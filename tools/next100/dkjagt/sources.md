@@ -93,3 +93,7 @@ in words (the real test shows pictures). Checked 2026-11-06 unless noted.
 - Changed: FOR-005 (a hind usually has one calf, not "at most"), VAB-015 (wording of the
   hundefører exception), LOV-031 (deadline phrased as in § 51: senest 31. marts, digitally),
   ART-024 (stem and one distractor reworded).
+
+## Official recheck for 2027
+
+- 

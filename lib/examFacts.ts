@@ -4332,7 +4332,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Split", value: "Task 1: 10, task 2: 3, task 3: 2, task 4: 3, task 5: 7" },
       { label: "Run by", value: "Instituto Cervantes; certificate valid four years" },
     ],
-    basedOn: "the Instituto Cervantes Guía para la prueba CCSE and Manual de preparación CCSE 2026, checked November 23, 2026",
+    basedOn: "the Instituto Cervantes CCSE pages and Manual de preparación CCSE 2027, checked January 1, 2027",
     source: { name: "Instituto Cervantes: prueba CCSE", url: "https://cervantes.org/es/examenes/ccse" },
     tigertest: "200 original Spanish-language questions in eight real-length 25-question tests, split by task like the real test. Free to start. Questions have four options instead of three, and none is copied from the official manual, which candidates should also study. Model language review only.",
   },
@@ -12735,7 +12735,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   accafa: {
     answer:
-      "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA lists no syllabus change for September 2026 to August 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
+      "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA made no syllabus change for September 2026 to June 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
     rows: [
       { label: "ACCA transition", value: "The new on-demand K1 Financial Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Time", value: "2 hours" },
@@ -12744,7 +12744,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Total marks", value: "100" },
       { label: "Pass mark", value: "50%" },
       { label: "Format", value: "Computer-based, on demand" },
-      { label: "Syllabus", value: "September 2026 to August 2027 (no change from 2025-26)" },
+      { label: "Syllabus", value: "September 2026 to June 2027 (no change from 2025-26)" },
       { label: "Run by", value: "ACCA (Association of Chartered Certified Accountants)" },
     ],
     basedOn: "ACCA's FA/FFA syllabus and study guide and its 2025/26 to 2026/27 syllabus changes guidance, checked November 2026",

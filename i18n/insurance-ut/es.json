@@ -383,14 +383,6 @@
   "optionD": "Dos pólizas individuales de seguro temporal",
   "explanation": "El seguro de vida de supervivencia paga únicamente al segundo fallecimiento, cuando suele vencer el impuesto sobre el patrimonio sucesorio debido a la deducción conyugal ilimitada al primer fallecimiento, y cuesta menos que dos pólizas individuales. El seguro de vida conjunto al primer fallecimiento paga demasiado pronto."
  },
- "LHUT-TYPE-024": {
-  "question": "Un comprador de automóvil adquiere un seguro de vida de crédito a través del prestamista del concesionario. ¿Qué afirmación sobre esta cobertura es cierta?",
-  "optionA": "La familia es beneficiaria del importe que elija",
-  "optionB": "El prestamista es beneficiario y la cobertura no puede superar la deuda",
-  "optionC": "La cobertura es un seguro permanente con capital nivelado y valor en efectivo",
-  "optionD": "El comprador puede nombrar a cualquiera, hasta el doble del préstamo",
-  "explanation": "El seguro de vida de crédito suele ser un seguro temporal con capital decreciente que paga al acreedor para liquidar el préstamo, y el capital nominal no puede exceder la deuda pendiente. No tiene valor en efectivo ni paga a un beneficiario elegido por la familia."
- },
  "LHUT-UTLIF-002": {
   "question": "¿Qué período de gracia mínimo debe conceder una póliza individual de vida de Utah para una prima mensual?",
   "optionA": "30 días",
@@ -655,22 +647,6 @@
   "optionD": "El valor en efectivo deja de crecer con impuestos diferidos",
   "explanation": "Una póliza que no supera la prueba de siete pagos pasa a ser un contrato de dotación modificado (MEC). Los préstamos y retiros tributan primero sobre las ganancias (LIFO), con una penalización del 10% antes de los 59 años y medio, mientras que un préstamo de una póliza no MEC no está sujeto a impuestos. La prestación por fallecimiento sigue exenta del impuesto sobre la renta y, una vez que una póliza se convierte en MEC, conserva esa condición."
  },
- "LHUT-ANN-015": {
-  "question": "Un amigo paga $50,000 por una póliza de $500,000 sobre la vida de un asegurado y además paga $30,000 en primas. ¿Qué importe de la prestación por fallecimiento tributa?",
-  "optionA": "$0",
-  "optionB": "$450,000",
-  "optionC": "$420,000",
-  "optionD": "$500,000",
-  "explanation": "Según la regla de transferencia a cambio de valor, el comprador tributa por la prestación que excede lo pagado por la póliza más las primas posteriores: $500,000 - ($50,000 + $30,000) = $420,000. Una venta a un amigo no cumple ninguna excepción, por lo que la prestación no está exenta de impuestos."
- },
- "LHUT-ANN-016": {
-  "question": "¿Cuál de estas afirmaciones sobre el impuesto federal sobre la renta y el seguro de vida de titularidad individual suele ser correcta?",
-  "optionA": "Las primas no son deducibles y la prestación por fallecimiento está exenta del impuesto sobre la renta",
-  "optionB": "Las primas son deducibles y la prestación por fallecimiento está sujeta al impuesto sobre la renta",
-  "optionC": "Las primas son deducibles y la prestación por fallecimiento está exenta del impuesto sobre la renta",
-  "optionD": "Las primas no son deducibles y la prestación por fallecimiento está sujeta al impuesto sobre la renta",
-  "explanation": "Las primas del seguro de vida personal no son deducibles y la prestación por fallecimiento en un solo pago está exenta del impuesto sobre la renta. El beneficiario solo tributa por los intereses generados bajo una opción de liquidación."
- },
  "LHUT-ANN-017": {
   "question": "Una persona de 35 años prevé que estará en un tramo impositivo más alto durante su jubilación y desea recibir ingresos libres de impuestos entonces. ¿Qué cuenta es más adecuada?",
   "optionA": "Roth IRA",
@@ -679,14 +655,6 @@
   "optionD": "SIMPLE IRA",
   "explanation": "Las aportaciones a una Roth IRA se realizan después de impuestos y los retiros que cumplen los requisitos están totalmente exentos, lo que resulta especialmente beneficioso cuando las tasas impositivas futuras son más altas; el titular tampoco tiene distribuciones mínimas obligatorias (RMD). Una IRA tradicional ofrece una deducción ahora, pero los retiros tributan después a la tasa más alta."
  },
- "LHUT-ANN-018": {
-  "question": "Una empresa de 15 empleados busca un plan financiado únicamente por aportaciones patronales a la IRA de cada trabajador. ¿Qué plan es adecuado?",
-  "optionA": "SIMPLE IRA",
-  "optionB": "Plan 403(b)",
-  "optionC": "Plan Roth 401(k)",
-  "optionD": "SEP IRA",
-  "explanation": "Una Pensión Simplificada para Empleados (SEP) se financia exclusivamente con aportaciones del empleador a las IRA de los empleados. Una SIMPLE IRA, para empleadores con 100 empleados o menos, se basa en aportaciones salariales diferidas de los empleados más una aportación obligatoria del empleador; un 403(b) está destinado a organizaciones sin fines de lucro y escuelas públicas."
- },
  "LHUT-ANN-019": {
   "question": "Una mujer de 45 años deja su empleo y recibe personalmente una distribución de $50,000 de su 401(k), con la intención de transferirla a otro plan. ¿Qué ocurre?",
   "optionA": "No se retiene nada si vuelve a depositar el dinero dentro de 60 días",
@@ -694,14 +662,6 @@
   "optionC": "Se retienen $10,000 y dispone de 90 días",
   "optionD": "No se retiene nada y dispone de 30 días",
   "explanation": "Una transferencia indirecta (rollover) desde un plan calificado conlleva una retención obligatoria del 20 % ($50,000 × 20 % = $10,000). Ella debe volver a depositar el importe dentro de 60 días, reponiendo los $10,000 retenidos con otros fondos para evitar tributar por ellos. Una transferencia directa entre fiduciarios evitaría la retención."
- },
- "LHUT-ANN-020": {
-  "question": "Una participante jubilada de un 401(k) cumple 73 años este año. Según SECURE 2.0, ¿qué afirmación es correcta?",
-  "optionA": "Sus distribuciones pasan a estar exentas del impuesto sobre la renta",
-  "optionB": "Ya no puede recibir ninguna distribución",
-  "optionC": "Debe comenzar las distribuciones mínimas obligatorias",
-  "optionD": "Debe pagar una penalización del 10 % por cada retiro",
-  "explanation": "Los planes calificados ofrecen aportaciones deducibles y crecimiento con impuestos diferidos, pero las distribuciones tributan como ingresos ordinarios y las distribuciones mínimas obligatorias (RMD) deben comenzar a los 73 años. La penalización del 10 % solo se aplica antes de los 59 años y medio, por lo que no se aplica a los 73 años."
  },
  "LHUT-UTAH-001": {
   "question": "¿Antes de qué cumpleaños prohíbe Utah que una póliza de salud termine por razón de edad la cobertura de un dependiente soltero?",
@@ -767,14 +727,6 @@
   "optionD": "Cobrarle más por su estado de salud",
   "explanation": "Los planes de gastos médicos mayores sujetos a la ACA son de emisión garantizada y no excluyen enfermedades preexistentes. La prima solo puede variar según la edad, el consumo de tabaco, la ubicación y el tamaño de la familia. No puede basarse en la salud del solicitante."
  },
- "LHUT-HLTH-010": {
-  "question": "Una persona con una cardiopatía solicita un seguro de ingresos por incapacidad. A diferencia de un plan de gastos médicos mayores sujeto a la ACA, ¿qué puede hacer la aseguradora?",
-  "optionA": "No considerar su historia médica en absoluto",
-  "optionB": "Considerar sólo la edad, el consumo de tabaco, la ubicación y el tamaño de la familia",
-  "optionC": "Ajustar la tarifa, excluir la enfermedad o denegar la cobertura",
-  "optionD": "Emitir la cobertura solo durante la inscripción abierta",
-  "explanation": "La emisión garantizada se aplica al seguro de gastos médicos mayores sujeto a la ACA. Los seguros de ingresos por incapacidad y de cuidados a largo plazo aún permiten evaluar la salud, cobrar más, excluir una enfermedad mediante una cláusula adicional o denegar la cobertura."
- },
  "LHUT-HLTH-011": {
   "question": "¿Qué disposición de renovación da al asegurado la mayor protección contra la cancelación y aumentos de prima?",
   "optionA": "Con renovación garantizada",
@@ -790,22 +742,6 @@
   "optionC": "Opcionalmente renovable",
   "optionD": "Cancelable",
   "explanation": "Las pólizas de renovación garantizada deben renovarse, pero las primas pueden aumentar para toda una clase de asegurados. Una póliza no cancelable no permitiría ningún aumento de primas."
- },
- "LHUT-HLTH-013": {
-  "question": "Una póliza de incapacidad puede no renovarse únicamente por jubilación o cese laboral, nunca por razones de salud. Es una póliza:",
-  "optionA": "Opcionalmente renovable",
-  "optionB": "Con renovación garantizada",
-  "optionC": "No cancelable",
-  "optionD": "De renovación condicional",
-  "explanation": "Una póliza de renovación condicional permite a la aseguradora rechazar la renovación solo por las condiciones previstas en el contrato, como la situación laboral, pero no por deterioro de salud. Una póliza de renovación opcional permite rechazarla por cualquier motivo en una fecha de pago de prima."
- },
- "LHUT-HLTH-014": {
-  "question": "Una aseguradora puede rechazar la renovación por cualquier motivo en cualquier fecha de vencimiento de la prima o aniversario de la póliza. ¿Qué modalidad describe esta cláusula?",
-  "optionA": "Opcionalmente renovable",
-  "optionB": "Cancelable",
-  "optionC": "De renovación condicional",
-  "optionD": "No renovable",
-  "explanation": "La renovación opcional permite a la aseguradora rechazar la renovación por cualquier motivo, pero solo en una fecha de vencimiento de la prima o aniversario de la póliza. Una póliza cancelable puede terminarse en cualquier momento con un aviso, incluso durante su vigencia."
  },
  "LHUT-HLTH-015": {
   "question": "Con un deducible de $1,000, coseguro de 80/20 y un límite de gastos de bolsillo de $5,000, ¿cuánto le cuesta al asegurado una factura cubierta de $6,000?",
@@ -863,22 +799,6 @@
   "optionD": "20 días",
   "explanation": "El Código de Utah 31A-22-614(3) permite que una póliza exija presentar por escrito la prueba de pérdida dentro de los 180 días siguientes a esta. Los 90 días de las cláusulas uniformes de la NAIC son menos de lo que Utah permite, y 20 días es el plazo mínimo para el aviso de reclamación."
  },
- "LHUT-HPRV-001": {
-  "question": "María es hospitalizada el 8 de junio sin haber pagado su prima mensual de seguro individual de salud, que vencía el 1 de junio. Su póliza está:",
-  "optionA": "Caducada, porque el período de gracia para primas mensuales es de 7 días",
-  "optionB": "Caducada, porque las pólizas de salud no tienen período de gracia",
-  "optionC": "En vigor sólo para accidentes hasta que se pague la prima",
-  "optionD": "En vigor, porque el período de gracia es de 15 días",
-  "explanation": "El Código de Utah 31A-22-607(1)(a) concede al menos 15 días de gracia para primas semanales o mensuales, por lo que la cobertura continúa hasta mediados de junio y toda prima impagada se puede deducir de la reclamación. Los 7 días corresponden a la regla semanal de la NAIC, no a la de Utah."
- },
- "LHUT-HPRV-004": {
-  "question": "Según la cláusula sobre el plazo de pago de reclamaciones, las prestaciones periódicas por incapacidad que ya se aprobaron deben pagarse:",
-  "optionA": "En una suma global cuando se recibe la prueba de pérdida",
-  "optionB": "Trimestralmente, una vez que el período de eliminación haya terminado",
-  "optionC": "Sólo después de que la discapacidad haya terminado",
-  "optionD": "Al menos mensualmente, mientras la discapacidad continúa",
-  "explanation": "Las prestaciones se pagan inmediatamente al recibirse la prueba de pérdida, salvo las prestaciones periódicas como los ingresos por incapacidad, que se pagan al menos mensualmente. Un pago único frustraría el objetivo de sustituir los ingresos de forma continua."
- },
  "LHUT-HPRV-006": {
   "question": "Tres años después de emitir una póliza, la aseguradora descubre una declaración incorrecta no intencional. Según la cláusula de límite temporal a ciertas defensas, ¿qué puede hacer?",
   "optionA": "Puede rescindir la póliza y devolver las primas",
@@ -886,22 +806,6 @@
   "optionC": "No puede anular la póliza ni rechazar reclamaciones por ese motivo",
   "optionD": "Puede cancelar la póliza con 30 días de aviso previo",
   "explanation": "Cuando la póliza ha estado vigente durante dos años, las declaraciones incorrectas de la solicitud, salvo las fraudulentas, no se pueden utilizar para anular la póliza ni rechazar una reclamación. Esta disposición funciona de manera similar a la cláusula de incontestabilidad del seguro de vida."
- },
- "LHUT-HPRV-007": {
-  "question": "En una carta, un agente renuncia a aplicar una exclusión del seguro de salud. Según la cláusula de contrato íntegro, ¿es válido ese cambio?",
-  "optionA": "Es válido porque el agente representa a la aseguradora",
-  "optionB": "Es inválido salvo que lo avale un directivo",
-  "optionC": "Es válido si el cliente firma la carta del agente",
-  "optionD": "Es inválido salvo que lo apruebe el departamento estatal de seguros",
-  "explanation": "La póliza, los endosos y la solicitud adjunta integran el contrato. Solo un directivo de la aseguradora puede aprobar un cambio, que debe constar en un endoso. Los agentes carecen de autoridad para modificar cláusulas o renunciar a aplicarlas."
- },
- "LHUT-HPRV-008": {
-  "question": "¿Cuál es una cláusula obligatoria según la Ley de Disposiciones Uniformes de Pólizas Individuales de Accidentes y Enfermedad de la NAIC?",
-  "optionA": "Examen físico y autopsia",
-  "optionB": "Ocupación ilegal",
-  "optionC": "Intoxicantes y estupefacientes",
-  "optionD": "Relación de los ingresos con los seguros",
-  "explanation": "La aseguradora puede examinar al reclamante a su propio costo mientras la reclamación está pendiente y solicitar una autopsia cuando la ley lo permita. Es una de las 12 cláusulas obligatorias, que también incluyen el cambio de beneficiario y el pago de reclamaciones. La ocupación ilegal, los intoxicantes y la relación entre ingresos y seguro son cláusulas opcionales."
  },
  "LHUT-HPRV-009": {
   "question": "Un oficinista asegurado empieza a trabajar como techador sin avisar a la aseguradora y se lesiona en un techo. ¿Qué debe hacer la aseguradora de incapacidad?",
@@ -919,30 +823,6 @@
   "optionD": "$2,667",
   "explanation": "Se ajusta la prestación según la prima correspondiente a la edad real. Como $300 / $400 = 75 %, el 75 % de $2,000 equivale a $1,500. La póliza permanece vigente con la prestación ajustada."
  },
- "LHUT-HPRV-013": {
-  "question": "Durante dos años se aplica la definición de incapacidad para la ocupación propia y después la de cualquier ocupación. En el tercer año, la Dra. Lee puede trabajar como docente. ¿Qué ocurre con sus prestaciones?",
-  "optionA": "Cesan porque puede realizar un trabajo adecuado",
-  "optionB": "Continúan porque aún no puede realizar cirugías",
-  "optionC": "Se convierten en prestaciones residuales de por vida",
-  "optionD": "Continúan por la mitad del importe original",
-  "explanation": "Después del período de ocupación propia, se aplica la definición de cualquier ocupación: un empleo para el que la asegurada sea razonablemente apta por su educación, capacitación o experiencia. Como puede ejercer la docencia, ya no se considera totalmente incapacitada, aunque no pueda realizar cirugías."
- },
- "LHUT-HPRV-014": {
-  "question": "Lou vuelve a trabajar durante 3 meses tras una lesión de espalda, pero esta vuelve a incapacitarlo. Conforme a la cláusula de incapacidad recurrente:",
-  "optionA": "Debe cumplirse un nuevo período de eliminación",
-  "optionB": "La segunda discapacidad queda excluida como preexistente",
-  "optionC": "No se aplica ningún nuevo período de eliminación",
-  "optionD": "Sólo se pagan las prestaciones parciales por discapacidad",
-  "explanation": "Una incapacidad recurrente por la misma causa dentro de un plazo determinado, a menudo 6 meses, se trata como continuación de la primera reclamación, así que no se aplica un nuevo período de eliminación. Solo se aplicaría un nuevo período de eliminación una vez transcurrido ese plazo o si se debiera a otra causa."
- },
- "LHUT-HPRV-015": {
-  "question": "Con un período inicial de carencia de 15 días y un período de eliminación de 30 días, ¿cómo se trata una enfermedad que comienza el décimo día de cobertura?",
-  "optionA": "Se cubre después del período de eliminación de 30 días",
-  "optionB": "Se cubre a partir del día 16 de cobertura",
-  "optionC": "No se cubre porque comenzó durante el período inicial de carencia",
-  "optionD": "Se cubre inmediatamente porque la carencia solo se aplica a accidentes",
-  "explanation": "El período inicial de carencia se aplica una sola vez, al comienzo de la cobertura. Las enfermedades que comienzan durante él no están cubiertas, mientras que los accidentes se cubren inmediatamente. El período de eliminación se aplica a cada incapacidad como un deducible temporal, pero solo a incapacidades cubiertas."
- },
  "LHUT-HPRV-016": {
   "question": "Tom trabaja para una empresa de 75 empleados. Tras divorciarse, su exesposa puede conservar la cobertura de COBRA durante un máximo de:",
   "optionA": "18 meses",
@@ -951,22 +831,6 @@
   "optionD": "24 meses",
   "explanation": "COBRA se aplica a empleadores con 20 empleados o más y permite 36 meses por divorcio, fallecimiento del empleado, derecho a Medicare o pérdida de la condición de dependiente. El período de 18 meses se aplica a la terminación del empleo o reducción de horas laborales, ampliable a 29 meses para un beneficiario con discapacidad; puede haber una póliza de conversión disponible dentro de los 31 días siguientes al final de COBRA."
  },
- "LHUT-HPRV-017": {
-  "question": "Rita perdió su empleo. La prima mensual de su seguro médico colectivo es de $600. Según COBRA, ¿cuánto pueden cobrarle como máximo?",
-  "optionA": "$600",
-  "optionB": "$660",
-  "optionC": "$750",
-  "optionD": "$612",
-  "explanation": "COBRA permite al empleador cobrar hasta el 102 % de la prima total: 1.02 × $600 = $612. Rita dispone de 60 días para elegir la cobertura, y la continuación dura hasta 18 meses después del despido."
- },
- "LHUT-HPRV-018": {
-  "question": "Cuando los empleados pagan parte de la prima de seguro colectivo de salud, las aseguradoras normalmente exigen la participación de al menos:",
-  "optionA": "100% de los empleados elegibles",
-  "optionB": "75% de los empleados elegibles",
-  "optionC": "50% de los empleados elegibles",
-  "optionD": "25% de los empleados elegibles",
-  "explanation": "Un plan contributivo normalmente requiere que se inscriba al menos el 75 % de los empleados que reúnen los requisitos, lo que distribuye el riesgo y limita la selección adversa. Un plan no contributivo, en el que el empleador paga toda la prima, exige una participación del 100 %."
- },
  "LHUT-HPRV-019": {
   "question": "¿Cuál de estos requisitos impone la Ley de Cuidado de Salud a Bajo Precio (ACA) a los planes individuales y colectivos de gastos médicos mayores?",
   "optionA": "Cobertura de dependientes que termina a los 21 años",
@@ -974,14 +838,6 @@
   "optionC": "Sin límites de por vida para las prestaciones esenciales",
   "optionD": "Suscripción médica para fijar la tarifa de cada persona",
   "explanation": "La ACA prohíbe los límites monetarios anuales y de por vida sobre las prestaciones esenciales de salud, exige la emisión garantizada sin exclusiones por condiciones preexistentes y cubre a los dependientes hasta los 26 años. HIPAA, una ley anterior, añadió protecciones de portabilidad y la norma de privacidad para la información médica."
- },
- "LHUT-HPRV-020": {
-  "question": "Kim paga sus primas de incapacidad con dinero después de impuestos y su empleador paga sus primas de salud colectiva. ¿Qué prestaciones están sujetas a impuestos?",
-  "optionA": "Sólo las prestaciones por concepto de ingresos por discapacidad",
-  "optionB": "Sólo los beneficios de los gastos médicos",
-  "optionC": "Tanto las prestaciones por incapacidad como las médicas",
-  "optionD": "Ninguna clase de beneficio",
-  "explanation": "Las prestaciones por incapacidad están exentas de impuestos cuando el asegurado pagó las primas con dinero después de impuestos. Las prestaciones de gastos médicos están exentas aun cuando el empleador pagó las primas. Las prestaciones por incapacidad tributarían si el empleador hubiese pagado esas primas; las de cuidados a largo plazo (LTC) que cumplen los requisitos fiscales generalmente están exentas dentro de ciertos límites."
  },
  "LHUT-UTAH-005": {
   "question": "¿De cuánto tiempo dispone un comprador de seguro complementario de Medicare de Utah para devolver la póliza y obtener un reembolso?",
@@ -1198,5 +1054,149 @@
   "optionC": "Deben tener renovación garantizada",
   "optionD": "Las pólizas de asociación bloquean elegibilidad de Medicaid",
   "explanation": "Las pólizas de cuidados a largo plazo deben tener al menos renovación garantizada, no pueden exigir hospitalización previa y deben ofrecer protección contra la inflación, que el comprador puede rechazar por escrito. Las pólizas de asociación (partnership) protegen activos por un importe equivalente a las prestaciones pagadas si el asegurado solicita posteriormente Medicaid. Un período de eliminación más largo o un período de prestaciones más corto reducen la prima."
+ },
+ "LHUT-UTLIC-009": {
+  "question": "¿Qué edad mínima debe tener una persona para obtener una licencia de agente de seguros en Utah?",
+  "optionA": "16",
+  "optionB": "18",
+  "optionC": "19",
+  "optionD": "21",
+  "explanation": "El Código de Utah 31A-23a-107(4) exige que la persona solicitante tenga al menos 18 años. También debe ser competente, digna de confianza y querer ejercer la actividad de buena fe."
+ },
+ "LHUT-UTLIC-010": {
+  "question": "Un agente con licencia en otro estado se muda a Utah. ¿En cuántos días debe solicitar la licencia para quedar exento del examen?",
+  "optionA": "30 días",
+  "optionB": "60 días",
+  "optionC": "90 días",
+  "optionD": "180 días",
+  "explanation": "Según el Código de Utah 31A-23a-108(2), no hace falta el examen si el agente solicita la licencia dentro de los 90 días de fijar su residencia en Utah y tenía el mismo ramo en el otro estado."
+ },
+ "LHUT-UTLIC-011": {
+  "question": "¿Cuál es el período de prueba más largo que el comisionado de Utah puede imponer al titular de una licencia?",
+  "optionA": "6 meses",
+  "optionB": "12 meses",
+  "optionC": "24 meses",
+  "optionD": "36 meses",
+  "explanation": "El Código de Utah 31A-23a-112(1) limita el período de prueba a 24 meses. Doce meses es la suspensión más larga, una sanción distinta prevista en 31A-23a-111."
+ },
+ "LHUT-UTLIC-012": {
+  "question": "¿Cuánta experiencia pertinente en los últimos cuatro años exige Utah para ser consultor de seguros?",
+  "optionA": "Seis meses",
+  "optionB": "Un año",
+  "optionC": "Dos años",
+  "optionD": "Tres años",
+  "explanation": "El Código de Utah 31A-23a-203(2) pide un trabajo que prepare a la persona para ser consultora y que sume al menos tres de los cuatro años anteriores a la solicitud."
+ },
+ "LHUT-UTREG-003": {
+  "question": "¿Hasta cuándo puede un agente de Utah remitir una prima cobrada sin tener que depositarla en una cuenta fiduciaria?",
+  "optionA": "El décimo día tras recibirla",
+  "optionB": "El cierre del siguiente día hábil",
+  "optionC": "El final del mes",
+  "optionD": "La fecha de vigencia de la póliza",
+  "explanation": "Según el Código de Utah 31A-23a-409(1)(d), la prima que no se envía a su destinatario antes del cierre del siguiente día hábil debe ingresarse en una cuenta fiduciaria autorizada."
+ },
+ "LHUT-UTREG-004": {
+  "question": "Un agente de Utah gasta dinero de primas que pertenece a una aseguradora. ¿Qué delito es según el Código de Seguros?",
+  "optionA": "Robo",
+  "optionB": "Falsificación",
+  "optionC": "Tergiversación para sustituir pólizas",
+  "optionD": "Devolución ilegal de comisiones",
+  "explanation": "El Código de Utah 31A-23a-409(6) dice que el titular de una licencia que desvía para sí dinero en fideicomiso sin derecho legal comete robo. Las otras prácticas de venta indebidas son faltas distintas."
+ },
+ "LHUT-UTREG-005": {
+  "question": "¿Qué venta se considera negocio controlado para un agente de Utah?",
+  "optionA": "Una póliza para un cliente antiguo",
+  "optionB": "Una póliza para un vecino",
+  "optionC": "Una póliza para un cliente recomendado",
+  "optionD": "Una póliza para el empleador del agente",
+  "explanation": "El Código de Utah 31A-23a-502(1) define el negocio controlado como el seguro sobre el agente, sus familiares cercanos, su empleador, sus empleados o su organización. Los clientes corrientes no entran."
+ },
+ "LHUT-UTREG-006": {
+  "question": "Una persona sin licencia, que no da consejos, recomienda un cliente a un agente de Utah. ¿Cuándo se le puede pagar?",
+  "optionA": "Si el pago es parte de la comisión",
+  "optionB": "Solo después de emitir una póliza",
+  "optionC": "Si el pago no depende de una venta",
+  "optionD": "Solo después de la primera renovación",
+  "explanation": "El Código de Utah 31A-23a-504(3)(b) permite pagar por una recomendación a una persona sin licencia que no vende ni aconseja, siempre que el pago no dependa de una compra."
+ },
+ "LHUT-UTREG-007": {
+  "question": "¿Durante cuánto tiempo desde la vigencia de la póliza puede un agente de Utah dar crédito sin intereses sobre la prima?",
+  "optionA": "Hasta 30 días",
+  "optionB": "Hasta 60 días",
+  "optionC": "Hasta 90 días",
+  "optionD": "Hasta 120 días",
+  "explanation": "El Código de Utah 31A-23a-402.5(4)(b) permite crédito sin intereses durante un máximo de 90 días desde la vigencia de la póliza. Después hay que cobrar al menos el interés legal."
+ },
+ "LHUT-UTREG-008": {
+  "question": "¿Qué debe hacer una aseguradora con un nuevo formulario de póliza antes de usarlo en Utah?",
+  "optionA": "Publicarlo en un periódico",
+  "optionB": "Presentarlo al comisionado",
+  "optionC": "Probarlo durante un año",
+  "optionD": "Hacer que lo apruebe la NAIC",
+  "explanation": "El Código de Utah 31A-21-201(1) prohíbe usar o vender un formulario hasta presentarlo al comisionado, salvo exención. El comisionado puede prohibir después un formulario injusto o engañoso."
+ },
+ "LHUT-UTREG-009": {
+  "question": "¿Qué práctica de reclamaciones es injusta en Utah aunque la aseguradora la cometa una sola vez?",
+  "optionA": "Tardar demasiado en responder una carta",
+  "optionB": "Tardar demasiado en explicar una negativa",
+  "optionC": "Pedir dos veces los mismos datos de la pérdida",
+  "optionD": "Negar un reclamo con una solicitud que alteró en secreto",
+  "explanation": "Según el Código de Utah 31A-26-303(2), basarse en una solicitud alterada en secreto ya es una práctica injusta. Los retrasos o repeticiones del apartado (3) cuentan cuando son una práctica general."
+ },
+ "LHUT-UTREG-010": {
+  "question": "¿Cuál es el mayor descuento en la prima de grupo que una aseguradora de Utah puede dar a un empleador por un programa de bienestar?",
+  "optionA": "10%",
+  "optionB": "20%",
+  "optionC": "30%",
+  "optionD": "50%",
+  "explanation": "El Código de Utah 31A-23a-402.5(3)(b)(i) permite un descuento por bienestar de hasta el 20% de la prima de grupo, ofrecido por igual a todos los grupos de ese mercado. No es un incentivo ilegal."
+ },
+ "LHUT-LIFE-007": {
+  "question": "¿Qué uso del seguro de vida aprovecha el valor en efectivo con impuestos diferidos de una póliza permanente para metas como la jubilación?",
+  "optionA": "Protección de los sobrevivientes",
+  "optionB": "Creación de un patrimonio",
+  "optionC": "Cobertura de gastos finales",
+  "optionD": "Acumulación de efectivo",
+  "explanation": "Las pólizas permanentes crean un valor en efectivo que crece con impuestos diferidos y que se puede pedir prestado o retirar para metas futuras: ese es el uso de acumulación de efectivo. La protección de los sobrevivientes paga un beneficio por fallecimiento a los dependientes y no depende del valor en efectivo."
+ },
+ "LHUT-LIFE-012": {
+  "question": "Un bono del empleador paga las primas de una póliza que pertenece al empleado. Según la Sección 162, el bono es:",
+  "optionA": "Deducible para la empresa y libre de impuestos para el empleado",
+  "optionB": "No deducible para la empresa pero libre de impuestos para el empleado",
+  "optionC": "No deducible para la empresa y gravable para el empleado",
+  "optionD": "Deducible para la empresa y gravable para el empleado",
+  "explanation": "En un plan de bonos para ejecutivos de la Sección 162, el bono es una compensación razonable: el empleador lo deduce y el empleado lo declara como ingreso. Considerarlo libre de impuestos para el empleado lo confunde con los primeros $50,000 de cobertura grupal a término de la Sección 79."
+ },
+ "LHUT-LIFE-013": {
+  "question": "¿Qué plan promete ingresos de jubilación solo a unos pocos altos ejecutivos y se financia informalmente con seguros de vida con valor en efectivo?",
+  "optionA": "Un plan no calificado de compensación diferida",
+  "optionB": "Un plan de pensión calificado de beneficio definido para todo el personal",
+  "optionC": "Un plan de vida grupal a término de la Sección 79",
+  "optionD": "Una SIMPLE IRA limitada a empleados clave",
+  "explanation": "La compensación diferida no calificada puede favorecer a ejecutivos elegidos porque no está sujeta a las reglas de no discriminación de los planes calificados, y suele financiarse con seguros de vida propiedad del empleador. Un plan de pensión calificado no puede discriminar a favor de unos pocos altos ejecutivos."
+ },
+ "LHUT-LIFE-017": {
+  "question": "Un empleador paga $150,000 de seguro de vida temporal colectivo por empleado. Según la sección 79, cada empleado tributa por:",
+  "optionA": "El costo de 150.000 dólares de cobertura",
+  "optionB": "El costo de 50.000 dólares de cobertura",
+  "optionC": "El costo de 100.000 dólares de cobertura",
+  "optionD": "Nada, porque el seguro temporal colectivo siempre está exento de impuestos",
+  "explanation": "La sección 79 excluye el costo de los primeros $50,000 de seguro de vida temporal colectivo pagado por el empleador; por tanto, el costo de la cobertura restante ($150,000 - $50,000 = $100,000) se considera ingreso imputado. El seguro temporal colectivo no está exento de impuestos por encima de $50,000."
+ },
+ "LHUT-LIFE-018": {
+  "question": "Una asegurada a la que le quedan aproximadamente 18 meses de vida vende su póliza de $300,000 por $210,000. ¿Cómo se la clasifica y cómo se tratan los ingresos?",
+  "optionA": "Es la proveedora; los ingresos están totalmente sujetos a impuestos",
+  "optionB": "Es la cedente (viator); los ingresos tributan como ganancia de capital a largo plazo",
+  "optionC": "Es la corredora; los ingresos están parcialmente sujetos a impuestos",
+  "optionD": "Es la cedente (viator); los ingresos generalmente están exentos del impuesto sobre la renta",
+  "explanation": "La persona asegurada que vende una póliza mediante un acuerdo viático es el cedente (viator), y los ingresos pagados a un cedente con enfermedad terminal generalmente están exentos del impuesto sobre la renta. En cambio, un adulto mayor sano que vende su póliza mediante un acuerdo de liquidación de vida puede tener que tributar por la ganancia."
+ },
+ "LHUT-LIFE-020": {
+  "question": "Las prestaciones de supervivencia de una viuda cesan cuando su hijo cumple 16 años y se reanudan cuando ella cumple 60. ¿Cómo se llama ese intervalo?",
+  "optionA": "Período de eliminación",
+  "optionB": "Período de espera",
+  "optionC": "Período sin prestaciones (blackout period)",
+  "optionD": "Período de prueba",
+  "explanation": "Las prestaciones del progenitor sobreviviente terminan cuando el hijo menor cumple 16 años y no se reanudan hasta que el sobreviviente cumple 60 años. Este intervalo se denomina período sin prestaciones (blackout period). El período de eliminación es el tiempo de espera antes del comienzo de las prestaciones por incapacidad."
  }
 }

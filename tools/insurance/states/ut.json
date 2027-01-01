@@ -187,6 +187,210 @@
     }
   },
   {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTLIC-009",
+      "category": "insuranceRegulation",
+      "question": "At least how old must an individual be to get a Utah insurance producer license?",
+      "optionA": "16",
+      "optionB": "18",
+      "optionC": "19",
+      "optionD": "21",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Utah Code 31A-23a-107(4) requires an individual applicant to be at least 18. The applicant must also be competent, trustworthy and intend to work in the business in good faith.",
+      "sourceQuestionId": "LHUT-UTLIC-009"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTLIC-010",
+      "category": "insuranceRegulation",
+      "question": "A producer licensed in another state moves to Utah. Within how many days must they apply to have the exam waived?",
+      "optionA": "30 days",
+      "optionB": "60 days",
+      "optionC": "90 days",
+      "optionD": "180 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Under Utah Code 31A-23a-108(2), the exam is waived when the producer applies within 90 days of establishing residence in Utah and held the same line of authority in the other state.",
+      "sourceQuestionId": "LHUT-UTLIC-010"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTLIC-011",
+      "category": "insuranceRegulation",
+      "question": "What is the longest probation the Utah commissioner may impose on a licensee?",
+      "optionA": "6 months",
+      "optionB": "12 months",
+      "optionC": "24 months",
+      "optionD": "36 months",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Utah Code 31A-23a-112(1) limits probation to 24 months. Twelve months is the longest suspension, a different penalty under 31A-23a-111.",
+      "sourceQuestionId": "LHUT-UTLIC-011"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTLIC-012",
+      "category": "insuranceRegulation",
+      "question": "How much relevant experience in the past four years does Utah require to become an insurance consultant?",
+      "optionA": "Six months",
+      "optionB": "One year",
+      "optionC": "Two years",
+      "optionD": "Three years",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Utah Code 31A-23a-203(2) asks for work that prepares a person to be a consultant, adding up to at least three of the four years just before the application.",
+      "sourceQuestionId": "LHUT-UTLIC-012"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-003",
+      "category": "insuranceRegulation",
+      "question": "By when must a Utah producer forward a collected premium to avoid having to deposit it in a trust account?",
+      "optionA": "The tenth day after receipt",
+      "optionB": "Close of the next business day",
+      "optionC": "The end of the month",
+      "optionD": "The policy's effective date",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Under Utah Code 31A-23a-409(1)(d), premium money not sent to the payee by the close of the next business day after receipt must go into an authorized trust account.",
+      "sourceQuestionId": "LHUT-UTREG-003"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-004",
+      "category": "insuranceRegulation",
+      "question": "A Utah producer spends premium money that belongs to an insurer. What crime is this under the Insurance Code?",
+      "optionA": "Theft",
+      "optionB": "Forgery",
+      "optionC": "Twisting",
+      "optionD": "Rebating",
+      "correctAnswer": "A",
+      "correctIndex": 0,
+      "explanation": "Utah Code 31A-23a-409(6) says a licensee who diverts trust money to personal use without a lawful right is guilty of theft. Twisting and rebating are unfair marketing practices.",
+      "sourceQuestionId": "LHUT-UTREG-004"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-005",
+      "category": "insuranceRegulation",
+      "question": "Which sale counts as controlled business for a Utah producer?",
+      "optionA": "A policy on a longtime client",
+      "optionB": "A policy on a next-door neighbor",
+      "optionC": "A policy on a referred customer",
+      "optionD": "A policy on the producer's employer",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Utah Code 31A-23a-502(1) defines controlled business as insurance on the producer, close relatives, the producer's employer, employees or organization. Ordinary clients are not included.",
+      "sourceQuestionId": "LHUT-UTREG-005"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-006",
+      "category": "insuranceRegulation",
+      "question": "An unlicensed person who gives no advice refers a customer to a Utah producer. When may that person be paid?",
+      "optionA": "If the pay is a share of commission",
+      "optionB": "Only after a policy is issued",
+      "optionC": "If the pay does not depend on a sale",
+      "optionD": "Only after the first renewal",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Utah Code 31A-23a-504(3)(b) allows a referral payment to an unlicensed person who does not sell or advise, as long as the payment does not depend on a purchase.",
+      "sourceQuestionId": "LHUT-UTREG-006"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-007",
+      "category": "insuranceRegulation",
+      "question": "For how long after a policy takes effect may a Utah producer give interest-free credit on the premium?",
+      "optionA": "Up to 30 days",
+      "optionB": "Up to 60 days",
+      "optionC": "Up to 90 days",
+      "optionD": "Up to 120 days",
+      "correctAnswer": "C",
+      "correctIndex": 2,
+      "explanation": "Utah Code 31A-23a-402.5(4)(b) allows interest-free credit for no more than 90 days after the policy takes effect. After that, interest of at least the legal rate must be charged.",
+      "sourceQuestionId": "LHUT-UTREG-007"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-008",
+      "category": "insuranceRegulation",
+      "question": "What must an insurer do with a new policy form before using it in Utah?",
+      "optionA": "Publish it in a newspaper",
+      "optionB": "File it with the commissioner",
+      "optionC": "Test it for one year",
+      "optionD": "Have the NAIC approve it",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Utah Code 31A-21-201(1) bars using or selling a form until it is filed with the commissioner, unless an exemption applies. The commissioner can later prohibit an unfair or misleading form.",
+      "sourceQuestionId": "LHUT-UTREG-008"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-009",
+      "category": "insuranceRegulation",
+      "question": "Which claim practice is unfair in Utah even if an insurer does it only once?",
+      "optionA": "Taking too long to answer a claim letter",
+      "optionB": "Taking too long to explain a claim denial",
+      "optionC": "Asking twice for the same proof of loss details",
+      "optionD": "Denying a claim on an application it secretly altered",
+      "correctAnswer": "D",
+      "correctIndex": 3,
+      "explanation": "Under Utah Code 31A-26-303(2), relying on a secretly altered application is an unfair practice by itself. The slow or repetitive acts in subsection (3) count when they become a general business practice.",
+      "sourceQuestionId": "LHUT-UTREG-009"
+    }
+  },
+  {
+    "item": {
+      "type": "LIFEHEALTH",
+      "state": "UT",
+      "questionId": "LHUT-UTREG-010",
+      "category": "insuranceRegulation",
+      "question": "What is the largest group premium discount a Utah insurer may give an employer for a wellness program?",
+      "optionA": "10%",
+      "optionB": "20%",
+      "optionC": "30%",
+      "optionD": "50%",
+      "correctAnswer": "B",
+      "correctIndex": 1,
+      "explanation": "Utah Code 31A-23a-402.5(3)(b)(i) allows a wellness discount of up to 20% of the group premium, offered uniformly to all groups in that market. It is not an illegal inducement.",
+      "sourceQuestionId": "LHUT-UTREG-010"
+    }
+  },
+  {
     "nationalId": "LH-REG-004",
     "overrides": {
       "state": "UT",
@@ -396,6 +600,54 @@
     }
   },
   {
+    "nationalId": "LH-LIFE-007",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-007",
+      "sourceQuestionId": "LH-LIFE-007"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-012",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-012",
+      "sourceQuestionId": "LH-LIFE-012"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-013",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-013",
+      "sourceQuestionId": "LH-LIFE-013"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-017",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-017",
+      "sourceQuestionId": "LH-LIFE-017"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-018",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-018",
+      "sourceQuestionId": "LH-LIFE-018"
+    }
+  },
+  {
+    "nationalId": "LH-LIFE-020",
+    "overrides": {
+      "state": "UT",
+      "questionId": "LHUT-LIFE-020",
+      "sourceQuestionId": "LH-LIFE-020"
+    }
+  },
+  {
     "nationalId": "LH-TYPE-001",
     "overrides": {
       "state": "UT",
@@ -489,14 +741,6 @@
       "state": "UT",
       "questionId": "LHUT-TYPE-021",
       "sourceQuestionId": "LH-TYPE-021"
-    }
-  },
-  {
-    "nationalId": "LH-TYPE-024",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-TYPE-024",
-      "sourceQuestionId": "LH-TYPE-024"
     }
   },
   {
@@ -793,22 +1037,6 @@
     }
   },
   {
-    "nationalId": "LH-ANN-015",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-ANN-015",
-      "sourceQuestionId": "LH-ANN-015"
-    }
-  },
-  {
-    "nationalId": "LH-ANN-016",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-ANN-016",
-      "sourceQuestionId": "LH-ANN-016"
-    }
-  },
-  {
     "nationalId": "LH-ANN-017",
     "overrides": {
       "state": "UT",
@@ -817,27 +1045,11 @@
     }
   },
   {
-    "nationalId": "LH-ANN-018",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-ANN-018",
-      "sourceQuestionId": "LH-ANN-018"
-    }
-  },
-  {
     "nationalId": "LH-ANN-019",
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-ANN-019",
       "sourceQuestionId": "LH-ANN-019"
-    }
-  },
-  {
-    "nationalId": "LH-ANN-020",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-ANN-020",
-      "sourceQuestionId": "LH-ANN-020"
     }
   },
   {
@@ -914,14 +1126,6 @@
     }
   },
   {
-    "nationalId": "LH-HLTH-010",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HLTH-010",
-      "sourceQuestionId": "LH-HLTH-010"
-    }
-  },
-  {
     "nationalId": "LH-HLTH-011",
     "overrides": {
       "state": "UT",
@@ -935,22 +1139,6 @@
       "state": "UT",
       "questionId": "LHUT-HLTH-012",
       "sourceQuestionId": "LH-HLTH-012"
-    }
-  },
-  {
-    "nationalId": "LH-HLTH-013",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HLTH-013",
-      "sourceQuestionId": "LH-HLTH-013"
-    }
-  },
-  {
-    "nationalId": "LH-HLTH-014",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HLTH-014",
-      "sourceQuestionId": "LH-HLTH-014"
     }
   },
   {
@@ -1037,45 +1225,11 @@
     }
   },
   {
-    "nationalId": "LH-HPRV-001",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-001",
-      "sourceQuestionId": "LH-HPRV-001",
-      "optionD": "In force, because the grace period is 15 days",
-      "explanation": "Utah Code 31A-22-607(1)(a) gives at least 15 days of grace for weekly or monthly premiums, so coverage continues through mid-June and any unpaid premium can be deducted from a claim. The 7-day figure is the NAIC weekly rule, not the Utah one."
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-004",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-004",
-      "sourceQuestionId": "LH-HPRV-004"
-    }
-  },
-  {
     "nationalId": "LH-HPRV-006",
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HPRV-006",
       "sourceQuestionId": "LH-HPRV-006"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-007",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-007",
-      "sourceQuestionId": "LH-HPRV-007"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-008",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-008",
-      "sourceQuestionId": "LH-HPRV-008"
     }
   },
   {
@@ -1095,30 +1249,6 @@
     }
   },
   {
-    "nationalId": "LH-HPRV-013",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-013",
-      "sourceQuestionId": "LH-HPRV-013"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-014",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-014",
-      "sourceQuestionId": "LH-HPRV-014"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-015",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-015",
-      "sourceQuestionId": "LH-HPRV-015"
-    }
-  },
-  {
     "nationalId": "LH-HPRV-016",
     "overrides": {
       "state": "UT",
@@ -1127,35 +1257,11 @@
     }
   },
   {
-    "nationalId": "LH-HPRV-017",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-017",
-      "sourceQuestionId": "LH-HPRV-017"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-018",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-018",
-      "sourceQuestionId": "LH-HPRV-018"
-    }
-  },
-  {
     "nationalId": "LH-HPRV-019",
     "overrides": {
       "state": "UT",
       "questionId": "LHUT-HPRV-019",
       "sourceQuestionId": "LH-HPRV-019"
-    }
-  },
-  {
-    "nationalId": "LH-HPRV-020",
-    "overrides": {
-      "state": "UT",
-      "questionId": "LHUT-HPRV-020",
-      "sourceQuestionId": "LH-HPRV-020"
     }
   },
   {

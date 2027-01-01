@@ -208,3 +208,98 @@ All questions are original.
   }
 ]
 ```
+
+## Rework of guessable questions, 2027-01-01
+
+Adding questions brought the whole bank under the difficulty review. Items a beginner could guess were
+rewritten to test the specific rule, from these official documents, each fetched 2027-01-01. Ordinances are
+cited as enacted because the consolidated text on e-Legislation is not open to scripts.
+
+- [Main Board Listing Rules, consolidated version, November 2026](https://www.hkex.com.hk/-/media/HKEX-Market/Listing/Rules-and-Guidance/Listing-Rules/Consolidated-PDFs/Main-Board-Listing-Rules/consol_mb.pdf), fetched 2027-01-01. CAP-001, CAP-002, CAP-003, CAP-005, CAP-006, CAP-007, CAP-015, CND-007, EXC-013, OPS-024.
+- [Codes on Takeovers and Mergers and Share Buy-backs, 29 September 2023, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/the-codes-on-takeovers-and-mergers-and-share-buy-backs/the-codes-on-takeovers-and-mergers-and-share-buy-backs.pdf?rev=5cb02c73d36142c1ab6d33d402b008cb), fetched 2027-01-01. CAP-010, CAP-011.
+- [SFC Handbook for Unit Trusts and Mutual Funds, ILAS and Unlisted Structured Investment Products, November 2026](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/sfc-handbook-for-unit-trusts-and-mutual-funds/sfc-handbook-for-unit-trusts-and-mutual-funds.pdf?rev=3468a91b649845b8a4a1f7ab128b1569), fetched 2027-01-01. CAP-012, CAP-014.
+- [Code on Real Estate Investment Trusts, ninth edition, October 2026, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-on-real-estate-investment-trusts/REIT-CodeEng-Clean1-Nov-2026.pdf?rev=40082ade3f284efb8cdedc6bb97df85b), fetched 2027-01-01. CAP-013.
+- [SFC notice, 7 May 2014](https://www.sfc.hk/web/files/ER/PDF/Notice%20on%20Crowdfunding.pdf), fetched 2027-01-01. CAP-015.
+- [SFC circular 23EC52, 2 November 2023](https://apps.sfc.hk/edistributionWeb/api/circular/openFile?lang=EN&refNo=23EC52), fetched 2027-01-01. CAP-016.
+- [Thirty-third edition, 2 January 2026](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-licensed-by-or-registered-with-the-securities-and-futures-commission/Code_of_conduct-Dec-2025_Eng-Final-with-Bookmark_Jan-2026.pdf?rev=8768a10c17c44385ab1ad8c0a29d2844), fetched 2027-01-01. CND-001, CND-002, CND-003, CND-004, CND-005, CND-006, CND-008, CND-010, CND-011, CND-012, CND-013, CND-014, CND-015, CND-016, CND-017, CND-018, CND-021, CND-028, CND-029, CND-030, OPS-015, OPS-016, OPS-017.
+- [2 October 2024](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/fund-manager-code-of-conduct/Fund-Manager-Code-of-ConductEng-Oct-2024v5-RA13clean.pdf?rev=da0adcae85344e1296d257670cb70c72), fetched 2027-01-01. CND-019, CND-020.
+- [October 2013](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/corporate-finance-adviser-code-of-conduct/corporate-finance-adviser-code-of-conduct.pdf?rev=b87d648a918d41e6a5c642a7e411884e), fetched 2027-01-01. CND-022, CND-023.
+- [June 2011](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-of-conduct-for-persons-providing-credit-rating-services/Code-of-Conduct-for-Persons-Providing-Credit-Rating-Services.pdf?rev=568dd4fb73834e179431b32e5a6bfecd), fetched 2027-01-01. CND-025.
+- [11 September 2020](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/code-on-open-ended-fund-companies/code-on-open-ended-fund-companies_EN_Sept_2020_new.pdf?rev=98cd3808ca534b4fbc0b7506ac53e026), fetched 2027-01-01. CND-027, LIC-027.
+- [HKEX trading mechanism page, read 1 January 2027](https://www.hkex.com.hk/Services/Trading/Securities/Overview/Trading-Mechanism?sc_lang=en), fetched 2027-01-01. EXC-003.
+- [SFC Guidance Note on Position Limits and Large Open Position Reporting Requirements, July 2025, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidance-note-on-position-limits-and-large-open/Guidance-Note-July-2025Eng.pdf?rev=73c3d2daa21346eb87a9a4b3abe2e40e), fetched 2027-01-01. EXC-010.
+- [HKEX Stock Connect Information Book for Investors, version date 6 July 2026](https://www.hkex.com.hk/-/media/HKEX-Market/Mutual-Market/Stock-Connect/Getting-Started/Information-Booklet-and-FAQ/Information-Book-for-Investors/Investor_Book_En.pdf), fetched 2027-01-01. EXC-011.
+- [HKEX FAQ on CBBCs, read 1 January 2027](https://www.hkex.com.hk/Global/Exchange/FAQ/Products/Securities/CBBC?sc_lang=en), fetched 2027-01-01. EXC-014.
+- [SFC Guidelines on Marketing Materials for Listed Structured Products, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/guidelines-on-marketing-materials-for-listed-structured-products/Guidelines-on-Marketing-Materials-for-Listed-Structured-Products.pdf?rev=2211f3ae3ec04f2ca3287d8440add30f), fetched 2027-01-01. EXC-015.
+- [Basic Law, Chapter I, read 1 Jan 2027](https://www.basiclaw.gov.hk/en/basiclaw/chapter1.html), fetched 2027-01-01. LAW-001.
+- [Basic Law, Chapter II, read 1 Jan 2027](https://www.basiclaw.gov.hk/en/basiclaw/chapter2.html), fetched 2027-01-01. LAW-001.
+- [Securities and Futures Ordinance, Ord. No. 5 of 2002, as enacted](https://www.legco.gov.hk/yr01-02/english/ord/ord005-02-e.pdf), fetched 2027-01-01. LAW-002, LIC-009, LIC-014, LIC-023, LIC-028, MIS-001, MIS-002, MIS-003, MIS-004, MIS-005, MIS-006, MIS-007, MIS-008, MIS-009, MIS-013, MIS-014, OVR-001, OVR-003, OVR-006, SFO-001, SFO-003, SFO-004, SFO-006, SFO-008, SFO-009, SFO-010, SFO-011, SFO-012, SFO-013, SFO-014, SFO-015, SFO-016, SFO-020, SFO-025, SFO-027, SFO-029.
+- [SFC web page, Disciplinary proceedings, read 1 Jan 2027](https://www.sfc.hk/en/Regulatory-functions/Enforcement/Disciplinary-proceedings), fetched 2027-01-01. LAW-002.
+- [Arbitration Ordinance, Ord. No. 17 of 2010, as enacted](https://www.legco.gov.hk/yr10-11/english/ord/ord017-10-e.pdf), fetched 2027-01-01. LAW-003.
+- [Companies Ordinance, Ord. No. 28 of 2012, as enacted](https://www.legco.gov.hk/yr11-12/english/ord/ord028-12-e.pdf), fetched 2027-01-01. LAW-004, LAW-005, LAW-007, LAW-009, LAW-010, LAW-011, LAW-012, LAW-013, LAW-014.
+- [Companies Registry web page, How to register a new company, read 1 Jan 2027](https://www.cr.gov.hk/en/services/register-company.htm), fetched 2027-01-01. LAW-005.
+- [Companies Registry Form NW1, Certificate of Solvency, specification 1/2023](https://www.cr.gov.hk/tc/companies_ordinance/docs/NW1_fillable.pdf), fetched 2027-01-01. LAW-015.
+- [Legislative Council Brief, Winding Up (Amendment) Bill 2015](https://www.legco.gov.hk/yr15-16/english/bills/brief/b201510021_brf.pdf), fetched 2027-01-01. LAW-015.
+- [Guidelines on Competence, October 2024](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/guidelines-on-competence/Guidelines-on-Competence_EN_Oct-2024.pdf?rev=63f04816d15545c2955435a864f3af40), fetched 2027-01-01. LIC-011.
+- [Securities and Futures (Financial Resources) Rules, L.N. 209 of 2002](https://www.legco.gov.hk/yr02-03/english/subleg/negative/ln209-e.pdf), fetched 2027-01-01. LIC-013.
+- [SFC financial return form, circular 23EC32, 2023](https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?lang=EN&refNo=23EC32&appendix=0), fetched 2027-01-01. LIC-013.
+- [Securities and Futures (Client Money) Rules, L.N. 202 of 2002](https://www.sfc.hk/-/media/EN/files/LSD/Legislative-history/laws/sub-leg/I/Relevant-LN/LN-202-of-2002-Originally.pdf), fetched 2027-01-01. LIC-015, LIC-016.
+- [Securities and Futures (Client Securities) Rules, L.N. 201 of 2002](https://www.sfc.hk/-/media/EN/files/LSD/Legislative-history/laws/sub-leg/H/Relevant-LN/LN-201-of-2002-Originally.pdf), fetched 2027-01-01. LIC-017.
+- [Securities and Futures (Contract Notes, Statements of Account and Receipts) Rules, L.N. 212 of 2002](https://www.sfc.hk/-/media/EN/files/LSD/Legislative-history/laws/sub-leg/Q/Relevant-LN/LN-212-of-2002-Originally.pdf), fetched 2027-01-01. LIC-019, LIC-020.
+- [Memorandum of Understanding between the SFC and the AFRC, 28 September 2026](https://www.sfc.hk/-/media/EN/files/ER/MOU/MoU-SFC-AFRC-20260928.pdf), fetched 2027-01-01. LIC-023.
+- [HKMA and SFC FAQ on the OTC Reporting Rules, September 2025](https://www.sfc.hk/-/media/EN/files/SOM/OTC/FAQs-version-3_5-Sep-2025.pdf?rev=6221c5469991481abb9e5c5058a130e6), fetched 2027-01-01. LIC-025.
+- [FAQ on the OTC Clearing Rules, 8 October 2025](https://www.sfc.hk/-/media/EN/files/SOM/OTC/FAQ-CLearing-Rules_20251008-FINAL.pdf), fetched 2027-01-01. LIC-026.
+- [SFC presentation materials on open-ended fund companies, July 2024](https://www.sfc.hk/-/media/files/PCIP/FAQ-PDFS/Presentation-materials-on-OFC-Jul-2024-20240729.pdf), fetched 2027-01-01. LIC-027, SFO-007.
+- [SFC page on virtual asset trading platform operators, fetched 2027-01-01](https://www.sfc.hk/en/Rules-and-standards/Virtual-assets/Virtual-asset-trading-platforms-operators), fetched 2027-01-01. LIC-030.
+- [Securities and Futures (Amendment) Ordinance 2012, Ord. No. 9 of 2012](https://www.legco.gov.hk/yr11-12/english/ord/ord009-12-e.pdf), fetched 2027-01-01. MIS-005, SFO-019, SFO-020, SFO-021.
+- [SFC press release 26PR209, December 2026](https://apps.sfc.hk/edistributionWeb/api/news/list-content?refNo=26PR209&lang=EN), fetched 2027-01-01. MIS-007.
+- [SFC FAQ on unsolicited calls, 17 March 2003, read 1 Jan 2027](https://www.sfc.hk/en/faqs/intermediaries/supervision/Unsolicited-Calls-Exclusion-Rules-and-section-174-of-the-SFO/17-Mar-2003---Unsolicited-Calls-Exclusion-Rules-and-section-174-of-the-SFO), fetched 2027-01-01. MIS-009.
+- [SFC press release 08PR188, 2008](https://apps.sfc.hk/edistributionWeb/api/news/list-content?refNo=08PR188&lang=EN), fetched 2027-01-01. MIS-010.
+- [IFEC web page, Discretionary accounts, read 1 Jan 2027](https://www.ifec.org.hk/web/en/investment/market-intermediaries/financial-intermediaries/discretionary-accounts/index.page), fetched 2027-01-01. MIS-010.
+- [IFEC web page, Ramp and dump on social media, read 1 Jan 2027](https://www.ifec.org.hk/web/en/moneyessentials/scams/closer-look-investment-scams.page), fetched 2027-01-01. MIS-012.
+- [Market Misconduct Tribunal report, Asiasec Properties Limited, Part II](https://www.mmt.gov.hk/files/MMT_Asiasec_Report_Pt_II.pdf), fetched 2027-01-01. MIS-014.
+- [SFC Licensing Handbook, 2025](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf?rev=77b73d8a0caf4663a2c8e8c2aeab6d47), fetched 2027-01-01. OPS-001, OPS-003, OPS-027, OVR-018.
+- [SFC Management, Supervision and Internal Control Guidelines, 1 April 2003, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/management-supervision-and-internal-control-gu/management-supervision-and-internal-control-guidelines-for-persons-licensed.pdf?rev=79c3e8bc574f4de6bd01a8d1c783bb3d), fetched 2027-01-01. OPS-001, OPS-004, OPS-028.
+- [SFC circular on senior management accountability, 16 December 2016, Annex 1](https://apps.sfc.hk/edistributionWeb/api/circular/openAppendix?lang=EN&refNo=16EC68&appendix=0), fetched 2027-01-01. OPS-001, OPS-003.
+- [SFC AML/CFT Guideline, 1 June 2023, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/guideline-on-anti-money-laundering-and-counter-financing-of-terrorism-for-licensed-corporations/AML-Guideline-for-LCs-and-SFC-licensed-VASPs_Eng_1-Jun-2023.pdf?rev=d250206851484229ab949a4698761cb7), fetched 2027-01-01. OPS-005, OPS-007, OPS-010, OPS-011, OPS-012, OPS-013, OPS-019.
+- [Ord. No. 15 of 2011, as enacted](https://www.legco.gov.hk/yr10-11/english/ord/ord015-11-e.pdf), fetched 2027-01-01. OPS-010.
+- [SFC Guidelines for Reducing and Mitigating Hacking Risks Associated with Internet Trading, 27 October 2017, current version](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/guidelines-for-reducing-and-mitigating-hacking-risks-associated-with-internet-trading/guidelines-for-reducing-and-mitigating-hacking-risks-associated-with-internet-trading.pdf?rev=eb44681c436548c1bb37092f2145f45c), fetched 2027-01-01. OPS-014.
+- [SFC consultation paper 25CP9, 2025](https://apps.sfc.hk/edistributionWeb/api/consultation/openFile?lang=EN&refNo=25CP9), fetched 2027-01-01. OPS-018.
+- [Ord. No. 18 of 2012, as enacted](https://www.legco.gov.hk/yr11-12/english/ord/ord018-12-e.pdf), fetched 2027-01-01. OPS-018, OPS-019.
+- [LegCo Paper CB(2)1837/2026(01), 21 December 2026](https://www.legco.gov.hk/yr2026/english/panels/ca/papers/ca20261221cb2-1837-1-e.pdf), fetched 2027-01-01. OPS-019, OPS-021.
+- [Ord. No. 32 of 2021, as enacted](https://www.legco.gov.hk/yr20-21/english/ord/2021ord032-e.pdf), fetched 2027-01-01. OPS-021.
+- [SFC licensing FAQ, last updated 9 April 2026](https://www.sfc.hk/en/faqs/intermediaries/licensing/Insurance-requirements-applicable-to-certain-licensed-corporations), fetched 2027-01-01. OPS-025.
+- [Inland Revenue Department FAQ on AEOI, read 1 January 2027](https://www.ird.gov.hk/eng/faq/dta_aeoi.htm), fetched 2027-01-01. OPS-026.
+- [SFC web page, What the SFC does, last updated 19 Nov 2019, read 1 Jan 2027](https://www.sfc.hk/en/Career/What-the-SFC-does), fetched 2027-01-01. OVR-002, OVR-019.
+- [SFC web page, Regulatory objectives, read 1 Jan 2027](https://www.sfc.hk/en/About-the-SFC/Our-role/Regulatory-objectives), fetched 2027-01-01. OVR-003.
+- [FSTB Financial Services Branch, Welcome Message, read 1 Jan 2027](https://www.fstb.gov.hk/fsb/en/aboutus/welcome_msg.html), fetched 2027-01-01. OVR-004, OVR-015.
+- [SFC web page, Who we regulate, last updated 29 Dec 2026, read 1 Jan 2027](https://www.sfc.hk/en/About-the-SFC/Our-role/Who-we-regulate), fetched 2027-01-01. OVR-004, OVR-014.
+- [HKMA web page, Money, read 1 Jan 2027](https://www.hkma.gov.hk/eng/key-functions/money/), fetched 2027-01-01. OVR-005.
+- [Securities and Futures (Amendment) Ordinance 2006, Ord. No. 15 of 2006](https://www.sfc.hk/-/media/EN/files/LSD/Legislative-history/laws/sfo/11/Ordinance/Ord-15-of-2006.pdf?rev=60b16500735b4395997eac450020827b&hash=CA0AF4676464BFA2281485375250E237), fetched 2027-01-01. OVR-006.
+- [Process Review Panel for the AFRC, 2024-25 annual report](https://www.fstb.gov.hk/fsb//en/business/prp/doc/afrc_prp_report24_e.pdf), fetched 2027-01-01. OVR-007.
+- [IFEC web page, About the IFEC, read 1 Jan 2027](https://www.ifec.org.hk/web/en/about-ifec/about-us.page), fetched 2027-01-01. OVR-008.
+- [Finance Committee note FCRI(2017-18)10, enhancements to the FDRS](https://www.legco.gov.hk/yr16-17/english/fc/fc/papers/fi17-10e.pdf), fetched 2027-01-01. OVR-009.
+- [Government press release, 29 August 2017](https://www.info.gov.hk/gia/general/201708/29/P2017082400623.htm), fetched 2027-01-01. OVR-009.
+- [FSTB web page, Process Review Panel for the SFC, read 1 Jan 2027](https://www.fstb.gov.hk/fsb/en/business/prp/prp.html), fetched 2027-01-01. OVR-010.
+- [Government reply to LegCo question 13, 5 June 2024](https://www.info.gov.hk/gia/general/202406/05/P2024060400522.htm), fetched 2027-01-01. OVR-015.
+- [SFC web page, Governance structure, last updated 21 Jun 2024, read 1 Jan 2027](https://www.sfc.hk/en/About-the-SFC/Corporate-governance/Governance-structure), fetched 2027-01-01. OVR-016.
+- [Securities and Futures (Amendment) Ordinance 2006, Ord. No. 15 of 2006](https://www.legco.gov.hk/yr05-06/english/ord/ord015-06-e.pdf), fetched 2027-01-01. OVR-016.
+- [General Rules of HKSCC, Chapter 4, current online version read 1 Jan 2027](https://www.hkex.com.hk/-/media/HKEX-Market/Services/Rules-and-Forms-and-Fees/Rules/HKSCC/General-Rules-of-HKSCC/R04.pdf), fetched 2027-01-01. OVR-017.
+- [SFC circular on licensing of depositaries of SFC-authorised funds, 27 July 2023](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20230727-2-EN/20230727-2-EN.pdf), fetched 2027-01-01. OVR-018.
+- [Government press release, 13 December 2002](https://www.info.gov.hk/gia/general/200212/13/1213187.htm), fetched 2027-01-01. SFO-001.
+- [LegCo Panel on Financial Affairs paper CB(1)898/19-20, 2020](https://www.legco.gov.hk/yr19-20/english/panels/fa/papers/facb1-898-1-e.pdf), fetched 2027-01-01. SFO-003.
+- [Securities and Futures (Professional Investor) Rules, L.N. 188 of 2002](https://www.sfc.hk/-/media/EN/files/LSD/Legislative-history/laws/sub-leg/D/Relevant-LN/LN-188-of-2002-Originally.pdf), fetched 2027-01-01. SFO-003.
+- [HKEX Shareholders' Guide, March 2026](https://www.hkexgroup.com/-/media/HKEX-Group-Site/ssd/Corporate-Governance/Documents/ShareholdersGuide_e.pdf), fetched 2027-01-01. SFO-004.
+- [Guidelines for the Regulation of Automated Trading Services, September 2016](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines-for-the-regulation-of-automated-trading-services/guidelines-for-the-regulation-of-automated-trading-services.pdf?rev=741f3dcb57e9441ca64038e59db66678), fetched 2027-01-01. SFO-005.
+- [Companies Registry FAQ on open-ended fund companies, fetched 2027-01-01](https://www.cr.gov.hk/en/legislation/ofc/faq.htm), fetched 2027-01-01. SFO-007.
+- [SFC FAQ on open-ended fund companies, 23 July 2026](https://www.sfc.hk/-/media/files/PCIP/FAQ-PDFS/20260723-OFC-FAQ.pdf), fetched 2027-01-01. SFO-007.
+- [SFC Disciplinary Fining Guidelines, current PDF](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/disciplinary-fining-guidelines/disciplinary-fining-guidelines.pdf?rev=d56da77418874c34a2afe91fd4f1cb20), fetched 2027-01-01. SFO-012.
+- [Disciplinary Proceedings at a Glance, October 2020](https://www.sfc.hk/-/media/EN/files/ENF/PDF/Disciplinary-Proceedings-at-a-Glance--October-2020-new-logo.pdf), fetched 2027-01-01. SFO-013.
+- [SFC notice under sections 204 and 205, G.N. 4126 of 2026](https://www.sfc.hk/-/media/EN/files/LSD/Gazette/GN-4126-of-2026.pdf), fetched 2027-01-01. SFO-014.
+- [Investor Compensation Company leaflet, fetched 2027-01-01](https://www.hkicc.org.hk/publications/p_leaflet/leaflet_eng.pdf), fetched 2027-01-01. SFO-018.
+- [Memorandum of Understanding between the DoJ and the SFC, 4 March 2016](https://www.doj.gov.hk/en/community_engagement/press/pdf/memorandum_e.pdf), fetched 2027-01-01. SFO-019, SFO-027.
+- [Guidelines on Disclosure of Inside Information, current SFC file, fetched 2027-01-01](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/guidelines/guidelines-on-disclosure-of-inside-information/Guidelines-on-Disclosure-of-Inside-Information.pdf?rev=a9602836548943cb80a3fbecd5727a51), fetched 2027-01-01. SFO-021.
+- [Outline of Part XV of the SFO, 24 May 2024](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/outline-of-part-xv-of-the-securities-and-futures-ordinance-cap571-disclosure-of-interests/Part-XV-Outline-24-May-2024-English.pdf?rev=69a798836ed149358df52da6387ede93), fetched 2027-01-01. SFO-022, SFO-023, SFO-025.
+- [SFC secrecy provisions page, last updated 5 March 2019, fetched 2027-01-01](https://www.sfc.hk/en/Regulatory-functions/Enforcement/Secrecy-provisions), fetched 2027-01-01. SFO-026.
+- [Structured Products Amendment Ordinance, Ord. No. 8 of 2011](https://www.legco.gov.hk/yr10-11/english/ord/ord008-11-e.pdf), fetched 2027-01-01. SFO-028.
+- [SFC statement on virtual asset arrangements, fetched 2027-01-01](https://www.sfc.hk/en/News-and-announcements/Policy-statements-and-announcements/Statement-on-virtual-asset-arrangements-claiming-to-offer-returns-to-investors), fetched 2027-01-01. SFO-029.

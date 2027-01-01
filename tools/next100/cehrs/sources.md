@@ -105,3 +105,7 @@ practice tests or preparation materials, released items, or any commercial revie
   limits; state rules; anything about the exam itself (count, time, score, retakes).
 - Facts and answers already in the cmaa, ccma, cca, cpc, ccs, rma and ncma banks: each item was
   scanned against them (stem overlap plus same key) and about 15 were rewritten.
+
+## Official recheck for 2027
+
+- National Healthcareer Association, CEHRS test plan (https://www.nhanow.com/docs/default-source/test-plans/nha_cehrs-test-plan.pdf), certification page and Candidate Handbook updated 12/14/2026, read 2027-01-01: 100 scored and 25 pretest items, 125 minutes, domains 28/32/15/15/10, pass 390 on 200 to 500, 30-day wait, three attempts then one year. No change.

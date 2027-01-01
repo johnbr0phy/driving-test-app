@@ -114,3 +114,7 @@ The archived NIOSH handbook matches the CDC Stacks copy byte for byte. The Calif
 - [Fannie Mae Selling Guide, B5-3.4-01, Property Assessed Clean Energy Loans, October 8, 2025](<https://selling-guide.fanniemae.com/sel/b5-3.4-01/property-assessed-clean-energy-loans>), fetched 2026-12-20.
 - [DOE and NREL, A Consumer's Guide, Get Your Power from the Sun, DOE/GO-102003-1844, December 2003](<https://docs.nlr.gov/docs/fy04osti/35297.pdf>), fetched 2026-12-20.
 - [LBNL, Leasing Into the Sun, LBNL-1007003, January 2017](<https://www.osti.gov/servlets/purl/1342946>), fetched 2026-12-20.
+
+## Official recheck for 2027
+
+- NABCEP, Associate Program (https://www.nabcep.org/certifications/associate-program/), PVA JTA v.2026.2, Associate Candidate Handbook 2.3.5 and FAQ, read 2027-01-01: exam updated as of April 7, 2026, domains 20/20/10/18.3/18.3/13.3%, 70 questions with pilot items, up to two hours, scaled score 65, English only. No change.

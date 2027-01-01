@@ -149,3 +149,6 @@ The direct Florida educator-practices rule gateway and a federal assistive techn
 Primary passages for the revised questions were checked on 2026-12-20.
 - Florida Department of Education, B.E.S.T. Standards for English Language Arts, 2025, ELA.6.R.2.3 (accessed 2026-12-20). https://cdn.fldoe.org/file/7539/elabeststandardsfinal.pdf
 - Florida Department of Education, Accommodations, fourth edition, 2018, chapter 4 (accessed 2026-12-20). https://cdn.fldoe.org/core/fileparse.php/7690/urlt/0070069-accomm-educator.pdf
+## Official recheck for 2027
+
+- FTCE, Professional Education Test (083) page and information guide (https://www.fl.nesinc.com/studyguide/FL_SG_obj_083.htm), and FDOE Maximum Percentages table effective January 1, 2027, read 2027-01-01: about 80 questions, 2 h 30 min, scaled 200, weights 18/15/18/14/12/9/7/7%, maximum 69%. No change.

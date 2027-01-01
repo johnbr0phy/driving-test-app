@@ -76,3 +76,7 @@ selected-response questions, possible unscored questions and the 34/13/33/20 dom
 does not mention decision sets; the landing now attributes decision sets to prep guides.
 Texas Family Code 261.101(c): the duty to report applies without exception to persons whose
 communications may otherwise be privileged (used in TXPPR-PRO-023).
+
+## Official recheck for 2027
+
+- Texas Educator Certification Examination Program, 160 test page and framework (https://www.tx.nesinc.com/Content/StudyGuide/TX_SG_obj_160.htm), and TEA Educator Testing page (https://tea.texas.gov/texas-educators/certification/educator-testing), read 2027-01-01: 100 questions, 5 hours, 240 to pass, domains 34/13/33/20%; T-TEP no earlier than September 2029, pending SBEC action. No change.

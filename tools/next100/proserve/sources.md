@@ -117,3 +117,7 @@ was used (the ProServe course and its exam sit behind a paid AGLC training accou
 `alcohol` (US responsible beverage service), `aursa` (Australia RSA), `ukaplh` (UK personal
 licence) and `smartserve` (Ontario): every item is written from Alberta's Act and AGLC policy,
 and the bank was scanned for fact-and-answer pairs repeated from those banks.
+
+## Official recheck for 2027
+
+- AGLC, ProServe Liquor Staff Training (https://aglc.ca/training/proserve-liquor-staff-training) and Liquor Licensee Handbook index, read 2027-01-01: 80% to pass, five attempts, English, 30 days to certify, five-year validity; handbook last updated September 10, 2026, the version already used. No change.

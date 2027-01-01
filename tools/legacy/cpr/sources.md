@@ -20,3 +20,7 @@ newsroom and the guideline abstracts.
 - Part 6: Pediatric Basic Life Support, 2025 AHA and AAP Guidelines, Circulation 2025;152(suppl 2):S424-S447,
   https://pubmed.ncbi.nlm.nih.gov/41122891/ (abstract checked 2026-12-09): existing guidelines remain
   relevant unless specifically updated, so the 20 to 30 per minute pediatric rescue breathing rate stands.
+
+## Official recheck for 2027
+
+- American Heart Association, newsroom pediatric and neonatal guideline release, https://newsroom.heart.org/news/updated-cpr-guidelines-released-for-pediatric-and-neonatal-emergency-care-and-resuscitation, and 2025 pediatric BLS and child choking algorithms on https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/algorithms, read 2027-01-01: two-finger infant compressions eliminated, children get 5 back blows then 5 abdominal thrusts, 30:2 single and 15:2 two rescuers, 1 breath every 2 to 3 seconds. Checked bank items match; the landing study tip needed correcting.

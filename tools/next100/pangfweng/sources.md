@@ -321,3 +321,7 @@ Primary passages for the revised questions were checked on 2026-12-20.
 - Palo Alto Networks, Panorama Administration (revised April 10, 2026), page 239.
   Step 4 distinguishes the WildFire Analysis profile from traffic session logging.
   https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/panorama/panorama-administration.pdf
+
+## Official recheck for 2027
+
+- Palo Alto Networks, NGFW Engineer datasheet (November 2025) and Certification Handbook (NOV2026, https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/ebooks/panw-certification-handbook.pdf), read 2027-01-01: domains 40/40/20%, 860 on 300 to 1000, English, retake waits 15/30/90 days, valid two years. No change.

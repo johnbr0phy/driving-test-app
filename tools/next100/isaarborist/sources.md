@@ -237,3 +237,7 @@ Rechecked the following items against the primary sources listed below.
 
 - Oklahoma State University Extension, EPP-7602, Dutch Elm Disease and Its Control (2014), read 2026-12-22. https://pods.okstate.edu/fact-sheets/EPP-7602pod2014.pdf
   ISAARB-DIA-011
+
+## Official recheck for 2027
+
+- International Society of Arboriculture, ISA Certified Arborist Program Guide, revised August 2025, read 2027-01-01: 200 questions (20 pretest), 3.5 hours, 76%, ten domains 11/9/7/9/14/9/9/11/15/6%, 30-day retake wait. No change.

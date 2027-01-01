@@ -131,3 +131,7 @@ medical-record cases.
 - Quality bonus payment thresholds were not confirmed on a CMS page read for this build, so they
   are not asked.
 - Private payer models are not asked: they are proprietary and vary by payer.
+
+## Official recheck for 2027
+
+- AAPC, https://www.aapc.com/certifications/crc/taking-the-crc-exam, read 2027-01-01: 100 questions, 4 hours, 70%, domains 15/30/12/5/10/3/15 and 10 cases, ICD-10-CM current or preceding year. CMS CY 2027 Rate Announcement (https://www.cms.gov/files/document/2027-announcement.pdf) re-read: 1.079, 5.90 percent, PACE 50 percent 2017 model, audio-only and unlinked chart review exclusions. ICD-10-CM guidelines FY 2027 (October 1, 2026) still the edition posted by CMS. No change.

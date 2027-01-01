@@ -9710,7 +9710,7 @@ const cpatcp: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your TCP section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpatcp",
   },
 };

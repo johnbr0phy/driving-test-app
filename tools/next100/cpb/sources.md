@@ -142,3 +142,7 @@ Blind pass by a second reviewer: 199 of 200 keys matched. Changes:
   - CMS Medicare Claims Processing Manual ch. 12 (above): 090 global period, modifier 78 with no new
     global period, new patient rule by exact specialty; ch. 29: form CMS-20027; MSP booklet (above):
     COBRA secondary for aged beneficiaries, workers' compensation denials.
+
+## Official recheck for 2027
+
+- AAPC, https://www.aapc.com/certifications/cpb/taking-the-cpb-exam, read 2027-01-01: 135 questions, 4 hours, 70% or 95 correct, domains 29/17/7/19/19/10/34, current or preceding year code books. Bank scanned for items affected by the CPT 2027 maternity changes: none. No change.

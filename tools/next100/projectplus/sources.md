@@ -78,3 +78,7 @@ in a calculation item is worked in its explanation.
 Stems and key answers were compared with the capm, pmp, psm, pspo, itil, pmiacp, safe, cssgb and
 cssyb banks (normalised stem similarity and shared key text); see the run note at the end of the
 build log in the PR.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/project/, fetched 2027-01-01 in a browser. PK0-005 (V5), maximum 90 questions, 90 minutes, 710 on 100 to 900, domains 33/30/19/18%, English, Japanese and Thai. No retirement date or successor is shown. The bank, config, facts and landing match.

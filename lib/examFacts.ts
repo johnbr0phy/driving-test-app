@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  aucada: {
+    answer:
+      "CADA is the Civil Aviation Safety Authority's aerodynamics exam for an Australian commercial pilot licence in aeroplanes. You have 90 minutes and need at least 70% of the marks. CASA uses multiple choice and typed whole numbers.",
+    rows: [
+      { label: "Exam", value: "CADA, CPL aerodynamics for aeroplanes" },
+      { label: "Time limit", value: "1 hour 30 minutes" },
+      { label: "Pass mark", value: "70%" },
+      { label: "Tigertest practice", value: "4 tests of 50 multiple-choice questions" },
+    ],
+    basedOn: "CASA's CPL aeroplane exam guide and the Part 61 Manual of Standards, checked 1 January 2027",
+    source: { name: "CASA commercial pilot licence exams for aeroplanes", url: "https://www.casa.gov.au/licences-and-certificates/pilots/pilot-and-flight-crew-exams/pilot-exams/commercial-pilot-licence-aeroplane-exams-cada-clwa-cfpa-and-csya" },
+  },
   prompca: {
     answer:
       "The Prometheus Certified Associate (PCA) exam covers how to collect, query and act on monitoring data. The Linux Foundation gives you 90 minutes for 60 multiple-choice questions. The passing score is 75%.",

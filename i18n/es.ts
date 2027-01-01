@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cadaAir: "Aerofoils, Lift and Drag",
+    cadaManoeuvres: "Forces, Turns and Loads",
+    cadaPower: "Power and Performance",
+    cadaStability: "Stability and Controls",
+    cadaSlow: "Low Speed and Stall Behaviour",
     prompcaSignals: "Observability concepts",
     prompcaFundamentals: "Prometheus fundamentals",
     prompcaSelectors: "PromQL selectors and rates",

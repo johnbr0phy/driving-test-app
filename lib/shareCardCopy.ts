@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  aucada: { description: "Practise Australian CPL aerodynamics with four CADA tests and explanations for every answer." },
   prompca: { title: "Prometheus PCA", description: "Practice PromQL, instrumentation and alerting with 240 original questions for the Prometheus Certified Associate exam." },
   ai103: { title: "Microsoft AI-103 Practice Test", description: "Practice Azure AI development with 200 original questions on Microsoft Foundry, agents, vision, language and retrieval." },
   krhist: { title: "Korean History Proficiency Test Basic", description: "Practise Korean history in Korean with four sets of 50 original questions and explanations." },

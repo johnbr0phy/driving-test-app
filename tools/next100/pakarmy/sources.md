@@ -148,3 +148,7 @@ Exact number sets that already existed elsewhere (2, 6, 12, 20, 30; 5, 11, 23, 4
 replaced with fresh numbers. ppsc's Islamiat items (surah count, longest and shortest surah,
 Hira, Hijri start, Badr, Hudaibiyah, zakat rate, Hajj month, sawm, farewell sermon, Al-Ikhlas)
 are not repeated. `pkpaf` had no files on disk when this bank was written.
+
+## Official recheck for 2027
+
+- 2027-01-01: portal did not load; nothing read. Source: https://www.joinpakarmy.gov.pk/

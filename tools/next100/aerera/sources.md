@@ -76,3 +76,7 @@ Article 9; newer circulars not read; Ejari procedure details;
 anything about booking or sitting the test. Rules come from the 2014 compilation, the three later laws above (which replace its Law 27/2007
 Joint, Law 16/2007 RERA and Art. 11 of Law 13/2008 texts) and the 2024 guide; a rule amended after
 these and not in them is not asked.
+
+## Official recheck for 2027
+
+- 2027-01-01: Dubai Land Department site refused access on every page tried; nothing read. Source: https://dubailand.gov.ae/

@@ -87,3 +87,7 @@ nigeria-customs, cdcfib, trcn-pqe. Thirteen items that shared a number set or a 
 (18% of 650, 45 x 32 m, 2.4 km in 12 min, CAT/DOG = 24/26, 81-27-9-3, 7th/12th in a queue,
 20-21-29 triangle, AZ-BY-CX-DW, 6 km north/right/right, two folds and a punch, 35% of 460,
 45-degree arrow) were rewritten with new numbers.
+
+## Official recheck for 2027
+
+- 2027-01-01: 2026/2027 advertisement, police trainee page and FAQ 21 read; no newer advertisement. Source: https://www.saps.gov.za/careers/downloads/2026/trainee/Police-Trainee-Advert-2026-2027.pdf

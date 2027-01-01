@@ -122,3 +122,7 @@ pass mark).
   https://www.app.com.pk/?p=1231141
 - Fees, fines, challan amounts, pass marks of any one province, learner waiting periods, licence
   validity periods, pillion helmet rules (differ by province), alcohol limits.
+
+## Official recheck for 2027
+
+- 2027-01-01: DLIMS site and the Ordinance read; no official sign test format found. Source: https://dlims.punjab.gov.pk/

@@ -77,3 +77,7 @@ arithmetic in the stem.
 Every stem and key was compared with all v1 banks in data/ and every v2 bank (word-overlap of stems
 with the same key). Items repeating the Philippine pharmacist (phpharm), PhMedTech, INBDE, CCRN,
 Hong Kong nursing and other banks were rewritten with a different fact or new numbers.
+
+## Official recheck for 2027
+
+- SCFHS SPLE Examination Content Guideline (September 2025 file), https://scfhs.org.sa/sites/default/files/2025-09/SPLE%20Applicant%20Guide.docx_.pdf, fetched 2027-01-01: 200 questions, 2 x 120 min, pass 536, weights 10/35/20/35. Same day: Qatar DHP qualifying exam page and pharmacist blueprint (150, 60%, 7/38/38/67) and the DHA Manual for Professional Assessment v1.1 (8 May 2025; three attempts, two-year block). Unchanged.

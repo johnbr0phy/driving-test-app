@@ -157,3 +157,7 @@ Checked stems and keys against `data/real-estate-questions.json`, every `data/re
 state variant and `data/singapore-res-questions.json`; items sharing a fact and answer (variance,
 substitution, progression, one-bathroom functional obsolescence, highest and best use definition,
 cooperative, seller's floor price) were replaced with Philippine-specific items.
+
+## Official recheck for 2027
+
+- 2027-01-01: PRC 2026 program, 2027 exam schedule and R.A. 9646 Section 15 read; figures unchanged, edition newer. Source: https://www.prc.gov.ph/sites/default/files/exam%20program%20REB%202026%20revised.pdf

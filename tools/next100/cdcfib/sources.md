@@ -131,3 +131,7 @@ words, three idioms, accommodation and occurrence spellings, "since 2019", "hard
   scene-safety first aid, prudent, curb, lenient, evacuate, obstinate, reluctant, conceal, four
   idioms, acquitted, courteous, LCM 6/14/21, HCF 108/x, 20-21-29 triangle, south-left-left walk,
   "my mother's only daughter", the sister-mother-father chain).
+
+## Official recheck for 2027
+
+- 2027-01-01: public notice on the recruitment portal read; no test format on it. Source: https://recruitment.cdcfib.gov.ng/applicant-portal/

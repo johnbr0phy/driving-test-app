@@ -175,3 +175,7 @@ bail when evidence is strong, the five pillars, warrantless arrest, R.A. 7438 co
 of criminal responsibility, BuCor, the law names of R.A. 6975 and 8551, the IAS, the PLEB as
 complaint body and the retirement age were rewritten to other provisions because phcle asks them).
 afpsat was not on disk when this bank was written; the integrator should compare the two.
+
+## Official recheck for 2027
+
+- 2027-01-01: home page, exam page, October 2026 results and pages 1 to 6 of the June 2024 announcement read. Source: https://www.napolcom.gov.ph/

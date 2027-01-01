@@ -79,3 +79,7 @@ Numbers and stems compared against `data/cpa-far-questions.json`, `data/cpa-reg-
 Ten items had their figures changed to avoid shared number sets (INV-004, NCA-010, NCA-015,
 NCA-021, ACR-011, FST-023, CON-004, CON-005, INT-001, INT-008), and REC-012's scenario was changed
 away from aatl2's similarly named customers.
+
+## Official recheck for 2027
+
+- ACCA, FA/FFA syllabus and study guide September 2026 to June 2027 https://www.accaglobal.com/content/dam/acca/global/PDF-students/fia/studyguides/fa_ffa_s26_j27_syllabus_and_study_guide.pdf, qualification timeline https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/timeline.html and student transition page https://www.accaglobal.com/gb/en/campaigns/accountancy-redefined/future-acca-qualification/supporting-your-transition/acca-qualification-students.html, fetched 2027-01-01: no syllabus change, guide ends June 2027, K1 from July 2027. Repair 2027-01-01: Corrected the syllabus end date to June 2027 and added the K1 exam that replaces it in July 2027.

@@ -4524,7 +4524,22 @@
           "quote": "has acquired at least fifty hours of actual driving experience, with at least ten of those hours being at night"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "06f7617efd800ab828716f8488a04146aecd907da039f962671df7505a3acf85",
+        "reviewer": "ko-license-reader-2",
+        "reason": "R.C. 4507.21(B)(2), effective March 20, 2026, makes every applicant under 21 present an adult's affidavit of at least fifty hours of driving, at least ten at night. R.C. 4507.071 issues the probationary license to people under 18, so they all fall under that rule and D is right. The 30, 40 with 5 and 60 with 15 hour options match no figure in the section. The practice takes place on an instruction permit, which R.C. 4507.05 allows only with a qualifying adult in the next seat, so 감독하의 운전 연습 is accurate and does not narrow who may supervise. 수습 면허 reads as a new driver's license in both sentences.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.21": "f1859dd5e76ad73c33f3bbdf5528b738c58877bf28d7d8e3b4e82d708a66716d"
+      }
     },
     "OH-005": {
       "author": "ko-license-term-collector",
@@ -4751,7 +4766,22 @@
           "quote": "have driven a total of 50 hours, 10 of which must be during hours of darkness"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "bd77d7d5c46261e660abac09eea69e8eb23c989639c588bc9233a6951dfd96a4",
+        "reviewer": "ko-license-reader-2",
+        "reason": "Section 2.C of the handbook requires applicants under 18 to drive 50 hours in total, 10 in darkness, with a qualified adult, and s. 343.06(1)(cm) sets the same 50 hour minimum. That is C; 30 and 40 fall short (40 is only the daylight part) and 60 is more than required. 감독하의 운전 연습 now means supervised practice and no longer suggests that only a parent or guardian counts, so question and explanation match the source. The under 18 condition is stated, and 수습 면허 reads as a new driver's license.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://wisconsindot.gov/documents/dmv/shared/bds126-motorists-handbook.pdf": "543778bfa998e99808d8e8d2a19116e538262475ccbfc3f650f7d26d2bb3250e"
+      }
     },
     "WI-008": {
       "author": "ko-license-term-collector",
@@ -4894,7 +4924,22 @@
           "quote": "or until the licensee’s 18th birthday, whichever is longer, unless a greater penalty is required by"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "960e946251386014d6be1aa91547338da90bf8a3b44e0a5672b35681fcce5167",
+        "reviewer": "ko-license-reader-2",
+        "reason": "Enrolled HB 5238 (2024), 17B-2-3a(d)(2)(H), ends a Level 2 licensee's driving on the second conviction for a moving violation, for the statutory period or until the 18th birthday, whichever is longer. The code site's bill history lists that 2024 bill as the latest change to the section, and its January 1, 2027 text reads the same. The DMV licensing handbook, page 11, puts the result as revocation until 18, which is B. The handbook restarts a conviction free period but does not extend a probation term in place of revocation, so A fails; C and D fail because retesting and the improvement program do not replace losing the license. The Korean is clear. 위반 2건 stands for two convictions, and until 18 is the DMV's own summary of the longer statutory wording.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.wvlegislature.gov/Bill_Text_HTML/2024_SESSIONS/RS/bills/hb5238%20sub%20enr.pdf": "d67ab06f99fc05623297db8b6ddde9be5cbd4aa0e61b07ba8a18bed1e0e01f52"
+      }
     }
   }
 }

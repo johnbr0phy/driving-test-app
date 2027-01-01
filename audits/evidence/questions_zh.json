@@ -1190,6 +1190,231 @@
       "documents": {
         "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm": "a9e4982e27c540102758293e31365c9bfb838d04cf718f680cccf28ce914303d"
       }
+    },
+    "NJ-003": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "Six months under 21, three months at 21 or older.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13, examination permits",
+          "quote": "until at least six months, for an applicant under 21 years of age, or three months, for an applicant 21 years of age or older, have elapsed following the validation of the examination permit"
+        },
+        {
+          "claim": "The special learner's permit route also needs six months.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the completion of six months' driving experience with a validated special learner's permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b7f8a27c4ff4052b507024a85811d2233e505f36d0ae59fa0cccedd82aa790fd",
+        "reviewer": "probationary-reader-2",
+        "reason": "R.S.39:3-13 as amended by P.L.2023 c.216 bars the road test until six months for an applicant under 21 and three months at 21 or older; C.39:3-13.4a also needs six months on the special learner's permit, and the NJ manual agrees (C). Three months is the 21-plus period; nine months and one year are not permit periods (one year is the unsupervised stage). Chinese '未满21岁' and '年满21岁' mark the age line exactly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-004": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The curfew and who it covers.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the holder of the probationary license who is under 21 years of age shall not drive during the hours between 11:01 p.m. and 5:00 a.m."
+        },
+        {
+          "claim": "Emergency waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "this condition may be waived for an emergency which, in the judgment of local police, is of sufficient severity"
+        },
+        {
+          "claim": "Work and religious waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "for any bona fide employment or religion-related activity if the employer or appropriate religious authority provides written verification"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ebef104a459e370955f285a5d8795d1b1b672c5e2903d2b5efd9c7b70b1c3b88",
+        "reviewer": "probationary-reader-2",
+        "reason": "C.39:3-13.4b bars a probationary holder under 21 from driving between 11:01 p.m. and 5:00 a.m. (D, rounded to 11 PM with the exact minute in the explanation). 10 PM and both midnight options miss the start, and 6 AM misses the end. The emergency, employment and religious waivers are in the same sentence of the law. Chinese hours and the three exceptions are right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-005": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "A $100 fine for breaking the conditions.",
+          "url": "https://pub.njleg.gov/bills/2008/PL09/38_.PDF",
+          "edition": "P.L.2009, c.38, section 10",
+          "locator": "C.39:3-13.8",
+          "quote": "A fine of $100 shall be imposed for violating the following conditions"
+        },
+        {
+          "claim": "The MVC states the same fine today.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "who is subject to the GDL requirements, is a violation subject to a $100 fine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d2efff59313010f5688ff79616209ec8f4dff9c0e6e873333aab34dd993184c",
+        "reviewer": "probationary-reader-2",
+        "reason": "C.39:3-13.8 (P.L.2009 c.38 s.10) imposes a $100 fine for breaking passenger, hours and wireless device conditions, and the MVC page repeats it today (A). The section does not revoke permanently, restart the permit stage or make the violation a crime; the three-month suspension in 39:3-13.4e follows a second conviction and is not offered. Chinese is accurate and explains GDL.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/bills/2008/PL09/38_.PDF": "48162d59038780702d795f29171726eab001527dcbf3ded618cce3022558d530",
+        "https://www.nj.gov/mvc/about/gdlsafety.htm": "f2477922b969e3c7898e8d9c4986ecee53c0387fa1a52b6f4a89f6e676f80429"
+      }
+    },
+    "NJ-006": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "One passenger besides dependents, with the under 21 and parent or guardian exceptions.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "with only one additional passenger in the vehicle besides any dependent of the probationary license holder, except that this passenger restriction shall not apply when the holder of the probationary license is at least 21 years of age or the probationary license holder is accompanied by a parent or guardian."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bce8b49d326085f9acb2edb16d34df3f23ab17809435fa8487860e4d11f10368",
+        "reviewer": "probationary-reader-2",
+        "reason": "C.39:3-13.4b allows only one additional passenger besides any dependent, and lifts the limit at 21 or when a parent or guardian accompanies the holder; the stem states both conditions (B). Two or three exceed the limit and zero ignores the one allowed. The MVC page says a dependent can be the driver's child. Chinese '受抚养人' and '父母或监护人同车' are right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-010": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The curfew and who it covers.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the holder of the probationary license who is under 21 years of age shall not drive during the hours between 11:01 p.m. and 5:00 a.m."
+        },
+        {
+          "claim": "Emergency waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "this condition may be waived for an emergency which, in the judgment of local police, is of sufficient severity"
+        },
+        {
+          "claim": "Work and religious waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "for any bona fide employment or religion-related activity if the employer or appropriate religious authority provides written verification"
+        },
+        {
+          "claim": "The letter is on official letterhead.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Unsupervised driving",
+          "quote": "motorist must carry a legible certification to indicate this need from his/her employer or religious official on official letterhead"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a63a859a2383e6f86b71f523f40db85115827de06a70b26769828472134a1d0f",
+        "reviewer": "probationary-reader-2",
+        "reason": "C.39:3-13.4b waives the 11:01 p.m. to 5:00 a.m. limit for bona fide employment or religion-related activity with written verification, and the MVC page requires a certification on official letterhead (B). Social events and carrying passengers are not grounds, and 'no exceptions' contradicts the law. Police judgment of a serious emergency is in the same sentence. Chinese '印有正式抬头的信函' conveys letterhead correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d",
+        "https://www.nj.gov/mvc/license/youngadult.htm": "d9afaac838bb6e4778b25f5cb64bec67a7aba2d7c4f8052c465b2b799b05b802"
+      }
+    },
+    "NJ-015": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "No hand-held or hands-free use except in an emergency.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "The holder of the probationary license shall not use any hand-held or hands-free interactive wireless communication device, except in an emergency, while operating a moving passenger automobile"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "508c0575fe5236e931867e76397e39a6386892d43d64326f7bb27889385f4273",
+        "reviewer": "probationary-reader-2",
+        "reason": "C.39:3-13.4c bars any hand-held or hands-free interactive wireless communication device except in an emergency, and defines use to include talking, listening and operating its controls (C). That rules out hands-free calls, voice texting and phone GPS; the emergency exception is in the stem. Chinese '无论是手持还是免提' covers both forms.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
     }
   }
 }

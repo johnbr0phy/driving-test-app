@@ -122,7 +122,7 @@ const jsonLd = {
           name: "Is this the same as the life and health insurance exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Property and casualty and life and health are separate license lines with separate exams, though both share the same insurance basics and agency law. Tigertest has a separate Life & Health practice test. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).",
+            text: "No. Property and casualty and life and health are separate license lines with separate exams, though both share the same insurance basics and agency law. Tigertest has a separate Life & Health practice test. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).",
           },
         },
         classFaqJsonLd("pnc"),
@@ -343,7 +343,7 @@ export default function PncLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is this the same as the life and health insurance exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Property and casualty and life and health are separate license lines with separate exams, though both share the same insurance basics and agency law. Tigertest has a separate Life &amp; Health practice test. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription).
+              No. Property and casualty and life and health are separate license lines with separate exams, though both share the same insurance basics and agency law. Tigertest has a separate Life &amp; Health practice test. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription).
             </p>
           </div>
           <ExamClassFaq examId="pnc" />

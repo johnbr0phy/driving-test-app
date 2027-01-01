@@ -104,7 +104,7 @@ const jsonLd = {
           name: "Who can take the security guard exam, and is the Tigertest practice test free?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The minimum age is typically 18 for unarmed guards, with a clean criminal background check; some states set 21 for armed work. The Tigertest practice test is free to start, with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want progress saved across devices.",
+            text: "The minimum age is typically 18 for unarmed guards, with a clean criminal background check; some states set 21 for armed work. The Tigertest practice test is free to start, with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want progress saved across devices.",
           },
         },
         classFaqJsonLd("security"),
@@ -298,7 +298,7 @@ export default function SecurityGuardLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Who can take the security guard exam, and is the Tigertest practice test free?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The minimum age is typically 18 for unarmed guards, with a clean criminal background check; some states set 21 for armed work. The Tigertest practice test is free to start, with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want progress saved across devices.
+              The minimum age is typically 18 for unarmed guards, with a clean criminal background check; some states set 21 for armed work. The Tigertest practice test is free to start, with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want progress saved across devices.
             </p>
           </div>
           <ExamClassFaq examId="security" />

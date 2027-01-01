@@ -72,3 +72,23 @@ test('the tab shows the email before it is sent, and the preview needs an admin'
   assert.ok(route.indexOf('requireAdmin(request)') < route.indexOf('previewReply(getAdminDb()'));
   assert.ok(!/email: r\.email/.test(readFileSync('lib/server/questionSheet.ts', 'utf8')), 'no address in the sheet payload');
 });
+
+test('See question returns the exact question of a row, for every engine', async () => {
+  const { wholeQuestion } = require('../lib/server/classQuestions.ts');
+  const dmv = wholeQuestion('dmv', 'U-034').question;
+  assert.equal(dmv.id, 'U-034');
+  assert.equal(dmv.format, 'single');
+  const raw = require('../data/questions.json').find((x) => x.questionId === 'U-034');
+  assert.equal(dmv.stem, raw.question);
+  assert.equal(dmv.options[dmv.correct[0]], raw[`option${raw.correctAnswer}`]);
+  assert.equal(wholeQuestion('dmv', 'nope'), undefined);
+  require('../lib/v2/banks/ks2.ts');
+  const { getBank } = require('../lib/v2/bank.ts');
+  const v2 = getBank('ks2').questions[5];
+  assert.equal(wholeQuestion('ks2', v2.id).question, v2);
+});
+
+test('the Questions section alone is full width, and its sheet scrolls inside the screen', () => {
+  assert.match(readFileSync('app/admin/page.tsx', 'utf8'), /FULL_WIDTH = new Set\(\["ops\/questions"\]\)/);
+  assert.match(readFileSync('components/admin/QuestionSheet.tsx', 'utf8'), /admin-sheet-scroll [^"]*overflow-auto max-h-/);
+});

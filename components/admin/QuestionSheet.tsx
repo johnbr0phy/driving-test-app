@@ -1,7 +1,8 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
-import { CARD, ROW, STICKY_COL, ShowAllButton, TableScroll, useTopN } from "@/components/admin/AdminTabParts";
+import { CARD, ROW, STICKY_COL, ShowAllButton, useTopN } from "@/components/admin/AdminTabParts";
+import { QuestionDialog } from "@/components/admin/QuestionDialog";
 import { SHEET_ACTIONS, type SheetAction, type SheetRow } from "@/lib/questionSheet";
 import type { QuestionSheet as Sheet } from "@/lib/server/questionSheet";
 import type { HeldChoice, HeldReportCard } from "@/lib/heldReportCard";
@@ -10,7 +11,9 @@ import type { HeldChoice, HeldReportCard } from "@/lib/heldReportCard";
 // a summary by best course of action, then a tab of student reports and a tab
 // of what our own audit found, one row each, with a yellow "Your call" cell.
 // A wide table from the md breakpoint, one card per row on a phone. Both are
-// drawn from the same column list, so they never differ.
+// drawn from the same column list, so they never differ. The table scrolls both
+// ways inside a box no taller than the screen, so its sideways scrollbar is
+// always in reach (this section is also full width: FULL_WIDTH in app/admin/page.tsx).
 
 const TONE: Record<SheetAction, string> = {
   change: "bg-red-100 text-red-800 dark:bg-red-950 dark:text-red-300",
@@ -38,7 +41,32 @@ interface Column {
   cell: (r: SheetRow) => ReactNode;
 }
 
-const QUESTION: Column = { label: "Question", width: 290, cell: (r) => <span className="font-medium text-gray-900 dark:text-gray-50">{r.question ?? "No longer in the bank."}</span> };
+/** Opens the row's own question (QuestionDialog). */
+function SeeQuestion({ row }: { row: SheetRow }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <button type="button" onClick={() => setOpen(true)} className="mt-1 block text-blue-700 dark:text-blue-300 underline underline-offset-2">
+        See question
+      </button>
+      {open && <QuestionDialog row={row} onClose={() => setOpen(false)} />}
+    </>
+  );
+}
+
+const QUESTION: Column = {
+  label: "Question",
+  width: 290,
+  cell: (r) =>
+    r.question ? (
+      <>
+        <span className="font-medium text-gray-900 dark:text-gray-50">{r.question}</span>
+        <SeeQuestion row={r} />
+      </>
+    ) : (
+      "No longer in the bank."
+    ),
+};
 const OPTIONS: Column = {
   label: "Options",
   width: 210,
@@ -75,16 +103,6 @@ const REPORT_COLUMNS: Column[] = [
   HAPPENED,
   { label: "Reported on", width: 100, cell: (r) => `${fmtDay(r.at)}${r.lang !== "en" ? ` (${r.lang})` : ""}` },
   ID,
-  {
-    label: "Practice page",
-    width: 110,
-    cell: (r) =>
-      r.page ? (
-        <a href={r.page} target="_blank" rel="noopener noreferrer" className="text-blue-700 dark:text-blue-300 underline underline-offset-2">
-          Open
-        </a>
-      ) : null,
-  },
 ];
 
 const FINDING_COLUMNS: Column[] = [
@@ -126,8 +144,13 @@ function Rows({ rows, columns, calls, onPick }: { rows: SheetRow[]; columns: Col
   if (rows.length === 0) return <p className="p-4 text-sm text-gray-500 dark:text-gray-400">Nothing here.</p>;
   return (
     <>
-      <TableScroll className="hidden md:block">
-        <table className="table-fixed text-xs text-gray-700 dark:text-gray-200" style={{ width }}>
+      <div
+        role="region"
+        aria-label="Questions table"
+        tabIndex={0}
+        className="admin-sheet-scroll hidden md:block overflow-auto max-h-[calc(100dvh-6rem)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-gray-400"
+      >
+        <table className="table-fixed min-w-full text-xs text-gray-700 dark:text-gray-200" style={{ width }}>
           <colgroup>
             <col style={{ width: 150 }} />
             {calls && <col style={{ width: 190 }} />}
@@ -135,7 +158,7 @@ function Rows({ rows, columns, calls, onPick }: { rows: SheetRow[]; columns: Col
               <col key={c.label} style={{ width: c.width }} />
             ))}
           </colgroup>
-          <thead className="border-b border-gray-200 dark:border-gray-800">
+          <thead className="sticky top-0 z-[2] shadow-[0_1px_0] shadow-gray-200 dark:shadow-gray-800">
             <tr className={ROW}>
               <th className={`${STICKY_COL} px-3 py-2 text-left font-semibold`}>Best course of action</th>
               {calls && <th className="px-3 py-2 text-left font-semibold">Your call</th>}
@@ -166,7 +189,7 @@ function Rows({ rows, columns, calls, onPick }: { rows: SheetRow[]; columns: Col
             ))}
           </tbody>
         </table>
-      </TableScroll>
+      </div>
 
       <ul className="md:hidden divide-y divide-gray-200 dark:divide-gray-800">
         {list.shown.map((r) => (

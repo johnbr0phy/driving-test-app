@@ -1,6 +1,7 @@
 import type { Firestore } from 'firebase-admin/firestore';
 import { HAIKU_PRICES, HAIKU_LONG_PRICES, HAIKU_LONG_TOKENS, SONNET_PRICES, PRICES, usageCostUsd } from '@/lib/apiBudget';
 import { AiRejected, AiUnavailable, mayFallback, refusalReason, type Provider } from '@/lib/ai/budget';
+import { inputTokenBound, withoutDocuments } from '@/lib/ai/media';
 import { toResponses, fromResponses, type Ask, type Reply } from '@/lib/ai/protocol';
 import { AiLedger } from '@/lib/server/aiBudget';
 
@@ -45,25 +46,27 @@ export class AiSession {
     return next;
   }
   private async request(ask: Ask, betas: string): Promise<Reply> {
-    ask = { ...ask, tools: ask.tools?.map((t) => String(t.type).startsWith('web_search_') ? { ...t, max_uses: 1 } : t) };
+    ask = withoutDocuments({ ...ask, tools: ask.tools?.map((t) => String(t.type).startsWith('web_search_') ? { ...t, max_uses: 1 } : t) });
+    const bound = inputTokenBound(ask);
     let unavailable = 'No provider has budget';
     for (const provider of ['claude', 'openai'] as const) {
       const key = this.key(provider);
       if (!key || this.disabled.has(provider)) continue;
       let prices: typeof PRICES;
-      try { prices = provider === 'claude' ? claudePrices(ask.model, Buffer.byteLength(JSON.stringify(ask))) : openaiRates(); }
+      try { prices = provider === 'claude' ? claudePrices(ask.model, bound.tokens) : openaiRates(); }
       catch (e) { if (e instanceof AiUnavailable) continue; throw e; }
-      // Images/documents require separate token metering. Refuse them rather than undercount.
-      if (/"type":"(?:image|document)"/.test(JSON.stringify(ask))) throw new Error('This gateway budgets text requests only');
+      // The OpenAI bridge carries text only. Going on without the picture would drop evidence.
+      if (provider === 'openai' && bound.images) { unavailable = 'Only Claude can read the pictures in this request'; continue; }
       const body = provider === 'openai' ? toResponses(ask, process.env.OPENAI_TEXT_MODEL!) : {
         ...ask, stream: false,
         // No provider-side model fallback: an unpriced model could exceed the reservation.
       };
       const searches = (ask.tools ?? []).reduce((n, t) => n + (String(t.type).startsWith('web_search_') ? Number(t.max_uses ?? 1) : 0), 0);
-      // UTF-8 bytes bound text tokens. Tool results can add a full context window per search.
-      const inputBound = Buffer.byteLength(JSON.stringify(body)) + 8192 + searches * 200_000;
-      const inputRate = provider === 'claude' ? Math.max(prices.input, prices.cacheWrite) * 2 : Math.max(prices.input, prices.cacheWrite);
-      const outputRate = provider === 'claude' ? prices.output * 1.5 : prices.output;
+      // UTF-8 bytes bound text tokens, and pictures have a fixed ceiling. Tool results can add a full context window per search.
+      const inputBound = (provider === 'claude' ? bound.tokens : Buffer.byteLength(JSON.stringify(body))) + 8192 + searches * 200_000;
+      // Claude's dearest input is a one-hour cache write, 2x input: the rate it is charged at below.
+      const inputRate = provider === 'claude' ? prices.input * 2 : Math.max(prices.input, prices.cacheWrite);
+      const outputRate = prices.output;
       const reserveUsd = Math.ceil((inputBound * inputRate / 1e6 + ask.max_tokens * outputRate / 1e6 + searches * prices.webSearch) * 1e6) / 1e6;
       if (reserveUsd > this.capUsd - this.heldUsd) { unavailable = 'Run budget cannot cover another request'; continue; }
       let settle: (actual: number) => Promise<void>;

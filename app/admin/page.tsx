@@ -104,6 +104,10 @@ function SectionBody({ page, view }: { page: AdminPageId; view: string }) {
   }
 }
 
+// Sections whose table needs the whole screen. Every other one keeps the
+// centred column.
+const FULL_WIDTH = new Set(["ops/questions"]);
+
 const PILL = "text-xs sm:text-sm font-medium rounded-full px-3 py-1.5 whitespace-nowrap border transition-colors";
 const PILL_ON = "bg-gray-900 dark:bg-white text-white dark:text-gray-900 border-gray-900 dark:border-white";
 const PILL_OFF = "bg-white dark:bg-gray-900 text-gray-600 dark:text-gray-300 border-gray-200 dark:border-gray-800 hover:text-gray-900 dark:hover:text-gray-50";
@@ -155,7 +159,7 @@ function AdminTabs() {
 
   return (
     <div className="flex-1 bg-gray-50 dark:bg-gray-950">
-      <div className="container mx-auto px-4 pb-6 max-w-6xl">
+      <div className={`mx-auto px-4 pb-6 ${FULL_WIDTH.has(`${page}/${view}`) ? "w-full" : "container max-w-6xl"}`}>
         {/* The menu stays at the top of the screen, so on a phone a page is
             always one tap away however far down a table the reader is. The
             title only fits beside it from sm up. Four pages and Review fit a

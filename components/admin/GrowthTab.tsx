@@ -108,6 +108,13 @@ const fmtInt = (n: number) => n.toLocaleString("en-US");
 const fmtCompact = (n: number) =>
   n >= 10000 ? `${(n / 1000).toFixed(n >= 100000 ? 0 : 1).replace(/\.0$/, "")}k` : fmtInt(n);
 
+// Chart axis and bar labels have room for about six characters, so cents show
+// only under $100 ("$2.50", "$2,200"). The tooltip keeps the exact amount.
+const fmtChartDollars = (cents: number) =>
+  cents % 100 === 0 || cents >= 10000
+    ? `$${fmtInt(Math.round(cents / 100))}`
+    : `$${(cents / 100).toFixed(2)}`;
+
 const fmtDayLabel = (key: string) =>
   new Date(key + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
 const fmtMonthLabel = (key: string) =>
@@ -1197,15 +1204,15 @@ export function GrowthTab() {
                 <XAxis dataKey="label" tick={axisTickStyle} tickLine={false}
                   axisLine={{ stroke: COLORS.axis }} interval={labelEvery} tickMargin={8} />
                 <YAxis tick={axisTickStyle} tickLine={false} axisLine={false} width={44}
-                  tickFormatter={(v: number) => fmtDollars(v)} />
+                  tickFormatter={fmtChartDollars} />
                 <Tooltip cursor={{ fill: "rgba(0,0,0,0.03)" }}
                   content={<ChartTooltip format={fmtDollars} />} />
                 <Bar dataKey="value" fill={COLORS.revenue} maxBarSize={24} radius={[4, 4, 0, 0]}
                   isAnimationActive={false}>
                   {revenueBarLabels && (
                     <LabelList dataKey="value" position="top"
-                      formatter={(v: React.ReactNode) => (Number(v) > 0 ? fmtDollars(Number(v)) : "")}
-                      style={{ fontSize: 10, fill: "#52514e" }} />
+                      formatter={(v: React.ReactNode) => (Number(v) > 0 ? fmtChartDollars(Number(v)) : "")}
+                      style={{ fontSize: 10, fill: axisTickStyle.fill }} />
                   )}
                 </Bar>
               </BarChart>

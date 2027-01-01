@@ -156,3 +156,4 @@ content only. Not affiliated with the Deer Alliance, NPWS or Coillte.
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): The firearm certificate explanation names the Community Engagement Area superintendent, as in the November 2026 Garda guidelines. Source: https://www.garda.ie/en/about-us/online-services/firearms-licensing/garda-commissioner-s-guidelines-firearms-act-1925-2026.pdf
+- 2027-01-01: Law Reform Commission, Firearms Act 1925 as revised, section 3(1) and (2), for who receives certificate applications (HCAP-LAW-023): https://revisedacts.lawreform.ie/eli/1925/act/17/section/3/revised/en/html

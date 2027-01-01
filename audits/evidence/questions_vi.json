@@ -4148,6 +4148,48 @@
       "documents": {
         "https://sdlegislature.gov/api/Statutes/32-31-6.1.html": "ad3acb4a1e6727b9c9c5160fdf9d08627cce64feef365b7ee100a3bc49c7df4d"
       }
+    },
+    "TX-029": {
+      "author": "collector-2027-dmv-tx",
+      "citations": [
+        {
+          "claim": "Anyone 15 or older, in any seat with a belt, must be secured. Front seats only, driver only and minors only all fail.",
+          "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm",
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 545.413(a)(1)",
+          "quote": "is at least 15 years of age; (B) is riding in a passenger vehicle while the vehicle is being operated; (C) is occupying a seat that is equipped with a safety belt; and (D) is not secured by a safety belt"
+        },
+        {
+          "claim": "The driver must also see that children under 17 are secured in any seat with a belt.",
+          "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm",
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 545.413(b)",
+          "quote": "allows a child who is younger than 17 years of age and who is not required to be secured in a child passenger safety seat system under Section 545.412(a) to ride in the vehicle without requiring the child to be secured by a safety belt"
+        },
+        {
+          "claim": "Children under 8 need a child safety seat unless taller than 4 feet 9 inches.",
+          "url": "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm",
+          "edition": "Current code, read 2027-01-01",
+          "locator": "Section 545.412(a)",
+          "quote": "transports a child who is younger than eight years of age, unless the child is taller than four feet, nine inches, and does not keep the child secured during the operation of the vehicle in a child passenger safety seat system"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "411e4290e1ebfd94d7c6575b20df9423a8444acee45efa59a65f7ebf9508ec49",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Texas 545.413(a) covers people 15 or older in any seat with a belt and (b) children under 17, while 545.412(a) puts a child under 8 in a safety seat unless taller than 4 feet 9 inches. Together they reach every seat, so C holds; front seats only, driver only and under 18 only each leave out people the law covers. The Vietnamese is clear; \"dưới 8 tuổi không cao hơn 4 feet 9 inch\" matches the limits and \"thắt giữ an toàn\" covers both belts and child seats.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm": "a9e4982e27c540102758293e31365c9bfb838d04cf718f680cccf28ce914303d"
+      }
     }
   }
 }

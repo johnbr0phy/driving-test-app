@@ -68,7 +68,7 @@ Q = [
  "NPWS expects a return of deer shot, and section 29 lets the Minister require the species and numbers shot."),
 ("A standard firearm certificate application goes to:",
  "A Garda superintendent", ["The nearest NPWS office", "The county council", "Coillte"],
- "Applications for a firearm certificate other than a restricted one are made to the superintendent of the Community Engagement Area where the applicant lives."),
+ "Applications for a firearm certificate other than a restricted one are made to the Garda superintendent for the area where the applicant lives. Restricted certificates go to the Garda Commissioner."),
 ("A firearm certificate limits:",
  "The firearm and ammunition held", ["Only the hours you may shoot", "Only the land you may shoot on", "Only the age of the holder"],
  "It authorises the named person to possess, use and carry the specified firearm and to hold no more than the amount of ammunition specified."),

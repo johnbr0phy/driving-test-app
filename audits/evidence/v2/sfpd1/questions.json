@@ -6,32 +6,25 @@
       "author": "evidence-collector-2027-world",
       "citations": [
         {
-          "claim": "Before 67.0 a class with no declaration otherwise runs without sharing",
-          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
-          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
-          "locator": "Sharing keywords",
-          "quote": "Otherwise, the class runs in without sharing mode."
+          "claim": "Before 67.0 the usual default was without sharing.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Previously, Apex defaulted to without sharing in most cases."
         },
         {
-          "claim": "From 67.0 the default is with sharing",
-          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
-          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
-          "locator": "Sharing keywords",
-          "quote": "In API version 67.0 and later, classes without an explicit sharing declaration run in with sharing mode."
-        },
-        {
-          "claim": "Always declare it",
-          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
-          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
-          "locator": "Sharing keywords",
-          "quote": "We recommend that you always include an explicit sharing declaration"
+          "claim": "From 67.0 the default is with sharing.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Apex classes without an explicit sharing declaration now default to with sharing."
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "fbac91fb783369ff8c9aeb53c61423ea15141e89e19dd409cc467e7b9eb53d52",
-        "reviewer": "source-reader-2027-world",
-        "reason": "The guide says that in 66.0 and earlier a class with no declaration otherwise runs without sharing, and that triggers run in a without sharing context. So with sharing fails, and the code compiles and needs no approval. Controller, caller and 67.0 statements match the Versioned Behavior section.",
+        "revision": "4af14e551d64e3b7c417916dca90ad83f4eeca1c8c3ac8ba409142a4576a4e63",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "The article says Apex defaulted to without sharing in most cases before 67.0, and its trigger paragraph says handler classes called by triggers, with no sharing declaration, relied on implicit without sharing. That supports the key for 66.0 and earlier. With sharing is the 67.0 default; a compile error and user approval are not described for a missing keyword.",
         "math": "none",
         "official": true,
         "question": true,
@@ -41,32 +34,32 @@
       },
       "verified_on": "2027-01-01",
       "documents": {
-        "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf": "d3ae9f08701c5a6d932397680b1c8afee94a5c61378304b4639000478dd2ca2d"
+        "https://www.salesforce.com/blog/summer-26-release-architect-highlights/": "75570c55a7ca958937a0908069e9b6cff77c7826504ae60e050402da7f29c525"
       }
     },
     "SFPD1-T2-037": {
       "author": "evidence-collector-2027-world",
       "citations": [
         {
-          "claim": "System mode is the earlier default and ignores permissions",
-          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
-          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
-          "locator": "Enforce object and field permissions",
-          "quote": "In API version 66.0 and earlier, system mode is the default, which means that the current user’s object permissions and FLS settings are ignored."
+          "claim": "Earlier versions default to system mode, which bypasses object permissions and field-level security, so no user's permissions are enforced.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "Previously, SOQL, SOSL, DML, and Database methods defaulted to system mode, bypassing the current user’s field-level security (FLS) and object permissions."
         },
         {
-          "claim": "Database operations now default to user mode",
-          "url": "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf",
-          "edition": "Apex Developer Guide, current PDF, read 2027-01-01",
-          "locator": "Set an Access Mode",
-          "quote": "Apex database operations run in user mode by default"
+          "claim": "Version 66.0 defaults to system mode and 67.0 to user mode.",
+          "url": "https://www.salesforce.com/blog/summer-26-release-architect-highlights/",
+          "edition": "Salesforce, Summer '26 release article, read 2027-01-01",
+          "locator": "Review the Apex security model changes in API version 67.0",
+          "quote": "While v66.0 defaults database operations to system mode, v67.0 flips the default to user mode"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "1b67aaf86a223eee487c4a075c9a25ed402703d14c940747dfe3b1501512eeac",
-        "reviewer": "source-reader-2027-world",
-        "reason": "The guide says system mode is the default in 66.0 and earlier and that the current user's object permissions and FLS are ignored. That rules out the running user, and no rule uses the author's or an admin's permissions. User mode from 67.0 is stated too.",
+        "revision": "67b36200e660c95cface0c83b7b255629ea2979a03593d033a9b4a52a7b2731d",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "The article says SOQL, SOSL, DML and Database methods defaulted to system mode, bypassing the current user's object permissions and field-level security, and that 66.0 does so while 67.0 flips to user mode. So no user's permissions are enforced by default. The running user applies only from 67.0, and the author and admin are never the basis.",
         "math": "none",
         "official": true,
         "question": true,
@@ -76,7 +69,7 @@
       },
       "verified_on": "2027-01-01",
       "documents": {
-        "https://resources.docs.salesforce.com/latest/latest/en-us/sfdc/pdf/salesforce_apex_developer_guide.pdf": "d3ae9f08701c5a6d932397680b1c8afee94a5c61378304b4639000478dd2ca2d"
+        "https://www.salesforce.com/blog/summer-26-release-architect-highlights/": "75570c55a7ca958937a0908069e9b6cff77c7826504ae60e050402da7f29c525"
       }
     }
   }

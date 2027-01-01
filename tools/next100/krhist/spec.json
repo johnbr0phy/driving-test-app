@@ -1,0 +1,291 @@
+{
+  "id": "krhist",
+  "stateCode": "KRHIST",
+  "idBase": 1165200,
+  "slug": "/krhist",
+  "landingPath": "/kr/hanneunggeom-gibon",
+  "bankFile": "data/kr-history-basic-questions.json",
+  "sourcesDir": "tools/next100/krhist",
+  "name": "한국사능력검정시험 기본",
+  "shortName": "한능검 기본",
+  "examLabel": "한국사능력검정시험 기본",
+  "fullName": "한국사능력검정시험 기본 (4~6급)",
+  "questionIdPrefix": "KRHIST-",
+  "icon": "book",
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "passPct": null,
+  "language": "ko",
+  "locale": "ko-KR",
+  "english": {
+    "name": "Korean History Proficiency Test Basic",
+    "shortName": "Korean History Basic",
+    "fullName": "Korean History Proficiency Test Basic (levels 4 to 6), in Korean"
+  },
+  "blueprintComment": "NIKH 2027 Basic, 50 four-choice questions in 70 minutes. No period quotas published. Editorial split 9/7/8/8/7/6/5 from prehistory to modern Korea. Report raw accuracy only because official items carry 1 to 3 points.",
+  "categories": [
+    {
+      "segment": "ANC",
+      "key": "krhAnc",
+      "label": "선사 시대와 고대",
+      "english": "Prehistory and ancient states",
+      "perTest": 9
+    },
+    {
+      "segment": "GOR",
+      "key": "krhGor",
+      "label": "고려",
+      "english": "Goryeo",
+      "perTest": 7
+    },
+    {
+      "segment": "EAR",
+      "key": "krhEar",
+      "label": "조선 전기",
+      "english": "Early Joseon",
+      "perTest": 8
+    },
+    {
+      "segment": "LAT",
+      "key": "krhLat",
+      "label": "조선 후기",
+      "english": "Late Joseon",
+      "perTest": 8
+    },
+    {
+      "segment": "OPN",
+      "key": "krhOpn",
+      "label": "개항과 국권 수호 운동",
+      "english": "Opening of ports and defence of sovereignty",
+      "perTest": 7
+    },
+    {
+      "segment": "IND",
+      "key": "krhInd",
+      "label": "일제 강점기와 독립운동",
+      "english": "Colonial period and independence movement",
+      "perTest": 6
+    },
+    {
+      "segment": "REP",
+      "key": "krhRep",
+      "label": "광복 이후",
+      "english": "After liberation",
+      "perTest": 5
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "선사 시대부터 남북국 시대까지",
+      "categories": [
+        "krhAnc"
+      ]
+    },
+    {
+      "name": "고려와 조선 전기",
+      "categories": [
+        "krhGor",
+        "krhEar"
+      ]
+    },
+    {
+      "name": "조선 후기부터 국권 피탈까지",
+      "categories": [
+        "krhLat",
+        "krhOpn"
+      ]
+    },
+    {
+      "name": "독립운동과 현대사",
+      "categories": [
+        "krhInd",
+        "krhRep"
+      ]
+    }
+  ],
+  "region": "KR",
+  "nonDriving": true,
+  "theme": {
+    "hue": 166,
+    "saturation": 67,
+    "lightness": 6,
+    "comment": "Goryeo celadon"
+  },
+  "mascot": "aws",
+  "teacherLed": "a Korean history course",
+  "shareCard": {
+    "title": "Korean History Proficiency Test Basic",
+    "description": "Practise Korean history in Korean with four sets of 50 original questions and explanations."
+  },
+  "catalog": {
+    "blurb": "Practise in Korean for the Basic Korean History Proficiency Test (levels 4 to 6). Follow changes in government, society and culture from early settlements to modern Korea in four 50-question practice tests.",
+    "org": "National Institute of Korean History · 한국사능력검정시험 기본",
+    "group": "South Korea certification exams",
+    "aliases": "한능검 기본 한국사능력검정시험 한국사 기본 한국사검정시험 Korean History Proficiency Test Basic KHPT",
+    "searchCases": [
+      [
+        "한능검 기본",
+        "KR"
+      ],
+      [
+        "한국사능력검정시험",
+        "KR"
+      ],
+      [
+        "Korean History Proficiency Test",
+        "KR"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",
+    "rows": [
+      {
+        "label": "Exam body",
+        "value": "National Institute of Korean History"
+      },
+      {
+        "label": "Format",
+        "value": "50 questions with four options each"
+      },
+      {
+        "label": "Time",
+        "value": "70 minutes"
+      },
+      {
+        "label": "Practice result",
+        "value": "Raw accuracy only, without official point weights"
+      }
+    ],
+    "basedOn": "NIKH Basic examination and candidate guides, checked January 2027",
+    "source": {
+      "name": "National Institute of Korean History",
+      "url": "https://www.historyexam.go.kr/"
+    }
+  },
+  "copy": {
+    "guestPrompt": "한능검 기본 학습 기록과 오답을 저장하려면",
+    "trainingHeading": "시대별 연습",
+    "trainingSub": "한 시대씩 풀고 해설에서 사건의 배경과 결과를 확인하세요.",
+    "testsHeading": "연습 시험 4회와 70분 실전 모의고사 · 정답 수 기준",
+    "heroSubs": [
+      "선사 시대와 고대부터 시작해 보세요.",
+      "시대별로 연습한 뒤 모의고사를 풀어 보세요.",
+      "틀린 문제의 단서와 해설을 비교해 보세요.",
+      "헷갈리는 사건을 시간순으로 정리해 보세요.",
+      "모든 시대를 연습했어요. 오답을 한 번 더 확인해 보세요."
+    ],
+    "sourceLine": "국사편찬위원회 우리역사넷 자료를 바탕으로 직접 만든 연습 문제입니다. 연습 결과는 문항별 배점 없이 정답 수로 표시하며 실제 인증 등급으로 환산할 수 없습니다.",
+    "weightLabel": "모의고사 {total}문항 중 {n}문항"
+  },
+  "landing": {
+    "metaTitle": "한국사능력검정시험 기본 모의고사 2027 | 한능검 무료 연습",
+    "metaDescription": "한능검 기본 4~6급을 준비하세요. 선사 시대부터 현대까지 한국어 해설이 있는 200문항을 시대별로 연습하고 50문항씩 모의고사 4회로 실력을 확인하세요.",
+    "keywords": "한능검 기본, 한국사능력검정시험 기본, 한국사 모의고사, 한국사 4급, 한국사 5급, 한국사 6급",
+    "breadcrumb": {
+      "home": "홈",
+      "allTests": "전체 시험",
+      "current": "한능검 기본"
+    },
+    "h1": "한국사능력검정시험 기본 모의고사",
+    "subtitle": "선사 시대부터 현대까지, 200문항을 시대별로 연습하거나 50문항씩 모의고사로 풀어 보세요. 한국어 해설로 복습하세요. 회원 가입 없이 무료로 시작할 수 있습니다.",
+    "facts": {
+      "h2": "한능검 기본 시험 안내",
+      "answer": "실제 시험은 문항당 1~3점으로 총 100점입니다. 80점 이상은 4급, 70~79점은 5급, 60~69점은 6급입니다.",
+      "tigertest": "국사편찬위원회 우리역사넷 자료를 바탕으로 만든 연습 문제입니다. 연습 결과는 문항별 배점 없이 정답 수로 표시하며 실제 인증 등급으로 환산할 수 없습니다.",
+      "rows": [
+        {
+          "label": "주관",
+          "value": "국사편찬위원회"
+        },
+        {
+          "label": "문항 수",
+          "value": "50문항, 4지 택1형"
+        },
+        {
+          "label": "시험 시간",
+          "value": "70분"
+        },
+        {
+          "label": "인증 등급",
+          "value": "4급, 5급, 6급"
+        }
+      ],
+      "footnote": "시험 일정과 접수 방법은 공식 홈페이지에서 확인하세요.",
+      "source": {
+        "name": "국사편찬위원회 한국사능력검정시험",
+        "url": "https://www.historyexam.go.kr/"
+      }
+    },
+    "howItWorks": {
+      "h2": "연습 방법",
+      "cards": [
+        {
+          "h3": "시대별로 익히기",
+          "p": "문제를 푼 뒤 해설에서 어떤 단서로 정답을 찾을 수 있는지 확인하세요."
+        },
+        {
+          "h3": "한 회씩 풀어 보기",
+          "p": "연습 시험은 50문항씩 4회입니다. 실전 모의고사는 같은 문제에서 50문항을 다시 뽑아 70분 동안 진행합니다."
+        }
+      ]
+    },
+    "topics": {
+      "h2": "모의고사 한 회의 구성",
+      "p": "시대별 문항 수는 고르게 연습할 수 있도록 정한 것으로 실제 시험과 다를 수 있습니다.",
+      "items": [
+        "선사 시대와 고대 (9문항)",
+        "고려 (7문항)",
+        "조선 전기 (8문항)",
+        "조선 후기 (8문항)",
+        "개항과 국권 수호 운동 (7문항)",
+        "일제 강점기와 독립운동 (6문항)",
+        "광복 이후 (5문항)"
+      ]
+    },
+    "howToPass": {
+      "h2": "한국사를 공부하는 세 가지 방법",
+      "steps": [
+        {
+          "h3": "유물에서 생활 모습 찾기",
+          "p": "도구의 재료와 쓰임을 살펴보고 당시 사람들이 어떻게 먹을거리를 마련했는지 떠올려 보세요."
+        },
+        {
+          "h3": "제도가 바뀐 이유 살피기",
+          "p": "세금을 내는 사람과 납부 방식이 어떻게 달라졌는지 표로 정리해 보세요."
+        },
+        {
+          "h3": "사건의 순서 확인하기",
+          "p": "연도만 외우기보다 앞선 사건이 다음 사건에 어떤 영향을 주었는지 설명해 보세요."
+        }
+      ]
+    },
+    "faqTitle": "자주 묻는 질문",
+    "faqs": [
+      {
+        "q": "기본과 심화는 어떻게 다른가요?",
+        "a": "기본은 4지 택1형으로 4~6급, 심화는 5지 택1형으로 1~3급을 인증합니다."
+      },
+      {
+        "q": "기본 시험은 몇 분인가요?",
+        "a": "시험 시간은 70분이며 50문항을 풉니다."
+      },
+      {
+        "q": "몇 문제를 맞히면 4급인가요?",
+        "a": "실제 시험은 문항당 1~3점으로 총 100점입니다. 80점 이상은 4급, 70~79점은 5급, 60~69점은 6급입니다. 배점이 달라 정답 수만으로는 등급을 알 수 없습니다."
+      },
+      {
+        "q": "기출문제인가요?",
+        "a": "Tigertest가 직접 쓴 글 중심의 연습 문제입니다. 실제 시험의 지도나 사진을 그대로 사용하지 않습니다."
+      },
+      {
+        "q": "무료로 시작할 수 있나요?",
+        "a": "회원 가입 없이 무료로 시작할 수 있습니다. 실전 모의고사와 자물쇠 표시가 있는 문제는 프리미엄에서 이용할 수 있습니다."
+      }
+    ],
+    "finalCta": {
+      "h2": "한능검 기본 연습 시작하기",
+      "p": "첫 문제를 풀고 시대를 구별하는 단서를 찾아보세요."
+    }
+  }
+}

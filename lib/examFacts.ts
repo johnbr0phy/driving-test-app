@@ -47,6 +47,66 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  krhist: {
+    answer:
+      "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",
+    rows: [
+      { label: "Exam body", value: "National Institute of Korean History" },
+      { label: "Format", value: "50 questions with four options each" },
+      { label: "Time", value: "70 minutes" },
+      { label: "Practice result", value: "Raw accuracy only, without official point weights" },
+    ],
+    basedOn: "NIKH Basic examination and candidate guides, checked January 2027",
+    source: { name: "National Institute of Korean History", url: "https://www.historyexam.go.kr/" },
+  },
+  iepplops: {
+    answer:
+      "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Operational Procedures questions. The pass mark is 75%. Aim for 15 correct answers on each Tigertest paper.",
+    rows: [
+      { label: "Exam", value: "P60 Operational Procedures" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and EASA FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  innismva: {
+    answer:
+      "The English NISM Series V-A exam tests the knowledge needed to distribute mutual funds in India. It has 100 multiple-choice questions in two hours. Each correct answer earns one mark. You need 50 marks to pass, with no deduction for a wrong answer.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50 out of 100" },
+      { label: "Negative marking", value: "None" },
+    ],
+    basedOn: "the NISM Series V-A English exam page and published unit weights, checked January 2027",
+    source: { name: "NISM Series V-A exam information", url: "https://www.nism.ac.in/mutual-fund-distributors" },
+  },
+  iepplhum: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 questions on Human Performance and Limitations. You need at least 75% of the marks. On a Tigertest paper that means 15 correct answers.",
+    rows: [
+      { label: "Subject", value: "P20 Human Performance and Limitations" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and Part-FCL, point FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
+  iepplgen: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 questions on PPL(A) Aircraft General Knowledge. The pass mark is 75%. On each Tigertest practice paper that means 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P80 Aircraft General Knowledge" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and Part-FCL FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   mxgto: {
     answer:
       "The Guanajuato Class A car theory exam has 30 multiple-choice questions. The passing grade is 8.0 out of 10.",

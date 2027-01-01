@@ -1,0 +1,339 @@
+{
+  "id": "iepplgen",
+  "stateCode": "IEPPLGEN",
+  "idBase": 5728500,
+  "slug": "/ireland-ppl-aircraft-general-knowledge",
+  "landingPath": "/ireland-ppl-aircraft-general-knowledge-practice-test",
+  "bankFile": "data/ireland-ppl-aircraft-general-knowledge-questions.json",
+  "sourcesDir": "tools/next100/iepplgen",
+  "name": "Ireland PPL Aircraft General Knowledge Practice Test",
+  "shortName": "Ireland PPL Aircraft General Knowledge",
+  "examLabel": "PPL(A) Aircraft General Knowledge P80",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Aircraft General Knowledge P80",
+  "questionIdPrefix": "IEPGEN-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA P80, 20 questions in 30 minutes. EASA AMC1 FCL.210 and FCL.215, November 2026, section 8, PPL aeroplane column. Tigertest allocates one question to each of twenty topics per paper. The IAA publishes no topic weights.",
+  "categories": [
+    {
+      "key": "ieAgkAirframe",
+      "label": "Airframe and controls",
+      "perTest": 4,
+      "segment": "AFR"
+    },
+    {
+      "key": "ieAgkElectrics",
+      "label": "Electrics and radio",
+      "perTest": 4,
+      "segment": "ELC"
+    },
+    {
+      "key": "ieAgkPiston",
+      "label": "Piston engines and fuel",
+      "perTest": 4,
+      "segment": "ENG"
+    },
+    {
+      "key": "ieAgkPower",
+      "label": "Power and cockpit indications",
+      "perTest": 4,
+      "segment": "PWR"
+    },
+    {
+      "key": "ieAgkInstruments",
+      "label": "Flight instruments",
+      "perTest": 4,
+      "segment": "INS"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Airframe and controls",
+      "categories": [
+        "ieAgkAirframe"
+      ]
+    },
+    {
+      "name": "Electrics and radio",
+      "categories": [
+        "ieAgkElectrics"
+      ]
+    },
+    {
+      "name": "Piston engines and fuel",
+      "categories": [
+        "ieAgkPiston"
+      ]
+    },
+    {
+      "name": "Power and cockpit indications",
+      "categories": [
+        "ieAgkPower"
+      ]
+    },
+    {
+      "name": "Flight instruments",
+      "categories": [
+        "ieAgkInstruments"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your P80 scores and revisit missed questions",
+    "trainingSub": "Choose a system and trace how each part affects the cockpit indications.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with the airframe and controls.",
+      "Follow the current through a circuit.",
+      "Trace fuel from the tank to the engine.",
+      "Check what each instrument measures.",
+      "All fifteen steps complete. Review any readings that caught you out."
+    ],
+    "sourceLine": "Based on the IAA P80 format and the EASA PPL(A) Aircraft General Knowledge syllabus."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 173,
+    "saturation": 82,
+    "lightness": 6,
+    "comment": "Dark teal for Ireland PPL Aircraft General Knowledge"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Trace a fuel fault or read a cockpit instrument on ten Irish PPL(A) Aircraft General Knowledge P80 papers.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "irish ireland iaa p80 agk aircraft general knowledge ppl easa aeroplane systems private pilot licence",
+    "searchCases": [
+      [
+        "iaa p80",
+        "IE"
+      ],
+      [
+        "irish ppl agk",
+        "IE"
+      ],
+      [
+        "irish ppl p80",
+        "IE"
+      ],
+      [
+        "ireland ppl aircraft systems",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplflight",
+      "iepplperf",
+      "iepplnav"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority gives you 30 minutes for 20 questions on PPL(A) Aircraft General Knowledge. The pass mark is 75%. On each Tigertest practice paper that means 15 correct answers.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P80 Aircraft General Knowledge"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and Part-FCL FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Aircraft General Knowledge Practice Test 2027 - IAA P80",
+    "metaDescription": "Practise Irish PPL(A) Aircraft General Knowledge with ten 20-question P80 papers. Review fuel systems, engine controls, electrical faults and flight instruments.",
+    "description": "A blocked pressure line can affect several cockpit readings. Learn which instruments share a source and how an engine or electrical fault can show up in flight.",
+    "keywords": "Irish PPL aircraft general knowledge practice test, Ireland P80, IAA AGK, EASA PPL(A) aircraft systems",
+    "currency": "EUR",
+    "subtitle": "Try 200 original questions on aeroplane systems and instruments for the Irish PPL(A) P80 paper. Free to start, no account needed.",
+    "featureList": [
+      "Ten papers of 20 questions",
+      "Five training sets by subject",
+      "Engine and instrument faults",
+      "Electrical calculations",
+      "Explanations for each answer"
+    ],
+    "howTrain": "Choose a topic. Sketch the system from memory, then use the explanation to check each link.",
+    "howTest": "Set aside 30 minutes. Aim for at least 15 correct answers, then review the faults you found hard to diagnose.",
+    "blueprintHeading": "What each practice paper covers",
+    "blueprintIntro": "The IAA specifies the paper length. Tigertest divides the EASA aeroplane syllabus into five study areas and gives each the same weight for practice.",
+    "contentAreas": [
+      {
+        "name": "Airframe and controls",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Electrics and radio",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Piston engines and fuel",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Power and cockpit indications",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Flight instruments",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to work through a systems question",
+    "studyTips": [
+      {
+        "title": "Start at the source",
+        "body": "Draw the path from tank to engine or from battery to bus. Mark the point where the question introduces a fault."
+      },
+      {
+        "title": "Identify the propeller",
+        "body": "Check whether the propeller has fixed pitch or a governor. That detail matters when you interpret an engine speed reading."
+      },
+      {
+        "title": "Compare the instruments",
+        "body": "List which instruments use static pressure. Then check whether the pitot inlet, the drain or the static port is blocked."
+      },
+      {
+        "title": "Keep the units beside each value",
+        "body": "Write volts, amps and ohms beside the circuit values. Check which quantity you need before calculating."
+      }
+    ],
+    "faqHeading": "Irish PPL Aircraft General Knowledge questions",
+    "faqs": [
+      {
+        "q": "What does the IAA P80 paper cover?",
+        "a": "P80 tests Aircraft General Knowledge. For aeroplanes the EASA syllabus includes the airframe, electrical systems, piston engines, propellers and instruments."
+      },
+      {
+        "q": "How much time do I have?",
+        "a": "The IAA lists 20 questions in 30 minutes. That gives you an average of 90 seconds per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "Part-FCL requires at least 75% of the marks on each paper. Each Tigertest paper has 20 equally weighted questions, so aim for 15 or more."
+      },
+      {
+        "q": "Is there a 2027 exam timetable?",
+        "a": "The IAA publishes a 2027 PPL schedule for Dublin and Cork. Check the current dates and closing dates with the IAA before applying."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote these questions independently for ground school revision. For actual operating procedures and limits, use the approved flight manual for your aeroplane."
+      }
+    ],
+    "ctaHeading": "Try a P80 question",
+    "ctaText": "Predict what you would see in the cockpit and check your reasoning.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL aeroplane systems and instruments"
+  },
+  "cyclicTestPools": {
+    "ieAgkAirframe": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieAgkElectrics": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieAgkPiston": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieAgkPower": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "ieAgkInstruments": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

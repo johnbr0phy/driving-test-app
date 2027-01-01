@@ -12922,6 +12922,76 @@
     --brand-gradient-to: 87 40% 96%;
   }
 
+  /* Dark teal for Ireland PPL Aircraft General Knowledge */
+  [data-theme="iepplgen"] {
+    --brand: 173 82% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 173 40% 96%;
+    --brand-hover: 173 82% 5%;
+    --brand-dark: 173 82% 5%;
+    --brand-darker: 173 77% 4%;
+    --brand-muted: 173 30% 68%;
+    --brand-border: 173 30% 80%;
+    --brand-border-light: 173 25% 90%;
+    --brand-gradient-to: 163 40% 96%;
+  }
+
+  /* Deep blue for Ireland PPL Human Performance */
+  [data-theme="iepplhum"] {
+    --brand: 221 85% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 221 40% 96%;
+    --brand-hover: 221 85% 5%;
+    --brand-dark: 221 85% 5%;
+    --brand-darker: 221 80% 4%;
+    --brand-muted: 221 30% 68%;
+    --brand-border: 221 30% 80%;
+    --brand-border-light: 221 25% 90%;
+    --brand-gradient-to: 211 40% 96%;
+  }
+
+  /* NISM Series V-A (India), dark plum */
+  [data-theme="innismva"] {
+    --brand: 317 100% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 317 40% 96%;
+    --brand-hover: 317 100% 5%;
+    --brand-dark: 317 100% 5%;
+    --brand-darker: 317 95% 4%;
+    --brand-muted: 317 30% 68%;
+    --brand-border: 317 30% 80%;
+    --brand-border-light: 317 25% 90%;
+    --brand-gradient-to: 307 40% 96%;
+  }
+
+  /* Deep red for Ireland PPL Operational Procedures */
+  [data-theme="iepplops"] {
+    --brand: 357 80% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 357 40% 96%;
+    --brand-hover: 357 80% 5%;
+    --brand-dark: 357 80% 5%;
+    --brand-darker: 357 75% 4%;
+    --brand-muted: 357 30% 68%;
+    --brand-border: 357 30% 80%;
+    --brand-border-light: 357 25% 90%;
+    --brand-gradient-to: 347 40% 96%;
+  }
+
+  /* Goryeo celadon */
+  [data-theme="krhist"] {
+    --brand: 166 67% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 166 40% 96%;
+    --brand-hover: 166 67% 5%;
+    --brand-dark: 166 67% 5%;
+    --brand-darker: 166 62% 4%;
+    --brand-muted: 166 30% 68%;
+    --brand-border: 166 30% 80%;
+    --brand-border-light: 166 25% 90%;
+    --brand-gradient-to: 156 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12968,6 +13038,66 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="krhist"] {
+    --brand: 166 67% 31%;
+    --brand-hover: 166 67% 23%;
+    --brand-light: 166 40% 13%;
+    --brand-gradient-to: 156 40% 11%;
+    --brand-border-light: 166 25% 24%;
+    --brand-border: 166 30% 34%;
+    --brand-muted: 166 30% 45%;
+    --brand-dark: 166 67% 65%;
+    --brand-darker: 166 62% 78%;
+  }
+
+  .dark [data-theme="iepplops"] {
+    --brand: 357 80% 50%;
+    --brand-hover: 357 80% 42%;
+    --brand-light: 357 40% 13%;
+    --brand-gradient-to: 347 40% 11%;
+    --brand-border-light: 357 25% 24%;
+    --brand-border: 357 30% 34%;
+    --brand-muted: 357 30% 45%;
+    --brand-dark: 357 80% 65%;
+    --brand-darker: 357 75% 78%;
+  }
+
+  .dark [data-theme="innismva"] {
+    --brand: 317 100% 43.3%;
+    --brand-hover: 317 100% 35.3%;
+    --brand-light: 317 40% 13%;
+    --brand-gradient-to: 307 40% 11%;
+    --brand-border-light: 317 25% 24%;
+    --brand-border: 317 30% 34%;
+    --brand-muted: 317 30% 45%;
+    --brand-dark: 317 100% 65%;
+    --brand-darker: 317 95% 78%;
+  }
+
+  .dark [data-theme="iepplhum"] {
+    --brand: 221 85% 50%;
+    --brand-hover: 221 85% 42%;
+    --brand-light: 221 40% 13%;
+    --brand-gradient-to: 211 40% 11%;
+    --brand-border-light: 221 25% 24%;
+    --brand-border: 221 30% 34%;
+    --brand-muted: 221 30% 45%;
+    --brand-dark: 221 85% 65%;
+    --brand-darker: 221 80% 78%;
+  }
+
+  .dark [data-theme="iepplgen"] {
+    --brand: 173 82% 28.3%;
+    --brand-hover: 173 82% 20.3%;
+    --brand-light: 173 40% 13%;
+    --brand-gradient-to: 163 40% 11%;
+    --brand-border-light: 173 25% 24%;
+    --brand-border: 173 30% 34%;
+    --brand-muted: 173 30% 45%;
+    --brand-dark: 173 82% 65%;
+    --brand-darker: 173 77% 78%;
   }
 
   .dark [data-theme="mxgto"] {

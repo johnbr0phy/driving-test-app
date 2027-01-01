@@ -2,6 +2,7 @@ import Link from "next/link";
 import { groupAnchor, landingIn, searchTestGroups } from "@/lib/testCatalog";
 import { catalogName } from "@/components/home/catalogLabels";
 import { groupTitlesHU } from "@/components/home/copy/hu";
+import { groupTitlesKO } from "@/components/home/copy/ko";
 import { groupTitlesBR } from "@/components/home/copy/ptBR";
 import { CountryPills } from "@/components/CountryPills";
 import { Region, orderGroupsForRegion, regionOfTest } from "@/lib/region";
@@ -30,7 +31,7 @@ export function TestCatalogStatic({
   popularity?: Record<string, number>;
 }) {
   const brazilian = region === "BR" && lang === "pt";
-  const headings = lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
+  const headings = lang === "ko" ? groupTitlesKO : lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
   // A popular English-only exam must not displace all the available native
   // practice links in the six slots on the Japanese and Korean homepages.
   const native = (region === "JP" && lang === "ja") || (region === "KR" && lang === "ko");
@@ -58,10 +59,6 @@ export function TestCatalogStatic({
           });
           const heading = lang === "ja" && group.title === "Japan driving tests"
             ? "運転免許"
-            : lang === "ko" && group.title === "IT certifications"
-            ? "IT 자격증"
-            : lang === "ko" && group.title === "Business and project management"
-            ? "경영 및 프로젝트 관리"
             : lang === "ja" && group.title === "IT certifications"
             ? "IT資格"
             : headings?.[group.title] ?? group.title;

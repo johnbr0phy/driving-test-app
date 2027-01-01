@@ -1,0 +1,343 @@
+{
+  "id": "iepplops",
+  "stateCode": "IEPPLOPS",
+  "idBase": 5780300,
+  "slug": "/ireland-ppl-operational-procedures",
+  "landingPath": "/ireland-ppl-operational-procedures-practice-test",
+  "bankFile": "data/ireland-ppl-operational-procedures-questions.json",
+  "sourcesDir": "tools/next100/iepplops",
+  "name": "Ireland PPL Operational Procedures Practice Test",
+  "shortName": "Ireland PPL Operational Procedures",
+  "examLabel": "PPL(A) Operational Procedures P60",
+  "fullName": "Irish Aviation Authority Private Pilot Licence Aeroplane Operational Procedures P60",
+  "questionIdPrefix": "IEPOPS-",
+  "icon": "plane",
+  "passPct": 75,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "IAA PPL Examinations lists P60 Operational Procedures with 20 questions in 30 minutes. FCL.025 requires 75% of marks. AMC1 FCL.210 and FCL.215, section 6, aeroplane column in the November 2026 Aircrew rules defines the scope. Tigertest assigns one place to each of 20 topics on each of ten papers.",
+  "categories": [
+    {
+      "key": "iePopOps",
+      "label": "Operating rules and noise",
+      "perTest": 4,
+      "segment": "OPS"
+    },
+    {
+      "key": "iePopRunway",
+      "label": "Runway safety and surface conditions",
+      "perTest": 4,
+      "segment": "RWY"
+    },
+    {
+      "key": "iePopFire",
+      "label": "Fire, smoke and evacuation",
+      "perTest": 4,
+      "segment": "FIR"
+    },
+    {
+      "key": "iePopWind",
+      "label": "Windshear and wake turbulence",
+      "perTest": 4,
+      "segment": "AIR"
+    },
+    {
+      "key": "iePopLanding",
+      "label": "Forced and precautionary landings",
+      "perTest": 4,
+      "segment": "LND"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Operating rules and noise",
+      "categories": [
+        "iePopOps"
+      ]
+    },
+    {
+      "name": "Runway safety and surface conditions",
+      "categories": [
+        "iePopRunway"
+      ]
+    },
+    {
+      "name": "Fire, smoke and evacuation",
+      "categories": [
+        "iePopFire"
+      ]
+    },
+    {
+      "name": "Windshear and wake turbulence",
+      "categories": [
+        "iePopWind"
+      ]
+    },
+    {
+      "name": "Forced and precautionary landings",
+      "categories": [
+        "iePopLanding"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your P60 scores and review missed questions",
+    "trainingSub": "Pick a study area and work through the decisions a private pilot faces.",
+    "testsHeading": "Ten practice tests · 20 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with operating rules and noise.",
+      "Check the runway markings and surface report.",
+      "Practise recognising wake and windshear hazards.",
+      "Set aside 30 minutes for a P60 paper.",
+      "All fifteen steps complete. Revisit the decisions you found hardest."
+    ],
+    "sourceLine": "Based on the IAA P60 paper format and the EASA aeroplane syllabus for private pilots."
+  },
+  "region": "IE",
+  "nonDriving": true,
+  "theme": {
+    "hue": 357,
+    "saturation": 80,
+    "lightness": 6,
+    "comment": "Deep red for Ireland PPL Operational Procedures"
+  },
+  "mascot": "faapvt",
+  "catalog": {
+    "blurb": "Practise runway decisions, fire precautions, wake avoidance and emergency landings for the Irish PPL(A) P60 paper.",
+    "org": "Irish Aviation Authority",
+    "group": "Ireland licences and workplace certificates",
+    "aliases": "ireland irish iaa ppl p60 operational procedures easa aeroplane private pilot licence operations wake turbulence windshear",
+    "searchCases": [
+      [
+        "iaa p60",
+        "IE"
+      ],
+      [
+        "ppl operational procedures",
+        "IE"
+      ],
+      [
+        "irish ppl operational procedures",
+        "IE"
+      ],
+      [
+        "ireland operational procedures",
+        "IE"
+      ]
+    ],
+    "related": [
+      "iepplflight",
+      "iepplmet",
+      "iepplperf"
+    ]
+  },
+  "facts": {
+    "answer": "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Operational Procedures questions. The pass mark is 75%. Aim for 15 correct answers on each Tigertest paper.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "P60 Operational Procedures"
+      },
+      {
+        "label": "Questions",
+        "value": "20"
+      },
+      {
+        "label": "Time allowed",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "75%"
+      }
+    ],
+    "basedOn": "IAA PPL Examinations and EASA FCL.025",
+    "source": {
+      "name": "IAA PPL Examinations",
+      "url": "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations"
+    }
+  },
+  "landing": {
+    "title": "Free Ireland PPL Operational Procedures Practice Test 2027 - IAA P60",
+    "metaDescription": "Prepare for the Irish PPL(A) P60 Operational Procedures paper with 200 original questions on runways, wake turbulence, fire and emergency landings.",
+    "description": "A larger aircraft has just taken off. Where could its wake meet your approach? Work through runway hazards, wind changes and landing decisions in Irish PPL(A) ground school scenarios.",
+    "keywords": "Irish PPL operational procedures practice test, IAA P60, Ireland private pilot licence, EASA PPL(A) operational procedures",
+    "currency": "EUR",
+    "subtitle": "Revise for the Irish PPL(A) Operational Procedures paper with 200 original P60 questions. Free to start, no account needed.",
+    "featureList": [
+      "Ten papers of 20 questions",
+      "Five study areas with 40 questions each",
+      "Irish aerodrome examples",
+      "Practice with runway condition reports",
+      "Explanations for all 200 answers"
+    ],
+    "howTrain": "Pick one study area. Identify the phase of flight, the main hazard and the options still available to the pilot.",
+    "howTest": "Allow 30 minutes for a paper. Aim for at least 15 correct answers, then check which details changed the decisions you missed.",
+    "blueprintHeading": "What each P60 practice paper covers",
+    "blueprintIntro": "The IAA publishes the paper length and time limit. Tigertest divides the EASA syllabus into five study areas and gives each four questions for practice.",
+    "contentAreas": [
+      {
+        "name": "Operating rules and noise",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Runway safety and surface conditions",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Fire, smoke and evacuation",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Windshear and wake turbulence",
+        "weight": "4 of 20"
+      },
+      {
+        "name": "Forced and precautionary landings",
+        "weight": "4 of 20"
+      }
+    ],
+    "studyHeading": "How to work through an operational decision",
+    "studyTips": [
+      {
+        "title": "Sketch the runway",
+        "body": "Mark your direction of travel and the position of any other aircraft. Check which runway third you will reach first."
+      },
+      {
+        "title": "Trace the wind",
+        "body": "Draw the approach path and wind direction. Think about how a change in headwind could affect indicated airspeed."
+      },
+      {
+        "title": "Identify the source of smoke",
+        "body": "Separate the clues to the cause of a fire from the steps in the aircraft checklist. Check which extinguishing agent suits the material involved."
+      },
+      {
+        "title": "Assess a landing site",
+        "body": "Compare the height available, obstacles, wind and surface. A long field can be hard to reach over tall trees."
+      }
+    ],
+    "faqHeading": "Irish PPL Operational Procedures questions",
+    "faqs": [
+      {
+        "q": "How long is the IAA P60 paper?",
+        "a": "The IAA lists 20 questions in 30 minutes for PPL Operational Procedures. That works out to 90 seconds per question."
+      },
+      {
+        "q": "What score do I need?",
+        "a": "FCL.025 sets a pass mark of 75% of the marks in each subject. On a Tigertest paper, 15 correct answers out of 20 reach that target."
+      },
+      {
+        "q": "Which licence does this practice cover?",
+        "a": "The questions follow the aeroplane column of the EASA private pilot syllabus. The IAA lists a separate sailplane paper with the same P60 code."
+      },
+      {
+        "q": "How much of the official paper covers emergencies?",
+        "a": "The IAA paper listing gives an overall question count. The four questions per study area here are a Tigertest choice for balanced revision."
+      },
+      {
+        "q": "Can I use these examples in flight?",
+        "a": "Use these examples for ground school revision only. Follow your approved aircraft flight manual, checklists, instructor guidance and current aeronautical information when flying."
+      },
+      {
+        "q": "Are these official IAA questions?",
+        "a": "Tigertest wrote the practice questions independently using the published syllabus and aviation safety guidance."
+      }
+    ],
+    "ctaHeading": "Try a P60 question",
+    "ctaText": "Choose a course of action and check the reasoning behind it.",
+    "teachClass": "a private pilot ground school",
+    "teachWhat": "PPL aeroplane operational procedures"
+  },
+  "cyclicTestPools": {
+    "iePopOps": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePopRunway": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePopFire": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePopWind": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ],
+    "iePopLanding": [
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        10,
+        1
+      ]
+    ]
+  }
+}

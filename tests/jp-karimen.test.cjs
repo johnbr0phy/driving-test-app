@@ -73,5 +73,7 @@ test("native country catalogs show local driving and translated international pr
   assert.ok(japan.includes("/jp/it-passport"));
   assert.ok(japan.includes("/jp/jdla-g"));
   assert.ok(korea.includes("/ko/moui-gosa/az-900"));
+  assert.ok(korea.includes("/kr/hanneunggeom-gibon"));
+  assert.ok(!japan.includes("/kr/hanneunggeom-gibon"));
   assert.ok(!korea.includes("/jp/karimen"));
 });

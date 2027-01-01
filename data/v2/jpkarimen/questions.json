@@ -1,0 +1,4002 @@
+[
+  {
+    "id": "KARI-ROAD-105",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "中央線が道路の真ん中からずれているときは、実際の道幅の中央を基準に左側を走る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "中央線が引かれている道路では、その線を基準に左側を通行するのが原則です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-025",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "すり減ったタイヤでぬれた道を走ると、良好なタイヤで乾いた道を走る場合の約2倍の停止距離が必要になることがある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "路面がぬれているうえにタイヤも摩耗していると、止まるまでの距離が倍程度に延びる場合があります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-089",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "片側に三つの車両通行帯があり、通行区分の指定がなければ、普通車は速度に応じて中央の車線を走れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "一番右は追越し用に空け、左と中央の車線を速度に応じて使い分けます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-085",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "環状交差点の二つ目の出口から出るときは、一つ目の出口の横を通過したときに左の合図を出す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "利用する出口の一つ手前の出口を通過した時点で、左の方向指示器を出します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-001",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "荷物を渡す側にも、運転者に積載制限を超える運送を求めてはならないという決まりがある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "過積載の禁止は運転者に関わるだけではありません。荷物を渡す人も、重量制限を超える運送を求めてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-009",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "車両総重量が750キログラムを超える故障車でも、ロープでけん引するときはけん引免許がいらない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "故障車をロープやクレーンなどで引く場合には重量とは別の例外があります。引く車に応じた免許は必要です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-029",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "普通車で交差点を左折するときは、内輪差を考えてあらかじめ道路の中央に寄っておく。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "左折するときはできるだけ左端に寄り、交差点の左端に沿って徐行します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-013",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "最高速度の指定がなく、中央線も車両通行帯も中央分離帯もない対面通行の住宅街の生活道路では、普通車の法定速度は時速40キロである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "このように中央線などがない生活道路では、普通車の法定速度は時速30キロです。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-005",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "通常の減速でブレーキを数回に分けて踏む方法には、ブレーキ灯の点滅で後続車に合図する効果もある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "分けて踏むとブレーキ灯が繰り返し点灯し、後続車からの追突を防ぐのに役立ちます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-001",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "普通仮免許で路上練習をするときは、練習用の標識を車の前と後ろに付ける。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "仮免許練習標識には決められた取付位置があります。前方と後方の両方から練習中だと分かるようにします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-009",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "歩道のない道で歩行者の横を通るには、安全な間隔の確保と徐行の両方が法律上の条件となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "歩行者との間に安全な間隔を空けるか、徐行するかのいずれかが必要です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-017",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "対面通行の道路から右折して店に入る場合も、あらかじめできるだけ道路の中央に寄って徐行する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "道路外へ右折するときに寄る位置は、対面通行なら道路の中央、一方通行なら右端です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-025",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "横断歩道の位置を示す標識は、歩行者への注意を促す警戒標識である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "横断歩道という決められた場所を示すため、指示標識に当たります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-037",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "「徐行」の標識がある場所では、徐行の基準は一律に時速10キロ以下と定められている。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "徐行の基準は、すぐに停止できる速度であることです。決まった数値で判断するものではありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-033",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車に乗ってドアを閉めるときは、閉まり切る少し手前で一度止め、そこから力を入れて閉めるのがよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "教則では、ドアを引き始めてから閉まるまでを一動作にせず、最後の少し手前で区切るよう勧めています。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-061",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "対面通行の道路で、右折の経路を示す道路標示が交差点の中心のすぐ内側を通っていないときは、普通車は標示の経路を通る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "通常は中心のすぐ内側を通りますが、道路標示で通行方法が指定されていれば、その指定に従います。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-093",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "自動運行装置を使わずに走行中、ナビの画面を注視する行為は、機器を手に持つ場合に限って禁止される。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "走行中の画面の注視は、機器を手で持つかどうかで決まりません。車載ナビも対象です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-037",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交通巡視員の手信号と信号機の表示が異なる場合、普通車は信号機に従う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "交通整理をしている交通巡視員の手信号は、警察官の手信号と同じく信号機より優先します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-013",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "普通車で車両総重量がちょうど750キログラムのトレーラーを引くには、けん引免許が必要である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "引かれる車の総重量が750キログラム以下なら、けん引免許は不要です。ちょうど750キログラムもこの範囲です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-109",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "路端から発進する際の最後の安全確認は、方向指示器で合図を出す直前に行う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "合図を出した後に、もう一度前後左右を確かめてから動き出します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-033",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "赤信号と一緒に黄色の直進矢印が出たときは、普通車も直進できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "黄色の矢印で進めるのは路面電車です。普通車には進行を許す合図になりません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-049",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交差点の手前で、前車が標示で指定された直進用の車線に移る合図をした。軽い減速で譲れる場合も、その車線を走る自分が優先する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "指定の車線に移る合図をした前車の進路変更を妨げてはいけません。例外は急ブレーキや急ハンドルで避ける必要がある場合です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-029",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交通量の多い道路でのキャッチボールは、実際に車を止めた場合に限って禁止される。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "交通量の多い場所でのキャッチボール自体が禁止されています。車が止まったかどうかは条件ではありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-005",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "交通事故の際、警察官にマイナ免許証を示した後、記録された免許情報の確認に必要な措置を求められたら応じる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "カードの提示に加えて、記録された免許情報を警察官が確認できるようにする必要があります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-125",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号が青に変わっても前の車が発進しないときは、発進を促すために警音器を短く鳴らしてよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "発進を促すだけでは、危険を避けるためにやむを得ない場合には当たりません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-073",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一番右の車線で追越しを終えた後、後続車が来るまではその車線を走り続けてよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "追越しが済んだら、後続車の有無にかかわらず速やかにほかの車線に戻ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-097",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "マニュアル車の座席は、クラッチをいっぱいに踏むと膝が伸び切る位置に合わせる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "ペダルを奥まで踏んでも膝が少し曲がるように、座席を前後に動かします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-113",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "右側から追い越すときは、右の合図を出して約５秒後に、緩やかに右へ進路を変えるのが標準の手順である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "右の方向指示器を出してから約３秒後に、最高速度の範囲内で加速しながら緩やかに右へ移ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-057",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "制動距離とは、危険を感じた瞬間から車が完全に止まるまでに進む距離のことである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "その全体が停止距離です。制動距離はブレーキが効き始めてから止まるまでの分を指します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-041",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車でエアコンが作動しているときは、発進前に特にしっかりとブレーキペダルを踏むとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "エアコンの作動中はエンジンの回転数が上がり、急発進するおそれがあります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-065",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "危険に気づいてブレーキを踏んだ後も、ブレーキが効き始めるまでに進んだ距離は空走距離に含まれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "空走距離の終わりは、ペダルを踏んだ瞬間ではなく、ブレーキが実際に効き始めた時点です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-001",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "対面通行の道路で交差点のすぐ手前を走行中、緊急走行中の救急車が近づいたら、交差点を避けて左に寄り、一時停止する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "交差点付近では左に寄って道を空けるだけでなく、交差点を避けた位置で止まります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-117",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "道路の曲がり角付近で前の乗用車を追い越す場合、道路の左側部分に収まる範囲なら進路を変えられる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "曲がり角付近では、右側にはみ出すかどうかにかかわらず、自動車を追い越すための進路変更は禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-005",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「最大幅」の標識の数値と比べるのは、車に積んだ荷物の張り出しを除いた車体の幅である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "積んだ荷物を含めて幅を測ります。車体が収まっても荷物を含む幅が表示を超えれば通れません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-053",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交通整理のない同じ幅の十字路で、どちらも優先道路ではなく一時停止の指定もないときは、右から来る車が優先する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この場合は左方から来る車の進行を妨げてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-021",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "工事で左側部分の幅が足りないときは、一方通行でない道でも、必要な範囲で道路の右側にはみ出せる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "工事で通行に必要な幅を確保できない場合は、右側にはみ出すことが認められます。はみ出しは最小限にします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-009",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "赤信号に右向きの青い矢印が出たとき、普通車は右折できるが、転回は禁止される。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "右向きの青い矢印は転回も認めています。別に転回禁止の規制がある場所では、その規制を守ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-HAZARD-001",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "hazard",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "踏切と坂道",
+    "stem": "片側が崖で転落のおそれがある平らな山道で、安全にすれ違えないときは、崖側の車が一時停止して道を譲る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この場合は崖側の車が止まって待ちます。山側の車に先に通ってもらうのが教則の示す行き違い方です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-021",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「前方優先道路」の補助標識は、今走っている道路が次の交差点から優先道路になることを示す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "優先道路は前方で交差する側の道路です。自分の進行方向に優先区間が始まるという意味ではありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-077",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車両通行帯のない道路では、普通車は追越しなどでやむを得ない場合を除き、左に寄って走る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "車両通行帯のない道の基本は左寄りの通行です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-101",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "聴覚障害のある人が運転する聴覚障害者マーク付きの準中型車も、幅寄せ禁止の対象に含まれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "このマークによる保護は普通車だけでなく準中型車にも及びます。危険回避のためやむを得ない場合は例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-081",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一般道路を走るとき、後部座席に備え付けのシートベルトを使うかどうかは、原則として同乗者が決める。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "病気などやむを得ない事情がなければ、運転者は後部座席の人にもベルトを着用させます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-041",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "白地に青い左向きの矢印の標示板があると、正面が赤でも周囲に注意して左折できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "「左折可」の標示板です。信号に従って横断中の歩行者や自転車などの通行を妨げてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-013",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "道路びょうを使って路面に示した線も、道路標示に含まれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "標示は路面の線や記号、文字を指します。ペイントのほか、道路びょうで示す方法もあります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-045",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「通行止め」の標識がある区間は、車を降りて歩いて通ることも禁止されている。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "「通行止め」は歩行者も対象に含みます。車の通行を禁じる「車両通行止め」と区別します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-017",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交差点で既に左折している普通車は、曲がった先の信号が赤なら交差点内で止まる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "既に左折中なら、左折先の赤信号で曲がる動作を中断する必要はありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-121",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "大型車が路端から発進するとき、前後に張り出した車体の通る範囲は、タイヤの通る範囲の内側に収まる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "車軸より前後に長く張り出した車体はタイヤの軌跡の外側も通るので、歩行者などとの接触に注意します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-069",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車で後退するときは、ブレーキペダルから足を離してからレバーをＲに入れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "急に動き出さないよう、ブレーキペダルをしっかり踏んだままＲに入れ、位置を目で確認します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-045",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "道路の中央に軌道がある路面電車を追い越すときは、乗用車を追い越すときの原則と同じく右側を通る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この場合は乗用車と異なり、路面電車の左側を通ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-129",
+    "section": "theory",
+    "test": 1,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "停留所の路線バスが発進の合図をしたが、譲るには急ブレーキが必要だ。この場合は発進を妨げてはならないという規定の例外になる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "後続車は原則としてバスの発進を妨げてはいけませんが、避けるのに急ブレーキや急ハンドルが必要なときは別です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-038",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "目的地までの距離と方面を示す標識は、指示標識に当たる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "目的地までの道順や距離を知らせるものは案内標識です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-006",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "右折のため路面電車の軌道敷を横切る場合は、「軌道敷内通行可」の標識がなくても横切れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "右折のための横断は、軌道敷内を通行してはいけないという原則の例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-014",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交差点ではなく、横断歩道や自転車横断帯、踏切、停止線もない所で警察官の手信号により止まる位置は、警察官の1メートル手前である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この場所では警察官の位置が基準になります。1メートルの間隔を空けて停止します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-034",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "店の駐車場に入るため歩道を横切るときは、人が見当たらなくても歩道の直前で一時停止する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "歩道に入る前にいったん止まり、歩行者の通行を妨げないようにします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-054",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "運転席から車や歩行者が見えなくなる範囲は、一般に大型車の方が普通車より狭い。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "大型車の運転席からは、普通車よりも広い範囲が死角になります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-022",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交差点で既に右折中の普通車は、右折先が赤でも、青信号で進む車の進行を妨げずに右折を終えられる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "右折先の赤信号があっても、既に右折している普通車は進めます。青で進入する交通を優先します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-018",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「歩行者等横断禁止」の標識は、遠隔操作型小型車による横断も禁止している。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この標識の対象は歩行者と遠隔操作型小型車です。遠くから操作している場合もこの場所で横断させてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-074",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "普通車で左折するため道路の左端に寄るときは、左端の路線バス専用通行帯に入ることができる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "左折のために左端に寄る場合は、専用通行帯の通行制限の例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-114",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "同じ速度で走る車でも、運転者が疲れて判断が遅れると、その影響は空走距離に現れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "判断に時間がかかる分、ブレーキが効き始める前に進む距離が延びます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-006",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "バス専用通行帯を示す路面の標示は、指示標示に分類される。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "通行帯を利用できる車を指定するので、規制標示に当たります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-066",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "優先道路を走っているときは、交通整理のない交差点で左右が見通せないという理由だけで徐行義務は生じない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "見通しの悪い交差点での徐行義務には、交通整理がある場合と優先道路を通行する場合に例外があります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-030",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "進路を変えずに車道の自転車を右から追い抜く場合でも、横の間隔が十分でなければ、間隔に応じた安全な速度で進む義務がある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "同じ方向へ進む自転車を追い抜くときにも、横の間隔に応じた速度の規定が適用されます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-HAZARD-002",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "hazard",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "踏切と坂道",
+    "stem": "カーブでは、ハンドルを切り始めてからブレーキをかけて十分に減速するのがよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "曲がりながらのブレーキは横滑りや横転につながります。カーブ手前の直線で十分に速度を落とします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-046",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "手信号を出す警察官が体の向きを変えず、横に伸ばした腕を下ろすと、それまで赤だった方向が青になる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "腕を下ろしても体の向きが変わらなければ、水平に伸ばしていたときの信号が続きます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-030",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交差する道路の信号が赤に変わった時点で、自分の方向の信号は青になっている。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "全方向が一時的に赤になる交差点もあります。発進は正面の信号を見て判断します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-122",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車線を変えるときは、まず合図を出してから後方の安全確認に取りかかる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "合図を出す前に、ミラーなどで周囲の安全を確かめます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-014",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "普通免許で運転できる車には、小型特殊自動車が含まれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "普通免許の範囲には、普通自動車のほか、小型特殊自動車と一般原動機付自転車も入ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-102",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "後続車が自分の車を追い越そうとしている間は、自分も前車を追い越そうとしてはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "前方の状況だけでなく、後ろから追越しを始めた車がいないかも確認します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-014",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "後ろの車に追い越されるとき、追越しのための幅が足りなければ、できるだけ左に寄って進路を譲る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "追越しに十分な余地がない場合は、左に寄って後続車が通る余地をつくります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-094",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "普通自転車専用通行帯では、路線バス専用通行帯と同じく、一般原動機付自転車が直進のために通行できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "普通自転車専用通行帯を通常通行できるのは、特定小型原動機付自転車と軽車両です。一般原動機付自転車は含まれません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-006",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "普通免許を初めて取って半年の初心運転者は、普通車の後ろに初心者マークを付ければ、前には付けなくてよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "免許取得から1年未満の初心運転者は、普通車の前後両方の決められた位置に初心者マークを付けます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-098",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "同じ速度なら、重い荷物を積んだことで長くなるのは、制動距離よりも空走距離である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "重い荷物の影響で延びるのは、ブレーキが効き始めてからの制動距離です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-018",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号も警察官の交通整理もない十字路で、交差する道路の方が明らかに広いときは、優先道路の指定がなくても徐行する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "交差する道路が明らかに広ければ、徐行してその道路を走る車などの進行を妨げないようにします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-010",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "警察官が腕を横に水平に伸ばしているとき、その腕と平行に進む車にとっては青信号と同じ意味になる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "警察官の体の正面に平行な交通が青、これと交差する交通が赤です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-042",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "赤い円の中央に白い横帯がある標識に向かって、普通車でその道に入ることはできない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "一方通行の出口から逆向きに入らないように示す標識です。正しい向きでその道を走る車は、こちらへ出てきます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-090",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "左側部分の幅がちょうど6メートルなら、見通しがよく禁止の標識や標示もない場所で、追越しのために中央線を越えられる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この例外は左側部分が6メートル未満のときです。ちょうど6メートルは含みません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-042",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "園児が乗り降りしている通園バスのそばを通るときは、徐行して安全を確認する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この場合に求められるのは徐行と安全確認です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-010",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号のない横断歩道で、歩行者が渡ろうとしている。横断歩道の手前に停止線があれば、その直前で一時停止する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "渡り始める前でも道を譲ります。停止線があるときはその手前が停止位置です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-002",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "停止線のない交差点で、すぐ手前に横断歩道があるときの赤信号の停止位置は、横断歩道を越えた交差点の直前である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "停止線がなく、交差点のすぐ手前に横断歩道がある場合は、横断歩道の手前で止まります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-086",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "優先道路を走っていても、踏切の手前25メートルの地点では、前の一般原付を追い越してはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "踏切とその手前30メートル以内では、一般原付も追越し禁止の対象です。交差点の場合のような優先道路の例外はありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-046",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号のない横断歩道の手前20メートルで、車線を変えずに隣を走る普通車を追い抜くことは認められる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "横断歩道とその手前30メートル以内では、普通車の追越しだけでなく追抜きも禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-022",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "前車が右折のために右へ進路を変えようとしているときは、すぐに左から追越しを始めてよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "右に進路を変えようとしている間は、前車の追越しは禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-130",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "転回の合図は、転回を始める約３秒前に出すのが決まりである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "転回は右折と同じく、転回する地点の30メートル手前で合図を出します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-026",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "自動運行装置から運転の引継ぎを求められたら、まず手動での運転操作を始め、その後で周囲の状況を確認する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "引継ぎの要請に気づいたら、直ちに周囲の状況を確認した上で、必要な運転操作を始めます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-062",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "自転車横断帯の20メートル手前では、自転車が見当たらなければ前の乗用車を追い越せる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "自転車横断帯とその手前30メートル以内では、自転車の有無にかかわらず自動車を追い越せません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-118",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "幼児を乗せるとき、病気のためチャイルドシートを使えないやむを得ない事情があれば、使用義務の例外となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "原則は発育に合ったものを使いますが、病気などでやむを得ず使用できない場合は別です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-110",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車線の境界の白線に沿って自分の車線側に黄色い線があるときは、原則としてその黄色い線を越えて進路を変えてはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "白線と黄色い線が並ぶときは、自分が走る車線側の線を確認します。黄色ならその線を越える進路変更は禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-026",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "黄色の点滅信号では、他の交通に注意して進むことができる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "黄色の点滅は注意を促す信号です。交差する車や歩行者の動きを確かめて進みます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-002",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "初めて取得した免許が準中型免許で、取得から半年の人は、普通乗用車を運転する際にも初心者マークを付ける。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "準中型免許を取得して1年未満の初心運転者は、準中型車に限らず普通車でも初心者マークを付けます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-058",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "後退の合図には、ブレーキ灯を使う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "後退を知らせる灯火は後退灯です。ブレーキ灯は徐行や停止を知らせます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-126",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一方通行の道路は、道路の中央より右側にはみ出す幅をできるだけ小さくするという規定の例外である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "右側にはみ出せる場合のうち、一方通行では、はみ出し方を最小限にするという条件が付きません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-106",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "路線バス専用通行帯の指定時間中でも、バスが近づいたらすぐに出られるなら、普通車で直進のために利用できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "専用通行帯は、右左折や工事などの例外を除き、普通車は走れません。バスが来たら出ればよいという区分ではありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-078",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車を駐車するときは、停止する直前にレバーをＰに入れて車を止める。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "Ｐに入れるのは車が完全に止まってからです。ブレーキペダルを踏んだままハンドブレーキを掛けてから操作します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-070",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "上り坂の頂上付近では、勾配が緩やかでも徐行しなければならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "上り坂の頂上付近は傾斜に関係なく徐行します。勾配の急な下り坂も徐行の対象です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-034",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "交差点以外で停止線も横断歩道も自転車横断帯も踏切もない場合、赤信号で止まる位置は信号機の直前である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この場合は停止位置を決める線や横断施設がないので、信号機を目印にします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-010",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "長時間運転するときは、眠気がなければ3時間ごとに休むのが教則の目安である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "教則の目安は2時間に1回です。眠気を感じたら、予定の休憩時刻を待たずに休みます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-082",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "環状交差点に入るときは、徐行して、既に中を走っている車の進行を妨げないようにする。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "環状交差点では中を通行中の車や路面電車が優先します。進入する側は徐行します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-050",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一時停止の標識があって停止線がない交差点では、交差点の直前で一時停止する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "停止線があればその直前、なければ交差点の直前が停止位置です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-038",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "先進安全自動車に搭載されるＡＣＣは、定速走行と車間距離の制御を行うシステムである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ＡＣＣは定速走行・車間距離制御システムのことです。衝突被害軽減ブレーキとは別の運転支援技術です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-002",
+    "section": "theory",
+    "test": 2,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "普通車で直進中、渋滞で隣の車線に移れそうにないときは、後ろにバスが見えなくても路線バス優先通行帯に入らない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "バスが来たときに混雑で出られなくなるおそれがあれば、やむを得ない場合を除いて最初から入れません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-091",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "上り坂の頂上付近では、勾配が緩やかでも前の乗用車を追い越してはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "上り坂では頂上付近が追越し禁止の場所です。勾配の急な坂に限るのは下り坂の場合です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-003",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "大型特殊免許があれば、普通乗用車を運転できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "大型特殊免許の範囲は大型特殊自動車、小型特殊自動車、一般原動機付自転車です。普通乗用車は含まれません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-047",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "青信号で右折する自転車は、交差点の中心のすぐ内側を通って曲がる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "自転車は向こう側まで直進して向きを変えます。自動車のように一度で右折することはできません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-115",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "転回禁止の道路標示があっても、同じ場所に転回禁止の標識がなければ転回できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "道路標示だけで転回が禁止されている場所でも、その禁止に従います。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-023",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "警察官が腕を垂直に上げると、その警察官と向かい合う車には黄色の信号となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "向かい合う方向は赤です。黄色になるのは警察官の体の正面に平行な方向です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-039",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車の運転中、交差点での停止が長引きそうなときは、ブレーキペダルを踏んだままレバーをＮに入れておくとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "長い停止ではＮに入れることが勧められています。停止中はブレーキペダルをしっかり踏んでおきます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-047",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車では、ハンドブレーキが掛かりレバーがＰに入っていることを確かめ、ブレーキペダルを踏んでエンジンを始動する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "エンジンをかける前にハンドブレーキとレバーの位置を確認し、始動時もブレーキペダルを踏みます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-063",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車両通行帯のあるトンネルでは、トンネル内というだけで自動車の追越しが禁止されるわけではない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "トンネル内での追越し禁止には、車両通行帯がある場合の例外があります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-071",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "右折のため道路の中央に寄っている前車を追い越す場合、前車の右側を通る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "右折のため中央に寄った車を追い越すときは、通常の追越しとは逆に、その車の左側を通ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-087",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一方通行の道路から右折して道路外の施設に入るときは、あらかじめ道路の中央に寄って徐行する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "一方通行の道路では、できるだけ右端に寄ってから徐行して右折します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-111",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "最高速度が時速40キロと表示された道路では、一般原動機付自転車も時速40キロで走れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "一般原動機付自転車の上限は時速30キロです。それより低い指定があれば、その速度に従います。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-039",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「重量制限」の標識に3トンと表示されているとき、総重量がちょうど3トンの車はこの規制により通行を禁じられない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "通行が禁止されるのは表示された総重量を超える車です。表示と同じ重さなら制限の範囲内です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-055",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "妊娠中で医師から着用に問題はないと言われた場合、三点式ベルトは肩と腰の両方を使う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "腰ベルトだけにせず、肩ベルトも使って母体と胎児を守ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-015",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "教則では、普通車に高齢者マークを付ける目安を70歳以上としている。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "教則が高齢者マークを勧めているのは70歳からです。普通車の前後の決められた位置に付けます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-011",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「追越しのための右側部分はみ出し通行禁止」の標識に「追越し禁止」の補助標識を付けても、規制の範囲は変わらない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この標識は追越しのために右側部分にはみ出すことを禁じます。「追越し禁止」の補助標識が付くと追越し自体が禁止されます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-059",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車が左折するとき、左の後輪は左の前輪よりも外側を通る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "後輪は前輪より内側を通ります。この軌跡の差が内輪差です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-003",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "ABS付きの車で衝突を避けるために急ブレーキをかけるときは、ペダルを強く数回に分けて踏む。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "ABSを作動させるには、一気に強く踏み込み、そのまま踏み続けます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-007",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "騒音で周囲に著しい迷惑をかける運転の禁止は、走行中の急加速が対象で、停車中の空ぶかしは含まない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "大きな騒音で他人に著しく迷惑をかける空ぶかしも禁止されています。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-051",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "普通車で一方通行の道路から右折するときは、あらかじめ道路の右端に寄り、交差点の中心の内側を徐行するのが原則である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "一方通行の道路から右折する普通車は、中央ではなく右端に寄ってから曲がります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-031",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「並進可」の標識がある道路で、普通自転車が横に並んで走れるのは2台までである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "この標識が認めるのは普通自転車2台の並進です。3台で横一列にはなれません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-007",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "仮免許での路上練習では、指導者が後部座席から運転を指導してもよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "資格のある指導者は運転者の横に乗ります。後部座席での指導では要件を満たしません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-123",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "同じ方向に走りながら右隣の車線に移るときは、移り始める約３秒前に合図を出す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "進路変更では、合図を出してから約３秒後に進路を変えます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-027",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "赤の点滅信号に対し、歩行者は他の交通に注意しながら進める。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "赤の点滅では、車や路面電車に一時停止が求められます。歩行者は周囲に注意して進めます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-019",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "赤信号が点滅している交差点では、車は左右の見通しがよければ徐行で通過できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "車は赤の点滅で一時停止します。見通しのよさでこの扱いは変わりません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-043",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「歩行者・自転車専用」の信号機がある交差点で、車道を走る自転車は自動車用の信号に従う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "専用の表示があれば、車道を走る自転車もその専用信号に従います。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-031",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "平らな狭い道で自分の側に障害物があるときは、先に障害物に着いた側が先に通るのが原則である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "到着の順ではなく、進路に障害物がある側があらかじめ減速するか一時停止して、対向車に道を譲ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-015",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "本標識は、規制標識、指示標識、警戒標識、補助標識の4種類に分かれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "本標識の4種類目は案内標識です。補助標識は本標識に情報を添える別の区分です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-003",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「車両横断禁止」の区間でも、道路の左側にある店へ左折して入るための横断は、この規制の対象外である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "道路外の施設などに出入りするために左折を伴う横断は、車両横断禁止の例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-043",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "ハンドルに両手をかけたとき、肘が少し曲がるように背もたれを調整する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "背もたれの角度は、ハンドルを握った両腕に少しゆとりがある状態を目安にします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-079",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交通整理がなく道幅も同じで、どちらも優先道路ではない十字路では、右から来る路面電車より左側の普通車が優先する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "左方から来る車を優先する決まりとは別に、路面電車の進行を妨げてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-023",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "最高速度の指定がない一般道路で、中央線の道路標示がある場合、普通乗用車の法定最高速度は時速60キロである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "中央線のある一般道路では、標識や標示による速度指定がなければ時速60キロが上限です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-011",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "有効な運転免許証を撮影した画像をスマートフォンに保存すれば、免許証の携帯に代えられる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "運転時に携帯するのは運転免許証かマイナ免許証です。撮影した画像では代用できません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-075",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交差点から離れた対面通行の直線道路で緊急自動車が近づいた。左に寄って進路を譲れる場合、一時停止までは義務付けられていない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "交差点とその付近では一時停止します。それ以外では左に寄って進路を譲るのが原則です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-011",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "前車が沿道の店に入る合図をして左端に寄ろうとしている。こちらが急ブレーキをかけなければ譲れない場合は、進路変更を妨げてはならないという規定の例外となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "前車の進路変更を妨げないのが原則ですが、急ブレーキや急ハンドルで避ける必要がある場合は例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-027",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "右折の際に二段階右折が義務付けられている交差点で、一般原付が左折する場合も道路の左端に寄って通行する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "このような交差点では、一般原付は右折と左折のどちらでも道路の左端に寄ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-131",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "追い越した車がルームミラーに映るくらいまで前に出てから、緩やかに左へ戻るとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "追い越した車との距離を十分に取ってから左へ戻ります。ルームミラーにその車が見えるのが目安です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-HAZARD-003",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "hazard",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "踏切と坂道",
+    "stem": "マニュアル車で踏切を通るときは、線路に入ってから一段高いギアに変えて通過するのがよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "踏切内で変速するとエンストのおそれがあります。発進時の低速ギアのまま渡り切ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-107",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "仮免許で路上練習中の車は、初心者マークが付いていなければ幅寄せ禁止の対象から外れる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "仮免許で練習中の車も保護されます。危険を避けるためやむを得ない場合を除き、幅寄せは禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-015",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車で前進するときは、レバーをＤに入れたことを目で確かめてから、ハンドブレーキを戻す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "ブレーキペダルを踏んだままＤの位置を確認し、ハンドブレーキを戻してからブレーキペダルを徐々に放します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-103",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "勾配の急な下り坂では、直線で見通しがよければ乗用車を追い越せる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "急な下り坂は、見通しがよい場所でも自動車の追越しが禁止されています。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-035",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一方通行で緊急自動車に道を譲るときは、道路の左右のどちらに寄るかを自由に選べる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "原則は左です。一方通行で左に寄るとかえって妨げになる場合には、右に寄ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-127",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "道路の左側にある安全地帯に歩行者がいても、その人との間隔が十分なら徐行する必要はない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "歩行者のいる安全地帯のそばでは、間隔を空けられる場合にも徐行します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-067",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号のない横断歩道で、渡る人の有無が分からないときは、そのことだけで一時停止が義務付けられる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "有無が分からないときは手前で止まれる速度で進みます。横断中や渡ろうとする人がいるときは一時停止が必要です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-095",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "前のトラックが乗用車を追い越そうとしているときは、そのトラックを追い越してはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "前車が自動車を追い越そうとしているところでさらに追い越すと、二重追越しになります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-007",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "横断中に歩行者用の青信号が点滅し始めたら、歩行者は速やかに渡り終えるか、引き返す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "青の点滅は新たに横断を始めてはいけない合図です。既に渡っている人は横断を終えるか戻ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-019",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車のクリープ現象とは、アクセルペダルを少し踏んだだけで急に加速することである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "クリープ現象とは、アクセルを踏まなくても車がゆっくり動き出すことです。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-119",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "一人で歩く小学生のそばを車で通るときは、子供との間隔を十分に取れば、一時停止も徐行も必要ない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "付き添いのない子供は突然飛び出すことがあります。一時停止か徐行をして安全を確保します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-035",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「歩行者・自転車専用」の青が点滅に変わった際、自転車は停止位置に近く安全に止まれなければ、そのまま進める。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "専用信号の青の点滅で自転車は原則として横断を始められません。点滅に変わった瞬間に安全に止まれない場合は例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-099",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "急勾配の道路の曲がり角付近で「右側通行」の標示があれば、道路の中央より右側にはみ出して進むことができる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "勾配の急な曲がり角付近でこの標示がある場合は例外です。右へのはみ出しは最小限にします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-083",
+    "section": "theory",
+    "test": 3,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交差点で左折するときは、交差点の手前30メートルの地点で左折の合図を出す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "左折の合図を出す位置は、曲がる交差点を基準にして決めます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-088",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "信号のない横断歩道の直前にトラックが止まっている。隣の車線からその前へ出るときは徐行で足りる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "止まっている車の横を通って前に出る前に、一時停止が必要です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-008",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "運転代行業で客の普通乗用車を運転する場合、営業用の車ではないので普通第一種免許で足りる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "代行運転の仕事で客に代わって普通車を運転するには、第二種免許が必要です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-016",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "停止表示器材には、停止表示板のほかに停止表示灯もある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "停止表示器材には板と灯火のタイプがあります。運転前に車に積んであるか確認します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-016",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「大型貨物自動車等通行止め」の規制対象から、大型特殊自動車は除かれる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "大型貨物自動車と特定中型貨物自動車のほか、大型特殊自動車も対象です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-028",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "警察官が横に振っていた灯火を頭上に上げると、それまで青だった方向の交通には黄色の合図となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "灯火を上げる直前の振り方が基準です。横に振っていた方向は黄色に変わります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-024",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "車庫に入れる向きを選べるときは、次に前進で出られるように後退で入れておくとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "車庫から後退して発進する危険を減らすため、入庫の段階で出やすい向きにしておきます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-020",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "対面通行の道路から普通車で右折するときは、原則として交差点の中心のすぐ内側を徐行する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "右折する前に道路の中央に寄り、交差点の中心のすぐ内側をゆっくり通ります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-048",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "追い越されているときは、制限速度まで余裕があっても、追越しが終わるまで加速してはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "追越しをする車が前に出る途中で、追い越される側が速度を上げることは禁止です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-020",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「歩行者・自転車専用」の信号に従う自転車は、右折のため向きを変えた先の信号が赤なら、その場で待つ。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "自転車は向きを変えた地点で右折方向の信号を確認します。赤の間はそこから先へ進めません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-048",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "警察官が灯火を横に振っているとき、灯火の動きと交差する方向の車は進むことができる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "灯火を振っている方向に沿う交通が青です。その方向と交差する交通には赤を示します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-064",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "優先道路を走っていても、交差点の手前30メートル以内という理由で自動車の追越しは禁止される。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "優先道路を通行しているときは、交差点とその手前30メートル以内の追越し禁止の例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-008",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "信号待ちの車が止まる位置を示す停止線は、指示標示である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "停止線が示すのは車を止める位置です。信号などで停止するときの目印になります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-076",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "隣の車線を走る車の前に、進路を変えずに出ることを追越しという。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "追越しとは、進路を変えて、走行中の前の車の前方に出ることです。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-004",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "「大型乗用自動車等通行止め」の区間は、特定中型乗用自動車であれば通行できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この標識は大型乗用自動車に加えて特定中型乗用自動車の通行も禁止しています。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-HAZARD-004",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "hazard",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "踏切と坂道",
+    "stem": "踏切に信号機がある場合、青信号に従って安全を確認し、一時停止せずに通過できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "踏切では原則として直前で停止します。踏切の信号機に従って進む場合は例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-028",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "自動運行装置とは、使用条件の範囲内でハンドルやペダルの操作を代行し、状況の判断は運転者に任せる装置である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "使用条件の範囲内では、操作に加えて認知、予測、判断も代わりに行う機能を備えています。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-104",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "後退の合図を手でするときは、車外に伸ばした腕を斜め下に向け、手のひらを後ろに向けて腕を前後に動かす。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "後退は腕の動きでも知らせられます。手のひらは車の後方に向け、腕を前後に動かします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-032",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "安全地帯のない停留所で路面電車が乗客を降ろしている。電車との間に2メートルの余裕があれば徐行して通過できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "安全地帯がなく乗降中の人がいる場合は、電車の後ろで止まります。距離だけで通過できるとは判断できません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-036",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "普通自転車で横断歩道を渡るときは、人の形の信号に従う。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "横断歩道を進む普通自転車も、歩行者と同じ信号の対象です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-012",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "黄信号に変わったとき、停止線が近く安全に止まれない場合は、そのまま進める。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "黄色は原則として停止です。信号が変わった時点で安全に停止できない場合に限り、先へ進めます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-052",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "安全地帯のない停留所で乗り降りする人も横断者もいない。停車中の路面電車との間隔がちょうど1.5メートルなら徐行して通過できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "乗降客がいない場合の基準は1.5メートル以上なので、ちょうど1.5メートルも含みます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-080",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "シートベルトを締めるときは、腰のベルトで骨盤を包むようにする。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "座席に深く腰掛け、腰ベルトを骨盤に沿わせてしっかり締めます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-016",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "路面電車の停留所に設けられた安全地帯は、歩行者がいない場合でも普通車の進入が禁止されている。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "安全地帯の中は車が通行できない場所です。歩行者の有無で変わる規定ではありません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-032",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "警察官が垂直に上げた腕を横に戻す途中で、警察官の真横から来る車に対する信号は黄色である。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "腕が水平に戻るまでは、垂直に上げているときと同じ扱いです。真横から来る車に対してはまだ黄色です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-036",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "環状交差点に入ってすぐの出口から出るときは、環状交差点の30メートル手前で出口の合図を出す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "最初の出口を使う場合は、環状交差点に入ったときに左の合図を出します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-004",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "盲導犬を連れて歩いている人が安全に通れるよう、一時停止か徐行をする。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "盲導犬を連れた人には、停止または徐行して通行を妨げないようにします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-100",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "三点式シートベルトは、急停止に備えて肩のベルトを少したるませておく。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "肩ベルトのたるみは事故の際に危険です。首にもかからないように調整します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-132",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "進路変更が終わったら、すぐに方向指示器を戻す。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "合図で知らせた動作が済んだら、速やかに合図をやめます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-120",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "大型車の高い運転席から前の車を見下ろすと、車間距離を実際より短く感じやすい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "見下ろす位置からは、実際よりも間隔が広く感じられます。車間を詰めすぎないよう注意します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-060",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "「警笛区間」の標識がある区間では、左右の見通しがよい十字路でも、通るたびに警音器を鳴らす決まりである。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "警笛区間で鳴らす義務がある交差点は、見通しのきかない交差点です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-040",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "環状交差点を使って右折するときは、通行方法を指定する標示がなければ、あらかじめ道路の中央に寄る。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "環状交差点では、右折する場合もできるだけ道路の左端に寄ってから側端に沿って徐行します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-044",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交差点を抜ける余地があっても、その先の横断歩道上で渋滞のために動けなくなるおそれがあれば、横断歩道に進入してはならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "交差点を通過できるかとは別に、横断歩道を通り抜けられるかも確認します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-040",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "本標識の下の補助標識で、規制が適用される曜日を限ることがある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "補助標識は規制の範囲を具体的に示します。時間や車種を指定する場合もあります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-112",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "オートマチック車のエンジンをかける前には、アクセルペダルを踏んで位置を確かめ、ブレーキペダルの位置は目で確認する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "踏んで確認するのはブレーキペダルです。アクセルペダルの位置は目で確かめます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-124",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "通行が認められた軌道敷内で後ろから路面電車が接近したら、十分な車間距離を保てても軌道敷外へ出る義務がある。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "電車の進行を妨げないよう、速やかに外へ出るか、電車との十分な距離を保ちます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-012",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "準中型免許を持つ人は、別に原付免許を取らずに一般原動機付自転車を運転できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "準中型免許で運転できる範囲には、準中型車、普通車、小型特殊自動車に加え、一般原付も含まれます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-044",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "二段階右折をする一般原付は、赤信号で右向きの青い矢印が出ると、右折のために直進できる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "この原付は右向きの矢印の対象外です。まず直進できる信号を待ちます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-SIGNS-024",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "signs",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "信号と標識",
+    "stem": "特定自動運行中の車には、緊急時の操作を担当する運転者が乗っていることが前提となる。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "特定自動運行では、運転者がいない場合があります。装置の働きで車が突然止まる可能性にも注意します。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-068",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "左折の合図を右腕で行うときは、右腕を車の右側に出し、肘から先を真上に向ける。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "右腕を使う場合は、肘を直角に曲げて手を上げると左折の合図になります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-128",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "横断歩道のない交差点で横断中の歩行者の通行を妨げてはならないという規定は、交差点の直近まで及ばない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "保護の範囲は交差点の中だけでなく、そのすぐ近くにも及びます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-096",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "「警笛区間」の中で、見通しのきかない上り坂の頂上を通るときは、警音器を鳴らす。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "警笛区間では、見通しのきかない交差点や曲がり角のほか、見通しのきかない上り坂の頂上も対象です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-008",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交差点で進行方向別に通行区分が指定されているとき、緊急自動車に道を譲るためでも指定の区分を外れることは認められない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "緊急自動車が近づいてきた場合は、指定された通行区分に従う義務の例外です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-DRIVER-004",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "driver",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "運転前の心得",
+    "stem": "自家用乗用車に有効な車検証があれば、自賠責保険の証明書は自宅で保管してよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "車検証のほかに、自賠責保険または責任共済の証明書も車に備えておきます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-108",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "沿道の車庫に行くため歩行者用道路の通行を特別に認められた車は、人が見えない区間では徐行の義務がない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "通行を認められた車にも徐行の義務があります。歩行者に特に注意して進みます。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-092",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "交通量の多い道で同乗者が降りるときは、左右どちらからでも降りられるなら左側を選ぶとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "後ろから来る車などを確認し、交通量が多い場所では左側のドアを使います。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-116",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "右折車が先に交差点に入っていれば、後から来た対向の左折車より右折車が優先する。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "右折車は交差点に入った順番にかかわらず、直進車や左折車の進行を妨げてはいけません。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-084",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "夕日の反射で方向指示器が見えにくいときは、手の合図も併せて使うとよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "手でも合図をすると、方向指示器の光を見分けにくい相手に動きを伝えやすくなります。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-012",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "片側に二つの車両通行帯があり、通行区分の指定がなければ、普通車は速度に応じてどちらを走り続けてもよい。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "片側二車線の通常の走行では左側を使います。速度に応じて走行車線を選ぶのは三車線以上の場合です。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-056",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "停止の合図を手でするときは、腕を車の外に水平に伸ばす。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      1
+    ],
+    "explanation": "停止や徐行を知らせるときは、腕を斜め下に伸ばします。",
+    "lockedOrder": true
+  },
+  {
+    "id": "KARI-ROAD-072",
+    "section": "theory",
+    "test": 4,
+    "module": 1,
+    "domain": "road",
+    "difficulty": 2,
+    "format": "single",
+    "skill": "通行と交差点",
+    "stem": "自動運行装置を使っている間も、運転者は車の異常にすぐ気づき、運転操作を引き継げる状態でいなければならない。",
+    "options": [
+      "○",
+      "×"
+    ],
+    "correct": [
+      0
+    ],
+    "explanation": "装置からの引継ぎ要請だけでなく、車に異常が起きた場合にもすぐに対応できるようにします。",
+    "lockedOrder": true
+  }
+]

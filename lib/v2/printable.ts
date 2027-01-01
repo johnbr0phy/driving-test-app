@@ -34,7 +34,7 @@ export function isPrintable(examId: string, q: QuestionV2, passage: "alone" | "p
   return (
     q.format === "single" &&
     !q.figure &&
-    (q.options?.length ?? 0) >= 3 &&
+    ((q.options?.length ?? 0) >= 3 || (examId === "jpkarimen" && q.options?.length === 2)) &&
     q.correct?.length === 1 &&
     !/\||\{\{|\[\[|\n- /.test(q.stem) &&
     q.stem.length <= 420

@@ -1,0 +1,254 @@
+{
+  "id": "ab900",
+  "stateCode": "AB900",
+  "idBase": 1592100,
+  "slug": "/ab-900",
+  "landingPath": "/ab-900-practice-test",
+  "bankFile": "data/ab900-questions.json",
+  "sourcesDir": "tools/next100/ab900",
+  "name": "Microsoft AB-900 Practice Test",
+  "shortName": "AB-900",
+  "examLabel": "Microsoft AB-900 exam",
+  "fullName": "Microsoft 365 Copilot and Agent Administration Fundamentals (AB-900)",
+  "questionIdPrefix": "AB900-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "AB-900 English skills measured October 14, 2026. Checked January 1, 2027. Normalized midpoints with largest remainders give 17 service and security items (30-35%), 19 protection and governance items (35-40%) and 14 Copilot and agent administration items (25-30%) per practice test. Microsoft scales the passing score to 700. Practice reports raw scores.",
+  "categories": [
+    {
+      "key": "ab900Services",
+      "label": "Microsoft 365 services",
+      "perTest": 10,
+      "segment": "SVC"
+    },
+    {
+      "key": "ab900Security",
+      "label": "Identity and threat protection",
+      "perTest": 7,
+      "segment": "SEC"
+    },
+    {
+      "key": "ab900Grounding",
+      "label": "Copilot data access",
+      "perTest": 3,
+      "segment": "AID"
+    },
+    {
+      "key": "ab900Purview",
+      "label": "Microsoft Purview controls",
+      "perTest": 10,
+      "segment": "PUR"
+    },
+    {
+      "key": "ab900Sharing",
+      "label": "Search and oversharing",
+      "perTest": 6,
+      "segment": "GOV"
+    },
+    {
+      "key": "ab900Billing",
+      "label": "Copilot access, billing and adoption",
+      "perTest": 4,
+      "segment": "LIC"
+    },
+    {
+      "key": "ab900Agents",
+      "label": "Agents and prompts",
+      "perTest": 10,
+      "segment": "AGT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Microsoft 365 services",
+      "categories": [
+        "ab900Services"
+      ]
+    },
+    {
+      "name": "Identity and Copilot data access",
+      "categories": [
+        "ab900Security",
+        "ab900Grounding"
+      ]
+    },
+    {
+      "name": "Microsoft Purview controls",
+      "categories": [
+        "ab900Purview"
+      ]
+    },
+    {
+      "name": "Sharing and Copilot access",
+      "categories": [
+        "ab900Sharing",
+        "ab900Billing"
+      ]
+    },
+    {
+      "name": "Agents and prompts",
+      "categories": [
+        "ab900Agents"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your AB-900 progress and review the questions you missed",
+    "trainingSub": "Build up from mailboxes and teams to Copilot access and agent approvals. Each set has 40 questions. Missed questions come back for another try.",
+    "testsHeading": "AB-900 practice tests · 50 questions each",
+    "heroSubs": [
+      "Start with Microsoft 365 services and the settings that control how people work together.",
+      "Check who can sign in, open a file or share it outside a team.",
+      "Take a mixed test to practice switching between services and admin tools.",
+      "Review the cases you missed. Look for the permission or policy that changed the result.",
+      "You've completed all the sets and tests. Use your results to choose what to review."
+    ],
+    "sourceLine": "Original practice based on Microsoft's AB-900 study guide. Tigertest is independent of Microsoft."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 303,
+    "saturation": 85,
+    "lightness": 6,
+    "comment": "Microsoft AB-900 in deep magenta"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Practice for Microsoft AB-900 with short cases on Microsoft 365 permissions, Purview, Copilot and agent administration. Each test covers all three exam areas.",
+    "org": "Microsoft · Copilot and Agent Administration Fundamentals",
+    "group": "IT certifications",
+    "aliases": "ab-900 ab900 ab 900 microsoft 365 copilot and agent administration fundamentals microsoft 365 certified copilot and agent administration fundamentals",
+    "searchCases": [
+      [
+        "ab-900",
+        "US"
+      ],
+      [
+        "AB900",
+        "UK"
+      ],
+      [
+        "copilot agent administration fundamentals",
+        "CA"
+      ],
+      [
+        "Microsoft 365 Copilot and Agent Administration Fundamentals",
+        "US"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "Microsoft AB-900 is the exam for Microsoft 365 Certified Copilot and Agent Administration Fundamentals. It covers Microsoft 365 services, data protection and day-to-day management of Copilot and agents. Microsoft allows 45 minutes for the proctored assessment.",
+    "rows": [
+      {
+        "label": "Exam",
+        "value": "Microsoft AB-900"
+      },
+      {
+        "label": "Level",
+        "value": "Fundamentals"
+      },
+      {
+        "label": "Assessment time",
+        "value": "45 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "700 on Microsoft's scale of 1 to 1,000"
+      }
+    ],
+    "basedOn": "Microsoft's English AB-900 skills outline effective October 14, 2026, credential page and scoring guidance, checked January 1, 2027",
+    "source": {
+      "name": "Microsoft AB-900 study guide",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-900"
+    }
+  },
+  "landing": {
+    "title": "Free Microsoft AB-900 Practice Test 2027 - Copilot and Agents",
+    "metaDescription": "Prepare for Microsoft AB-900 with 200 original questions on Microsoft 365, Copilot and agent administration. Try a free 50-question test with explanations.",
+    "description": "Choose who can access a team, investigate a sharing alert and decide how to distribute an agent. Practice with 200 original questions in five topic sets or take four mixed tests that cover all three AB-900 exam areas.",
+    "keywords": "AB-900 practice test, Microsoft AB900 exam, Microsoft 365 Copilot and Agent Administration Fundamentals, AB-900 questions, Microsoft Purview, Microsoft 365 administration",
+    "currency": "USD",
+    "subtitle": "Follow a file from a Teams channel to a Copilot response and check which permissions apply. Free to start, no account needed.",
+    "featureList": [
+      "200 original Microsoft AB-900 questions with explanations",
+      "Five 40-question topic sets",
+      "Four mixed tests with 50 questions each",
+      "All three Microsoft skill areas on every test",
+      "Raw scores to guide your review"
+    ],
+    "howTrain": "Start with Microsoft 365 services. Then practice identity checks, Copilot access, Purview policies, sharing controls and agent management. Retry missed questions as you go.",
+    "howTest": "Take a mixed test and check the explanations afterward. Each test uses a different group of 50 questions from the same pool as the training sets.",
+    "blueprintHeading": "What each AB-900 practice test covers",
+    "blueprintIntro": "Microsoft publishes percentage ranges for the three areas. Each test has 17 questions on services and security, 19 on data protection and governance, and 14 on Copilot and agent administration.",
+    "contentAreas": [
+      {
+        "name": "Core Microsoft 365 services and objects",
+        "weight": "30-35%"
+      },
+      {
+        "name": "Data protection and governance for Microsoft 365 and Copilot",
+        "weight": "35-40%"
+      },
+      {
+        "name": "Basic administration of Copilot and agents",
+        "weight": "25-30%"
+      }
+    ],
+    "studyHeading": "How to study for AB-900",
+    "studyTips": [
+      {
+        "title": "Trace access to one file",
+        "body": "Pick a channel file. Identify the SharePoint site that holds it, the group that grants access and the people who can open it. Then consider what Copilot can retrieve for each person."
+      },
+      {
+        "title": "Match the tool to the task",
+        "body": "For a failed sign-in, list the details you would need from the sign-in logs. For a changed policy, identify the audit entry that could show who changed it."
+      },
+      {
+        "title": "Compare Purview controls",
+        "body": "Use the same contract in three scenarios. Decide how to mark its sensitivity, prevent accidental sharing and keep a copy after deletion."
+      },
+      {
+        "title": "Follow an agent through review",
+        "body": "List the knowledge sources an agent can use, who can install it and who will receive it automatically. Choose a report to check whether the intended group uses it."
+      }
+    ],
+    "faqHeading": "Questions about Microsoft AB-900",
+    "faqs": [
+      {
+        "q": "Which certification does AB-900 lead to?",
+        "a": "AB-900 is the exam for Microsoft's Copilot and Agent Administration Fundamentals credential. You should know how Microsoft 365 users, groups, sites and apps work together."
+      },
+      {
+        "q": "Which AB-900 outline does this practice follow?",
+        "a": "The English study guide lists skills effective October 14, 2026. We checked that outline and Microsoft's certification page on January 1, 2027."
+      },
+      {
+        "q": "How long is the Microsoft exam?",
+        "a": "Microsoft allows 45 minutes for the assessment. It lists 65 minutes of seat time for Fundamentals exams, including steps before and after the assessment."
+      },
+      {
+        "q": "How many questions does AB-900 have?",
+        "a": "Microsoft can change the question count and may include interactive tasks. Tigertest uses 50 single-answer questions per practice test. The training sets cover those same 200 questions by topic."
+      },
+      {
+        "q": "Does 70% on a practice test mean I would pass?",
+        "a": "Microsoft requires a scaled score of 700. The number of correct answers needed can vary with difficulty. Tigertest shows your raw score to help you identify topics to review."
+      },
+      {
+        "q": "Which parts are free?",
+        "a": "Training Sets 1 to 3 and Practice Test 1 are free without an account. Tigertest Premium opens Training Sets 4 and 5 and Practice Tests 2 to 4."
+      },
+      {
+        "q": "Are these official Microsoft questions?",
+        "a": "No. Tigertest writes original questions from the public objectives and product documentation. Microsoft does not endorse this practice."
+      }
+    ],
+    "ctaHeading": "Start with Microsoft 365 services",
+    "ctaText": "Try the first set and review how groups, mailboxes and sites affect each user's access."
+  }
+}

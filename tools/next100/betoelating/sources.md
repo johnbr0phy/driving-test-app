@@ -78,3 +78,7 @@ practice material (fictional data). Checked 2026-11-07 unless noted.
 - VAARDIG is modelled as one short text per question, without figures (data written in words).
 - Law in EMCO explanations: Belgian wet betreffende de rechten van de patiënt, 22 augustus 2002
   (inzage, weigering), beroepsgeheim.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: vlaanderen.be admission exam home, exam parts, exam day and 2028 reform news pages, and the Leerstofoverzicht KIW 2027 PDF. Repair 2027-01-01: The page now cites the 2027 topic list.

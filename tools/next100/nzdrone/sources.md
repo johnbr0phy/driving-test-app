@@ -132,3 +132,11 @@ says so.
 Fines and infringement fees, Part 102 costs, course prices, named training providers, privacy law
 beyond the consent rules Part 101 states (the Privacy Act is not part of Part 101), aerial spraying
 (pending reform), weather numbers not in CAA text (wind limits are the manufacturer's).
+
+## Official recheck for 2027
+
+- 
+
+## Official recheck for 2027
+
+- 

@@ -105,3 +105,7 @@ Checked and left alone: the remaining national picks state policy-form content (
 | pcLiability | 8 | 1 | 9 |
 | pcOther | 5 | 3 | 8 |
 | Total | 100 | 35 | 135 |
+
+## Official recheck for 2027
+
+- - Wyoming Insurance Department home page memo (December 1, 2026), https://doi.wyo.gov/, and Pearson VUE #125100 (01/2027) and #125101, fetched 2027-01-01: Property and Casualty combination exam 06, 150 questions, 2.5 hours, $113, 70%, 35 Wyoming items (20 common to all lines, 5 property and casualty, 10 casualty). Resident fingerprint rule from January 1, 2027 already on the page. No change.

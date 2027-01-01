@@ -99,7 +99,7 @@ const jsonLd = {
           name: "Do I need first aid training before the course?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. Since 1 April 2021 learners must show a current and valid first aid or emergency first aid certificate before they start security officer training. Your training provider will tell you which certificates it accepts.",
+            text: "Yes. Since 1 April 2021 learners must show a current and valid first aid or emergency first aid certificate before they start security officer training. Your training provider will tell you which certificates it accepts. The SIA plans to launch new security officer qualifications later in 2027. Until then, courses follow the 2021 specifications these questions are built on.",
           },
         },
         {
@@ -301,7 +301,7 @@ export default function UksiaguardLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Do I need first aid training before the course?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. Since 1 April 2021 learners must show a current and valid first aid or emergency first aid certificate before they start security officer training. Your training provider will tell you which certificates it accepts.
+              Yes. Since 1 April 2021 learners must show a current and valid first aid or emergency first aid certificate before they start security officer training. Your training provider will tell you which certificates it accepts. The SIA plans to launch new security officer qualifications later in 2027. Until then, courses follow the 2021 specifications these questions are built on.
             </p>
           </div>
           <div>

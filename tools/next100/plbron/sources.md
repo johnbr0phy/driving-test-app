@@ -103,3 +103,7 @@ the storage regulation t.j. 2023 poz. 364 (§§ 2 to 11), the range rules 2000 p
 amendment, KK t.j. 2026 poz. 1342 (art. 9, 25, 26, 29, 155, 156, 159, 160, 162, 171, 190, 223, 263, 280)
 and KW t.j. 2026 poz. 1372 (art. 15, 16, 52). Every key and penalty range matched. Wording fixes only:
 POZ-008, POZ-034, POZ-035, OBO-018, OBO-026, OBO-030, STR-009, KAR-003, OBR-014, OBR-018.
+
+## Official recheck for 2027
+
+- Regulation of the Minister of the Interior and Administration of 28 July 2023, Dz.U. 2023 poz. 1475, https://api.sejm.gov.pl/eli/acts/DU/2023/1475/text.html, fetched 2027-01-01: 20 single choice questions, 30 minutes, at least 18 right, one resit of each part (par. 7). Dz.U. 2026 poz. 1646 adds a Frontex exemption only. Unchanged.

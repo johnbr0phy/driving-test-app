@@ -29,3 +29,15 @@ DocumentDB); NAT gateway regional availability mode (Nov 2025) noted, so the NAT
 says "zonal"; Database Savings Plans (Dec 2025, one-year term) noted in the RDS RI explanation; exam guide
 revisions page lists SAA-C03 v1.1 (Oct 29, 2026), so SAA-C03 is still current. Eight stems that
 paraphrased Cloud Practitioner items were rewritten to new scenarios.
+
+## Official recheck for 2027
+
+- AWS, certification page https://aws.amazon.com/certification/certified-solutions-architect-associate/, SAA-C03 exam guide and https://docs.aws.amazon.com/awssupport/latest/user/aws-support-plans.html, fetched 2027-01-01: 65 questions (50 scored), 130 minutes, 720, 30/26/24/20, 150 USD; Italian exam retired after December 31, 2026; Business Support discontinued January 1, 2027. SAA-T1-052 explanation updated. Repair 2027-01-01: Updated one explanation to the AWS Support plans in force from January 1 2027.
+
+## Evidence sources read 2027-01-01
+
+- AWS Artifact User Guide: https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html (AWS, current page, read 2027-01-01)
+- AWS Support User Guide, cost optimization checks: https://docs.aws.amazon.com/awssupport/latest/user/cost-optimization-checks.html (AWS, current page, read 2027-01-01)
+- AWS CloudTrail User Guide: https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html (AWS, current page, read 2027-01-01)
+- Amazon GuardDuty User Guide: https://docs.aws.amazon.com/guardduty/latest/ug/what-is-guardduty.html (AWS, current page, read 2027-01-01)
+- AWS Support User Guide, Trusted Advisor: https://docs.aws.amazon.com/awssupport/latest/user/trusted-advisor.html (AWS, current page, read 2027-01-01)

@@ -56,3 +56,7 @@ Checked 31 October 2026.
 Not modelled: Hindi as the Part D language (the bank is English only), and spatial visualisation, figure series
 and the other non-verbal questions the notice says make up most of Part A (text only), and current events in Part B. Every question is original; none is copied from SSC previous-year papers, from another
 Tigertest bank (the ssccgl, rrbntpc, ibpspo and ctet banks were checked for overlapping facts) or from a coaching app.
+
+## Official recheck for 2027
+
+- SSC, Constable (GD) Examination 2026 notice, read from the Khowai district government copy at https://cdn.s3waas.gov.in/s3e5841df2166dd424a57127423d276bbe/uploads/2025/12/17646730408096.pdf (ssc.gov.in timed out), fetched 2027-01-01: 80 questions x 2 marks, 4 x 20, 60 minutes, 0.25 negative marking, minimums 30/25/20%, 13 regional languages. No 2027 notice on the SSC regional sites. Unchanged.

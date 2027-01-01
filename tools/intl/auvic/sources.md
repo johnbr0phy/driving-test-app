@@ -33,3 +33,7 @@ Key facts used (handbook page numbers):
 ## Not modelled / left out
 - Fees (change yearly). Fine amounts. Hazard Perception Test (video, P licence stage, separate test).
 - Specific sign images: signs are described in words.
+
+## Official recheck for 2027
+
+- Youth Central (Victorian Government), https://www.youthcentral.vic.gov.au/driving-and-public-transport/getting-your-ls , VicRoads learner permit test pages and the Road to Solo Driving PDF (VRPIN00568 09.26), read 2027-01-01: 32 questions, 78 per cent, age 16, permit 10 years. Unchanged; the format is now read from the page itself, not a search extract.

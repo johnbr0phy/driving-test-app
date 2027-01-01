@@ -117,3 +117,7 @@ the Highway Code and NRTR 2012 parts.
 - Roundabout give-way direction stated only as "traffic already on the roundabout"; circulation
   is anticlockwise because Nigeria drives on the right.
 - Arm signal shapes (Schedule 7 is an image); only when to use them is asked.
+
+## Official recheck for 2027
+
+- 

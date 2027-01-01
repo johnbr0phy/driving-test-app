@@ -84,3 +84,7 @@ discretion rule). Rewritten for overlap with series7: TAX-002 (now carryover bas
 appreciated stock instead of step-up), ANL-015 (Sharpe numbers changed so the key differs from
 SERIES7-SUI-020). ETH-007 reworded so it is not about a website (adviser advertising rules change
 in 2027).
+
+## Official recheck for 2027
+
+- - NASAA Series 65 outline page, Exam FAQ and https://www.nasaa.org/exams/general-exam-information/, fetched 2027-01-01: 130 scored and 10 pretest questions, 180 minutes, 92 correct to pass, sections 20, 32, 39 and 39, fee $187. No remote testing from January 4, 2027. Exam questions on adviser advertising change on January 11, 2027 (model rules 102(a)(4)-1, 203(a)-2, 411(c)-1, USA 2002 502(b)). Repair 2027-01-01: Added NASAA's January 11 2027 update of the adviser advertising questions.

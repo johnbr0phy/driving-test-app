@@ -42,3 +42,7 @@ Checked 2026-11-07.
 - SSL VPN left out (not in the NSE 4 outline; FortiOS 7.6.3 removed tunnel mode).
 - Per test: system 5, HA/Fabric/logs 5, cloud and FortiSASE 2 (24%); policy 5, NAT 4, auth 3
   (24%); SSL 4, profiles 10 (28%); routing 7 (14%); IPsec 5 (10%).
+
+## Official recheck for 2027
+
+- Fortinet Training Institute, https://training.fortinet.com/local/staticpage/view.php?page=fortios_administrator_exam, fetched 2027-01-01: NSE 4 FortiOS 7.6 Administrator available until February 28, 2027, 50 to 55 questions, 100 minutes, areas 20 to 25, 20 to 25, 25 to 30, 10 to 15 and 10 to 15 percent; FortiOS 8.0 exam available, 50 to 60 questions, 100 minutes. Page states both. Bank must move to 8.0 when 7.6 ends.

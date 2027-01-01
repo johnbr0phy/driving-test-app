@@ -78,3 +78,7 @@ metsästysasetus 5 a, 7, 9, 11, 16, 16 a, 17, 20, 22 §) re-checked against Finl
 - Hunting season dates (they are in the decree and change; asked nowhere), quotas, permit
   numbers, fees (riistanhoitomaksu, exam fee), fines. Wolf, bear and seal quota rules.
 - Anything about the exam itself (question count, pass mark, time, languages).
+
+## Official recheck for 2027
+
+- Suomen riistakeskus, Ohje: metsästäjätutkinto 1.1.2026 (https://riista.fi/wp-content/uploads/2026/02/OHJE_metsastajatutkinto_2026.pdf), its metsästäjätutkinto page, and metsästyslaki 615/1993 on Finlex (consolidated to 693/2026), fetched 2027-01-01: 15 species and 45 theory questions, 15 minutes and 1.5 hours, 52 of 60, four languages. Unchanged.

@@ -10,7 +10,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "Ngày làm việc kế tiếp",
     retakeInfo: "Thanh thiếu niên có ba lần thi để đậu trong vòng 12 tháng.",
-    handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
+    handbookUrl: "https://azdot.gov/mvd/services/driver-services/tests-manuals-and-driving-schools/manuals",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
       "Bằng lái xe của Arizona không hết hạn cho đến khi bạn 65 tuổi.",
@@ -63,7 +63,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe."
+      "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe.",
+      "Bài thi kiến thức của Maryland hiện có câu hỏi về an toàn khi lái xe gần xe máy."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "Không. Bài thi kiến thức của Maryland được thi tại văn phòng MVA."
@@ -76,7 +77,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota cấm mọi hình thức sử dụng điện thoại di động (cầm tay và rảnh tay) đối với tài xế dưới 18 tuổi.",
       "Người có bằng lái tạm thời dưới 18 tuổi không được lái xe trong khoảng thời gian từ nửa đêm đến 5:00 sáng trong 6 tháng đầu.",
-      "Minnesota yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 6 tháng và hoàn thành 50 giờ lái xe có giám sát (40 giờ nếu cha mẹ tham gia lớp dành cho phụ huynh), trong đó 15 giờ vào ban đêm."
+      "Minnesota yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 6 tháng và hoàn thành 50 giờ lái xe có giám sát (40 giờ nếu cha mẹ tham gia lớp dành cho phụ huynh), trong đó 15 giờ vào ban đêm.",
+      "Từ ngày 1 tháng 1 năm 2027, luật Minnesota yêu cầu bài thi kiến thức phải có nội dung về an toàn tại khu vực thi công đường."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Một phần. Các đơn vị giám thị bên thứ ba được phê duyệt tổ chức bài thi kiến thức hạng D tại địa điểm của họ, và các trạm thi của DVS cũng vậy. Bài thi không làm tại nhà."
@@ -120,15 +122,16 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Bài thi kiến thức của Virginia được thi trên máy tính tại trung tâm dịch vụ khách hàng của DMV hoặc trong lớp học tại trường trung học tham gia chương trình."
   },
   WA: {
-    retakeWaitTime: "1 ngày",
-    retakeInfo: "Nếu không đậu, có thể có thời gian chờ trước khi bạn được thi lại. Hãy hỏi địa điểm thi của bạn.",
+    retakeWaitTime: "4 giờ",
+    retakeInfo: "Nếu không đậu bài thi kiến thức của Washington, hãy chờ ít nhất 4 giờ trước lần thi thứ hai. Từ lần thi thứ ba, bạn có thể thi mỗi ngày một lần.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington yêu cầu bằng lái trung cấp (Intermediate Driver License, IDL) cho tất cả tài xế mới dưới 18 tuổi, với các hạn chế về hành khách và lái xe ban đêm.",
       "Người có giấy phép tập lái phải giữ giấy phép ít nhất 6 tháng và hoàn thành khóa đào tạo lái xe được phê duyệt.",
       "Washington yêu cầu tối thiểu 50 giờ lái xe có giám sát (10 giờ vào ban đêm).",
-      "Từ ngày 1 tháng 11 năm 2026, người dưới 25 tuổi xin bằng lái Washington lần đầu phải đậu một khóa học trực tuyến miễn phí về an toàn tại khu vực thi công và khi gặp lực lượng ứng cứu khẩn cấp thì mới được cấp bằng."
+      "Từ ngày 1 tháng 11 năm 2026, người dưới 25 tuổi xin bằng lái Washington lần đầu phải đậu một khóa học trực tuyến miễn phí về an toàn tại khu vực thi công và khi gặp lực lượng ứng cứu khẩn cấp thì mới được cấp bằng.",
+      "Từ ngày 1 tháng 1 năm 2027, người 18 tuổi xin bằng lái Washington lần đầu phải hoàn thành khóa học lái xe. Quy định này mở rộng thêm một độ tuổi mỗi năm cho đến khi áp dụng cho mọi người dưới 22 tuổi vào năm 2030."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Hãy đặt lịch thi kiến thức của Washington tại một địa điểm đào tạo và sát hạch lái xe."

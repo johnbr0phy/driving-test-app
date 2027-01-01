@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What are the qualifying marks for CTET?",
-    a: "You qualify with 60 percent, which is 90 of 150 marks, as a general category candidate. Under NCTE guidelines, recruiting schools and governments may give SC, ST, OBC and disabled candidates a concession, usually to 55 percent, which is about 82 or 83 marks. There is no negative marking, so answer every question. The CTET certificate is now valid for life.",
+    a: "You qualify with 60 percent, which is 90 of 150 marks, as a general category candidate. Under NCTE guidelines, recruiting schools and governments may give SC, ST, OBC and disabled candidates a concession, often to 55 percent, but the CTET bulletin leaves that to each of them. There is no negative marking, so answer every question. The CTET certificate is now valid for life.",
   },
   {
     q: "Is there negative marking in CTET?",
@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "What does this CTET mock test cover, and what is left out?",
-    a: "Each mock has 60 questions in 60 minutes, the real paper's pace of one minute per question: 15 each from Child Development and Pedagogy, Language I (English), Mathematics and EVS, split between content and pedagogy like the real paper. Language II is not included, because candidates choose it from twenty languages; prepare it from your chosen language's syllabus. The questions are original and written to the CBSE syllabus, not copied from past papers.",
+    a: "Each mock has 60 questions in 60 minutes, the real paper's pace of one minute per question: 15 each from Child Development and Pedagogy, Language I (English), Mathematics and EVS, split between content and pedagogy like the real paper. Language II is not included, because candidates choose it from 27 languages; prepare it from your chosen language's syllabus. The questions are original and written to the CBSE syllabus, not copied from past papers.",
   },
   {
     q: "Is the Tigertest CTET practice test free?",
@@ -176,7 +176,7 @@ export default function CtetLandingPage() {
                 Built on the CTET Paper I Syllabus
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                Paper I has five sections of 30 questions. Tigertest models four of them with the same split between content and pedagogy. Language II is not included, because you choose it from twenty languages, so prepare it separately in the language you pick.
+                Paper I has five sections of 30 questions. Tigertest models four of them with the same split between content and pedagogy. Language II is not included, because you choose it from 27 languages, so prepare it separately in the language you pick.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

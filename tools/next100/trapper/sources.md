@@ -80,3 +80,7 @@ reworded, and no training provider is named in a question. Checked 2026-11-19.
 - Facts the `hunter` and `bowhunter` banks already ask (habitat elements, carrying capacity
   definition, limiting factor, public trust ownership, funding by license fees and excise tax,
   Pittman-Robertson, recognising hypothermia, trip plans, map and compass backup).
+
+## Official recheck for 2027
+
+- 2027-01-01: AFWA North American Trapper Education manual read, still the 2022 update. 1608, 1823, 200 feet and 4 inches of clear ice match the bank. No change. https://www.fishwildlife.org/download_file/view/4323/1213

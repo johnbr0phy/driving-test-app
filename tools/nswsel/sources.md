@@ -53,3 +53,7 @@ the department's practice tests or commercial prep material.
 - Sydney Opera House: Utzon won in 1957, spherical solution about 1961, over a million tiles,
   Utzon left in 1966, opened 1973; the orange-peel story framed as popular legend with no proof.
 - Platypus is "native only to" eastern Australia (an introduced population lives on Kangaroo Island).
+
+## Official recheck for 2027
+
+- NSW Department of Education, placement test pages, https://education.nsw.gov.au/schooling/students/oc-and-shs/going-to-a-selective-high-school/get-ready-for-the-selective-high-school-placement-test and https://education.nsw.gov.au/schooling/parents-and-carers/choosing-a-school-setting/selective-high-schools/placement-test, fetched 2027-01-01: 17 questions/38 answers 45 min, 35 in 40, 40 in 40, Writing 1 in 30, 25% each; 2027 test dates 13 to 14 May; no format change for 2028 entry. Unchanged.

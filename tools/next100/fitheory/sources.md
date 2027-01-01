@@ -169,3 +169,7 @@ recognition items are written as situations in words (no images). Checked 2026-1
 - MRK-001: centre lines have been white since the 2020 Road Traffic Act (transition ended June 2023), so the question now asks
   which lines to follow when road works add yellow ones.
 - SGN-022 uses 30 minutes, as on the plate in its picture.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: Traficom news of November 10, 2026 and its customer tips page on the 2027 service network, and regulation TRAFICOM/523973/03.04.03.00/2019 (PDF). Repair 2027-01-01: Updated where the theory test is taken: three companies at new Traficom service points from January 2027, in supervised group sessions, and replaced a dead Traficom link.

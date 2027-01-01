@@ -1280,11 +1280,11 @@
    ]
   },
   "AWS-T2-062": {
-   "stem": "Una empresa con 15 cuentas de AWS activa la facturación unificada de AWS Organizations. ¿Qué ventajas obtiene? (Elige dos opciones).",
-   "explanation": "La facturación unificada ofrece una sola factura a la organización y combina el uso de sus cuentas, por lo que los precios por niveles y los descuentos de instancias reservadas o Savings Plans se aplican más ampliamente. No incluye un plan de soporte, que se adquiere y factura por cuenta.",
+   "stem": "Una empresa tiene 15 cuentas de AWS, todas con el mismo vendedor registrado de AWS. Activa la facturación unificada de AWS Organizations. ¿Qué ventajas obtiene? (Elige dos opciones).",
+   "explanation": "La facturación unificada ofrece una sola factura para las cuentas con el mismo vendedor registrado de AWS y combina el uso de las cuentas, por lo que los precios por niveles y los descuentos de instancias reservadas o Savings Plans se aplican más ampliamente. No incluye un plan de soporte. Cada cuenta debe contratar el suyo por separado.",
    "options": [
     "Una sola factura para todas las cuentas miembro",
-    "Business Support gratuito para todas las cuentas",
+    "Business Support+ gratuito para todas las cuentas",
     "Uso combinado para precios por volumen",
     "Ajuste automático del tamaño de instancias",
     "Facturas separadas para cada usuario de IAM"
@@ -1551,7 +1551,7 @@
    "options": [
     "AWS Enterprise Support",
     "AWS Business Support+",
-    "AWS Developer Support",
+    "AWS Unified Operations",
     "AWS Basic Support"
    ]
   },
@@ -1637,9 +1637,9 @@
   },
   "AWS-D-032": {
    "stem": "Una cuenta nueva de AWS no ha adquirido ningún plan de soporte. ¿Qué plan ya tiene sin costo adicional?",
-   "explanation": "Basic Support se incluye en todas las cuentas de AWS y abarca atención al cliente en temas de cuenta y facturación, documentación, AWS re:Post, AWS Health y las comprobaciones básicas de Trusted Advisor. Developer Support parece el plan inicial, pero es un plan de pago.",
+   "explanation": "Basic Support se incluye en todas las cuentas de AWS y abarca atención al cliente en temas de cuenta y facturación, documentación, AWS re:Post, AWS Health y las comprobaciones básicas de Trusted Advisor. Business Support+ parece el plan inicial para casos técnicos, pero es un plan de pago.",
    "options": [
-    "AWS Developer Support",
+    "AWS Unified Operations",
     "AWS Basic Support",
     "AWS Business Support+",
     "AWS Enterprise Support"

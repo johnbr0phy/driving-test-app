@@ -111,6 +111,14 @@ const jsonLd = {
         },
         {
           "@type": "Question",
+          name: "How long must I wait to retake Series 99?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Through January 18, 2027, FINRA makes you wait 30 calendar days after a first or second failed attempt and 180 days after a third or later failure within two years. From January 19, 2027, those waits drop to 15 and 60 calendar days.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "What is the passing score for Series 99?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -312,6 +320,12 @@ export default function Series99LandingPage() {
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is the Series 99 exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
               You have 90 minutes for 55 questions on a computer. Five are unscored and unmarked. Each question has four choices. There is no penalty for guessing.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long must I wait to retake Series 99?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Through January 18, 2027, FINRA makes you wait 30 calendar days after a first or second failed attempt and 180 days after a third or later failure within two years. From January 19, 2027, those waits drop to 15 and 60 calendar days.
             </p>
           </div>
           <div>

@@ -82,7 +82,7 @@ const jsonLd = {
           name: "When is the CBLE held?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "CBP gives the exam twice a year, on the fourth Wednesday of April and October unless a Federal Register notice moves the date. Registration opens a few months before each sitting and can close early when seats fill. Check CBP's notice of examination page for the next date.",
+            text: "CBP gives the exam twice a year, usually on the fourth Wednesday of April and October. The next exam is May 5, 2027. Registration opens a few months before each sitting and can close early when seats fill. Check CBP's notice of examination page for the next date.",
           },
         },
         {
@@ -90,7 +90,7 @@ const jsonLd = {
           name: "Can I bring books into the customs broker exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes, approved paper references only. For each exam CBP names the editions to bring, such as the Harmonized Tariff Schedule Basic Edition, Title 19 of the Code of Federal Regulations, the CBP Form 7501 instructions and other CBP documents, and it sets limits on how much you may bring. Electronic references are not allowed.",
+            text: "Yes. CBP provides electronic copies of the reference materials inside the exam platform, and recommends that you also bring your own on paper. For each exam CBP names the editions to use, such as the Harmonized Tariff Schedule Basic Edition, Title 19 of the Code of Federal Regulations, the ACE entry summary instructions and other CBP documents. You may bring other paper materials too, but everything must fit in one rolling crate or suitcase, and you may not bring electronic materials of your own.",
           },
         },
         {
@@ -289,13 +289,13 @@ export default function CbleLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">When is the CBLE held?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              CBP gives the exam twice a year, on the fourth Wednesday of April and October unless a Federal Register notice moves the date. Registration opens a few months before each sitting and can close early when seats fill. Check CBP&apos;s notice of examination page for the next date.
+              CBP gives the exam twice a year, usually on the fourth Wednesday of April and October. The next exam is May 5, 2027. Registration opens a few months before each sitting and can close early when seats fill. Check CBP&apos;s notice of examination page for the next date.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Can I bring books into the customs broker exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes, approved paper references only. For each exam CBP names the editions to bring, such as the Harmonized Tariff Schedule Basic Edition, Title 19 of the Code of Federal Regulations, the CBP Form 7501 instructions and other CBP documents, and it sets limits on how much you may bring. Electronic references are not allowed.
+              Yes. CBP provides electronic copies of the reference materials inside the exam platform, and recommends that you also bring your own on paper. For each exam CBP names the editions to use, such as the Harmonized Tariff Schedule Basic Edition, Title 19 of the Code of Federal Regulations, the ACE entry summary instructions and other CBP documents. You may bring other paper materials too, but everything must fit in one rolling crate or suitcase, and you may not bring electronic materials of your own.
             </p>
           </div>
           <div>

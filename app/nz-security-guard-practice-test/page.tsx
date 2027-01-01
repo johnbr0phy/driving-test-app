@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What training do I need to work as a security guard in New Zealand?",
-    a: "Crowd controllers, property guards and personal guards need a certificate of approval (COA) from the Private Security Personnel Licensing Authority (PSPLA). Before it is granted you complete the minimum training: NZQA skill standards 40146, 40145 and 40147, or the unit standards 27364, 27360 and 27361 they replaced. The New Zealand Certificate in Security (Level 3 or 4) also counts. A temporary COA lets you work for 3 months while you train.",
+    a: "Crowd controllers, property guards and personal guards need a certificate of approval (COA) from the Private Security Personnel Licensing Authority (PSPLA). Before it is granted you complete the minimum training: NZQA skill standards 40146, 40145 and 40147, or the unit standards 27364, 27360 and 27361 they replaced, which can be assessed until 31 December 2027. The New Zealand Certificate in Security (Level 3 or 4) also counts. A temporary COA lets you work for 3 months while you train.",
   },
   {
     q: "How is the training assessed, and what score do I need?",

@@ -127,3 +127,7 @@ Checked and left alone: individual life incontestability after two years (Iowa C
 | healthProvisions | 13 | 3 | 16 |
 | healthPolicyTypes | 15 | 6 | 21 |
 | Total | 96 | 54 | 150 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, Iowa Insurance Content Outlines #121601 (11/2026) and Candidate Handbook #121600, https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/121601.pdf, fetched 2027-01-01: 2027 edition, Life 50+27, A&H 50+30, 2 hours each, 24-hour retake wait, 90 days to apply, no pass mark number. Topics compared with the 2026 edition: no change.

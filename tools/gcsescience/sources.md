@@ -31,3 +31,7 @@ coverage, the split by paper, the maths skills and what is given on the day.
 - The AQA scheme-of-assessment page itself did not load (404 on the old path);
   paper length and marks were confirmed from two consistent secondary summaries
   (Save My Exams spec page, Cognito AQA guide) and match long-standing AQA figures.
+
+## Official recheck for 2027
+
+- AQA, formulae and equation sheets for 2027 and 2028 onwards, autumn 2026 science update and specification 8464 at a glance, and Ofqual's decision on GOV.UK, fetched 2027-01-01: sheets given in 2027 and from 2028 for the life of the current GCSEs; standard demand write-down-the-equation questions change in 2028; show your working from 2027; six papers, 1 hour 15 minutes, 70 marks each. Repair 2027-01-01: Added that physics equation sheets continue from 2028.

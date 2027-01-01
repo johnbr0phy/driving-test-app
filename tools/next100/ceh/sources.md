@@ -93,3 +93,7 @@ with a similar stem; about 30 items were rewritten to a different fact or angle.
 
 Rebuild: `python3 -I tools/next100/ceh/build.py`. Validate:
 `python3 -I tools/validate_v2_bank.py ceh '{"1": {"ceh": {"1": 80}}, "2": {"ceh": {"1": 80}}}'`.
+
+## Official recheck for 2027
+
+- EC-Council, CEH announcement https://cert.eccouncil.org/ceh-announcement-update.html, CEH page and Exam Blueprint v5, fetched 2027-01-01: v6 exam from February 1, 2027, last v5 day November 1, 2027; v5 figures match. Blueprint v6 to be posted on or before February 1, 2027. Landing FAQ corrected. Repair 2027-01-01: Added the new exam blueprint that opens on February 1 2027.

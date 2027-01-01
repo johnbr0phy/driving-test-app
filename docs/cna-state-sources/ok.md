@@ -11,7 +11,7 @@ From the official pages below, read 2026-12-12.
 | Fact | Value | Source |
 |---|---|---|
 | Exam provider | CareerTech Testing Center (Health Certification Project) gives the Long Term Care nurse aide exam at technology center test sites | https://oklahoma.gov/careertech/testing-center/health-professional-certifications/nurse-aide.html |
-| Format | Written test of 75 questions in 2 hours, plus a clinical skills test of 7 skills in 60 minutes | https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf |
+| Format | Written test of 70 questions in 2 hours, plus a clinical skills test of 7 skills in 60 minutes | https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf |
 | Pass score | 70% or higher on the written or oral exam; skills need every critical task and 80% of the other tasks | https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf |
 | Content areas | Rights 10%, legal and ethical 9%, communication 10%, ADLs 19%, infection control 10%, safety 10%, basic nursing 16%, independence 9%, other 7% | https://oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/study-guides/certified-nurse-aide-sg.pdf |
 | Languages | English only; the written exam may be given orally on request | https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf |
@@ -39,3 +39,11 @@ From the official pages below, read 2026-12-12.
 
 - The national bank's client rights and legal and ethical items are left out of the Oklahoma bank: the 11 Oklahoma items cover those areas from Oklahoma law instead.
 - No reused national care rule conflicts with Oklahoma law. Restraints need a physician's authorization (63 O.S. 1-1918(B)(12)), as CNA-BNS-022 teaches, and a refused treatment is honored (1-1918(B)(5)), as CNA-EMH-018 teaches. Oklahoma lets separately certified medication aides give medications (63 O.S. 1-1950.3(E)), but a basic nurse aide gains no medication task, so CNA-BNS-076 still holds.
+
+## Official recheck for 2027
+
+- 2027-01-01: CareerTech test site coordinator manual (revised 07/01/2025), https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf. Long Term Care 70 questions, 2 hours, 70%, 7 skills in 60 minutes. The fee table alone says 75. Conclusion: our 75 does not match the cited manual.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The written test length corrected to 70 questions, as in Table 1 of the coordinator manual. Source: https://www.oklahoma.gov/content/dam/ok/en/careertech/testing-centers/testing/hcp-coordinator-resources/test-site-coord-manual.pdf

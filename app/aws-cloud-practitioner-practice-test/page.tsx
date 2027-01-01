@@ -256,7 +256,7 @@ export default function AwsLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">3. Know the pricing and support numbers</h3>
               <p>
-                Reserved Instances and Savings Plans for steady workloads, Spot for interruptible jobs, On-Demand for spiky ones. Inbound data is free and outbound is charged. Developer, Business, Enterprise On-Ramp and Enterprise support with their response times and the Technical Account Manager.
+                Reserved Instances and Savings Plans for steady workloads, Spot for interruptible jobs, On-Demand for spiky ones. Inbound data is free and outbound is charged. Basic, Business Support+, Enterprise and Unified Operations support with their response times and the Technical Account Manager.
               </p>
             </div>
             <div>

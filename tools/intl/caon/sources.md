@@ -47,3 +47,7 @@ Read October 29, 2026. Raw chapter text saved in `src/` (fetched from ontario.ca
 - Hazard: sign designs are described in words. Only shapes and colours stated in the handbook, plus
   standard Canadian symbols (stop, yield, crossbuck, do not enter red circle with white bar,
   U-turn prohibition, slippery when wet car, snowmobile green circle).
+
+## Official recheck for 2027
+
+- - DriveTest knowledge test page, Ontario.ca Get a G driver's licence (updated 6 November 2026) and MTO Driver's Handbook chapters on getting and keeping a licence (updated 14 September and 22 June 2026), read 2027-01-01: 80% total, untimed, 20 to 30 minutes, 32 languages, age 16, 12 months or 8 with a course, G1 conditions and novice demerit points match. No official question count is published, so the 40 reported on our page stays unconfirmed.

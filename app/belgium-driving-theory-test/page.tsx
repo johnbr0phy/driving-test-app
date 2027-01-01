@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     q: "What happens if I fail the theory exam?",
-    a: "You can try again, but not on the same day. After two consecutive failures you must take theory lessons at an approved driving school before you try again: 12 hours in Flanders and Brussels, and guides say 12 hours in Wallonia too. Flanders also plans to require, from 1 January 2027, that anyone taking the Flemish practical exam has passed the theory exam at a Flemish centre. The risk perception test, a set of short traffic videos, is a separate step: its own test in Wallonia and part of the practical exam in Flanders and Brussels. It is not on the theory exam and Tigertest does not model it.",
+    a: "You can try again, but not on the same day. After two consecutive failures you must take theory lessons at an approved driving school before you try again: 12 hours in Flanders and Brussels, and guides say 12 hours in Wallonia too. Since 1 January 2027, you can take the practical exam in Flanders only if you passed the theory exam at a Flemish centre, with no transition period. Brussels has the same rule: its practical exam needs a theory pass from Brussels. The risk perception test, a set of short traffic videos, is a separate step: its own test in Wallonia and part of the practical exam in Flanders and Brussels. It is not on the theory exam and Tigertest does not model it.",
   },
   {
     q: "Are these the real exam questions?",

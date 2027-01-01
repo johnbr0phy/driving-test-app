@@ -129,3 +129,11 @@ shared a fact and answer with those banks were rewritten to Philippine law point
 Fees, premium rates, peso limits (minor's interest limit, group funeral advance, broker bonds, Security
 Fund contributions), named officeholders, exam administration (Sections 312 and 313 are not asked),
 variable contracts.
+
+## Official recheck for 2027
+
+- 2027-01-01: Circular Letters 2025-13, 2026-12 and 2026-16 and the agents' exam pages of the 2026 Citizen's Charter read; licence renewal is still every three years. Source: https://www.insurance.gov.ph/wp-content/uploads/2025/05/IC-Circular-Letter-No.-2025-13_Guidelines-on-the-Conduct-of-Insurance-Agents-Qualifying-Examinations-Through-the-ON-SITE-ACE.pdf
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now describes the computer exam at Insurance Commission offices under circulars 2025-13 and 2026-12. Source: https://www.insurance.gov.ph/wp-content/uploads/2025/05/IC-Circular-Letter-No.-2025-13_Guidelines-on-the-Conduct-of-Insurance-Agents-Qualifying-Examinations-Through-the-ON-SITE-ACE.pdf

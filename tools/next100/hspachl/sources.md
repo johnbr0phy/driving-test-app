@@ -94,3 +94,7 @@ any commercial review book or prep site.
 - Fees, eligibility rules, the exam format and passing standard.
 - Facts used in the CER bank (data/hspa-cer-questions.json) and the CRCST bank
   (data/crcst-questions.json), such as eyewash and SDS rules, Spaulding, 5S and ST91.
+
+## Official recheck for 2027
+
+- - HSPA, CHL page, CHL Exam Content Outline (revised August 2025, updated January 2026) and Certification Handbook (revised January 2026, https://myhspa.org/wp-content/uploads/2026/08/2026-Certification-Handbook.pdf), fetched 2027-01-01: 150 questions, 125 scored and 25 pretest, 3 hours, sections 25/23/29/23, Angoff with Beuk, eligibility options in force as of October 2026. Unchanged. The CHL page now names the Leadership Manual 5th edition as a reference; the handbook still lists the 4th.

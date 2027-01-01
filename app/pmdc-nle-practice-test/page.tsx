@@ -61,7 +61,7 @@ const faqs = [
   },
   {
     q: "Who sets the paper and when is the next sitting?",
-    a: "The National University of Medical Sciences (NUMS), Rawalpindi conducts the NRE for the PM&DC, which holds it at least twice a year. The June 2025 sitting was held in Islamabad, Lahore, Karachi and Peshawar; later sittings may use other centres. The PM&DC's notice of 5 October 2026 moved Step 1 to Sunday 8 November 2026. Check pmdc.pk for the current schedule before you plan.",
+    a: "The National University of Medical Sciences (NUMS), Rawalpindi conducts the NRE for the PM&DC, which holds it at least twice a year. The June 2025 sitting was held in Islamabad, Lahore, Karachi and Peshawar; later sittings may use other centres. The latest Step 1 was held on 8 November 2026 and its results have been declared. Check pmdc.pk for the next date before you plan.",
   },
   {
     q: "Are these the real NRE questions?",

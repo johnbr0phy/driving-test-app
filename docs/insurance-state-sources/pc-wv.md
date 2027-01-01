@@ -102,3 +102,7 @@ Overrides (wording only, keys and ids unchanged):
 | pcLiability | 8 | 2 | 10 |
 | pcOther | 5 | 1 | 6 |
 | Total | 100 | 40 | 140 |
+
+## Official recheck for 2027
+
+- - Pearson VUE, West Virginia handbook https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124900.pdf and outlines https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/124901.pdf, fetched 2027-01-01: 150 questions, 210 minutes, scaled 70, weights unchanged. The outline headings total 158 with pretest items. No change.

@@ -38,3 +38,7 @@ state). Static facts only: no current affairs and no current office-holders.
 Every question is original. No item is copied from SSC previous-year papers or official samples, and the bank was
 checked against the existing Tigertest `ssccgl`, `rrbntpc`, `ibpspo` and `ctet` banks so no item tests the same fact
 with the same numbers. Rupee amounts and Indian names in word problems; Indian English spelling; metric units.
+
+## Official recheck for 2027
+
+- 

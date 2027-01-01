@@ -49,3 +49,7 @@ Every question in this bank is original, written by Tigertest from the learning 
 - The National Security Act 2023 and the other additions in the August 2026 draft: not in force.
 - Scotland and Northern Ireland differences in arrest and surveillance law; law questions follow England and Wales and the landing says so.
 - The practical assessments (evidential statement, control room scenario, portfolio and workbook) are not modelled.
+
+## Official recheck for 2027
+
+- SIA, consultation notice (28 August 2026) and specifications page, plus Pearson's CCTV specification, fetched 2027-01-01: 2021 specification still current, final new one due winter 2026, new qualifications launching later in 2027. Exams 72 and 40 questions in 110 and 60 minutes, 70% to pass. Repair 2027-01-01: Updated when the new SIA qualifications are due: later in 2027.

@@ -111,3 +111,7 @@ Checked and left alone: the remaining national picks were read against the Wyomi
 | healthProvisions | 15 | 4 | 19 |
 | healthPolicyTypes | 19 | 4 | 23 |
 | Total | 100 | 35 | 135 |
+
+## Official recheck for 2027
+
+- - Wyoming Insurance Department home page memo (December 1, 2026), https://doi.wyo.gov/, and Pearson VUE #125100 (01/2027) and #125101, fetched 2027-01-01: Life and Accident and Health or Sickness combination exam 05, 150 questions, 2.5 hours, $113, 70%, 35 Wyoming items (15 common, 10 life, 10 accident and health). Resident fingerprint rule from January 1, 2027 already on the page. No change.

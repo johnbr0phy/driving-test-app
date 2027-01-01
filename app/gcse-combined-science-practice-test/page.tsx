@@ -57,7 +57,7 @@ const faqs = [
   },
   {
     q: "Do I need to learn the physics equations?",
-    a: "For the 2025, 2026 and 2027 exams, the Department for Education decided that students do not need to memorise most physics equations, so every candidate is given an equation sheet. You still need to know how to choose the right equation, substitute values, rearrange it and convert units. Tigertest gives the equation in each question and the full sheet in the tools drawer, and the physics drills open with short lessons on using and rearranging equations.",
+    a: "For the 2025, 2026 and 2027 exams, the Department for Education decided that students do not need to memorise most physics equations, so every candidate is given an equation sheet. Ofqual has confirmed the sheets continue from 2028 until the reformed GCSEs arrive. You still need to know how to choose the right equation, substitute values, rearrange it and convert units. Tigertest gives the equation in each question and the full sheet in the tools drawer, and the physics drills open with short lessons on using and rearranging equations.",
   },
   {
     q: "Are the required practicals included?",

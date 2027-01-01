@@ -46,11 +46,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the Finnish truck and bus theory test?",
-    a: "For categories C, CE, D and DE the theory test (teoriakoe) is taken on a tablet at an Ajovarma service point and has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions. Traficom sets a minimum for each part: 14 of 20, 26 of 30 and 4 of 5. Failing any one part fails the test. Smaller categories (C1, C1E, D1, D1E) have a shorter test of 10, 30 and 5 questions.",
+    a: "For categories C, CE, D and DE the theory test (teoriakoe) is taken as a supervised group session at a Traficom service point and has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions. Traficom sets a minimum for each part: 14 of 20, 26 of 30 and 4 of 5. Failing any one part fails the test. Smaller categories (C1, C1E, D1, D1E) have a shorter test of 10, 30 and 5 questions.",
   },
   {
     q: "Can I take the truck or bus theory test in English?",
-    a: "Traficom's rules name Finnish, Swedish and English as the languages of the theory test, and a candidate whose mother tongue is none of these and who does not know any of them well may be allowed an oral test with 60 minutes. Traficom's pages do not list languages by category, so check that English is available for your category when you book with Ajovarma. Tigertest's practice is in English and uses the Finnish terms you will meet, such as ammattipätevyys and rahtikirja.",
+    a: "Traficom's rules name Finnish, Swedish and English as the languages of the theory test, and a candidate whose mother tongue is none of these and who does not know any of them well may be allowed an oral test with 60 minutes. Traficom's pages do not list languages by category, so check that English is available for your category when you book with the service provider. Tigertest's practice is in English and uses the Finnish terms you will meet, such as ammattipätevyys and rahtikirja.",
   },
   {
     q: "What do I need before I can take the test?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real test questions?",
-    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act, the EU rules on driving times and tachographs and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Truck and bus topics are in one bank. It is free practice, not affiliated with Traficom, Ajovarma or A-Katsastus, and it does not book or replace your test or the professional competence training.",
+    a: "No. Every question is original, written by Tigertest from the Finnish Road Traffic Act, the EU rules on driving times and tachographs and Traficom's rules for the theory test, so it tests the same knowledge without copying any official question. Truck and bus topics are in one bank. It is free practice, not affiliated with Traficom or its service providers, and it does not book or replace your test or the professional competence training.",
   },
 ];
 
@@ -245,7 +245,7 @@ export default function FinlandTruckTheoryLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Aim well above the pass mark</h3>
               <p>
-                Each part has its own minimum, so a weak part fails the whole test. Aim for 45 or more in every mock test, drill the questions you missed, then take all four tests back to back before you book at Ajovarma.
+                Each part has its own minimum, so a weak part fails the whole test. Aim for 45 or more in every mock test, drill the questions you missed, then take all four tests back to back before you book with the service provider in your area.
               </p>
             </div>
           </div>

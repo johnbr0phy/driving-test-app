@@ -93,3 +93,11 @@ A few items rest on the Australian Road Rules as adopted in SA (horn use, red/gr
 arrows, not entering a blocked intersection or level crossing, parallel parking on the left, double
 parking, not increasing speed while being overtaken, no reversing or U-turn on a freeway, shared
 zone 10 km/h): https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/australian-road-rules/current/2014.205.auth.pdf
+
+## Official recheck for 2027
+
+- 
+
+## Official recheck for 2027
+
+- SA Department for Infrastructure and Transport, theory test page, https://dit.sa.gov.au/ontherighttrack/your_licence/getting_a_licence/licence_tests/theory_test , and My Licence SA handbook, learner's permit and myLs pages, read 2027-01-01: 8 give-way questions all correct, then 32 of 42, about 30 minutes; February 2026 handbook still current; myLs from 15 years 9 months, 12 months to finish, unlimited attempts. Unchanged. The myLs figure of 27 of 30 is not on the pages read.

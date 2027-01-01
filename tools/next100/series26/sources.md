@@ -15,6 +15,7 @@ Subtopic splits are editorial. All 200 practice questions are original. No sampl
 - FINRA 1220. Registration Categories https://www.finra.org/rules-guidance/rulebooks/finra-rules/1220 fetched 2026-12-16.
 - FINRA 1230. Associated Persons Exempt from Registration https://www.finra.org/rules-guidance/rulebooks/finra-rules/1230 fetched 2026-12-16.
 - FINRA 1240. Continuing Education https://www.finra.org/rules-guidance/rulebooks/finra-rules/1240 fetched 2026-12-16.
+- FINRA SR-FINRA-2026-030, Exhibit 5, amendments to Rule 1240 effective January 1, 2027 https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf fetched 2027-01-01. The current rule text (https://www.finra.org/rev/2035326) matches it. The ordinary 1240 page may still serve the 2026 text to a plain download.
 - FINRA 2111. Suitability https://www.finra.org/rules-guidance/rulebooks/finra-rules/2111 fetched 2026-12-16.
 - FINRA 2150. Improper Use of Customers' Securities or Funds; Prohibition Against Guarantees and Sharing in Accounts https://www.finra.org/rules-guidance/rulebooks/finra-rules/2150 fetched 2026-12-16.
 - FINRA 2210. Communications with the Public https://www.finra.org/rules-guidance/rulebooks/finra-rules/2210 fetched 2026-12-16.

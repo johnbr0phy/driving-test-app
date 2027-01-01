@@ -1276,11 +1276,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   mpje: {
     answer:
-      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and a scaled score of 75 passes. It tests federal and state law together; this practice test covers the federal part.",
+      "The MPJE (Multistate Pharmacy Jurisprudence Examination) is NABP's pharmacy law exam, used by state boards of pharmacy to license pharmacists. It has 120 questions in 2.5 hours, of which 100 are scored, and the result is reported as pass or fail. It tests federal and state law together; this practice test covers the federal part.",
     rows: [
       { label: "Questions", value: "120 (100 scored, 20 unscored pretest)" },
       { label: "Time", value: "2.5 hours" },
-      { label: "Passing score", value: "Scaled 75 on a 0 to 100 scale (not a percentage)" },
+      { label: "Result", value: "Pass or fail; NABP does not report a scaled score" },
       { label: "Outline", value: "New MPJE Content Outline from March 1, 2027" },
       { label: "This practice test", value: "Federal pharmacy law; state rules are not included" },
     ],
@@ -1292,7 +1292,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The personal lines exam is a state license exam for producers who sell home, auto and other noncommercial insurance to individuals and families. Each state sets its own exam, with a general portion on policies and insurance principles and a part on that state's law. Ohio's exam, for example, has 100 questions, a 2-hour limit and a minimum passing score of 70%.",
     rows: [
       { label: "Questions", value: "Varies by state; 100 in Ohio, Indiana and Alabama" },
-      { label: "Time", value: "Varies by state; 2 hours in Ohio and Alabama, 1 hour 40 minutes in Indiana" },
+      { label: "Time", value: "Varies by state; 2 hours in Ohio, Alabama and Indiana" },
       { label: "Pass mark", value: "Set by each state; 70% in Ohio and Alabama" },
     ],
     basedOn: "the Ohio PSI bulletin, the Indiana personal lines content outline and the University of Alabama testing page, checked December 2026",
@@ -1728,7 +1728,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jpip: {
     answer:
-      "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
+      "The Japanese IT Passport exam has 100 questions in 120 minutes. From April 2027 IPA uses a new exam system with three new fields (business, technology, and security and ethics); this practice follows the current system, which runs through March 2027. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
     rows: [
       { label: "Set by", value: "IPA, Japan" },
       { label: "Questions", value: "100, including 92 scored" },
@@ -2002,7 +2002,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   praxis5331: {
     answer:
-      "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
+      "The Praxis Speech-Language Pathology test (5331), given by ETS through December 26, 2026, has 132 selected-response questions in 150 minutes. From January 11, 2027 PSI gives it as the National Speech-Language Pathology Examination, with the same content, format and passing standard. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
     rows: [
       { label: "Questions", value: "132 selected-response items, including possible unscored items" },
       { label: "Time", value: "2 hours and 30 minutes" },
@@ -2929,9 +2929,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   awsmla: {
     answer:
-      "The AWS Certified Machine Learning Engineer - Associate exam now runs as MLA-C02, which replaced MLA-C01 in English after September 28, 2026. The exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. During the MLA-C02 beta the exam has 85 questions in 170 minutes.",
+      "The AWS Certified Machine Learning Engineer - Associate exam is moving from MLA-C01 to MLA-C02. AWS lists January 13, 2027 as the last day for MLA-C01 in every language, and the updated exam is open now as an English-only beta, ME1-C02. The MLA-C02 exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. The ME1-C02 beta has 85 questions in 170 minutes.",
     rows: [
-      { label: "Exam code", value: "MLA-C02 (MLA-C01 ended in English on Sept 28, 2026)" },
+      { label: "Exam code", value: "MLA-C02, in beta as ME1-C02 (MLA-C01 ends January 13, 2027)" },
       { label: "Questions", value: "50 scored and 15 unscored; the beta has 85 in 170 minutes" },
       { label: "Question types", value: "Multiple choice and multiple response" },
       { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
@@ -3055,9 +3055,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Subtests", value: "Essay, English Language Skills, Reading, Mathematics" },
       { label: "Questions", value: "About 30 ELS, 30 Reading, 35 Mathematics, plus 1 essay" },
       { label: "Time", value: "40 min ELS, 55 min Reading, 1 h 40 min Mathematics, 50 min essay" },
-      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest" },
+      { label: "Passing score", value: "Scaled 200 on each multiple-choice subtest; at most 63% correct for ELS, 70% for Reading and 63% for Mathematics" },
     ],
-    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, checked December 2026",
+    basedOn: "the FTCE General Knowledge test page and the redeveloped Competencies and Skills on the Florida FTCE/FELE site, and the Florida Department of Education score table effective January 1, 2027, checked January 2027",
     source: { name: "FTCE/FELE: General Knowledge Test (GK) (082)", url: "https://www.fl.nesinc.com/testPage.asp?test=GK" },
   },
   texescore: {
@@ -3176,13 +3176,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cble: {
     answer:
-      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in April and October, and candidates may bring approved paper references such as the HTSUS and Title 19 of the Code of Federal Regulations.",
+      "The Customs Broker License Exam (CBLE) is the US Customs and Border Protection exam for an individual customs broker license. It has 80 multiple-choice questions, 4.5 hours to answer them, and a pass mark of 75 percent. It is held twice a year, in spring and fall (the next exam is May 5, 2027). References such as the HTSUS and Title 19 of the Code of Federal Regulations are available inside the exam platform, and candidates may also bring their own on paper.",
     rows: [
       { label: "Questions", value: "80 multiple choice" },
       { label: "Time", value: "4.5 hours" },
       { label: "Pass mark", value: "75%" },
-      { label: "When", value: "Twice a year, fourth Wednesday of April and October" },
-      { label: "References", value: "Approved paper references only (HTSUS, 19 CFR and CBP documents)" },
+      { label: "When", value: "Twice a year, usually the fourth Wednesday of April and October (next: May 5, 2027)" },
+      { label: "References", value: "Provided in the exam platform; your own paper copies allowed" },
     ],
     basedOn: "CBP's License Examination Notice of Examination page and 19 CFR 111.11 and 111.13, checked December 2026",
     source: { name: "CBP: Customs Broker License Exam notice of examination", url: "https://www.cbp.gov/trade/programs-administration/customs-brokers/license-examination-notice-examination" },
@@ -3956,8 +3956,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Delivery", value: "Classroom, online or VR" },
       { label: "Card", value: "Site Safety Card (green foundation indicator), valid 2 years" },
       { label: "Pass mark", value: "Not published by Site Safe; the 80% line here is Tigertest's target" },
+      { label: "From 1 April 2027", value: "Changes to the Health and Safety at Work Act 2015 put critical risks first. These questions follow the law in force until then." },
     ],
-    basedOn: "Site Safe's Foundation Passport - Building Construction course page, checked November 2026",
+    basedOn: "Site Safe's Foundation Passport - Building Construction course page and WorkSafe's notice on the law changes, checked 1 January 2027",
     source: { name: "Site Safe: Foundation Passport - Building Construction", url: "https://www.sitesafe.org.nz/training/course/passport-building-construction/" },
   },
   bloodborne: {
@@ -4331,7 +4332,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Split", value: "Task 1: 10, task 2: 3, task 3: 2, task 4: 3, task 5: 7" },
       { label: "Run by", value: "Instituto Cervantes; certificate valid four years" },
     ],
-    basedOn: "the Instituto Cervantes Guía para la prueba CCSE and Manual de preparación CCSE 2026, checked November 23, 2026",
+    basedOn: "the Instituto Cervantes CCSE pages and Manual de preparación CCSE 2027, checked January 1, 2027",
     source: { name: "Instituto Cervantes: prueba CCSE", url: "https://cervantes.org/es/examenes/ccse" },
     tigertest: "200 original Spanish-language questions in eight real-length 25-question tests, split by task like the real test. Free to start. Questions have four options instead of three, and none is copied from the official manual, which candidates should also study. Model language review only.",
   },
@@ -4370,31 +4371,31 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   sfappbuilder: {
     answer:
-      "The Salesforce Certified Platform App Builder exam has 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, and you need 73% to pass. It was refreshed in August 2026 to the Summer '26 release, with Business Logic and Process Automation 32%, Data Modeling and Management 20%, Salesforce Fundamentals 18%, User Interface 17% and App Deployment 13%. Older guides that give 63% or 68% to pass describe earlier versions.",
+      "The Salesforce Certified Platform App Builder exam has 60 scored multiple-choice and multiple-select questions, plus up to 5 unscored ones, in 105 minutes, and you need 73% to pass. The current exam guide is aligned to the Summer '26 release, with Business Logic and Process Automation 32%, Data Modeling and Management 20%, Salesforce Fundamentals 18%, User Interface 17% and App Deployment 13%. Older guides that give 63% or 68% to pass describe earlier versions.",
     rows: [
       { label: "Questions", value: "60 scored, plus up to 5 unscored" },
       { label: "Time", value: "105 minutes" },
       { label: "Passing score", value: "73%" },
       { label: "Largest section", value: "Business Logic and Process Automation, 32%" },
-      { label: "Exam guide", value: "Refreshed in August 2026 (Summer '26)" },
+      { label: "Exam guide", value: "Aligned to the Summer '26 release" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "the Salesforce Certified Platform App Builder exam guide (Summer '26), checked November 2026",
+    basedOn: "the Salesforce Certified Platform App Builder exam guide (Summer '26), checked January 2027",
     source: { name: "Trailhead: Salesforce Certified Platform App Builder", url: "https://trailhead.salesforce.com/credentials/platformappbuilder" },
   },
   sfpd1: {
     answer:
-      "The Salesforce Certified Platform Developer exam, formerly Platform Developer I (PDI), tests building custom business logic and interfaces on the Salesforce Platform with Apex, SOQL, triggers and Lightning Web Components. Guides quoting the current exam guide give 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass. Salesforce's Trailhead cert prep weights its four sections Developer Fundamentals 27%, Process Automation and Logic 28%, User Interface 25%, and Testing, Debugging, and Deployment 20%.",
+      "The Salesforce Certified Platform Developer exam, formerly Platform Developer I (PDI), tests building custom business logic and interfaces on the Salesforce Platform with Apex, SOQL, triggers and Lightning Web Components. The official exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass. It weights its four sections Developer Fundamentals 27%, Process Automation and Logic 28%, User Interface 25%, and Testing, Debugging, and Deployment 20%.",
     rows: [
-      { label: "Questions", value: "60 scored, plus up to 5 unscored (guides say)" },
-      { label: "Time", value: "105 minutes (guides say)" },
-      { label: "Passing score", value: "68% (guides say)" },
+      { label: "Questions", value: "60 scored, plus up to 5 unscored" },
+      { label: "Time", value: "105 minutes" },
+      { label: "Passing score", value: "68%" },
       { label: "Largest section", value: "Process Automation and Logic, 28%" },
       { label: "Formerly", value: "Platform Developer I (PDI)" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "Salesforce's Trailhead Platform Developer cert prep section weights, and the exam guide as quoted by study guides, checked November 2026",
-    source: { name: "Trailhead: Salesforce Certified Platform Developer", url: "https://trailhead.salesforce.com/credentials/platformdeveloperi" },
+    basedOn: "the official Salesforce Certified Platform Developer exam guide (Summer '25), checked January 2027",
+    source: { name: "Salesforce Help: Platform Developer exam guide", url: "https://help.salesforce.com/s/articleView?id=005298965&type=1" },
   },
   carshair: {
     answer:
@@ -4561,6 +4562,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Final exam", value: "At least 5 multiple-choice questions per hour, 300 or more" },
       { label: "Passing score", value: "70% correct, each part tested separately" },
       { label: "Given by", value: "CTEC approved education providers" },
+      { label: "New from January 1, 2027", value: "Before the final you must declare, under penalty of perjury, that you completed the course without help from others" },
       { label: "Tax year covered", value: "2025 returns in this practice" },
       { label: "Register within", value: "18 months of finishing the course" },
       { label: "Also required", value: "Live Scan, IRS PTIN and a $5,000 surety bond" },
@@ -4687,12 +4689,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   coc: {
     answer:
-      "The Certified Outpatient Coder (COC) exam, formerly CPC-H, is AAPC's certification exam for coders who work on the facility side of hospital outpatient departments and ambulatory surgery centers. It has 100 multiple-choice questions, at least 70 of which must be answered, in one four-hour sitting, and an overall score of 70% passes, so more than 30 wrong answers fails. Approved books are the current AMA CPT Professional Edition and current ICD-10-CM and HCPCS Level II books, and a calculator is built into the testing platform. The sections are surgery and modifiers 22 questions, ICD-10-CM 15, payment methodologies 13, CPT 13, cases 10, medical terminology 7, anatomy 7, HCPCS Level II 7, coding guidelines 3 and compliance 3. It is taken online with a live remote proctor or at a testing center.",
+      "The Certified Outpatient Coder (COC) exam, formerly CPC-H, is AAPC's certification exam for coders who work on the facility side of hospital outpatient departments and ambulatory surgery centers. It has 100 multiple-choice questions, at least 70 of which must be answered, in one four-hour sitting, and an overall score of 70% passes, so more than 30 wrong answers fails. Approved books are the AMA CPT Professional Edition and ICD-10-CM and HCPCS Level II books from the current or preceding year, and a calculator is built into the testing platform. The sections are surgery and modifiers 22 questions, ICD-10-CM 15, payment methodologies 13, CPT 13, cases 10, medical terminology 7, anatomy 7, HCPCS Level II 7, coding guidelines 3 and compliance 3. It is taken online with a live remote proctor or at a testing center.",
     rows: [
       { label: "Questions", value: "100 multiple choice, at least 70 answered" },
       { label: "Time", value: "4 hours, one sitting" },
       { label: "Pass mark", value: "70% overall" },
-      { label: "Code books", value: "CPT Professional, ICD-10-CM, HCPCS Level II (current year)" },
+      { label: "Code books", value: "CPT Professional, ICD-10-CM, HCPCS Level II (current or preceding year)" },
       { label: "Biggest section", value: "Surgery and modifiers, 22 questions" },
       { label: "Where", value: "Online with a live remote proctor or at a testing center" },
       { label: "Run by", value: "AAPC" },
@@ -4751,7 +4753,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Phase 2 of the SOLAS National Plumbing Apprenticeship is the first off-the-job phase: 21 weeks in an Education and Training Board (ETB) training centre. It has four modules: Thermal Processes and Mild Steel Pipework, Domestic Hot and Cold Water Services, Central Heating, and Communications and Team Leadership. Apprentices are assessed by theory exams, practical assessments and skills demonstrations, set centrally by SOLAS, marked out of 100 by the training centre and graded fail, pass, merit or distinction. The SOLAS pass grade is 50%; an apprentice who falls short is referred and may sit again. SOLAS does not publish the number of questions or the time for each theory paper. The whole apprenticeship takes at least four years and leads to a Level 6 Advanced Certificate Craft - Plumbing.",
     rows: [
-      { label: "Run by", value: "SOLAS, delivered in ETB training centres" },
+      { label: "Run by", value: "SOLAS, delivered in ETB training centres. Curriculum and assessment are due to move to the education providers by the end of 2027" },
       { label: "Phase 2 length", value: "21 weeks off the job" },
       { label: "Modules", value: "Thermal processes and mild steel pipework; domestic hot and cold water; central heating; communications and team leadership" },
       { label: "Assessment", value: "Theory exams, practical assessments and skills demonstrations" },
@@ -4905,13 +4907,13 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hvacjourney: {
     answer:
-      "The HVAC or mechanical journeyman exam is the written exam a state or city gives before it licenses a journeyman to install and service heating, ventilation, air conditioning and refrigeration systems under a licensed contractor. There is no national exam: each board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code edition it has adopted, often with the Fuel Gas Code. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes with 70% to pass and covers electrical, piping, refrigeration, heating, air distribution and safety. ICC's current model code is the 2024 IMC; many boards still use the 2018 or 2021 edition.",
+      "The HVAC or mechanical journeyman exam is the written exam a state or city gives before it licenses a journeyman to install and service heating, ventilation, air conditioning and refrigeration systems under a licensed contractor. There is no national exam: each board sets its own, usually through PSI, Prometric or ICC, and most are open book on the International Mechanical Code edition it has adopted, often with the Fuel Gas Code. Maryland's HVACR Journeyman exam, for example, is 100 questions in 240 minutes with 70% to pass and covers electrical, piping, refrigeration, heating, air distribution and safety. ICC's newest model code is the 2027 IMC; many boards still use the 2018, 2021 or 2024 edition, and these questions follow the 2024 text.",
     rows: [
       { label: "Questions", value: "Varies by state (Maryland HVACR Journeyman: 100)" },
       { label: "Time", value: "Varies (Maryland: 240 minutes)" },
       { label: "Passing score", value: "Varies, often 70%" },
       { label: "Format", value: "Usually open book on the adopted IMC edition" },
-      { label: "Current model code", value: "2024 International Mechanical Code and Fuel Gas Code" },
+      { label: "Model code used here", value: "2024 International Mechanical Code and Fuel Gas Code (ICC has since published 2027 editions)" },
       { label: "Given by", value: "State and city licensing boards via PSI, Prometric or ICC" },
     ],
     basedOn: "The 2024 IMC and IFGC on ICC's free public-access site and Maryland's PSI HVACR candidate bulletin (updated 9/1/2024), checked November 2026",
@@ -4984,19 +4986,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cnor: {
     answer:
-      "The CNOR exam is the Competency & Credentialing Institute's (CCI) certification for perioperative registered nurses. It has 200 multiple-choice questions, 185 scored and 15 unscored pretest questions, with 3 hours 45 minutes to finish, at PSI test centers or by remote proctoring. The largest subject area is patient care and safety (25%), then infection prevention and control (16%), pre/postoperative assessment and diagnosis (15%), communication and documentation (11%), emergency situations (10%), management of personnel, services and materials (9%), plan of care (8%) and professional accountabilities (6%). Scores are scaled from 200 to 800 and 620 passes, which is not a percentage. Candidates need a current RN license and 2 years and 2,400 hours of perioperative experience, at least 1,200 of them intraoperative. CCI plans new CNOR exam content with six areas in 2027.",
+      "The CNOR exam is the Competency & Credentialing Institute's (CCI) certification for perioperative registered nurses. It has 200 multiple-choice questions, 185 scored and 15 unscored pretest questions, with 3 hours 45 minutes to finish, at PSI test centers or by remote proctoring. The January 2027 outline has six subject areas: intraoperative patient care and safety (26%), individualized plan of care development (23%), infection prevention and control (18%), management of personnel, services and materials (13%), communication and documentation (11%) and emergency identification and management (9%). Scores are scaled from 200 to 800 and 620 passes, which is not a percentage. Candidates need a current RN license and 2 years and 2,400 hours of perioperative experience, at least 1,200 of them intraoperative.",
     rows: [
       { label: "Questions", value: "200 (185 scored, 15 pretest)" },
       { label: "Time", value: "3 hours 45 minutes" },
       { label: "Passing score", value: "620 on a 200 to 800 scale" },
-      { label: "Largest area", value: "Patient care and safety, 25%" },
+      { label: "Largest area", value: "Intraoperative patient care and safety, 26%" },
       { label: "Eligibility", value: "RN license, 2 years and 2,400 perioperative hours (1,200 intraoperative)" },
       { label: "Where", value: "PSI test centers or remote proctoring" },
       { label: "Valid for", value: "5 years" },
-      { label: "Upcoming change", value: "New six-area content outline in 2027" },
+      { label: "Outline", value: "Six subject areas, in use since January 2027" },
       { label: "Given by", value: "Competency & Credentialing Institute (CCI)" },
     ],
-    basedOn: "CCI's CNOR page, CNOR Candidate Handbook (updated May 2026) and Task & Knowledge Statements (December 2023), checked November 2026",
+    basedOn: "CCI's CNOR page, CNOR Candidate Handbook (updated January 2027) and Task & Knowledge Statements, checked January 2027",
     source: { name: "CCI: Certified Perioperative Nurse (CNOR)", url: "https://www.cc-institute.org/cnor/" },
   },
   crat: {
@@ -5294,10 +5296,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   }
 },
   osssc: {
-    answer: "OSSSC CRE-2025 advertisement IIE-120/2025-3219 covers RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS recruitment. Its Stage I written paper has 100 questions in 90 minutes: mathematics 20, general studies 20, English 20, Odia 15, computer knowledge 15 and logical reasoning 10, at minimum HSC standard. Stage II is a qualifying basic-computer practical; this is distinct from OSSC, Odisha Police and OSSSC CRE-2025(II).",
+    answer: "OSSSC CRE-2025 advertisement IIE-120/2025-3219 covered RI, ICDS Supervisor, VAW, Junior Assistant, ARI, Amin and SFS recruitment. Its Stage I written paper has 100 questions in 90 minutes: mathematics 20, general studies 20, English 20, Odia 15, computer knowledge 15 and logical reasoning 10, at minimum HSC standard. Stage II is a qualifying basic-computer practical; this is distinct from OSSC, Odisha Police and OSSSC CRE-2025(II). CRE-2026, advertised on 30 December 2026, gives Junior Assistant posts a different 180-question, 3-hour paper.",
     rows: [
       { label: "Official written paper", value: "100 MCQs, 100 marks, 90 minutes" },
       { label: "Official marking", value: "+1 correct, −0.25 wrong, 0 blank; not reproduced by this practice score" },
+      { label: "CRE-2026 Junior Assistant", value: "Different paper: 180 questions, 3 hours, English 40, Odia 35, general knowledge 35, mathematics 35, computer skills 35" },
       { label: "Computer practical", value: "Stage II: 50 marks, 60 minutes, 40% qualifying; excluded here" },
       { label: "Practice scope", value: "Two 85-question English-language tests; Odia, current affairs and practical excluded" },
       { label: "Practice score", value: "Percentage correct only; no negative marking or normalization, no selection prediction" },
@@ -5356,9 +5359,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaisc: {
     answer:
-      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
+      "ISC, Information Systems and Controls, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. ISC runs 4 hours with 82 multiple-choice questions in two testlets of 41 and 6 task-based simulations; multiple choice is 60% of the score and simulations 40%, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers information systems and data management (35 to 45%), security, confidentiality and privacy (35 to 45%) and considerations for SOC engagements (15 to 25%); the 2027 changes only narrow its blockchain coverage.",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Focus on how accounting systems interact with blockchain. The task on designing controls for blockchain risks has been removed." },
+      { label: "COBIT", value: "COBIT 2019 is tested through June 30, 2027. From July 1 to December 31, 2027 only content shared by COBIT 2019 and COBIT 7 is tested, and COBIT 7 takes over on January 1, 2028." },
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "82, in two testlets of 41" },
       { label: "Task-based simulations", value: "6" },
@@ -5372,7 +5376,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpabar: {
     answer:
-      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, with only one task reworded for 2027, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
+      "BAR, Business Analysis and Reporting, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. BAR runs 4 hours with 50 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027, which reworded only one task, it covers business analysis (40 to 50%), technical accounting and reporting (35 to 45%) and state and local governments (10 to 20%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Study other postemployment benefits for both types of plans, those administered through a trust and those without a trust." },
       { label: "Section time", value: "4 hours" },
@@ -5437,7 +5441,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpatcp: {
     answer:
-      "TCP, Tax Compliance and Planning, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. TCP runs 4 hours with 68 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026, unchanged for 2027, it covers tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). Candidates are not tested on tax amounts indexed to inflation.",
+      "TCP, Tax Compliance and Planning, is one of the three Discipline sections of the Uniform CPA Examination; candidates take the three Core sections and one Discipline section of their choice. TCP runs 4 hours with 68 multiple-choice questions and 7 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027, which left TCP unchanged from 2026, it covers tax compliance and planning for individuals and personal financial planning (30 to 40%), entity tax compliance (30 to 40%), entity tax planning (10 to 20%) and property transactions (10 to 20%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
       { label: "Section time", value: "4 hours" },
       { label: "Multiple-choice questions", value: "68, in two testlets of 34" },
@@ -5447,7 +5451,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Largest areas", value: "Individuals and personal financial planning, and entity compliance, 30 to 40% each" },
       { label: "Run by", value: "AICPA, with NASBA and state boards of accountancy" },
     ],
-    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2026, its summary of 2027 changes and NASBA's score information, checked November 2026",
+    basedOn: "the AICPA's Uniform CPA Examination Blueprints effective January 2027, checked January 2027, and NASBA's score information, checked November 2026",
     source: { name: "AICPA: Learn what is tested on the CPA Exam", url: "https://www.aicpa-cima.com/resources/download/learn-what-is-tested-on-the-cpa-exam" },
   },
   jncia: {
@@ -6404,15 +6408,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cna: {
     answer:
-      "The CNA written exam (NNAAP, used by most states) has 70 multiple-choice questions, 60 scored, in about 90 minutes, and most states pass at roughly 70%. You must also pass a separate hands-on skills evaluation. Physical care skills are 61% of the exam, psychosocial care 13% and the role of the nurse aide 26%.",
+      "The CNA written exam (NNAAP, used by most states) has 70 multiple-choice questions, 60 scored, in up to 2 hours, and most states pass at roughly 70%. You must also pass a separate hands-on skills evaluation. Physical care skills are 64% of the exam, psychosocial care 10% and the role of the nurse aide 26%.",
     rows: [
       { label: "Questions", value: "70 (60 scored)" },
-      { label: "Time", value: "About 90 minutes" },
+      { label: "Time", value: "2 hours (Credentia)" },
       { label: "Passing score", value: "About 70% in most states" },
       { label: "Also required", value: "Hands-on skills evaluation" },
     ],
-    basedOn: "the NNAAP written exam outline",
-    source: { name: "NCSBN (NNAAP)", url: "https://www.ncsbn.org" },
+    basedOn: "the 2024 NNAAP content outline published by Credentia, checked January 2027",
+    source: { name: "Credentia: 2024 NNAAP content outline", url: "https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline" },
   },
   ptcb: {
     answer:
@@ -6533,12 +6537,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   foodmgr: {
     answer:
-      "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75% pass line; the others are similar. The exam is proctored and accepted by health departments nationwide.",
+      "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, and you need 70% to pass (56 of 80); the others set their own length and pass mark. The exam is proctored and accepted by health departments nationwide.",
     rows: [
       { label: "ServSafe Manager", value: "For the ninth edition, study how managers build a food safety culture and put food safety management systems into daily practice." },
       { label: "Questions", value: "About 90 (ServSafe: 80 scored)" },
-      { label: "Time", value: "About 2 hours" },
-      { label: "Passing score", value: "75% (ServSafe Manager)" },
+      { label: "Passing score", value: "70%, or 56 of 80 (ServSafe Manager)" },
       { label: "Format", value: "Proctored, in person or online" },
     ],
     basedOn: "the FDA Food Code",
@@ -6558,9 +6561,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   realestate: {
     answer:
-      "The real estate salesperson exam has a national portion of 80 scored questions on Pearson VUE (plus 5 unscored) and a similar count on PSI, plus a state portion of 30 to 50 questions. Most states allow 2 to 4 hours for both and pass the national portion at 70 to 75%. About 7 of the 80 national questions are pure math.",
+      "The real estate salesperson exam has a national portion of 80 scored questions on Pearson VUE (plus 5 unscored) and 80 to 100 on PSI, depending on the state, plus a state portion of 30 to 50 questions. Most states allow 2 to 4 hours for both and pass the national portion at 70 to 75%. About 7 of the 80 national questions are pure math.",
     rows: [
-      { label: "National portion", value: "80 scored questions" },
+      { label: "National portion", value: "80 scored on Pearson VUE; 80 to 100 on PSI" },
       { label: "State portion", value: "30 to 50 questions" },
       { label: "Time", value: "About 2 to 4 hours total" },
       { label: "Passing score", value: "70 to 75% (national portion)" },
@@ -6594,7 +6597,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "As of December 2026, 27 states give notary applicants a written exam or a test at the end of a required course, including California, New York, Pennsylvania, Texas, Illinois and Arizona; others require only training or no test. Every state's exam tests the same core: notarial acts, identifying signers, journals and seals, and ethics. Fees, terms and remote notarization rules vary by state.",
     rows: [
-      { label: "States with an exam", value: "About a dozen" },
+      { label: "States with an exam", value: "27, with Virginia joining on July 1, 2027" },
       { label: "Core topics", value: "Acts, ID, journal and seal, ethics, commission" },
       { label: "State rules", value: "Fees, terms and remote notarization vary" },
       { label: "Given by", value: "Your state's commissioning office" },
@@ -6702,7 +6705,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "90 minutes" },
       { label: "Passing score", value: "700 on a 100 to 1000 scale" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
-      { label: "Exam languages", value: "German and Italian available through December 31, 2026" },
+      { label: "Exam languages", value: "German and Italian versions retired after December 31, 2026" },
     ],
     basedOn: "the AWS CLF-C02 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-cloud-practitioner/" },
@@ -7165,7 +7168,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "The Deer Stalking Certificate Level 1 (DSC1) is the entry qualification for stalking wild deer in Britain, run by Deer Management Qualifications (DMQ). The written assessment is 50 multiple-choice questions and you need 40 correct (80%). There is a separate 40-question large game hygiene paper, 32 correct to pass, and a practical rifle shooting test on a range and in the field.",
     rows: [
-      { label: "Who runs it", value: "Deer Management Qualifications (DMQ), with the British Deer Society and Deer Initiative" },
+      { label: "Who runs it", value: "Deer Management Qualifications (DMQ), whose members include the British Deer Society" },
       { label: "Written paper", value: "50 multiple-choice questions, 40 correct to pass (80%)" },
       { label: "Hygiene paper", value: "40 questions, 32 correct to pass" },
       { label: "Law covered", value: "Deer Act 1991 (England and Wales), Deer (Scotland) Act 1996" },
@@ -7761,17 +7764,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   gcsescience: {
     answer:
-      "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and for the 2025 to 2027 exams every candidate is given a physics equation sheet.",
+      "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and every candidate is given a physics equation sheet, which Ofqual has confirmed will continue from 2028 for the life of the current GCSE.",
     rows: [
       { label: "AQA exams from 2027", value: "When a multi-step calculation says “show your working”, write down the steps. A correct answer alone earns only one mark." },
       { label: "Who takes it", value: "Most Year 11 students in England, in May and June" },
       { label: "Papers", value: "Six: two biology, two chemistry, two physics" },
       { label: "Time", value: "1 hour 15 minutes a paper on the largest specification" },
       { label: "Grades", value: "9-9 to 1-1 (double award); Foundation tier up to 5-5" },
-      { label: "Given on the day", value: "Calculator; physics equation sheet (2025 to 2027)" },
+      { label: "Given on the day", value: "Calculator; physics equation sheet (also confirmed for 2028 onwards)" },
       { label: "Set by", value: "Exam boards (AQA, Pearson Edexcel, OCR, Eduqas) on DfE subject content" },
     ],
-    basedOn: "the Department for Education GCSE combined science subject content and the 2024 decision on equation sheets for 2025 to 2027",
+    basedOn: "the Department for Education GCSE combined science subject content and the Ofqual decisions on equation sheets for 2025 to 2027 and for 2028 onwards",
     source: { name: "Department for Education: GCSE combined science subject content", url: "https://www.gov.uk/government/publications/gcse-combined-science" },
     tigertest:
       "Tigertest has two timed practice tests (20 biology, 20 chemistry and 20 physics questions each) and six drills split by paper 1 and paper 2 topics, four of which start with short lessons on the maths skills. All of it is free with no account required.",
@@ -8023,7 +8026,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Biggest area", value: "Adult nursing, about 40%" },
       { label: "Set by", value: "Each Gulf health authority" },
     ],
-    basedOn: "Qatar DHP's qualifying examination page and blueprint and the SCFHS SNLE Applicant Guide (2024), checked October 2026",
+    basedOn: "Qatar DHP's qualifying examination page and blueprint and the SCFHS SNLE Examination Content Guideline (2025), checked January 2027",
     source: { name: "Qatar DHP: Qualifying Examination", url: "https://dhp.moph.gov.qa/en/Pages/QualifyingExamination.aspx" },
   },
   inrto: {
@@ -8119,7 +8122,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "720 on a 100 to 1000 scale" },
       { label: "Fee", value: "150 USD" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
-      { label: "Exam languages", value: "Italian available through December 31, 2026" },
+      { label: "Exam languages", value: "Italian version retired after December 31, 2026" },
     ],
     basedOn: "the AWS SAA-C03 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-solutions-architect-associate/" },
@@ -8515,10 +8518,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   pcoc: {
     answer:
-      "The Pleasure Craft Operator Card (PCOC) is the most common proof of competency needed to operate a recreational boat with any motor in Canada, electric trolling motors included. You earn it by passing a test of 50 multiple-choice questions with a course provider accredited by Transport Canada, scoring at least 75 percent (38 of 50). The card is valid for life. Operators under 16 have horsepower limits and no one under 16 may operate a personal watercraft.",
+      "The Pleasure Craft Operator Card (PCOC) is the most common proof of competency needed to operate a recreational boat with any motor in Canada, electric trolling motors included. You earn it by passing a multiple-choice test with a course provider accredited by Transport Canada, scoring at least 75 percent. The federal regulation sets out 36 questions, while course providers describe a test of 50. The card is valid for life. Operators under 16 have horsepower limits and no one under 16 may operate a personal watercraft.",
     rows: [
-      { label: "Questions", value: "50 multiple choice" },
-      { label: "Pass mark", value: "75% (38 of 50)" },
+      { label: "Questions", value: "36 in the federal regulation; providers describe 50" },
+      { label: "Pass mark", value: "75%" },
       { label: "Time", value: "Up to 75 minutes online, set by the provider" },
       { label: "Who needs it", value: "Operators of any motorized pleasure craft" },
       { label: "Valid for", value: "Life, no renewal" },
@@ -8526,7 +8529,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Study material", value: "Transport Canada Safe Boating Guide (TP 511E)" },
       { label: "Run by", value: "Transport Canada-accredited course providers" },
     ],
-    basedOn: "Transport Canada's proof of competency rules and the Small Vessel Regulations, checked October 2026",
+    basedOn: "Transport Canada's proof of competency rules and the Small Vessel Regulations, checked January 2027",
     source: { name: "Transport Canada: Proof of competency for recreational boaters", url: "https://tc.canada.ca/en/marine-transportation/marine-safety/proof-competency-recreational-boaters" },
   },
   cask: {
@@ -9234,12 +9237,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cysa: {
     answer:
-      "The CompTIA CySA+ exam (CS0-004) has a maximum of 85 questions in 165 minutes, multiple choice and performance-based, and you need 750 on a 100 to 900 scale to pass. It covers Security Operations 34%, Vulnerability Management 26%, Incident Response and Management 24% and Reporting and Communication 16%. CS0-004 launched on June 23, 2026; the English CS0-003 exam retires on December 22, 2026.",
+      "The CompTIA CySA+ exam (CS0-004) has a maximum of 85 questions in 165 minutes, multiple choice and performance-based, and you need 750 on a 100 to 900 scale to pass. It covers Security Operations 34%, Vulnerability Management 26%, Incident Response and Management 24% and Reporting and Communication 16%. CS0-004 launched on June 23, 2026; the English CS0-003 exam retired on December 22, 2026, and translated CS0-003 exams end on March 23, 2027.",
     rows: [
       { label: "Questions", value: "Up to 85" },
       { label: "Time", value: "165 minutes" },
       { label: "Passing score", value: "750 on a 100 to 900 scale" },
-      { label: "Exam code", value: "CS0-004 (CS0-003 until Dec 22, 2026)" },
+      { label: "Exam code", value: "CS0-004" },
       { label: "Valid for", value: "3 years" },
       { label: "Given by", value: "CompTIA, at Pearson VUE or online" },
     ],
@@ -9589,18 +9592,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
 
   uppolice: {
     answer:
-      "The UP Police Constable written exam is set by the Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) for Constable Civil Police and equivalent posts. It has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours: General Knowledge 38, General Hindi 37, Numerical and Mental Ability 38, and Mental Aptitude, IQ and Reasoning 37. Guides disagree on negative marking (0.5 or 0.25 mark per wrong answer, or none); check the notification. The latest recruitment, Advt. 07/2025 for 32,679 posts, held its written exam on 8 to 10 June 2026; candidates who clear it go on to document verification and physical tests.",
+      "The UP Police Constable written exam is set by the Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) for Constable Civil Police and equivalent posts. It has 150 objective questions worth 2 marks each, 300 marks in all, in 2 hours, on General Knowledge, General Hindi, Numerical and Mental Ability, and Mental Aptitude, IQ and Reasoning. The December 2026 notice sets minimum marks of 30% (unreserved), 25% (EWS and OBC) and 20% (SC and ST) and mentions no deduction for wrong answers. It advertises 2,060 constable posts and 894 in the Special Security Force; candidates who clear it go on to document verification and physical tests.",
     rows: [
       { label: "Questions", value: "150 objective (2 marks each, 300 marks)" },
       { label: "Time", value: "2 hours" },
-      { label: "Subjects", value: "GK 38, General Hindi 37, Numerical Ability 38, Reasoning 37" },
-      { label: "Negative marking", value: "Not confirmed: guides report 0.5, 0.25 or none; check your notice" },
-      { label: "Latest exam", value: "8 to 10 June 2026 (Advt. 07/2025, 32,679 posts)" },
+      { label: "Subjects", value: "General Knowledge, General Hindi, Numerical Ability, Reasoning (no official split)" },
+      { label: "Negative marking", value: "None mentioned in the December 2026 notice" },
+      { label: "Minimum marks", value: "30% unreserved, 25% EWS and OBC, 20% SC and ST" },
+      { label: "Latest notice", value: "10 December 2026; applications to 10 January 2027" },
       { label: "Next stages", value: "Document verification and physical tests" },
       { label: "Given by", value: "UP Police Recruitment and Promotion Board (UPPRPB)" },
     ],
-    basedOn: "the UPPRPB constable recruitment of 2025 (Advt. 07/2025) as reported by exam guides, checked October 2026",
-    source: { name: "UP Police Recruitment and Promotion Board", url: "https://uppbpb.gov.in" },
+    basedOn: "the UPPRPB constable notice PRPB-B-18/2026 of 10 December 2026, checked January 2027",
+    source: { name: "UP Police Recruitment and Promotion Board", url: "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf" },
   },
 
   ibpsclerk: {
@@ -9637,9 +9641,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jambeng: {
     answer:
-      "Use of English is the compulsory subject of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects 40. Each subject is scored out of 100, so the total is out of 400. The syllabus has three sections: Comprehension and Summary (including a cloze passage and a prescribed reading text that changes by cycle), Lexis and Structure, and Oral Forms. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Use of English is the compulsory subject of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Use of English has 60 questions in JAMB's syllabus; guides give the whole UTME as 180 objective questions in 2 hours, with 40 in each of the other three subjects. Each subject is scored out of 100, so the total is out of 400. The syllabus has three sections: Comprehension and Summary (including a cloze passage and a prescribed reading text that changes by cycle), Lexis and Structure, and Oral Forms. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "60 in Use of English (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Comprehension and Summary, Lexis and Structure, Oral Forms" },
@@ -9647,7 +9652,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked October 2026. Section question counts are guides' figures, not JAMB's",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Use of English syllabus, read 1 January 2027, which prints the 60 questions by section. The 180 total and 2 hours are guides' figures",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   appsych: {
@@ -10221,10 +10226,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   fitheory: {
     answer:
-      "The Finnish category B theory test (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
+      "The Finnish category B theory test (teoriakoe) is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "15 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "11 of 15, 43 of 50 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10234,14 +10239,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Minimum age (car)", value: "18 (17 with an age exception permit)" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination page and Driving Licence Act reform page, and the Road Traffic Act 729/2018 as consolidated to April 2026, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fimoto: {
     answer:
-      "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
+      "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "20 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 43 of 50 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10252,14 +10257,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest mock tests", value: "4 x 50 questions, 86% target" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination, motorcycle licence and upgrade pages, and the Road Traffic Act 729/2018 as consolidated to April 2026, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fitruck: {
     answer:
-      "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
+      "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "20 multiple choice, 30 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 26 of 30 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10269,7 +10274,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest mock tests", value: "4 x 50 questions, 80% target" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination, lorry licence and bus licence pages, the Road Traffic Act 729/2018 and EU Regulation 561/2006 as amended, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fihygiene: {
     answer:
@@ -10362,17 +10367,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Language", value: "Greek" },
       { label: "Tigertest mock tests", value: "3 x 60 questions in Greek, 54 to pass" },
     ],
-    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019 on the certification of professional knowledge for insurance distribution, Law 4583/2018 and the Bank's 2026 exam schedule as reported by the insurance press, checked November 2026",
+    basedOn: "Bank of Greece Executive Committee Act 153/2/08.01.2019 on the certification of professional knowledge for insurance distribution, Law 4583/2018 and the Bank's notice of 16 December 2026 on the new question file for agents and brokers, checked January 2027",
     source: { name: "Bank of Greece Act 153/2/2019 (text on taxheaven, in Greek)", url: "https://www.taxheaven.gr/circulars/30155/153-2-2019" },
   },
   grsecurity: {
     answer:
-      "To work in private security in Greece you need a work permit (άδεια εργασίας) from the Hellenic Police under Law 2518/1997, and for a Category A permit (guarding, close protection, cash transport, events and port or airport screening) a vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. You first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. The exam has a theory part, a written test of 20 equivalent multiple-choice questions drawn electronically from the published list of topics, and a practical part, an oral test in groups of three before a three-member committee; both are compulsory. The final grade runs from 1 to 20 and 10 or more is a pass. The exam is in Greek. The work permit then lasts five years and is renewed at least one month before it expires.",
+      "To work in private security in Greece you need a work permit (άδεια εργασίας) from the Hellenic Police under Law 2518/1997, and for a Category A permit (guarding, close protection, cash transport, events and port or airport screening) a vocational training certificate from ΕΟΠΠΕΠ, Greece's national qualifications body. You first complete KEMEA's 105-hour Basic Training Programme for Private Security Personnel at a contracted training centre, then sit ΕΟΠΠΕΠ's certification exam, held in several periods a year, each with its own call. The exam has a theory part, a written test of 20 equivalent multiple-choice questions drawn electronically from the published list of topics, and a practical part, an oral test in groups of two or three before two examiners; both are compulsory. The final grade runs from 1 to 20 and 10 or more is a pass. The exam is in Greek. The work permit then lasts five years and is renewed at least one month before it expires.",
     rows: [
       { label: "Certified by", value: "ΕΟΠΠΕΠ (Greece)" },
       { label: "Before the exam", value: "KEMEA Basic Training Programme, 105 hours" },
       { label: "Theory part", value: "20 multiple-choice questions, drawn from the published list" },
-      { label: "Practical part", value: "Oral test in groups of three before a committee" },
+      { label: "Practical part", value: "Oral test in groups of two or three before two examiners" },
       { label: "Pass mark", value: "Final grade 10 of 20 or more" },
       { label: "Language", value: "Greek" },
       { label: "Work permit", value: "Hellenic Police, valid five years" },
@@ -10426,7 +10431,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2027 dates", value: "Medicine 2 July, dentistry 3 July" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in Dutch, 35 as the target" },
     ],
-    basedOn: "Flemish government pages on the admission exams (exam parts, answer sheet, schedule, 2026 FAQ), the KIW 2026 syllabus and the University of Antwerp's guidance, checked November 2026",
+    basedOn: "Flemish government pages on the admission exams (exam parts, answer sheet, schedule, 2026 FAQ), the KIW 2027 syllabus and the University of Antwerp's guidance, checked January 2027",
     source: { name: "Vlaamse overheid: Toelatingsexamens arts, tandarts en dierenarts (Dutch)", url: "https://www.vlaanderen.be/toelatingsexamens" },
   },
   befsmavz: {
@@ -10510,7 +10515,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   rorezid: {
     answer:
-      "Romania's national residency entrance exam (concursul de Rezidențiat) is run by the Ministry of Health through the Central Residency Commission at six university centres: Bucharest, Cluj-Napoca, Craiova, Iasi, Targu Mures and Timisoara. The 2026 session is on Sunday 15 November 2026, with the same model and reading list as 2025. Each domain (Medicine, Dentistry, Pharmacy) sits one national multiple-choice test of 200 questions in 4 hours, in Romanian: a quarter are single-answer questions (one correct of five, 4 points) and three quarters are multiple-answer questions (two to four correct of five, 5 points), for a maximum of 950 points. Candidates learn their score on the spot. You pass with at least 60% of the highest score achieved nationally in your domain, and residency places are chosen in score order. For Medicine the syllabus covers set chapters of Kumar and Clark's Clinical Medicine, Lawrence's General Surgery and Surgical Specialties and Sinopsis de medicina.",
+      "Romania's national residency entrance exam (concursul de Rezidențiat) is run by the Ministry of Health through the Central Residency Commission at six university centres: Bucharest, Cluj-Napoca, Craiova, Iasi, Targu Mures and Timisoara. The 2026 session was held on Sunday 15 November 2026, with the same model and reading list as 2025. Each domain (Medicine, Dentistry, Pharmacy) sits one national multiple-choice test of 200 questions in 4 hours, in Romanian: a quarter are single-answer questions (one correct of five, 4 points) and three quarters are multiple-answer questions (two to four correct of five, 5 points), for a maximum of 950 points. Candidates learn their score on the spot. You pass with at least 60% of the highest score achieved nationally in your domain, and residency places are chosen in score order. For Medicine the syllabus covers set chapters of Kumar and Clark's Clinical Medicine, Lawrence's General Surgery and Surgical Specialties and Sinopsis de medicina.",
     rows: [
       { label: "Run by", value: "Ministry of Health, Central Residency Commission" },
       { label: "2026 session", value: "Sunday 15 November 2026" },
@@ -10537,7 +10542,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass valid for", value: "2 years" },
       { label: "Tigertest tests", value: "3 x 55 questions, 87% target" },
     ],
-    basedOn: "KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force in November 2026 and the KAV's category B exam requirements as quoted by driving schools, checked November 2026",
+    basedOn: "KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force on 1 January 2027 and the KAV's category B exam requirements, checked January 2027",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://www.vizsgakozpont.hu/" },
   },  hukreszmoto: {
     answer:
@@ -10551,7 +10556,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Then", value: "Handling and road riding tests" },
       { label: "Tigertest tests", value: "3 x 55 questions, 87% target" },
     ],
-    basedOn: "KAV curriculum and exam requirements for categories A2 (2020), A after A1/A2 (2023) and AM (2023), Government Decree 326/2011 Annex 7 and the KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force in November 2026, checked November 2026",
+    basedOn: "KAV curriculum and exam requirements for categories A2 (2023), A after A1/A2 (2023) and AM (2023), Government Decree 326/2011 Annex 7 and the KRESZ (1/1975. (II. 5.) KPM-BM decree) as in force on 1 January 2027, checked January 2027",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://www.vizsgakozpont.hu/" },
   },
   hugki: {
@@ -10567,7 +10572,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Card valid for", value: "5 years, code 95 on the licence" },
       { label: "Tigertest tests", value: "4 x 40 questions, 75% target" },
     ],
-    basedOn: "the KAV-published GKI curriculum and exam requirements (in force 17 March 2025), Decree 24/2005 GKM and EU Regulations 561/2006 and 165/2014, checked November 2026",
+    basedOn: "the KAV-published GKI curriculum and exam requirements (in force 5 November 2026), Decree 24/2005 GKM and EU Regulations 561/2006 and 165/2014, checked November 2026",
     source: { name: "KAV Közlekedési Alkalmassági és Vizsgaközpont", url: "https://vizsgakozpont.hu/" },
   },
   huelsoseg: {
@@ -10911,7 +10916,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   esvigilante: {
     answer:
-      "To work as a private security guard (vigilante de seguridad) in Spain you need a licence (habilitación) and the professional ID card (TIP) issued through the Ministry of the Interior, which means passing the selection tests the Secretaría de Estado de Seguridad calls each year and the Policía Nacional runs. In 2026 there are three calls (01, 02 and 03/2026) under rules published in the BOE on 14 January 2026. Candidates first need the diploma of a pre-licence training course of at least 180 hours at an accredited centre. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one and blank answers score nothing; the result is out of 10 and 5 is the pass mark. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
+      "To work as a private security guard (vigilante de seguridad) in Spain you need a licence (habilitación) and the professional ID card (TIP) issued through the Ministry of the Interior, which means passing the selection tests the Secretaría de Estado de Seguridad calls each year and the Policía Nacional runs. In 2027 there are three calls (01, 02 and 03/2027) under rules published in the BOE on 26 December 2026. Candidates first need the diploma of a pre-licence training course of at least 180 hours at an accredited centre. The knowledge test is 100 multiple-choice questions in 50 minutes on the official common programme, each with three options and one correct answer. Each wrong answer cancels half a right one and blank answers score nothing; the result is out of 10 and 5 is the pass mark. There are also eliminatory physical tests (pass or fail). The programme covers the Constitution, criminal law and procedure, the Private Security Act (Ley 5/2014), employment law, professional conduct and communication, security systems, access control and alarms, and fire, first aid, radio and firearms safety. The test is in Spanish.",
     rows: [
       { label: "Run by", value: "Ministry of the Interior (Secretaría de Estado de Seguridad), tests run by the Policía Nacional" },
       { label: "Questions", value: "100, three options, one correct" },
@@ -10920,12 +10925,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "5 out of 10" },
       { label: "Other tests", value: "Physical tests, pass or fail" },
       { label: "Before the test", value: "Training course of at least 180 hours" },
-      { label: "Calls (2026)", value: "Three: 01, 02 and 03/2026" },
+      { label: "Calls (2027)", value: "Three: 01, 02 and 03/2027" },
       { label: "Language", value: "Spanish" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in Spanish, 34 to pass" },
     ],
-    basedOn: "Resolución de 9 de enero de 2026 of the Secretaría de Estado de Seguridad (BOE 14 January 2026), Ley 5/2014 de Seguridad Privada and the laws in the Anexo III programme as in force, checked November 2026",
-    source: { name: "BOE: rules for the 2026 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-813" },
+    basedOn: "Resolución de 21 de diciembre de 2026 of the Secretaría de Estado de Seguridad (BOE 26 December 2026), Ley 5/2014 de Seguridad Privada and the laws in the Anexo III programme as in force, checked January 2027",
+    source: { name: "BOE: rules for the 2027 security guard tests", url: "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301" },
   },
   sbipo: {
     answer:
@@ -10961,7 +10966,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   iimcat: {
     answer:
-      "CAT 2026, the Common Admission Test of the Indian Institutes of Management, is a 120-minute computer-based test held on Sunday, 29 November 2026 in three sessions, convened this year by IIM Indore. It has three sections in a fixed order, Verbal Ability and Reading Comprehension, Data Interpretation and Logical Reasoning, and Quantitative Ability, with exactly 40 minutes for each and no switching between sections. A correct answer earns 3 marks; a wrong multiple-choice answer loses 1 mark, while non-MCQ questions, where you type the answer, carry no penalty. An on-screen calculator is available, CAT has no defined syllabus, and the IIMs do not publish the number of questions. The score is valid until 31 December 2027, and each IIM sets its own cut-offs and selection process.",
+      "CAT 2026, the Common Admission Test of the Indian Institutes of Management, is a 120-minute computer-based test, last held on Sunday, 29 November 2026 in three sessions and convened by IIM Indore. It has three sections in a fixed order, Verbal Ability and Reading Comprehension, Data Interpretation and Logical Reasoning, and Quantitative Ability, with exactly 40 minutes for each and no switching between sections. A correct answer earns 3 marks; a wrong multiple-choice answer loses 1 mark, while non-MCQ questions, where you type the answer, carry no penalty. An on-screen calculator is available, CAT has no defined syllabus, and the IIMs do not publish the number of questions. The score is valid until 31 December 2027, and each IIM sets its own cut-offs and selection process.",
     rows: [
       { label: "Duration", value: "120 minutes" },
       { label: "Sections", value: "VARC, DILR and QA, in a fixed order, 40 minutes each" },
@@ -11074,7 +11079,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   tgsi: {
     answer:
-      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The 2026 SI test was held on 29 November 2026 at 335 centres, with Aadhaar facial authentication of candidates used for the first time; the preliminary key follows on www.tgprb.in, and qualifiers go on to the physical tests and a Final Written Examination of four papers.",
+      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The 2026 SI test was held on 29 November 2026 at 335 centres, with Aadhaar facial authentication of candidates used for the first time; the preliminary key was released on 9 December 2026 on www.tgprb.in, with objections taken until 12 December, and qualifiers go on to the physical tests and a Final Written Examination of four papers.",
     rows: [
       { label: "Questions", value: "200 objective (1 mark each, 200 marks)" },
       { label: "Time", value: "3 hours, one paper on an OMR sheet" },
@@ -11082,7 +11087,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Negative marking", value: "20% of a question's marks for each wrong answer" },
       { label: "Qualifying marks", value: "30% OC and EWS, 25% BC, 20% SC, ST and Ex-Servicemen" },
       { label: "Languages", value: "English-Telugu and English-Urdu (English version final)" },
-      { label: "Last test", value: "SI test held 29 November 2026 (2026 recruitment); preliminary key next" },
+      { label: "Last test", value: "SI test held 29 November 2026 (2026 recruitment); preliminary key released 9 December 2026" },
       { label: "Next stages", value: "PMT and PET, then a Final Written Examination of four papers" },
       { label: "Given by", value: "Telangana State Level Police Recruitment Board (TSLPRB)" },
     ],
@@ -11243,7 +11248,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Sittings", value: "Twice a year: NDA (I) in April, NDA (II) in September" },
       { label: "Given by", value: "Union Public Service Commission" },
     ],
-    basedOn: "UPSC Examination Notice No. 10/2026-NDA-II of 20 May 2026 (exam 13 September 2026); question counts per the question papers",
+    basedOn: "UPSC Examination Notice No. 3/2027 of 2 December 2026 (NDA and NA I, exam 11 April 2027); question counts per the September 2026 question papers",
     source: { name: "Union Public Service Commission", url: "https://upsc.gov.in" },
   },
   agniveer: {
@@ -11319,7 +11324,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Run by", value: "PRC, Board for Professional Teachers" },
       { label: "Elementary parts", value: "General Education 150 items, Professional Education 150 items" },
       { label: "Time", value: "GenEd 2 hours (8 to 10 a.m.), ProfEd 3 hours (11 a.m. to 2 p.m.)" },
-      { label: "Weights (elementary)", value: "General Education 40%, Professional Education 60% (with a specialization, guides report 20/40/40)" },
+      { label: "Weights (elementary)", value: "General Education 40%, Professional Education 60% (with a specialization, 20/40/40)" },
       { label: "Pass mark", value: "General average 75%, no part below 50%" },
       { label: "Biggest area", value: "Curriculum, methods and educational technology, 45 of 150 ProfEd items" },
       { label: "Not modelled here", value: "Secondary and elementary specialization subjects" },
@@ -11410,7 +11415,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   phnapolcom: {
     answer:
-      "The PNP Entrance Examination (PNPE) is given nationwide by the National Police Commission (NAPOLCOM), the latest confirmed sitting was on April 19, 2026, when 9,224 examinees passed it. It is an objective, multiple-choice paper with three hours allotted (8:00 to 11:00 A.M.) on four areas: general information and uprightness (the Constitution, R.A. 6975 and R.A. 8551, the criminal justice system, values), verbal reasoning, quantitative reasoning and logical reasoning. Passing confers the police eligibility needed for appointment as Patrolman or Patrolwoman. Civilian applicants must have a bachelor's degree and be 21 to 30 years old on exam day. NAPOLCOM does not publish the number of items or the passing score; guides say 70%.",
+      "The PNP Entrance Examination (PNPE) is given nationwide by the National Police Commission (NAPOLCOM), the latest confirmed sitting was on October 18, 2026, and its results are on the NAPOLCOM website. It is an objective, multiple-choice paper with three hours allotted (8:00 to 11:00 A.M.) on four areas: general information and uprightness (the Constitution, R.A. 6975 and R.A. 8551, the criminal justice system, values), verbal reasoning, quantitative reasoning and logical reasoning. Passing confers the police eligibility needed for appointment as Patrolman or Patrolwoman. Civilian applicants must have a bachelor's degree and be 21 to 30 years old on exam day. NAPOLCOM does not publish the number of items or the passing score; guides say 70%.",
     rows: [
       { label: "Run by", value: "National Police Commission (NAPOLCOM)" },
       { label: "Format", value: "Objective multiple choice" },
@@ -11422,12 +11427,12 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Civilian applicants", value: "Bachelor's degree, age 21 to 30 on exam day" },
       { label: "Passing gives", value: "Police eligibility for Patrolman/Patrolwoman" },
     ],
-    basedOn: "NAPOLCOM's PNP Entrance and Promotional Examinations Announcement (June 30, 2024 exam) and NAPOLCOM's April 2026 results release, checked November 2026",
+    basedOn: "NAPOLCOM's PNP Entrance and Promotional Examinations Announcement (June 30, 2024 exam) and NAPOLCOM's October 2026 results page, checked January 2027",
     source: { name: "National Police Commission", url: "https://www.napolcom.gov.ph/" },
   },
   phnat: {
     answer:
-      "The Nursing Aptitude Test (NAT) is an admission test that Philippine colleges of nursing give to applicants for the Bachelor of Science in Nursing. Each school runs its own: Central Philippine University schedules it after its college aptitude test, West Visayas State University counts it toward its admission rating, and Filamer Christian University requires it of BS Nursing applicants. There is no national syllabus, date or passing score, and each school sets its own schedule, fee and cut-off. Examinees describe four subtests: verbal ability, numerical facility, science and health information, and a mental ability test. It is not the Nurse Licensure Examination, which graduates take after the degree.",
+      "The Nursing Aptitude Test (NAT) is an admission test that Philippine colleges of nursing give to applicants for the Bachelor of Science in Nursing. Each school runs its own: Central Philippine University schedules it after its college aptitude test, West Visayas State University counts it for 40% of its admission ranking, and Filamer Christian University requires it of BS Nursing applicants. There is no national syllabus, date or passing score, and each school sets its own schedule, fee and cut-off. Examinees describe four subtests: verbal ability, numerical facility, science and health information, and a mental ability test. It is not the Nurse Licensure Examination, which graduates take after the degree.",
     rows: [
       { label: "Run by", value: "Each college of nursing (school-run, not national)" },
       { label: "For", value: "Applicants to the BS Nursing program" },
@@ -11437,8 +11442,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Schedule and fee", value: "Announced by each school each admission season" },
       { label: "Tigertest mock tests", value: "4 x 50 questions, 70% target" },
     ],
-    basedOn: "Admission advisories of Central Philippine University (SY 2026-2027), West Visayas State University and Filamer Christian University, and an examinee report of the test's four subtests, checked November 2026",
-    source: { name: "Central Philippine University College of Nursing", url: "https://cpu.edu.ph/news/cpu-college-of-nursing-announces-application-deadline-for-incoming-bsn-students-sy-2026-2027/" },
+    basedOn: "Admission advisories of Central Philippine University (SY 2027-2028), West Visayas State University and Filamer Christian University, and an examinee report of the test's four subtests, checked January 2027",
+    source: { name: "Central Philippine University College of Nursing", url: "https://cpu.edu.ph/the-announcements/announcement-for-incoming-bsn-level-1-applicants-school-year-2027-2028/" },
   },
   afpsat: {
     answer:
@@ -11474,17 +11479,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   phinsurance: {
     answer:
-      "The Insurance Commission (IC) licensing exam for traditional life agents is the written qualifying exam a person must pass before the IC issues a license to sell traditional life insurance in the Philippines. Under the Amended Insurance Code (R.A. 10607), no one may act as an insurance agent or receive a commission without a license from the Insurance Commissioner, and applicants must pass a written examination. The life insurer you will represent registers you for the exam and endorses your license application; the IC runs it on paper and online. The IC does not publish the format on a page we could check: review guides report 50 multiple-choice and true or false items in about one hour, with 70% to pass. An agent's license is renewed every three years.",
+      "The Insurance Commission (IC) licensing exam for traditional life agents is the written qualifying exam a person must pass before the IC issues a license to sell traditional life insurance in the Philippines. Under the Amended Insurance Code (R.A. 10607), no one may act as an insurance agent or receive a commission without a license from the Insurance Commissioner, and applicants must pass a written examination. The life insurer you will represent registers you for the exam and endorses your license application; the IC runs it on computer at its Head Office and District Offices (On-Site ACE), and has also run it online. The IC does not publish the format on a page we could check: review guides report 50 multiple-choice and true or false items in about one hour, with 70% to pass. An agent's license is renewed every three years.",
     rows: [
       { label: "Run by", value: "Insurance Commission (attached to the Department of Finance)" },
       { label: "Who registers you", value: "The life insurance company you will represent" },
       { label: "Questions", value: "About 50, multiple choice and true or false (guides report)" },
       { label: "Time", value: "About 1 hour (guides report)" },
       { label: "Pass mark", value: "70% (guides report; not published by the IC)" },
-      { label: "Format", value: "Paper at IC venues or online (Online ACE)" },
+      { label: "Format", value: "On computer at IC offices (On-Site ACE) or online (Online ACE)" },
       { label: "License", value: "Renewed every 3 years (Insurance Code, Section 307)" },
     ],
-    basedOn: "Amended Insurance Code (R.A. 10607) Sections 307 and 312, and IC Circular Letters 2021-01, 2021-08 and 2024-21, checked November 2026",
+    basedOn: "Amended Insurance Code (R.A. 10607) Sections 307 and 312, and IC Circular Letters 2024-21, 2025-13 and 2026-12, checked January 2027",
     source: { name: "Republic Act No. 10607 (Lawphil)", url: "https://lawphil.net/statutes/repacts/ra2013/ra_10607_2013.html" },
   },
   phrebroker: {
@@ -11497,8 +11502,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Pass mark", value: "Average 75%, no subject below 50% (R.A. 9646 Sec. 15)" },
       { label: "Run by", value: "PRC, Professional Regulatory Board of Real Estate Service" },
     ],
-    basedOn: "the PRC exam program for the 22 April 2025 Real Estate Brokers Licensure Examination and R.A. 9646, checked November 2026",
-    source: { name: "PRC: Real Estate Brokers Licensure Examination program (April 2025)", url: "https://prc.gov.ph/sites/default/files/041025%20EXAM%20PROGRAM%20REAL%20ESTATE%20BROKERS_Rev1.pdf" },
+    basedOn: "the PRC exam program for the 16 April 2026 Real Estate Brokers Licensure Examination and R.A. 9646, checked January 2027",
+    source: { name: "PRC: Real Estate Brokers Licensure Examination program (April 2026)", url: "https://www.prc.gov.ph/sites/default/files/exam%20program%20REB%202026%20revised.pdf" },
   },
   ppsc: {
     answer:
@@ -11573,7 +11578,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Step 1 length", value: "3 hours 30 minutes (June 2025 sitting)" },
       { label: "Pass mark", value: "60% in each step, no negative marking" },
       { label: "Step 2", value: "Clinical Skills Examination, 20 OSCE stations" },
-      { label: "Next Step 1", value: "8 November 2026 (PMDC notice of 5 October 2026)" },
+      { label: "Latest Step 1", value: "8 November 2026, results declared; check pmdc.pk for the next date" },
     ],
     basedOn: "PM&DC NRE (Medical) Standards, Structure and Syllabus 2024 and PMDC press releases and notices, checked November 2026",
     source: { name: "Pakistan Medical and Dental Council", url: "https://pmdc.pk/" },
@@ -11624,7 +11629,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   zasaps: {
     answer:
-      "The South African Police Service (SAPS) recruits entry-level police trainees through advertised intakes; the 2026/2027 advertisement (reference TRA26/27) closes on 13 November 2026. Applicants must be South African citizens aged 18 to 35 at the closing date, hold a Grade 12 certificate, be proficient in English and one other official language and have no criminal convictions or pending cases. Every applicant faces fitness, psychometric and integrity testing, a medical evaluation and an interview, and vetting that includes fingerprint verification; trainees then attend a SAPS Training Academy. SAPS does not publish the number of questions, the time or a pass mark for the written assessment; guides describe literacy, numeracy and reasoning questions. Applying costs nothing. Tigertest practises the literacy, numeracy and reasoning part with four 50-question mock tests and a 70% target.",
+      "The South African Police Service (SAPS) recruits entry-level police trainees through advertised intakes; the 2026/2027 advertisement (reference TRA26/27) closed on 13 November 2026. Applicants must be South African citizens aged 18 to 35 at the closing date, hold a Grade 12 certificate, be proficient in English and one other official language and have no criminal convictions or pending cases. Every applicant faces fitness, psychometric and integrity testing, a medical evaluation and an interview, and vetting that includes fingerprint verification; trainees then attend a SAPS Training Academy. SAPS does not publish the number of questions, the time or a pass mark for the written assessment; guides describe literacy, numeracy and reasoning questions. Applying costs nothing. Tigertest practises the literacy, numeracy and reasoning part with four 50-question mock tests and a 70% target.",
     rows: [
       { label: "Run by", value: "South African Police Service (SAPS)" },
       { label: "Assessments", value: "Fitness, psychometric and integrity testing, medical, interview, vetting" },
@@ -11645,7 +11650,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Questions", value: "Set by the training centre; not published by PSIRA" },
       { label: "Pass mark", value: "Not published; 70% is Tigertest's target" },
       { label: "Grades covered", value: "E, D and C (Tigertest's grouping of the course topics)" },
-      { label: "Before registering", value: "Prescribed training at a PSIRA-accredited centre" },
+      { label: "Before registering", value: "Pre-register on ePSiRA, then prescribed training at a PSIRA-accredited centre" },
       { label: "Minimum age", value: "18" },
       { label: "Citizenship", value: "South African citizen or permanent resident" },
       { label: "Run by", value: "PSIRA-accredited training centres; registration by PSIRA" },
@@ -11725,21 +11730,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Learner conditions", value: "No pillion, rear L plate, no riding 10 pm to 5 am, LAMS bike" },
       { label: "Run by", value: "NZTA Waka Kotahi, at licensing agents" },
     ],
-    basedOn: "drive.govt.nz learner test page, ACC Ride Forever licensing and LAMS pages, and Wikipedia's summary of NZ licensing, checked November 2026 (NZTA's motorcycle pages could not be read)",
+    basedOn: "NZTA's motorcycle learner licence and LAMS pages, the drive.govt.nz learner test page and ACC Ride Forever's licensing pages, checked January 2027",
     source: { name: "drive.govt.nz: Doing the learner licence test", url: "https://drive.govt.nz/learner-licence/doing-the-learner-licence-test" },
   },
   nzheavy: {
     answer:
-      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
+      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the same count and pass mark as NZTA's heavy vehicle learner test.",
     rows: [
       { label: "Licence", value: "Class 2 learner licence (medium rigid vehicles)" },
       { label: "You need first", value: "A full Class 1 (car) licence" },
       { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg (different limits for some low and zero-emission vehicles)" },
-      { label: "Practice target", value: "33 of 35 (reported; check with NZTA)" },
+      { label: "Questions and pass mark", value: "35 questions, 33 to pass" },
       { label: "Work time", value: "5.5 h then 30 min break; 13 h a work day; 70 h then 24 h off" },
       { label: "Run by", value: "NZTA Waka Kotahi" },
     ],
-    basedOn: "New Zealand heavy vehicle rules as in force November 2026; NZTA's test page could not be read",
+    basedOn: "New Zealand heavy vehicle rules as in force November 2026 and NZTA's theory test page, checked January 2027",
     source: { name: "NZTA Waka Kotahi heavy vehicle licences", url: "https://www.nzta.govt.nz/driver-licences/getting-a-licence/" },
   },
   nziqn: {
@@ -11953,8 +11958,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Results", value: "Percentiles across sessions" },
       { label: "Given by", value: "State Common Entrance Test Cell, Maharashtra" },
     ],
-    basedOn: "State CET Cell syllabus and marking scheme for MHT-CET 2026 and its PCM result notices of 16 and 19 June 2026",
-    source: { name: "State Common Entrance Test Cell, Maharashtra", url: "https://cetcell.mahacet.org" },
+    basedOn: "State CET Cell syllabus and marking scheme for MHT-CET 2027 (published 18 November 2026) and its PCM result notices of 16 and 19 June 2026",
+    source: { name: "State Common Entrance Test Cell, Maharashtra", url: "https://cet.maharashtra.gov.in" },
   },
   kcet: {
     answer:
@@ -12114,6 +12119,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "Mathematics is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most science, engineering and social science courses. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Mathematics included, 40. Each subject is scored out of 100, so the total is out of 400. The syllabus has five sections: Number and Numeration, Algebra, Geometry and Trigonometry, Calculus, and Statistics. Candidates may not bring a calculator; guides say the CBT has a basic on-screen one. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Mathematics (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Number and Numeration, Algebra, Geometry and Trigonometry, Calculus, Statistics" },
@@ -12121,7 +12127,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked November 2026. Question counts are guides' figures; JAMB publishes no count per topic",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Mathematics syllabus, read 1 January 2027, and UTME guides. Question counts are guides' figures; JAMB publishes no count per topic",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   wasscemath: {
@@ -12141,9 +12147,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jambbio: {
     answer:
-      "Biology is one of the subjects in JAMB's Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most medical, health, agricultural and life-science courses. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects, Biology included, has 40. Each subject is scored out of 100, so the total is out of 400. The Biology syllabus has five sections: Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, and Evolution. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Biology is one of the subjects in JAMB's Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for most medical, health, agricultural and life-science courses. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each of the other three subjects, Biology included, has 40. Each subject is scored out of 100, so the total is out of 400. The Biology syllabus has five sections: Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, and Evolution. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Biology (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, objective (multiple choice)" },
       { label: "Sections", value: "Variety of Organisms, Form and Functions, Ecology, Heredity and Variations, Evolution" },
@@ -12151,14 +12158,15 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and widely reproduced UTME syllabus guides, checked November 2026. JAMB publishes no split of the 40 questions by topic",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Biology syllabus, read 1 January 2027, and UTME guides. The question counts and the 2 hours are guides' figures; JAMB publishes no split by topic",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   jambchem: {
     answer:
-      "Chemistry is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for courses such as medicine, pharmacy and engineering. The UTME is 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, including Chemistry, 40. Each subject is scored out of 100, so the total is out of 400. The JAMB Chemistry syllabus has 18 topics, from separation of mixtures and the mole to electrolysis, metals, organic compounds and astronomical chemistry. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Chemistry is one of the subjects of the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education, and is required for courses such as medicine, pharmacy and engineering. Guides give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, including Chemistry, 40. Each subject is scored out of 100, so the total is out of 400. The JAMB Chemistry syllabus has 18 topics, from separation of mixtures and the mole to electrolysis, metals, organic compounds and chemistry in industry. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Chemistry (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, four-option multiple choice" },
       { label: "Syllabus", value: "18 topics, physical, inorganic and organic chemistry" },
@@ -12166,7 +12174,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB UTME Chemistry syllabus (copy for the 2026/2027 cycle), the JAMB website and UTME guides, checked November 2026",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Chemistry syllabus, read 1 January 2027, and UTME guides. The question counts and the 2 hours are guides' figures",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   vidyagyan: {
@@ -12199,20 +12207,22 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer: "JAMB Literature in English is a UTME subject for applicants whose chosen courses require it. The current IBASS syllabus covers drama, prose, poetry, general literary terms and appreciation of unseen extracts, as well as prescribed plays, novels and poems. Tigertest offers 120 original literary-skills questions, four drills and two 40-question practice tests. It does not cover prescribed-book knowledge or reproduce JAMB past questions. Read the current prescribed texts separately.",
     rows: [
       { label: "Exam owner", value: "Joint Admissions and Matriculation Board (JAMB), Nigeria" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Practice format", value: "Two 40-question tests, four literary-skills drills" },
       { label: "Practice timer", value: "30 minutes per test, chosen by Tigertest" },
       { label: "Practice score", value: "Percentage correct on the literary skills covered" },
       { label: "Not covered", value: "Knowledge of the prescribed books and poems" },
       { label: "Price", value: "All drills and both practice tests are free" },
     ],
-    basedOn: "JAMB's current IBASS Literature in English syllabus, fetched 17 November 2026; no effective year or topic weights printed. Practice weights and timer are Tigertest choices",
-    source: { name: "JAMB IBASS Literature syllabus", url: "https://ibass.jamb.gov.ng/static/media/Literature.f24a00818658eb8ecbd0.pdf" },
+    basedOn: "JAMB's current IBASS Literature in English syllabus and 2027 UTME schedule, read 1 January 2027; no effective year or topic weights printed. Practice weights and timer are Tigertest choices",
+    source: { name: "JAMB IBASS Literature syllabus", url: "https://ibass.jamb.gov.ng/static/media/Literature%20in%20English%20UTME%20Syllabus.dab3e42b457733fcd5d9.pdf" },
   },
   jambphys: {
     answer:
-      "Physics is one of the subjects candidates for science, engineering and medical courses take in the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Guides that reproduce the JAMB brochure give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Physics included, has 40. Each subject is scored out of 100, so the total is out of 400. The Physics syllabus runs from measurement, motion and energy through heat, waves and light to electricity, magnetism, modern physics, electronics, and fibre optics and lasers. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
+      "Physics is one of the subjects candidates for science, engineering and medical courses take in the JAMB Unified Tertiary Matriculation Examination (UTME), the computer-based test for admission to Nigerian universities, polytechnics and colleges of education. Guides that reproduce the JAMB brochure give the UTME as 180 objective questions in 2 hours across four subjects: Use of English has 60 questions and each other subject, Physics included, has 40. Each subject is scored out of 100, so the total is out of 400. The Physics syllabus runs from measurement, motion and energy through heat, waves and light to electricity, magnetism, modern physics and introductory electronics. JAMB set minimum scores of 150 for universities and 100 for polytechnics and colleges of education for 2026 admissions; institutions and courses set their own, usually higher, cut-off marks.",
     rows: [
       { label: "Questions", value: "40 in Physics (180 in the whole UTME)" },
+      { label: "2027 UTME", value: "15 to 25 March 2027; registration closes 17 January 2027 (JAMB)" },
       { label: "Time", value: "2 hours for all four subjects" },
       { label: "Format", value: "Computer-based, four-option multiple choice" },
       { label: "Syllabus", value: "Mechanics, heat, waves and optics, electricity and magnetism, modern physics and electronics" },
@@ -12220,7 +12230,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2026 minimum score", value: "150 universities, 100 polytechnics and colleges of education" },
       { label: "Run by", value: "Joint Admissions and Matriculation Board (JAMB)" },
     ],
-    basedOn: "the JAMB website and UTME Physics syllabus guides that reproduce the IBASS brochure, checked November 2026. Question counts are guides' figures; JAMB publishes no topic weights",
+    basedOn: "JAMB's 2027 UTME schedule and IBASS Physics syllabus, read 1 January 2027, and UTME guides. Question counts are guides' figures; JAMB publishes no topic weights",
     source: { name: "JAMB", url: "https://www.jamb.gov.ng" },
   },
   wassceeng: {
@@ -12338,7 +12348,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpafar: {
     answer:
-      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
+      "FAR (Financial Accounting and Reporting) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 50 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its three content areas are Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "The state and local government references now include National Council on Governmental Accounting statements and interpretations." },
       { label: "Time", value: "4 hours" },
@@ -12354,7 +12364,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpareg: {
     answer:
-      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2026 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
+      "REG, Taxation and Regulation, is one of the three Core sections of the Uniform CPA Examination. It runs 4 hours with 72 multiple-choice questions and 8 task-based simulations, each worth half the score, and scores are reported from 0 to 99 with 75 to pass. Under the AICPA's blueprint effective January 2027 it covers ethics, professional responsibilities and federal tax procedures (10 to 20%), business law (15 to 25%), federal taxation of property transactions (5 to 15%), of individuals (22 to 32%) and of entities (23 to 33%). Candidates are not tested on tax amounts indexed to inflation.",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Practice calculating and classifying capital gains on digital asset sales, including whether the gain is short-term or long-term." },
       { label: "Section time", value: "4 hours" },
@@ -12387,6 +12397,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 65 is the Uniform Investment Adviser Law Examination, written by NASAA and administered by FINRA. It has 130 scored multiple-choice questions plus 10 unscored pretest questions in 180 minutes, and you pass by answering at least 92 of the 130 scored questions correctly. Most states require it, or an approved professional designation such as the CFP, before registering an investment adviser representative. No firm sponsorship is needed. Its four sections are economic factors (15%), investment vehicles (25%), client recommendations and strategies (30%), and laws, regulations and ethics (30%).",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "130 scored, plus 10 unscored" },
       { label: "Time", value: "180 minutes" },
       { label: "Passing score", value: "92 of 130 correct" },
@@ -12403,6 +12414,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 63 is the Uniform Securities Agent State Law Examination, written by NASAA and administered by FINRA. It has 65 multiple-choice questions, 60 scored and 5 unscored, in 75 minutes, and you pass by answering at least 43 of the 60 scored questions correctly. Most states require it before an agent of a broker-dealer can register there. It tests the Uniform Securities Act of 1956 as amended by NASAA, NASAA's model rules and statements of policy, and federal and FINRA rules on agents, ethics and customer communications, with ethical practices the largest subject at 25%.",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "60 scored, plus 5 unscored" },
       { label: "Time", value: "75 minutes" },
       { label: "Passing score", value: "43 of 60 correct" },
@@ -12449,6 +12461,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       "The Series 66 is the Uniform Combined State Law Examination, written by NASAA and administered by FINRA. It has 110 multiple-choice questions, 100 scored and 10 unscored, in 150 minutes, and you pass by answering at least 73 of the 100 scored questions correctly. Passed with the Series 7, its corequisite, it lets a state register a person as both an agent of a broker-dealer and an investment adviser representative. NASAA's outline has four sections: laws, regulations and ethics 45%, client recommendations and strategies 30%, investment vehicles 17% and economic factors 8%.",
     rows: [
       { label: "From January 4, 2027", value: "In-person testing only. Contact FINRA for test center accommodations." },
+      { label: "From January 11, 2027", value: "NASAA updates exam questions on investment adviser advertising to match its May 2026 model rules." },
       { label: "Questions", value: "100 scored, plus 10 unscored" },
       { label: "Time", value: "150 minutes" },
       { label: "Passing score", value: "73 of 100 correct" },
@@ -12647,21 +12660,21 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ccaf: {
     answer:
-      "Claude Certified Architect: Foundations is Anthropic's technical certification for solution architects who design and build agent systems with Claude. Anthropic says it covers Claude Code, the Claude Agent SDK, the Claude API and Model Context Protocol, and that every exam is proctored and identity-verified. Study guides report 60 scenario questions in 120 minutes with 720 out of 1,000 to pass, and five weighted domains. Tigertest could not read Anthropic's own exam guide, and guides disagree on the fee and on who can sit it, so confirm those with Anthropic.",
+      "Claude Certified Architect: Foundations is Anthropic's technical certification for solution architects who design and build agent systems with Claude. Anthropic says it covers Claude Code, the Claude Agent SDK, the Claude API and Model Context Protocol, and that every exam is proctored and identity-verified. The exam guide lists 60 scenario-based multiple-choice questions in 120 minutes, a scaled score of 720 on a 100 to 1,000 scale to pass, and five weighted domains. The fee is $125 USD, the certification is valid for 12 months, and exams are for members of the Claude Partner Network.",
     rows: [
-      { label: "Questions", value: "60 scenario questions (reported by guides)" },
-      { label: "Time", value: "120 minutes (reported by guides)" },
-      { label: "Passing score", value: "720 of 1,000, scaled (reported by guides)" },
-      { label: "Largest domain", value: "Agentic Architecture & Orchestration, 27% (reported by guides)" },
-      { label: "Fee and access", value: "Guides disagree; confirm with Anthropic" },
+      { label: "Questions", value: "60 scenario questions" },
+      { label: "Time", value: "120 minutes" },
+      { label: "Passing score", value: "720 of 1,000, scaled" },
+      { label: "Largest domain", value: "Agentic Architecture & Orchestration, 27%" },
+      { label: "Fee and access", value: "$125 USD; for members of the Claude Partner Network" },
       { label: "Run by", value: "Anthropic" },
     ],
-    basedOn: "Anthropic's certification pages, plus study guides for the exam format, checked November 2026",
-    source: { name: "Anthropic Academy: Claude Certified Architect", url: "https://anthropic.skilljar.com/claude-certified-architect-foundations-access-request" },
+    basedOn: "Anthropic's certification page and exam guide version 1.2, checked January 2027",
+    source: { name: "Anthropic: Claude Certified Architect, Foundations", url: "https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification" },
   },
   sfadmin: {
     answer:
-      "The Salesforce Certified Platform Administrator exam, formerly Salesforce Certified Administrator, is Salesforce's core admin certification. Guides quoting the current exam guide give 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass the English exam. Its eight sections were refreshed for 2026: Configuration and Setup 15%, Object Manager and Lightning App Builder 15%, Sales and Marketing Applications 10%, Service and Support Applications 10%, Productivity and Collaboration 10%, Data and Analytics Management 17%, Automation 15% and Agentforce 8%.",
+      "The Salesforce Certified Platform Administrator exam, formerly Salesforce Certified Administrator, is Salesforce's core admin certification. The official exam guide, aligned to the Summer '25 release, gives 60 scored multiple-choice and multiple-select questions plus up to 5 unscored ones in 105 minutes, with 68% needed to pass the English exam. Its eight sections were refreshed for 2026: Configuration and Setup 15%, Object Manager and Lightning App Builder 15%, Sales and Marketing Applications 10%, Service and Support Applications 10%, Productivity and Collaboration 10%, Data and Analytics Management 17%, Automation 15% and Agentforce 8%.",
     rows: [
       { label: "Questions", value: "60 scored, plus up to 5 unscored" },
       { label: "Time", value: "105 minutes" },
@@ -12670,8 +12683,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "New section", value: "Agentforce, 8%" },
       { label: "Run by", value: "Salesforce, registered through Trailhead" },
     ],
-    basedOn: "Salesforce Platform Administrator exam guide as quoted by study guides, checked November 2026",
-    source: { name: "Trailhead: Salesforce Certified Platform Administrator", url: "https://trailhead.salesforce.com/credentials/platformadministrator" },
+    basedOn: "the official Salesforce Certified Platform Administrator exam guide (Summer '25), checked January 2027",
+    source: { name: "Salesforce Help: Platform Administrator exam guide", url: "https://help.salesforce.com/s/articleView?id=005298966&type=1" },
   },
   frm1: {
     answer:
@@ -12706,7 +12719,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cpaaud: {
     answer:
-      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2026 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
+      "AUD (Auditing and Attestation) is one of the three Core sections of the Uniform CPA Examination, developed by the AICPA and delivered with NASBA and the state boards of accountancy. It lasts 4 hours and has 78 multiple-choice questions and 7 task-based simulations, each half of the score. Scores run from 0 to 99 and 75 passes; it is a scaled score, not a percent correct. Under the Blueprints effective January 1, 2027 its four content areas are Ethics, Professional Responsibilities and General Principles (15 to 25%), Assessing Risk and Developing a Planned Response (25 to 35%), Performing Further Procedures and Obtaining Evidence (30 to 40%) and Forming Conclusions and Reporting (10 to 20%).",
     rows: [
       { label: "January 1, 2027 blueprint", value: "Review how to judge the reliability of evidence, choose a sampling method and audit fair value measurements and disclosures for securities." },
       { label: "Time", value: "4 hours" },
@@ -12722,7 +12735,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   accafa: {
     answer:
-      "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA lists no syllabus change for September 2026 to August 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
+      "Financial Accounting (FA) is one of ACCA's three Applied Knowledge exams, also sat as FFA in the Foundations in Accountancy. It is a two-hour computer-based exam, available on demand, with all questions compulsory: Section A has 35 objective test questions worth two marks each and Section B has two 15-mark multi-task questions, one on consolidation and one on preparing accounts. The pass mark is 50%. ACCA made no syllabus change for September 2026 to June 2027, so the IFRS 18 statement formats introduced in September 2025 still apply.",
     rows: [
       { label: "ACCA transition", value: "The new on-demand K1 Financial Accounting exam starts in July 2027. Check your transition credit before booking. These questions follow the earlier syllabus." },
       { label: "Time", value: "2 hours" },
@@ -12731,7 +12744,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Total marks", value: "100" },
       { label: "Pass mark", value: "50%" },
       { label: "Format", value: "Computer-based, on demand" },
-      { label: "Syllabus", value: "September 2026 to August 2027 (no change from 2025-26)" },
+      { label: "Syllabus", value: "September 2026 to June 2027 (no change from 2025-26)" },
       { label: "Run by", value: "ACCA (Association of Chartered Certified Accountants)" },
     ],
     basedOn: "ACCA's FA/FFA syllabus and study guide and its 2025/26 to 2026/27 syllabus changes guidance, checked November 2026",
@@ -12983,14 +12996,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cfp: {
     answer:
-      "The CFP Certification Examination is the exam CFP Board requires, with education, experience and ethics requirements, to become a CERTIFIED FINANCIAL PLANNER professional. It has 170 multiple-choice questions in two 3-hour sections, including stand-alone questions, short scenarios and longer case studies, and is given three times a year in 8-day windows at Prometric test centers. It is pass or fail on the total score, with no published percentage pass mark; the July 2026 pass rate was 66%. Questions follow CFP Board's eight Principal Knowledge Domains from its 2021 practice analysis, led by retirement savings and income planning (18%) and investment planning (17%).",
+      "The CFP Certification Examination is the exam CFP Board requires, with education, experience and ethics requirements, to become a CERTIFIED FINANCIAL PLANNER professional. It has 170 multiple-choice questions in two 3-hour sections, including stand-alone questions, short scenarios and longer case studies, and is given three times a year in 8-day windows at Prometric test centers. It is pass or fail on the total score, with no published percentage pass mark; the November 2026 pass rate was 63%. Questions follow CFP Board's eight Principal Knowledge Domains from its 2021 practice analysis, led by retirement savings and income planning (18%) and investment planning (17%).",
     rows: [
       { label: "Questions", value: "170 multiple choice" },
       { label: "Time", value: "Two 3-hour sections, 40-minute break" },
       { label: "Passing score", value: "Pass/fail on total score (no published percentage)" },
       { label: "Format", value: "Stand-alone items, short scenarios, case studies" },
       { label: "Largest domain", value: "Retirement Savings and Income Planning, 18%" },
-      { label: "Pass rate", value: "66% (July 2026)" },
+      { label: "Pass rate", value: "63% (November 2026)" },
       { label: "Certification experience", value: "From Q4 2027, Standard Pathway experience must cover at least three financial planning steps. Up to 500 qualifying pro bono hours count toward the 6,000 hours." },
     ],
     basedOn: "CFP Board exam pages (format, topics, scoring, exam statistics), checked November 2026",
@@ -13074,7 +13087,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ccrn: {
     answer:
-      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center; AACN suspended live remote proctoring indefinitely in November 2026. AACN has also paused all exam administration while it investigates, and expects testing may start to resume toward the end of the first quarter of 2027, at PSI testing centers only. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
+      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center; AACN suspended live remote proctoring indefinitely in November 2026. CCRN (Adult) testing is suspended because exam content was exposed. AACN expects it to resume toward the end of the first quarter of 2027, at PSI testing centers only, and is canceling appointments booked through February 28, 2027. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
     rows: [
       { label: "Questions", value: "150 multiple choice (125 scored, 25 unscored)" },
       { label: "Time", value: "3 hours" },
@@ -13224,11 +13237,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Awarding body", value: "Chartered Insurance Institute" },
       { label: "Exam length", value: "100 multiple-choice questions in two hours" },
       { label: "Standard pass mark", value: "70%" },
-      { label: "Practice syllabus", value: "1 January to 31 December 2026" },
+      { label: "Practice syllabus", value: "1 January to 31 December 2027" },
       { label: "Practice format", value: "Four 50-question tests" },
       { label: "Access", value: "Free to start. Premium unlocks the remaining locked steps and full statistics." },
     ],
-    basedOn: "CII IF1 examination syllabus for 2026 and unit assessment information, checked November 2026",
+    basedOn: "CII IF1 examination syllabus for 2027 and unit assessment information, checked January 2027",
     source: { name: "Chartered Insurance Institute, IF1", url: "https://www.cii.co.uk/learning/qualifications/certificate-in-insurance-qualification/unit-insurance-legal-and-regulatory-if1/" },
   },
   hklesfi7: {
@@ -13518,7 +13531,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "To work as a real estate salesperson in New Zealand you need a licence from the Real Estate Authority (REA, Te Mana Papawhenua), and the qualification REA accepts for a salesperson licence is the New Zealand Certificate in Real Estate (Salesperson) (Level 4), 50 credits, offered by approved providers such as REINZ, Skills Institute, Strategi, Open Polytechnic and Toi Ohomai. You must also be at least 18, a fit and proper person and consent to a criminal conviction history check. A salesperson must be supervised by a licensed agent or branch manager. Training providers write and mark their own assessments, and no national question count or pass mark is published, so Tigertest's mock tests use an 80% readiness target.",
     rows: [
-      { label: "Qualification", value: "New Zealand Certificate in Real Estate (Salesperson) (Level 4), NZQA reference 3111, 50 credits" },
+      { label: "Qualification", value: "New Zealand Certificate in Real Estate (Salesperson) (Level 4), NZQA reference 3111, 50 credits. Version 3 replaces version 2, which can be assessed until 31 May 2027" },
       { label: "Assessment", value: "Set by the approved provider; no national question count or pass mark" },
       { label: "Licence", value: "Real Estate Authority (REA), under the Real Estate Agents Act 2008" },
       { label: "Minimum age", value: "18" },
@@ -13532,7 +13545,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "To work as a crowd controller, property guard or personal guard for a security company in New Zealand you need a certificate of approval (COA) from the Private Security Personnel Licensing Authority (PSPLA). Before the COA is granted you must complete the minimum training: NZQA skill standards 40146 (security industry knowledge), 40145 (conflict management theory) and 40147 (conflict management in practice), or the unit standards 27364, 27360 and 27361 they replaced, 12 credits in all. The New Zealand Certificate in Security (Level 3 or 4) also meets it. A temporary COA lets you work for 3 months while you train. Accredited training providers assess each standard as Achieved; no national question count or pass mark is published, so Tigertest's mock tests use an 80% readiness target.",
     rows: [
-      { label: "Training", value: "NZQA skill standards 40146, 40145 and 40147 (or unit standards 27364, 27360 and 27361), 12 credits" },
+      { label: "Training", value: "NZQA skill standards 40146, 40145 and 40147 (or unit standards 27364, 27360 and 27361, which can be assessed until 31 December 2027), 12 credits" },
       { label: "Assessment", value: "Set by the training provider, graded Achieved; 40147 is a practical role play" },
       { label: "Pass mark", value: "None published; 80% is Tigertest's readiness target" },
       { label: "Approval", value: "Certificate of approval from the PSPLA, under the Private Security Personnel and Private Investigators Act 2010" },
@@ -13582,7 +13595,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Delivery", value: "Online, at designated regional centres" },
       { label: "Questions", value: "Not published; MCQ, short and long answer" },
       { label: "Pass mark", value: "Not published; satisfy the Board of Examiners" },
-      { label: "Next series", value: "November 2026 (results 11 December 2026), then May 2027" },
+      { label: "Next series", value: "May 2027 (results 30 June 2027)" },
     ],
     basedOn: "NCK Instructions and Schedules for 2026 and 2027 Licensure Examinations and the NCK examination page, checked November 2026",
     source: { name: "Nursing Council of Kenya: Examination", url: "https://nckenya.com/examination/" },
@@ -13635,17 +13648,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   caairbrake: {
     answer:
-      "In Ontario you need an air brake (Z) endorsement on your driver's licence to drive a vehicle with an air brake or air-over-hydraulic brake system. The Ministry of Transportation (MTO) offers two routes: an air brake endorsement course from a vehicle fleet owner, community college or safety organization, or tests at a DriveTest centre, an air brake knowledge test followed by a practical test. MTO says its Official Air Brake Handbook contains what you need for the knowledge test. MTO does not publish the number of questions or the pass mark; guides say it is multiple choice with a pass mark of about 80%. Since September 1, 2023, renewals use an online air brake learning module instead of the knowledge test.",
+      "In Ontario you need an air brake (Z) endorsement on your driver's licence to drive a vehicle with an air brake or air-over-hydraulic brake system. The Ministry of Transportation (MTO) offers two routes: an air brake endorsement course from a vehicle fleet owner, community college or safety organization, or tests at a DriveTest centre, an air brake knowledge test followed by a practical test. MTO says its Official Air Brake Handbook contains what you need for the knowledge test. DriveTest says knowledge tests for every licence class need at least 80%; the number of questions is not published. Since September 1, 2023, renewals use an online air brake learning module instead of the knowledge test.",
     rows: [
       { label: "Run by", value: "Ontario Ministry of Transportation, at DriveTest centres" },
       { label: "Needed for", value: "Vehicles with air brakes or air-over-hydraulic brakes" },
       { label: "Tests", value: "Knowledge test, then a practical test (or an approved course)" },
       { label: "Study guide", value: "The Official Air Brake Handbook (MTO)" },
-      { label: "Pass mark", value: "Not published by MTO; guides say about 80%" },
+      { label: "Pass mark", value: "At least 80% (DriveTest, all knowledge tests)" },
       { label: "Renewal", value: "Online learning module; from age 80, module and practical test each year" },
       { label: "Tigertest mock tests", value: "4 x 50 questions, 80% target" },
     ],
-    basedOn: "MTO's Official Air Brake Handbook and its Get a truck driver's licence page, checked November 2026",
+    basedOn: "MTO's Official Air Brake Handbook, its Get a truck driver's licence page and DriveTest's knowledge test page, read January 2027",
     source: { name: "Ontario: The Official Air Brake Handbook", url: "https://www.ontario.ca/document/official-air-brake-handbook" },
   },
   iehcap: {
@@ -13686,7 +13699,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Topics", value: "Safety and equipment, laws, responsibilities, wildlife management, techniques, wildlife identification" },
       { label: "Pass mark", value: "No provincial pass mark published; the online course's final exam needs at least 80%, and instructor-led exams are set by the course" },
       { label: "Question count", value: "Not published by the ministry" },
-      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14)" },
+      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14, and 15 in two cases since January 1, 2027)" },
       { label: "After passing", value: "Register accreditation at ServiceOntario, or online from December 10, 2026" },
       { label: "Gun hunting", value: "Also needs a PAL, minor's licence or CFSC proof" },
     ],

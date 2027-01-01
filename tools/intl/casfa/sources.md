@@ -27,3 +27,7 @@
 - No training agency is named in any question or explanation. Provincial rules (workplace kits, certificate validity, Good Samaritan wording) are "varies".
 
 All 200 questions are original; nothing copied from any training agency's manual or test.
+
+## Official recheck for 2027
+
+- WorkSafeBC, OHS Regulation Part 3, fetched 2027-01-01: old Level 1 to 3 certificates count as basic, intermediate and advanced until the section is repealed on November 1, 2027. Our material has no reference to them. Course length and typical pass mark were not checked against an official page; the page calls the pass mark usual, set by the agency.

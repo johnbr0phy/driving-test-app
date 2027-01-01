@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real GKI exam questions?",
-    a: "No. Every question is original, written by Tigertest in English from the GKI curriculum and exam requirements of March 2025, the EU driving and rest time and tachograph rules, and Hungarian law as in force in November 2026. The KAV's own question bank is not public and was not used. Each Tigertest test mixes the three subjects, and 75% (30 of 40) matches the real pass line of each subject. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exams.",
+    a: "No. Every question is original, written by Tigertest in English from the GKI curriculum and exam requirements of November 2026, the EU driving and rest time and tachograph rules, and Hungarian law as in force in November 2026. The KAV's own question bank is not public and was not used. Each Tigertest test mixes the three subjects, and 75% (30 of 40) matches the real pass line of each subject. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exams.",
   },
 ];
 
@@ -176,7 +176,7 @@ export default function HungaryGkiLandingPage() {
                 Built on the GKI Curriculum, for Trucks and Buses
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The questions follow the three theory subjects of the GKI curriculum and exam requirements (March 2025): vehicle technology and rational driving, the regulations (EU driving and rest times, tachographs, permits, documents and Hungarian rules), and health, safety, service and logistics. Hungarian details include the heavy vehicle speed limits, the weekend driving ban for trucks over 7.5 tonnes and the distance-based HU-GO toll, with no fines or toll rates. Truck and bus questions share one bank. The case study and the practical exams are not modelled.
+                The questions follow the three theory subjects of the GKI curriculum and exam requirements (November 2026): vehicle technology and rational driving, the regulations (EU driving and rest times, tachographs, permits, documents and Hungarian rules), and health, safety, service and logistics. Hungarian details include the heavy vehicle speed limits, the weekend driving ban for trucks over 7.5 tonnes and the distance-based HU-GO toll, with no fines or toll rates. Truck and bus questions share one bank. The case study and the practical exams are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

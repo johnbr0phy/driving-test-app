@@ -1,0 +1,70 @@
+{
+  "bank": "data/ontario-hunter-education-questions.json",
+  "sources": "tools/next100/cahunteron/sources.md",
+  "items": {
+    "CAHON-LIC-016": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "An apprentice must be a resident; ages 12 to 14 are covered, which makes 12 the minimum",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01",
+          "locator": "O. Reg. 121/26 s. 13 (1), new s. 22 (1)",
+          "quote": "is at least 12 years of age but less than 15 years of age, or (ii) is 15 years of age and is hunting in the circumstances set out in subsection (1.1)"
+        },
+        {
+          "claim": "Residents only",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01",
+          "locator": "O. Reg. 121/26 s. 13 (1), new s. 22 (1)",
+          "quote": "A person who is a resident may hunt wildlife without a licence as an apprentice hunter if"
+        },
+        {
+          "claim": "A 15-year-old may be an apprentice in an elk party",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01",
+          "locator": "O. Reg. 121/26 s. 13 (2), new s. 22 (1.1)",
+          "quote": "The person is hunting elk as a member of a party in accordance with section 24.6."
+        },
+        {
+          "claim": "Or in a controlled deer hunt outside the bow-only season",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01",
+          "locator": "O. Reg. 121/26 s. 13 (2), new s. 22 (1.1)",
+          "quote": "The person is hunting deer in a controlled deer hunt management unit during a season where hunting in the controlled deer hunt management unit is not limited to the use of bows"
+        },
+        {
+          "claim": "Subsections 13 (1) and (2) came into force January 1, 2027",
+          "url": "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf",
+          "edition": "Ontario Gazette vol. 159 no. 20, 2026-05-16, read 2027-01-01",
+          "locator": "O. Reg. 121/26, commencement (2)",
+          "quote": "come into force on the later of January 1, 2027 and the day this Regulation is filed"
+        },
+        {
+          "claim": "The Outdoors Card must carry hunting accreditation",
+          "url": "https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program",
+          "edition": "2026 Ontario Hunting Regulations Summary, read 2027-01-01",
+          "locator": "Hunter Apprenticeship Safety Program",
+          "quote": "have an Outdoors Card with hunting accreditation"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e250de79a9322f5100b7c73c9c832d11317e476f1d40b141def69e707e45d5ac",
+        "reviewer": "source-reader-2027-world",
+        "reason": "O. Reg. 121/26 s. 13 sets apprentices at 12 to under 15, plus age 15 in an elk party or a controlled deer hunt not limited to bows, in force January 1, 2027. So 10 is too young and 14 and 16 are not the minimum. The summary confirms the accredited Outdoors Card.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.ontario.ca/files/2026-05/ontariogazette_159-20.pdf": "4bdd84c4390efb944578cfc590479b9fe74d57fbb7a0975be18c6629e31a3d12",
+        "https://www.ontario.ca/document/ontario-hunting-regulations-summary/hunter-apprenticeship-safety-program": "356b45840df4e4369055fa778e37bbb4e2d4d62516c10e01d34e2eba043135ab"
+      }
+    }
+  }
+}

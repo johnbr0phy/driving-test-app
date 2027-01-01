@@ -91,7 +91,7 @@ const jsonLd = {
           name: "I was licensed before 2024. Do I need the security equipment unit?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. The Singapore Police Force says officers licensed before 1 January 2024 must pass Access Control Management (Operate Basic Security Equipment) by 31 December 2026 to stay deployable from 1 January 2027. If you already passed the older guard and patrol unit, the standalone course is enough.",
+            text: "Yes. The Singapore Police Force says officers licensed before 1 January 2024 had to pass Access Control Management (Operate Basic Security Equipment) by 31 December 2026 to stay deployable from 1 January 2027. If you have not passed it, you cannot be deployed as a security officer. If you already passed the older guard and patrol unit, the standalone course is enough.",
           },
         },
         {
@@ -99,7 +99,7 @@ const jsonLd = {
           name: "Is this useful for the refresher e-quiz?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Yes. You must pass the refresher e-quiz before you renew your licence, and its official training package is the main source for the topics here. Read that package too: it is free on the Singapore Police Force website. The questions here are our own, not quiz questions.",
+            text: "Yes. You must pass the refresher e-quiz before you renew your licence. If your licence expires on or after 1 April 2027, you must pass the Differentiated Refresher Quiz for your current grade. The official training package is the main source for the topics here. Read that package too: it is free on the Singapore Police Force website. The questions here are our own, not quiz questions.",
           },
         },
         {
@@ -299,13 +299,13 @@ export default function SgsecurityLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">I was licensed before 2024. Do I need the security equipment unit?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. The Singapore Police Force says officers licensed before 1 January 2024 must pass Access Control Management (Operate Basic Security Equipment) by 31 December 2026 to stay deployable from 1 January 2027. If you already passed the older guard and patrol unit, the standalone course is enough.
+              Yes. The Singapore Police Force says officers licensed before 1 January 2024 had to pass Access Control Management (Operate Basic Security Equipment) by 31 December 2026 to stay deployable from 1 January 2027. If you have not passed it, you cannot be deployed as a security officer. If you already passed the older guard and patrol unit, the standalone course is enough.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is this useful for the refresher e-quiz?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Yes. You must pass the refresher e-quiz before you renew your licence, and its official training package is the main source for the topics here. Read that package too: it is free on the Singapore Police Force website. The questions here are our own, not quiz questions.
+              Yes. You must pass the refresher e-quiz before you renew your licence. If your licence expires on or after 1 April 2027, you must pass the Differentiated Refresher Quiz for your current grade. The official training package is the main source for the topics here. Read that package too: it is free on the Singapore Police Force website. The questions here are our own, not quiz questions.
             </p>
           </div>
           <div>

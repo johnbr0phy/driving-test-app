@@ -104,3 +104,7 @@ provider was used to confirm a fact. Checked 2026-11-30.
   schemes and interview techniques, for which no primary source was read.
 - Syllabus items in Parts 2 and 3 (engagement planning detail, sampling, managing the function,
   financial and IT topics) beyond what Part 1 itself names.
+
+## Official recheck for 2027
+
+- - The IIA, https://www.theiia.org/en/certifications/cia/, Part 1 syllabus PDF and certification candidate handbook, fetched 2027-01-01: 125 questions, 150 minutes; 35/20/30/15 percent; 600 of 250 to 750; 30-day wait, eight attempts; new prices from January 4, 2027. Nothing we state changes.

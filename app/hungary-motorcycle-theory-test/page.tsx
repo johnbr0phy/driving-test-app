@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real KAV exam questions?",
-    a: "No. Every question is original, written by Tigertest in English from the Hungarian Highway Code (the KRESZ, decree 1/1975) as in force in November 2026, the licence decree and the KAV motorcycle curricula, so it tests the same rules and riding knowledge without copying the official question bank. Signs are described in words. Tigertest scores every question equally and sets 87% as the target, close to the real 65 of 75 points. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exam.",
+    a: "No. Every question is original, written by Tigertest in English from the Hungarian Highway Code (the KRESZ, decree 1/1975) as in force in January 2027, the licence decree and the KAV motorcycle curricula, so it tests the same rules and riding knowledge without copying the official question bank. Signs are described in words. Tigertest scores every question equally and sets 87% as the target, close to the real 65 of 75 points. It is free practice, not affiliated with the KAV or any Hungarian authority, and it does not book or replace your exam.",
   },
 ];
 
@@ -175,7 +175,7 @@ export default function HungaryMotorcycleTheoryLandingPage() {
                 Built on the KRESZ and the KAV Motorcycle Curriculum
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The rules come from the KRESZ, the Hungarian Highway Code (decree 1/1975) as in force in November 2026, and the licence decree 326/2011, with the rider&apos;s angle: filtering at lights, bus lanes, helmets for rider and passenger, dipped lights by day, the 40 km/h moped limit, which signs bar motorcycles and mopeds, and why a two-wheeler needs no warning triangle. The riding and machine questions follow the subjects of the KAV&apos;s motorcycle curriculum. Questions on rules every driver shares are kept for our KRESZ car test. Signs are described in words, and the real exam&apos;s pictures are not reproduced.
+                The rules come from the KRESZ, the Hungarian Highway Code (decree 1/1975) as in force in January 2027, and the licence decree 326/2011, with the rider&apos;s angle: filtering at lights, bus lanes, helmets for rider and passenger, dipped lights by day, the 40 km/h moped limit, which signs bar motorcycles and mopeds, and why a two-wheeler needs no warning triangle. The riding and machine questions follow the subjects of the KAV&apos;s motorcycle curriculum. Questions on rules every driver shares are kept for our KRESZ car test. Signs are described in words, and the real exam&apos;s pictures are not reproduced.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

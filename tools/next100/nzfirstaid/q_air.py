@@ -33,7 +33,7 @@ Q = [
  "ANZCOR places the infant on their back, head down, across the rescuer's thigh for chest thrusts. Back blows are given with the infant face down."),
 ("Where on a choking infant do you give chest thrusts?",
  "Lower half of the breastbone", ["Upper abdomen", "Between the shoulder blades", "Left side of the ribcage"],
- "Infant chest thrusts use the same point as CPR, the lower half of the breastbone, with two fingers. Hato Hone St John describes it as the middle of the chest just below the nipples."),
+ "Infant chest thrusts use the same point as CPR, the lower half of the breastbone. Hato Hone St John describes it as the middle of the chest just below the nipples."),
 ("During back blows on a choking baby, where should the head be compared with the bottom?",
  "Lower than the bottom", ["Higher than the bottom", "Level with the bottom", "Resting on your shoulder"],
  "Hold the infant face down along your forearm or lap with the head lower than the bottom, supporting the jaw, so gravity helps the object out."),

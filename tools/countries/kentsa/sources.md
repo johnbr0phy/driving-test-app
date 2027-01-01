@@ -99,3 +99,7 @@ left-hand-traffic, UK-derived Highway Code, with no distances or figures we coul
 - Fines, fees, demerit points, provisional licence validity, open-road car speed limits, licence
   sub-classes (B1/B2 definitions differ between sources), warning-triangle placement figures from
   the Highway Code other than the Act's 50 m.
+
+## Official recheck for 2027
+
+- 

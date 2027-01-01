@@ -13,3 +13,7 @@ All questions are original, written by Tigertest. No RTO, regulator or commercia
 Deliberately "varies by state" and never asserted: certificate validity and transfer, confiscating false ID, digital licences, minors' access to areas of a venue, signage wording, incident registers, unattended delivery rules, penalty amounts.
 
 Not confirmed / judgment calls: the 80% readiness line (there is no national pass mark; RTOs generally require all knowledge questions to be answered correctly); "most states" for the intoxication definition (NSW wording, similar in Vic, Qld and others).
+
+## Official recheck for 2027
+
+- 

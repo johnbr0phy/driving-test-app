@@ -120,3 +120,7 @@ legislation.govt.nz (under 15, machinery over 700 kg, tractor-only exception fro
 explanations no longer name HSE or OSHA: the practice they describe is stated as general safe
 practice that does not conflict with New Zealand law. One item that repeated a sibling bank's
 fact and answer (horn at blind corners, `auforklift`) was replaced.
+
+## Official recheck for 2027
+
+- NZQA, unit standards 10851 and 10852 and skill standards 40735, 40736 and 40737, fetched 2027-01-01: last date for assessment 31 December 2027; 40735 is Level 3, 4 credits.

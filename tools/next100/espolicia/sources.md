@@ -113,3 +113,7 @@ an academy's test bank or an app. Checked 2026-11-06 unless noted.
   now receptación, CP art. 298), ESPN-PEN-013 (lesiones tratamiento médico, now maltrato de obra,
   CP art. 147.3), ESPN-PRO-010 (víctima indirecta, now copia certificada de la denuncia, Ley 4/2015
   art. 6).
+
+## Official recheck for 2027
+
+- Dirección General de la Policía, Resolución of 7 July 2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-15055), fetched 2027-01-01: 100 questions, 3 options, 50 minutes, minimum 3 of 10, 1.75 per open place, 2,704 places, 45 topics. policia.es applicant portal read the same day: no active process; no 2027 call in the BOE to 1 January 2027. Main syllabus laws checked for amendments in the BOE; no item affected. Unchanged.

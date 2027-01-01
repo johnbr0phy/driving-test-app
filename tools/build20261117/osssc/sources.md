@@ -74,3 +74,11 @@ https://ncert.nic.in/textbook/pdf/jesc101.pdf
 Reviewer artifacts: `/tmp/osssc-review-v3/`, all47GS only. English007/008 were clarified in v2 and are unchanged; MATHS042 received only a missing-space fix. First full review200/200 answer agreement, GSoptions20/47failed; second49/49 answer agreement, GSoptions22/47failed. Final gate pending fresh reviewer.
 
 Rechecked the OSSSC advertisement's written Mathematics scope on 2026-11-28 when linking existing questions to lessons on percent change, ratios, mean and median, and rates. The links follow the calculation each item requires.
+
+## Official recheck for 2027
+
+- 2027-01-01: OSSSC, CRE-2026 advertisement IIE-148/2026-4048 dated 30.12.2026 for Junior Assistant and Junior Assistant (Welfare), linked on https://www.osssc.gov.in/Public/OSSSC/Default.aspx: 180 questions, 180 marks, 3 hours, English 40, Odia 35, General Knowledge 35, Mathematics 35, Basic Computer Skills 35, -0.25, minimum 35% (30% for reserved categories), practical 35 marks. CRE-2025 notice (https://www.osssc.gov.in/Docs/CRE-2025-3219.pdf) re-read, unchanged at 100 questions in 90 minutes.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now separates CRE-2025 from the different 180-question CRE-2026 paper for Junior Assistant posts. Source: https://www.osssc.gov.in/Public/OSSSC/Default.aspx

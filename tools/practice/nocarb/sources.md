@@ -105,3 +105,7 @@ https://www.vegvesen.no/fag/fokusomrader/trafikksikkerhet/automatisk-trafikkontr
 
 Statens vegvesen, Håndbok V120, Premisser for geometrisk utforming av veger, section 5.3.1, fetched 2026-11-28. The braking-distance formula gives the squared relationship with initial speed for the same deceleration and grade.
 https://www.vegvesen.no/globalassets/fag/handboker/hb-v120-mai-2019.pdf?v=48e8c5
+
+## Official recheck for 2027
+
+- Statens vegvesen, When and why are we changing the driving licence rules, and the theory test page, fetched 2027-01-01: alternatively fuelled vehicle rules from 26 November 2027, accompanied driving from 17 from 26 November 2028, others from 26 November 2029; class B is 45 questions, 90 minutes, 38 correct. Repair 2027-01-01: Added the new licence rules for alternatively fuelled vehicles that start on November 26, 2027.

@@ -123,3 +123,11 @@ Reviewer re-read KRESZ s18(1) h/1, s26, s36(8) and (12), s40(8)-(9), s54(8), s56
 net.jogtar.hu: the bank's rider rules match. Reworded items that repeated a scenario and answer in
 another EU motorcycle or driving bank (greece, malta, belgium, finland, portugal motorcycle and car
 banks) and within this bank (40 km/h and expressway repeats).
+
+## Official recheck for 2027
+
+- KAV curricula for AM, A1, A2 and A after A1/A2 (in force 2023-08-24), 326/2011. (XII. 28.) Korm. rendelet annex 7 (text of 2027-01-01) and 682/2026. (XII. 4.) Korm. rendelet, https://njt.jog.gov.hu/jogszabaly/2026-682-20-22, fetched 2027-01-01: AM 25 questions, 25 minutes, 30 of 35; A1, A2, A 55 questions, 55 minutes, 65 of 75; ages 14, 16, 18, 20 after two years of A2, 24 direct. New KRESZ 54/A to 54/C on powered scooters in force 2027-01-01; bank keys unaffected.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Updated to the KRESZ in force on January 1 2027, with two questions on powered scooters. Source: https://njt.jog.gov.hu/jogszabaly/2026-682-20-22

@@ -133,3 +133,7 @@ a practice quiz or any prep site. The assessment's questions were not seen.
   basics for 5 or fewer firearms.
 - Checked against the aufirearmsnsw, aufirearmsvic, aufirearmsqld, nzfirearms, capal, crfsc and
   hunter banks; National Firearms Safety Code facts already asked there were not reused.
+
+## Official recheck for 2027
+
+- WA Police Force and CRTAFE theory Q&A, https://www.wa.gov.au/system/files/2026-01/crtafe-theory-training-q-a-v2.pdf , Firearms Act 2024 (00-f0-00) and Firearms Regulations 2024 (00-e0-01, 3 December 2026) on legislation.wa.gov.au, fetched 2027-01-01: 40 questions, 80%, 3 attempts; only change since the build is reg 6(g), retail barring orders (SL 2026/248). Unchanged.

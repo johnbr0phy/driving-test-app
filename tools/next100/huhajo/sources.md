@@ -27,3 +27,7 @@ This is the common, independently graded inland recreational navigation rules pa
 Four 20-question forms follow the real paper's length. The five questions each on vessel signals, giving way, channels and structures, and onboard safety reflect Tigertest's practice mix. No official distribution within this subject could be confirmed. Signs are described in words. Time limits refer to the official sitting.
 
 The craft-specific theory papers still need a detailed syllabus and primary reference for engine or sailing knowledge. Közlekedési és Beruházási Minisztérium, Képzések jóváhagyása, https://kozlekedesihatosag.kormany.hu/hu/web/hajozasi-hatosagi-foosztaly/k%C3%A9pz%C3%A9sek-j%C3%B3v%C3%A1hagy%C3%A1sa (fetched 2026-12-16), requires providers to submit teaching plans and materials. The ministry's document register for tematika, https://kozlekedesihatosag.kormany.hu/hu/dokumentumtar?site=66222&q=tematika&sort=title (fetched 2026-12-16), returned only that approval procedure. The bank excludes those papers, practical exams, seagoing and professional qualifications, fees and temporary notices.
+
+## Official recheck for 2027
+
+- KAV, https://vizsgakozpont.hu/hajozas/belvizi-kedvtelesi-celu-vizsgatematika-es-kerdesbank, fetched 2027-01-01: 20 questions, 1 point each, up to 20 minutes, at least 15 of 20, question bank from 2024-02-01; no newer notice in KAV news. 57/2011 NFM decree (net.jogtar.hu docid=A1100057.NFM) still shows the text of 2023-11-28. Unchanged.

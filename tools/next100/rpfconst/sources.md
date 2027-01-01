@@ -83,3 +83,7 @@ next notice has not been published and that its body and pattern should be check
   Factory Yelahanka; Kalka-Shimla, Nilgiri and Matheran lines; broad gauge 1,676 mm; Fairy Queen built 1855; National
   Rail Museum New Delhi (1977). RPF Act, 1957; RPF under the Ministry of Railways.
 - Science to school level (NCERT classes 6 to 10).
+
+## Official recheck for 2027
+
+- 

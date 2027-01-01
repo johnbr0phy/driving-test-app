@@ -36,3 +36,7 @@ local authority booklets or commercial practice books. The sources below set cov
 - Mary Anning: born 1799 in Lyme Regis, ichthyosaur found with her brother Joseph around 1811 to 1812, first
   complete plesiosaur (1823), her dog Tray killed in a landslide, women barred from the Geological Society of
   London, died 1847.
+
+## Official recheck for 2027
+
+- Kent County Council news, fetched 2027-01-01: Quest Assessments (Atom Learning Ltd) delivers the Kent Test for September 2028 entry; structure, timing and purpose stay the same.

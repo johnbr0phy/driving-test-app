@@ -38,7 +38,7 @@ const faqs = [
   },
   {
     q: "How must firearms be stored in Queensland?",
-    a: "When no one has physical possession of a category A, B or C firearm, it must be stored unloaded, with the bolt removed or the action broken, in a locked rigid container of solid steel or solid timber, fixed to the building if it weighs under 150 kg. Category D, H and R weapons need a solid steel container bolted to the building. The Queensland Police Service says ammunition must be stored in a separate secure container.",
+    a: "When no one has physical possession of a category A, B or C firearm, it must be stored unloaded, with the bolt removed or the action broken, in a locked rigid container of solid steel or solid timber, fixed to the building if it weighs under 150 kg. Act No. 4 of 2026 will remove solid timber from the rule once that part starts, so solid steel is the safe choice. Category D, H and R weapons need a solid steel container bolted to the building. The Queensland Police Service says ammunition must be stored in a separate secure container.",
   },
   {
     q: "Are these the real course questions?",

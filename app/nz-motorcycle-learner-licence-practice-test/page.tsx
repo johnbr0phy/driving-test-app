@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the NZ motorcycle learner licence theory test like?",
-    a: "It is a computer-based multi-choice test on New Zealand's road rules for motorcyclists, taken at a driver licensing agent. Published guidance gives the same format as the car learner test, 35 questions with at least 32 right to pass, and drive.govt.nz gives 30 minutes for that test. NZTA's motorcycle pages could not be checked for this page, so confirm the details when you book. The mock tests here are 35 questions with 32 as the pass line.",
+    a: "It is a computer-based multi-choice test on New Zealand's road rules for motorcyclists, taken at a driver licensing agent. NZTA gives 35 questions with at least 32 right to pass, the same as the car learner test, and drive.govt.nz gives 30 minutes for the car test. The mock tests here are 35 questions with 32 as the pass line.",
   },
   {
     q: "What do I need to do before the motorcycle theory test?",
@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "What is a LAMS-approved motorcycle?",
-    a: "LAMS is the learner approved motorcycle scheme. Learner and restricted riders may ride any bike under 250 cc that is not on NZTA's prohibited list, and bikes under 660 cc (or electric) that do not exceed 150 kW per tonne power-to-weight. Check NZTA's list for a particular model before you buy.",
+    a: "LAMS is the learner approved motorcycle scheme. Learner and restricted riders may ride any bike of 250 cc or less that is not on NZTA's prohibited list, approved bikes from 251 to 660 cc with less than 150 kW per tonne, and electric motorcycles NZTA has approved. Check NZTA's list for a particular model before you buy.",
   },
   {
     q: "Are these the real motorcycle theory test questions?",

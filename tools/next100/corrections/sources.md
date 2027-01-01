@@ -72,3 +72,7 @@ grooming standards rule, an "information presentation" item about an officer who
 precautions, a paragraph on choosing a corrections job, and a passage on transporting inmates)
 were compared by hand and by keyword search with every item in this bank on 2026-11-23: no item
 uses those topics, rules, sentences or option sets. NYC DCAS publishes no sample questions.
+
+## Official recheck for 2027
+
+- 

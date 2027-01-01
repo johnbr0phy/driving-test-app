@@ -69,3 +69,11 @@ jägarexamen a year (secondary sources).
 Not used: exact jakttider (bilaga 1, vary by county and year), dog dates in 16 § jaktförordningen
 (new wording from 2027-07-01), fees (viltvårdsavgift, älgavgift), volume limits for selling wild
 boar meat, anything from Jägarskolan or commercial apps.
+
+## Official recheck for 2027
+
+- 
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Three explanations now cite vapenlagen (2026:408), in force from June 1 2026. Source: https://data.riksdagen.se/dokument/sfs-2026-408.html

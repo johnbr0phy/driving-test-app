@@ -82,3 +82,7 @@ from those topic bullets.
   bits versus bytes and the order of the units.
 - No prices, vendor product versions, or features that change often.
 - No question about the test itself (count, time, pass mark).
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/tech/, fetched 2027-01-01 in a browser. FC0-U71 (V6), maximum 70 questions, 60 minutes, 650 on a scale of 900, domains 13/24/18/13/13/19%, English and Japanese. No retirement date is shown. The bank, config, facts and landing match.

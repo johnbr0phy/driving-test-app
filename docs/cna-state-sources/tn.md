@@ -12,9 +12,9 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 |---|---|---|
 | Exam provider | Credentia is the nurse aide registry and testing vendor for the Tennessee Health Facilities Commission from June 1, 2026 | https://www.tn.gov/hfc/division-of-licensure-and-regulation/nurse-aide-information.html |
 | Format | Knowledge test of 75 multiple-choice questions (10 unscored) in 2 hours, or an oral version, plus a skills evaluation of 5 skills in 30 minutes | https://kb-tn.credentia.com/en/article/exam-overview |
-| Pass score | 75% or better on the knowledge portion; all 5 skills must pass, with every bolded step done correctly | https://kb-tn.credentia.com/en/article/exam-overview |
+| Pass score | 70% or better on the knowledge portion (since December 9, 2026); all 5 skills must pass, with every bolded step done correctly | https://kb-tn.credentia.com/en/article/exam-overview |
 | Content areas | Daily living 22%, basic nursing 35%, self-care 7%, mental health 8%, spiritual and cultural 2%, communication 7%, client rights 8%, legal and ethical 5%, care team 6% | https://kb-tn.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap-knowledge-oral-examination-content-outline |
-| Retakes | 3 attempts at the knowledge test and 3 at the skills test; after the third failure or 2 years, the candidate must retrain | https://kb-tn.credentia.com/en/article/eligibility-criteria |
+| Retakes | 4 attempts at the knowledge test and 4 at the skills test; after the fourth failure or 2 years, the candidate must retrain | https://kb-tn.credentia.com/en/article/eligibility-criteria |
 | Renewal | Certification lasts 24 months; renewal needs proof of at least 8 hours worked in a licensed or certified healthcare facility in that period | https://www.tn.gov/hfc/division-of-licensure-and-regulation/nurse-aide-information.html |
 
 ## Exam and certification (facts, landing and FAQ only)
@@ -39,3 +39,11 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Tennessee bank: the 10 Tennessee items cover those areas from Tennessee law instead.
 - The reused national items that touch Tennessee law agree with it: CNA-BNS-024 (side rails a resident cannot lower are a restraint) with rule 0720-18-.12(1)(h); CNA-EMH-018 (honor a refused shower, offer later and tell the nurse) with rule 0720-18-.12(1)(n). No national care-skill rule found that Tennessee law changes.
+
+## Official recheck for 2027
+
+- 2027-01-01: Credentia Tennessee handbook, https://kb-tn.credentia.com/en/article/exam-overview and /eligibility-criteria. Pass mark 70% from December 9, 2026; four attempts each at knowledge and skills; 75 MC (10 unscored), 2 hours, 5 skills in 30 minutes. Conclusion: pass mark and attempts changed.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Pass mark changed to 70 percent, in force since December 9 2026, and attempts to four of each part. Source: https://kb-tn.credentia.com/en/article/exam-overview

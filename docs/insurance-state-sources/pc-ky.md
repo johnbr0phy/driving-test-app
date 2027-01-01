@@ -98,3 +98,7 @@ Checked and left on the national text: UM and UIM definitions (PC-AUTO-015, PC-A
 | pcLiability | 13 | 2 | 15 |
 | pcOther | 12 | 0 | 12 |
 | Total | 91 | 9 | 100 |
+
+## Official recheck for 2027
+
+- - Kentucky Department of Insurance, Property and Casualty outlines linked from https://insurance.ky.gov/PPC/new_docs.aspx?cat=188, 806 KAR 9:025 and KRS 304, fetched 2027-01-01: 46 plus 4 and 45 plus 5 items, 70 percent. No change.

@@ -1,0 +1,207 @@
+{
+  "bank": "data/cna-hi-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAHI-BNS-076": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Unlicensed staff may give drugs only where state law permits and under a licensed nurse, so this aide may not hand over the pills, before or after telling the nurse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45",
+          "quote": "The facility may permit unlicensed personnel to administer drugs if State law permits, but only under the general supervision of a licensed nurse."
+        },
+        {
+          "claim": "Where a state lets an aide give medication, it takes separate training, a competency finding and delegation.",
+          "url": "https://www.flsenate.gov/Laws/Statutes/2026/464.2035",
+          "edition": "2026 Florida Statutes",
+          "locator": "Section 464.2035(1)",
+          "quote": "if the certified nursing assistant has been delegated such task by a registered nurse licensed under part I of this chapter, has satisfactorily completed an initial 6-hour training course approved by the board, and has been found competent to administer medication to a patient in a safe and sanitary manner."
+        },
+        {
+          "claim": "Giving someone medication to take by mouth is administering it.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4723.67",
+          "edition": "Ohio Revised Code, effective March 20, 2025",
+          "locator": "Section 4723.67(B)(1)",
+          "quote": "a medication aide may administer prescription medications by any of the following methods: (a) Giving medications to be taken orally;"
+        },
+        {
+          "claim": "An aide does only tasks she is competent to do.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.35(d)",
+          "quote": "The facility must ensure that nurse aides are able to demonstrate competency in skills and techniques necessary to care for residents’ needs"
+        },
+        {
+          "claim": "Medication does not belong at the bedside, so finding it there is a hazard the nurse must know about at once.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 36, Measures to prevent poisoning, 3.c",
+          "quote": "keep medications away from the bedside"
+        },
+        {
+          "claim": "The facility, not the aide, controls how drugs are handled under its procedures, so the aide does not throw them out.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.45(a)",
+          "quote": "A facility must provide pharmaceutical services (including procedures that assure the accurate acquiring, receiving, dispensing, and administering of all drugs and biologicals) to meet the needs of each resident."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f2c7b09c42915e1b6eb4c19cfaa727402803e2c870a6409a80d7a321d7a94e6",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "42 CFR 483.45 lets unlicensed staff give drugs only where state law permits and under a licensed nurse, and the stem says this aide has no medication training. Ohio 4723.67(B)(1)(a) treats giving drugs to be taken orally as administering, so B and D are both administration and a later report does not cure it. Binning the drugs (A) bypasses the facility's drug procedures in 483.45(a). Leaving them and calling the nurse, C, is the only act within her role. Hawaii: I did not open a Hawaii medication rule; any Hawaii permission would turn on medication training or authorization, which the stem rules out, so the key holds.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.flsenate.gov/Laws/Statutes/2026/464.2035": "5027b40c9b67fc3c3a4a89a9b116286fe755346c09b5a19905d2cc517b644d44",
+        "https://codes.ohio.gov/ohio-revised-code/section-4723.67": "5fe04d0f00b1b44f0b8fe0e63526586c120b197266995a4bef01e13634738125",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAHI-RST-011": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Enlarged handles help a poor grasp so the resident can eat independently. Plate guards help too.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.60(g)",
+          "quote": "improving poor grasp by enlarging silverware handles with foam padding, aiding residents with impaired coordination or tremor by installing plate guards, or specialized cups."
+        },
+        {
+          "claim": "Built-up handles and plate guards promote independence. A straw or a larger plate does not address grip.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 179, Assisting resident to eat, 5",
+          "quote": "provide resident with appropriate assistive devices to promote resident independence a. plate guard b. silverware with built-up handles"
+        },
+        {
+          "claim": "Arthritis makes joints painful and stiff.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 195, Arthritis, 2.a",
+          "quote": "painful inflammation of joints i. stiff, swollen joints"
+        },
+        {
+          "claim": "Residents stay independent at meals, so the aide does not feed her at every meal.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 178, Eating and hydration, E.9",
+          "quote": "follow nursing care plan to assist resident to maintain independence at mealtime"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3f39464851d377670eda7c155ba41d13f0d3d67f4043a53052ee14468b61ec6c",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "CMS guidance on 483.60(g) names enlarged silverware handles for poor grasp and Virginia page 179 lists built-up handles for independence, so A. A straw (B) and a larger plate (D) do nothing for grip on silverware, and feeding her (C) ends the independence asked about. Plate guards in the explanation appear in both sources. Hawaii: choosing built-up utensils is ordinary mealtime help and does not depend on Hawaii scope rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    },
+    "CNAHI-RST-015": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Dry well between the toes. Aides do not cut calluses.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Guidelines of foot care, a-b",
+          "quote": "nurse aide may not cut toenails, corns or calluses b. always dry feet thoroughly, including between the toes"
+        },
+        {
+          "claim": "Residents with diabetes may not feel injuries.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "How can diabetes affect my feet?",
+          "quote": "When you lose feeling in your feet, you may not feel a pebble inside your sock or a blister on your foot, which can lead to cuts and sores."
+        },
+        {
+          "claim": "Look between the toes for sores.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Check your feet every day",
+          "quote": "Also check between your toes."
+        },
+        {
+          "claim": "Breaks in the skin between toes are among the findings the aide watches for.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 143, Observations during foot care, 3",
+          "quote": "breaks or tears in the skin (including between toes)"
+        },
+        {
+          "claim": "Changes are reported to the nurse.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 142, Foot care procedure, y",
+          "quote": "report any observations of changes in resident’s condition or behavior to appropriate licensed nurse F. Foot care"
+        },
+        {
+          "claim": "Soaking dries the skin and hot water is unsafe.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Do not soak your feet because your skin will get too dry."
+        },
+        {
+          "claim": "Moisture between toes can lead to infection, so thick lotion there is wrong.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Wash your feet every day",
+          "quote": "Skin between the toes tends to stay moist. Powder will keep the skin dry to help prevent an infection"
+        },
+        {
+          "claim": "Cutting calluses can damage skin and cause infection.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Smooth corns and calluses gently",
+          "quote": "Cutting and over-the counter corn removal products can damage your skin and cause an infection"
+        },
+        {
+          "claim": "Hot water can burn feet that have lost feeling.",
+          "url": "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems",
+          "edition": "NIDDK, Diabetes and Foot Problems, page read 2027-01-01",
+          "locator": "Protect your feet from hot and cold",
+          "quote": "Protect your feet from hot and cold If you have nerve damage from diabetes, you may burn your feet and not know you did."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9d5ba03636f1dfbd2f626e241e81b0e84a08574ecc84dfda2548a219abf266b5",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 143 requires drying between the toes and watching for breaks there, and NIDDK says check between the toes, so B. NIDDK says do not soak and use warm, not hot, water, against A; no lotion between the toes because moistness may cause infection, against C; and Virginia bars aides from cutting calluses, against D. Hawaii: washing, drying and observing feet is basic aide care; a stricter Hawaii limit on diabetic foot or nail care would only strengthen the case against D.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems": "975767a97673f95ee96918a938854f32f11d4863e1043dff85ba20b216c3cd3d"
+      }
+    }
+  }
+}

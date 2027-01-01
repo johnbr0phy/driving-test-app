@@ -104,3 +104,7 @@ for the Road Traffic Rules returned 403, so the Act and Rules themselves could n
 - Para 267: bus lane during restricted hours only to avoid a collision. GEN-013 was reworded so it no
   longer says "only": other LTA rules (such as entering to turn left) could not be checked, so the
   question now asks which listed reason lets a rider in, with the same key.
+
+## Official recheck for 2027
+
+- Singapore Police Force, fee notice of 13 March 2026 and Riding Theory handbook (published 2.1.2026), fetched 2027-01-01: fee S$7.20, then S$8.00 from 13 March 2027; Practical Riding Test within one year of the theory pass; same edition as the bank.

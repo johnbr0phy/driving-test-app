@@ -27,7 +27,7 @@ const faqs = [
   },
   {
     q: "What topics does the JAMB Physics syllabus cover?",
-    a: "The syllabus runs from measurements and units, vectors, motion, gravitation, equilibrium, work, energy, friction, machines and elasticity, through pressure, heat, gas laws and vapours, to waves, sound, light, mirrors, lenses and dispersion, then electrostatics, capacitors, cells, current electricity, magnetism, electromagnetic induction and a.c. circuits, and ends with elementary modern physics, introductory electronics, and fibre optics and lasers. JAMB publishes no topic weights, so Tigertest spreads each test across all seven areas.",
+    a: "The syllabus runs from measurements and units, vectors, motion, gravitation, equilibrium, work, energy, friction, machines and elasticity, through pressure, heat, gas laws and vapours, to waves, sound, light, mirrors, lenses and dispersion, then electrostatics, capacitors, cells, current electricity, magnetism, electromagnetic induction and a.c. circuits, and ends with elementary modern physics and introductory electronics. Optical fibres come up under refraction of light. JAMB publishes no topic weights, so Tigertest spreads each test across all seven areas.",
   },
   {
     q: "Do I need a calculator for JAMB Physics?",
@@ -83,7 +83,7 @@ const jsonLd = {
         "2 full 40-question practice tests in 30 minutes",
         "7 drills: motion, forces and energy, heat, waves and light, electricity, magnetism, modern physics",
         "Every calculation worked step by step",
-        "Covers the whole UTME Physics syllabus, including fibre optics and lasers",
+        "Covers all seven areas of the UTME Physics syllabus",
         "Auto-save progress",
       ],
       publisher: { "@id": `${siteUrl}/#organization` },

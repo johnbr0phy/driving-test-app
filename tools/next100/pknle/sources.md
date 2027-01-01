@@ -133,3 +133,11 @@ fast-breathing cut-offs, MUAC 11.5 cm, zinc 10 to 14 days, newborn compressions,
 zone, OGTT 24 to 28 weeks, praevia caesarean timing, refractory anaphylaxis, hyperkalaemia, DKA,
 hyponatraemia correction limit, thrombolysis within 4.5 h, IV artesunate, pathology, biochemistry
 and drug facts in q_pab.py and q_pha.py. The exam-format items under "Not confirmed" above stand.
+
+## Official recheck for 2027
+
+- 2027-01-01: NRE 2024 syllabus, notices of 19 and 20 November 2026 and press releases of June 2025 and January 2026 read; only the sitting dates are out of date. Source: https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20Re-totalling%20of%20NRE%20Step-I%20awards-marks.pdf
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The latest Step 1 sitting updated to November 8 2026, results declared. Source: https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20Re-totalling%20of%20NRE%20Step-I%20awards-marks.pdf

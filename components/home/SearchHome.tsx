@@ -18,6 +18,10 @@ import { SeasonTiger } from "@/components/home/SeasonTiger";
 import { asNotifyEmail } from "@/lib/test-requests";
 import { catalogHitName, catalogName, catalogOrg } from "@/components/home/catalogLabels";
 import { searchCopy, type SearchCopy } from "./searchCopy";
+import { REVIEW_PILL, REVIEWS_PATH } from "@/components/reviewPill";
+
+/** Set at build time by allTestsReviewed (lib/practiceReviewBuild.ts). */
+const allReviewed = process.env.ALL_TESTS_REVIEWED_2027 === "1";
 
 const flagOf = (r: TestRegion) => (r === "GLOBAL" ? "🌐" : FLAGS[r]);
 const SETTLE_MS = 800;
@@ -167,6 +171,7 @@ export function SearchHome({
     if (window.matchMedia("(pointer: fine)").matches) inputRef.current?.focus({ preventScroll: true });
   }
 
+  const hasCount = answeredThisWeek !== null && answeredThisWeek > 0;
   const started = useTestsInProgress();
   // The page's own country (/in is India's gift season), so the server render and the browser agree.
   const season = useMemo(() => homeSeasonTiger(initialRegion, new Date().toISOString().slice(0, 10)), [initialRegion]);
@@ -202,12 +207,22 @@ export function SearchHome({
         {!showResults && (
           <>
             <p className="text-center text-base text-gray-600 dark:text-gray-300 sm:text-lg">{s.tagline}</p>
-            {answeredThisWeek !== null && answeredThisWeek > 0 ? (
-              <p className="pt-2 pb-7 text-center text-sm text-gray-500 dark:text-gray-400 sm:pb-9">
-                <span aria-hidden className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-green-500 align-middle ring-[3px] ring-green-500/25" />
-                <CountUp value={answeredThisWeek} className="font-semibold text-gray-900 dark:text-gray-50 tabular-nums" />
-                <span className="ml-1">{l.answered}</span>
-              </p>
+            {/* On a phone the review pill takes the weekly count's place, so the search box stays where it is. */}
+            {allReviewed || hasCount ? (
+              <div className={`flex items-center justify-center gap-x-4 pb-7 sm:pb-9 ${allReviewed ? "pt-1.5" : "pt-2"}`}>
+                {allReviewed && (
+                  <Link href={REVIEWS_PATH} prefetch={false} className={REVIEW_PILL}>
+                    <span aria-hidden>✓ </span>{s.allReviewed}<span aria-hidden> ›</span>
+                  </Link>
+                )}
+                {hasCount && (
+                  <p className={`text-center text-sm text-gray-500 dark:text-gray-400 ${allReviewed ? "hidden sm:block" : ""}`}>
+                    <span aria-hidden className="mr-2 inline-block h-1.5 w-1.5 rounded-full bg-green-500 align-middle ring-[3px] ring-green-500/25" />
+                    <CountUp value={answeredThisWeek} className="font-semibold text-gray-900 dark:text-gray-50 tabular-nums" />
+                    <span className="ml-1">{l.answered}</span>
+                  </p>
+                )}
+              </div>
             ) : (
               <div className="pb-8 sm:pb-10" />
             )}

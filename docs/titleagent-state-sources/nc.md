@@ -21,7 +21,7 @@ The practice form therefore treats 70% as a practice target. The outline gives n
 
 ## Exam outline
 
-Candidate handbook, October 2025, #123400; content outline effective March 15, 2024. The state publishes no
+Candidate handbook, March 2026, #123400; content outline effective March 2, 2026 (the next one applies from February 19, 2027). The state publishes no
 weight for any section, so the practice counts are Tigertest's own split.
 
 | Section | Topic | Practice items |
@@ -53,3 +53,7 @@ The full-length exam is the 50 questions above. The bank adds 71 general questio
 states), so it holds 200. The copied ones come from the national bank, or are general questions first written for another state's title agent
 bank. All of them feed the three short tests and the training sets, and never the full-length exam. `bank` in
 `lib/stateVariantSpecs.json` holds the count of each section, and `blueprint` stays the exam's own count.
+
+## Official recheck for 2027
+
+- - Pearson VUE, North Carolina Insurance Content Outlines #123415 (12/2026) and handbook #123400 (rev 03/2026), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/123415.pdf, fetched 2027-01-01: title agent 50 questions, 1 hour, scaled 70. Current outline effective March 2, 2026; from February 19, 2027 foundation surveys are removed, nothing else changes. Repair 2027-01-01: Updated the exam outline dates, with the next outline applying from February 19 2027.

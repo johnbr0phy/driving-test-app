@@ -1,0 +1,56 @@
+{
+  "bank": "data/series-24-questions.json",
+  "sources": "tools/next100/series24/sources.md",
+  "items": {
+    "SERIES24-REG-009": {
+      "author": "builder-2027-finra",
+      "sources": "tools/next100/series24/2027/sources.md",
+      "citations": [
+        {
+          "claim": "Registered work must stop 30 calendar days after the registration becomes inactive.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "prohibited from performing any duties"
+        },
+        {
+          "claim": "New sales pay ends after 30 calendar days.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "such covered person may not accept or solicit business or receive any compensation for the purchase or sale of securities after 30 calendar days"
+        },
+        {
+          "claim": "Trails are allowed for transactions completed before inactivity or in the 30 calendar days after it, unless the firm bars them.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "such covered person may receive trail or residual commissions resulting from transactions completed before the inactive status or during the 30 calendar days after the inactive status, unless the member with which such covered person is associated has a policy prohibiting such trail or residual commissions"
+        },
+        {
+          "claim": "Reapplying and requalifying, including by examination, applies after two years, not at once.",
+          "url": "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf",
+          "edition": "SR-FINRA-2026-030, effective January 1, 2027, read 2027-01-01",
+          "locator": "Exhibit 5, Rule 1240(a)(2)",
+          "quote": "A registration that remains inactive for a period of two consecutive years will be administratively terminated by FINRA"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d5788415d1711175115f86d4a62fd19dd0d5de047093ccb11a3d1984ed453741",
+        "reviewer": "source-reader-2027-moved",
+        "reason": "Exhibit 5 text of 1240(a)(2), same as the rule in force since Jan. 1, 2027, stops registered activity 30 calendar days after inactivity, so at 60 days D holds. No late fee buys continued work (A), requalifying follows two years of inactivity rather than at once (B), and trails on earlier sales survive unless the firm bars them (C).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.finra.org/sites/default/files/2026-12/SR-FINRA-2026-030.pdf": "fc4730b875afc1b3d9123412b624f7201dccd6686c0459ae9572ca34a909965e"
+      }
+    }
+  }
+}

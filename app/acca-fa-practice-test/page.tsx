@@ -18,7 +18,7 @@ const title = "ACCA FA Practice Test 2027 - Free Financial Accounting Questions"
 const metaDescription =
   "Free ACCA Financial Accounting (FA) practice: 200 original objective test questions on the 2026-27 syllabus with IFRS 18 formats, four 50-question tests and every calculation explained.";
 const description =
-  "Free practice for ACCA's Applied Knowledge exam Financial Accounting (FA), also sat as FFA in the Foundations in Accountancy: 200 original Section A style objective test questions on every area of the syllabus, which ACCA carries unchanged into September 2026 to August 2027. Four 50-question tests across the syllabus, and seven training sets covering the regulatory framework and concepts, double entry and sales tax, inventories, non-current assets and depreciation, accruals and receivables, provisions and share capital, reconciliations, the trial balance and suspense accounts, financial statements and cash flows under IFRS 18, consolidation and ratios.";
+  "Free practice for ACCA's Applied Knowledge exam Financial Accounting (FA), also sat as FFA in the Foundations in Accountancy: 200 original Section A style objective test questions on every area of the syllabus, which ACCA carries unchanged into September 2026 to June 2027. Four 50-question tests across the syllabus, and seven training sets covering the regulatory framework and concepts, double entry and sales tax, inventories, non-current assets and depreciation, accruals and receivables, provisions and share capital, reconciliations, the trial balance and suspense accounts, financial statements and cash flows under IFRS 18, consolidation and ratios.";
 
 export const metadata: Metadata = {
   title,
@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "Has the FA syllabus changed for 2026-27?",
-    a: "ACCA lists no change to the Financial Accounting syllabus for September 2026 to August 2027. The last changes came in September 2025, when IFRS 18 Presentation and Disclosure in Financial Statements replaced IAS 1: statements are now laid out in operating, investing and financing categories, with operating profit and profit before financing and income taxes as subtotals. Tigertest's questions use those IFRS 18 terms.",
+    a: "ACCA made no change to the Financial Accounting syllabus for September 2026 to June 2027. The new K1 Financial Accounting exam starts in July 2027, so check ACCA's transition guidance if you plan to sit later. The last changes came in September 2025, when IFRS 18 Presentation and Disclosure in Financial Statements replaced IAS 1: statements are now laid out in operating, investing and financing categories, with operating profit and profit before financing and income taxes as subtotals. Tigertest's questions use those IFRS 18 terms.",
   },
   {
     q: "Does this practice test include Section B multi-task questions?",

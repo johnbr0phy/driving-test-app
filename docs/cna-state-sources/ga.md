@@ -39,3 +39,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Georgia bank: the 10 Georgia items cover those areas from Georgia law instead.
 - CNA-BNS-023 (check a restrained resident every 15 minutes, release every 2 hours) is stricter than the Georgia minimum in rule 111-8-50-.09(e) (monitor at least every hour, release every two hours). It does not contradict Georgia law, but leave it out of the Georgia bank so it does not sit beside GALAW-002. CNA-BNS-022 and CNA-BNS-024 (a restraint needs an order) agree with rule 111-8-50-.09. Care skills are not changed by Georgia law.
+
+## Official recheck for 2027
+
+- 2027-01-01: Credentia Georgia handbook, https://kb-ga.credentia.com/en/article/exam-overview. 70 MC (10 pretest), 5 skills, 3 attempts, renewal 8 hours per 24 months, no fee. Conclusion: unchanged. DCH background check PDF returned 403.

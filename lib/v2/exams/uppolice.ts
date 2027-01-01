@@ -8,10 +8,10 @@ import { percentScale, overallPercent } from "../scales";
 // 2026, offline). Pattern, per the board's notices as summarised by exam guides
 // (checked 2026-10-31): 150 objective questions, 300 marks (2 each), 2 hours,
 // four subjects: General Knowledge 38, General Hindi 37, Numerical and Mental
-// Ability 38, Mental Aptitude, IQ and Reasoning 37. Negative marking is not
-// confirmed from the board's notice: guides variously report 0.5 mark off per
-// wrong answer, 0.25, or none (checked 2026-11-01), so the copy says "check
-// your notice" and the app scores percent correct. Modelled at two thirds length and the real
+// Ability 38, Mental Aptitude, IQ and Reasoning 37. The 38/37/38/37 split is
+// from guides only. The board's notice PRPB-B-18/2026 (10 December 2026, read
+// 2027-01-01) gives no split, mentions no negative marking and sets minimum
+// marks of 30/25/20 percent, so the app scores percent correct. Modelled at two thirds length and the real
 // pace (0.8 minute a question): 100 questions in 80 minutes, 25 per subject,
 // grouped in the paper's order. General Hindi items are written in Hindi, as on
 // the real paper, with English explanations. GK is static facts only (India,
@@ -75,7 +75,7 @@ export const UPPOLICE: ExamV2Config = {
       "Review your answers after each practice test.",
       "Use your results to pick a topic to review.",
     ],
-    sourceLine: "Original practice questions on the UP Police Constable written exam syllabus (UPPRPB constable recruitment, Advt. 07/2025). Not affiliated with or endorsed by the Uttar Pradesh Police Recruitment and Promotion Board or Uttar Pradesh Police.",
-    scoreNote: "Percent correct, with no negative marking. The real written exam has 150 questions worth 2 marks each in 2 hours; these mock tests have 100 at the same pace. Guides disagree on negative marking for the latest recruitment: most report 0.5 mark off for each wrong answer, some 0.25, some none. Even at 0.5 off against 2 marks for a right one, a blind guess among four options still gains a little on average (+0.125 mark), and ruling out one option makes it clearly worth taking. Check the rule in your own notification. Shortlisting for document verification and the physical tests goes by written exam marks, so aim well above any minimum.",
+    sourceLine: "Original practice questions on the UP Police Constable written exam syllabus (UPPRPB constable notice of 10 December 2026). Not affiliated with or endorsed by the Uttar Pradesh Police Recruitment and Promotion Board or Uttar Pradesh Police.",
+    scoreNote: "Percent correct, with no negative marking. The real written exam has 150 questions worth 2 marks each in 2 hours; these mock tests have 100 at the same pace. The board's December 2026 notice mentions no deduction for wrong answers, though some guides report one, so check your admit card. It sets minimum marks of 30% for unreserved candidates, 25% for EWS and OBC, and 20% for SC and ST. Shortlisting for document verification and the physical tests goes by written exam marks, so aim well above any minimum.",
   },
 };

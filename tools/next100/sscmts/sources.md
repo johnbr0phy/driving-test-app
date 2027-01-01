@@ -43,3 +43,7 @@ Every question is original. No item is copied from SSC previous-year papers or o
 against the ssccgl, rrbntpc, ibpspo and ctet banks, and on review (1 November 2026) against every batch-1 bank
 (rrbgroupd, sscgd, sscchsl, uppolice, ibpsclerk, jnvst, jambeng, appsych, pakistan driving), and rewritten where they tested the same fact with the same numbers.
 Rupee amounts and Indian names in word problems; Indian English spelling.
+
+## Official recheck for 2027
+
+- 

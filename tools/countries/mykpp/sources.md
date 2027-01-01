@@ -79,3 +79,7 @@ app item was copied. Signs are described in words (no images). Checked 2026-10-3
 - SGN-013: the plate that ends a limit reads TAMAT (RP 9a ii), not HABIS.
 - SGN-026: the no overtaking sign (RP 15) has two black cars crossed by a red bar, not a red car beside a black one.
 - SGN-014: WD 15 is "children crossing", so the key now says that. SGN-031 uses 8 t and SGN-032 uses 3.5 m, as in their pictures.
+
+## Official recheck for 2027
+
+- JPJ, KPP Gabungan FAQ (updated 31 July 2025), https://www.jpj.gov.my/wp-content/uploads/2025/10/FAQ-KPP-GABUNGAN-NEW.pdf, fetched 2027-01-01: car 50 questions, 45 min, 42/50; combined 70 questions, 75 min, 56/70; class D from 17. Unchanged.

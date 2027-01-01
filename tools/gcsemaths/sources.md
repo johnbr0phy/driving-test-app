@@ -22,3 +22,7 @@ below.
 - Grade boundary figures are secondary summaries apart from the Pearson PDF
   URL; they are only used as a rough guide with a "varies by board and year"
   caveat.
+
+## Official recheck for 2027
+
+- AQA, specification 8300 (at a glance and subject content), formulae sheets for 2027 and 2028 onwards and maths reform pages, fetched 2027-01-01: three papers, 1 hour 30 minutes, 80 marks; Foundation weights 25, 20, 25, 15, 15; sheets continue; only paper design changes from summer 2027.

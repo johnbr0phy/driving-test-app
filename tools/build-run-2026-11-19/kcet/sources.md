@@ -60,3 +60,7 @@ The Department of Pre-University Education site (pue.karnataka.gov.in) did not l
 - Biology (PCB stream) is not modelled; the landing says so.
 - KCET 2027 dates and bulletin had not been published by 2026-11-19; the landing gives no 2027 dates.
 - No cut-offs, fees, ranks or seat matrix.
+
+## Official recheck for 2027
+
+- 

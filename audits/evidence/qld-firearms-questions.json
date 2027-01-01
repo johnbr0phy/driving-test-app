@@ -1,0 +1,149 @@
+{
+  "bank": "data/qld-firearms-questions.json",
+  "sources": "tools/next100/aufirearmsqld/sources.md",
+  "items": {
+    "AUFAQLD-STO-002": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "For weapons outside D, H and R the container is solid steel or solid timber, so glass fails",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131",
+          "edition": "Weapons Regulation 2016, current reprint, read 2027-01-01",
+          "locator": "s 94(5)(b)(i)",
+          "quote": "be a rigid structure made of solid steel or solid timber"
+        },
+        {
+          "claim": "The 2026 Act removes solid timber",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004",
+          "edition": "Act No. 4 of 2026, as made, read 2027-01-01",
+          "locator": "s 115",
+          "quote": "Section 94(5)(b)(i), ‘or solid timber’— omit."
+        },
+        {
+          "claim": "Commencement by proclamation applies to the listed provisions",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004",
+          "edition": "Act No. 4 of 2026, as made, read 2027-01-01",
+          "locator": "s 2",
+          "quote": "The following provisions commence on a day to be fixed by proclamation"
+        },
+        {
+          "claim": "Part 8, which holds s 115, is in that list; the current reprint still allows timber",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004",
+          "edition": "Act No. 4 of 2026, as made, read 2027-01-01",
+          "locator": "s 2(p)",
+          "quote": "(o)section 112(1) and (3); (p)part 8; (q)schedule 1"
+        },
+        {
+          "claim": "Aluminium and alloys are not compliant",
+          "url": "https://www.police.qld.gov.au/sites/default/files/2026-04/Firearms%20Storage%20BROCHURE_2026_07_04.pdf",
+          "edition": "QPS brochure, April 2026, read 2027-01-01",
+          "locator": "Category A, B and C storage",
+          "quote": "The container must be either steel (aluminium/alloys are not compliant) or solid timber."
+        },
+        {
+          "claim": "Chipboard, particle board, MDF and plasterboard are not acceptable",
+          "url": "https://www.police.qld.gov.au/sites/default/files/2026-04/Firearms%20Storage%20BROCHURE_2026_07_04.pdf",
+          "edition": "QPS brochure, April 2026, read 2027-01-01",
+          "locator": "Category A, B and C storage",
+          "quote": "whilst the use of chipboard, particle board, MDF or plaster board are not."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1163ebde65ce38c9f71ebae3c737ee99b60bf4836f7b7373b69d82481e88b1df",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Section 94(5)(b) accepts solid steel, or solid timber until Part 8 of Act 4 of 2026 is proclaimed, and the current text still has timber. The QPS brochure rejects aluminium, alloys, chipboard and MDF, and glass or acrylic is neither steel nor timber.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131": "0a27d6df7b521b5121c0704898d75df176597d8fd6e92d83e7a48de287e382cc",
+        "https://www.legislation.qld.gov.au/view/whole/html/asmade/act-2026-004": "c61b9c00c0e63cff1fe5838a7e8e25222814b103161e977c3dcba6bcfbb92203",
+        "https://www.police.qld.gov.au/sites/default/files/2026-04/Firearms%20Storage%20BROCHURE_2026_07_04.pdf": "1f1db4478045cfe408596695588a7808e531c658fdc34ffb32f116696174b217"
+      }
+    },
+    "AUFAQLD-STO-003": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Category D, H and R: rigid solid steel, bolted to the frame or floor of a permanent building; timber and free-standing fail",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131",
+          "edition": "Weapons Regulation 2016, current reprint, read 2027-01-01",
+          "locator": "s 94(5)(a)",
+          "quote": "for a category D, H or R weapon—be a rigid structure made of solid steel and be bolted to the frame or floor of a permanent building"
+        },
+        {
+          "claim": "Timber appears only in the rule for other weapons",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131",
+          "edition": "Weapons Regulation 2016, current reprint, read 2027-01-01",
+          "locator": "s 94(5)(b)",
+          "quote": "for any other weapon— (i)be a rigid structure made of solid steel or solid timber"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "18dec6baf9d816dae68328a65add1ffa00a8b85786349390ee7b8326f9fdceb0",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Section 94(5)(a) requires a rigid solid steel structure bolted to the frame or floor of a permanent building for D, H and R. Timber fails on material, free-standing fails on bolting, and any locked material fails both.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131": "0a27d6df7b521b5121c0704898d75df176597d8fd6e92d83e7a48de287e382cc"
+      }
+    },
+    "AUFAQLD-STO-012": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Particle board and similar are ruled out",
+          "url": "https://www.police.qld.gov.au/sites/default/files/2026-04/Firearms%20Storage%20BROCHURE_2026_07_04.pdf",
+          "edition": "QPS brochure, April 2026, read 2027-01-01",
+          "locator": "Category A, B and C storage",
+          "quote": "whilst the use of chipboard, particle board, MDF or plaster board are not."
+        },
+        {
+          "claim": "Under 150 kg must be fixed",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131",
+          "edition": "Weapons Regulation 2016, current reprint, read 2027-01-01",
+          "locator": "s 94(5)(b)(ii)",
+          "quote": "if the container weighs less than 150kg—be securely fixed to the frame or floor of a permanent building"
+        },
+        {
+          "claim": "Lock types",
+          "url": "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131",
+          "edition": "Weapons Regulation 2016, current reprint, read 2027-01-01",
+          "locator": "s 94(6)(a)",
+          "quote": "have a sturdy combination lock, keyed lock or keyed padlock"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f506a4ea50136029e9dfad955cfaf308c6ee8da15b0446d7946b6dee0f110e85",
+        "reviewer": "source-reader-2027-world",
+        "reason": "The brochure says particle board is not acceptable, and a lock does not change the material. The other three are solid steel and either fixed or over 150 kg, which matches section 94(5)(b). Keyed and combination locks are both allowed by 94(6).",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.police.qld.gov.au/sites/default/files/2026-04/Firearms%20Storage%20BROCHURE_2026_07_04.pdf": "1f1db4478045cfe408596695588a7808e531c658fdc34ffb32f116696174b217",
+        "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/sl-2016-0131": "0a27d6df7b521b5121c0704898d75df176597d8fd6e92d83e7a48de287e382cc"
+      }
+    }
+  }
+}

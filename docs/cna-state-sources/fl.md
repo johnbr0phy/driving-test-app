@@ -36,3 +36,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 - The national bank's client rights and legal and ethical items are left out of the Florida bank: the 7 Florida items cover those areas from Florida law instead.
 - The reused national items that touch Florida law agree with it: CNA-BNS-024 (side rails that keep a resident in bed are a restraint and need an order) with s. 400.022(1)(o); CNA-EMH-018 (honor a refused shower, offer again and tell the nurse) with s. 400.022(1)(k). The rest are care skills (infection control, vital signs, positioning, nutrition, communication) that Florida law does not change.
+
+## Official recheck for 2027
+
+- 2027-01-01: Prometric Florida CNA Candidate Information Bulletin (Rev. 11012025), https://www.prometric.com/files/Nurse-Aide/FL-CNA-CIB.pdf. 60 MC, 90 min, weights 20/22/20/24/14, 3 attempts. F.S. 464.203 and 400.211 also read. Conclusion: unchanged.

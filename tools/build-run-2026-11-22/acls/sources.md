@@ -146,3 +146,7 @@ Written against `cpr` (lay and BLS CPR, first aid), `paramedic`, `emt` and `ccrn
 here are the health care professional points ACLS reviews (pulse and breathing check together,
 30:2 before an advanced airway, 1 breath every 6 s with one, capnography); no first aid, no
 infant CPR, no lay choking steps beyond the 2025 adult FBAO change.
+
+## Official recheck for 2027
+
+- American Heart Association, 2025 ACLS Product and Course Orientation, https://www.heart.org/-/media/4700782A8F784D86BC7B41D5A2016E2F.pdf, read 2027-01-01: exam minimum 84%, precourse self-assessment at least 70%, proctored, HeartCode cognitive assessment online. Also read the ACLS Provider Manual change notice updated August 11, 2026 and the 2025 adult cardiac arrest, tachyarrhythmia and post-cardiac arrest algorithms on cpr.heart.org: doses, energies and targets match the bank. No change.

@@ -29,3 +29,7 @@ statistics per paper (15/30/20/20/15%). All items are original; no board or past
 
 Validate: python3 -I tools/gcsehigher/build.py && python3 -I tools/validate_v2_bank.py gcsehigher \
   '{"1": {"p1": {"1": 20}, "p2": {"1": 20}, "p3": {"1": 20}}, "2": {"p1": {"1": 20}, "p2": {"1": 20}, "p3": {"1": 20}}}'
+
+## Official recheck for 2027
+
+- AQA, 2027 Higher tier formulae sheet, sheet arrangements for 2027 and 2028 onwards, specification 8300 (at a glance and subject content) and maths reform pages, fetched 2027-01-01: the sheet prints the quadratic formula, sine and cosine rules, triangle area using sine, compound interest and probability rules; three papers, 1 hour 30 minutes, 80 marks; weights 15, 30, 20, 20, 15. Repair 2027-01-01: Corrected which formulae are printed on the sheet given with every 2027 paper.

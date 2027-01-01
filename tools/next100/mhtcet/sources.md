@@ -69,3 +69,7 @@ Checked 1 November 2026.
   8 inorganic, 8 organic; Mathematics 12 algebra, trigonometry, vectors and geometry, 13 calculus and probability.
 - Score: percent of marks, each section worth half (each real paper is 100 of 200 marks). No negative marking,
   as on the real exam. The CET Cell's percentiles are not estimated.
+
+## Official recheck for 2027
+
+- State CET Cell Maharashtra, CET Syllabus and its Marking Scheme, MHT-CET 2027, https://cet.maharashtra.gov.in/wp-content/uploads/2026/11/Cet_2027_28.pdf, fetched 2027-01-01: Maths 50 x 2, Physics 50, Chemistry 50, 100 marks and 90 minutes per paper, 20/80 Std XI/XII, no negative marking. Site moved from cetcell.mahacet.org to cet.maharashtra.gov.in. Unchanged.

@@ -5,26 +5,24 @@
 | Fact | Value | Source |
 |---|---|---|
 | Regulator | Utah Insurance Department, Producer Licensing | https://insurance.utah.gov/licensees/producers/exam/ |
-| Vendor | Prometric through December 28, 2026. Book with PSI from December 21, 2026 for exams on or after January 4, 2027. | https://insurance.utah.gov/licensees/producers/exam/ (vendor update checked 2026-12-26) |
-| Exams | Producer's Combined Property and Casualty (17-04); Property (17-22), Casualty (17-23) and Personal Lines (17-20) are also offered | Prometric Utah Licensing Information Bulletin, effective September 25, 2025: https://www.prometric.com/files/ut-insurance/Utah-LIB.pdf |
-| Items and time | 17-04: 150 questions, 2.5 hours; each exam may include 5 unscored experimental questions | Same bulletin, exam outline and scoring section |
-| State law in the outline | Section 1 Insurance Regulation 11%, plus lines 3.4 Utah laws and required provisions, 9.5 rating organizations and 10.3 surplus lines | Same bulletin, 17-04 outline (effective January 1, 2020) |
-| Pass mark | 70% or higher on the examination | Prometric Utah insurance exam FAQ: https://prometric.com/media/2543/download |
-| Retakes | Re-register and pay again after a failure; wait at least 24 hours before rebooking | https://insurance.utah.gov/licensees/producers/exam/; Prometric FAQ |
+| Vendor | PSI, at test centers or online with a live remote proctor, from January 4, 2027. Prometric testing ended December 28, 2026. | PSI Utah Candidate Information Bulletin, January 1, 2027: https://test-takers.psiexams.com/api/content/bulletin/12940 |
+| Exams | Producer's Combined Property and Casualty; Property, Casualty and Personal Lines are also offered | PSI Utah Candidate Information Bulletin, January 1, 2027: https://test-takers.psiexams.com/api/content/bulletin/12940 |
+| Items and time | 150 questions, 2.5 hours; one to ten unscored experimental questions may be added | PSI Utah Candidate Information Bulletin, January 1, 2027: https://test-takers.psiexams.com/api/content/bulletin/12940 |
+| State law in the outline | Insurance Regulation (Utah law) 17% and Federal Laws and Regulations 2% | PSI outline linked from the same bulletin: https://test-takers.psiexams.com/api/content/bulletin/12940 |
+| Pass mark | 70% or higher on the examination | PSI Utah Candidate Information Bulletin, January 1, 2027: https://test-takers.psiexams.com/api/content/bulletin/12940 |
+| Retakes | Pay again after a failure. A new exam cannot be booked on the same day | PSI Utah Candidate Information Bulletin, January 1, 2027: https://test-takers.psiexams.com/api/content/bulletin/12940 |
 | Score validity | Apply for the license within 90 days of passing, or retake the exam | Bulletin; UID licensee FAQ: https://insurance.utah.gov/licensees/faq |
 | Prelicensing | Utah has no prelicensing education requirement | https://insurance.utah.gov/licensees/producers/exam/ |
 | Continuing education | 24 hours each two-year period, 3 of them ethics, at least half classroom hours | Utah Code 31A-23a-202: https://le.utah.gov/xcode/Title31A/Chapter23A/C31A-23a_1800010118000101.pdf |
 
-## Vendor change (read before relying on this form)
-The Utah Insurance Department's exam page says Prometric ends Utah insurance exams after December 31, 2026 (last test day Monday, December 28; blackout December 29 to 31) and PSI Services LLC starts testing in the first week of January 2027, with exam information to be updated by mid-December. No PSI Utah candidate bulletin or content outline could be found on December 12, 2026. This form models the current Prometric outline. Utah law items do not depend on the vendor, but the item count, outline weights and general to state split should be checked against the PSI outline once it is published.
+## Vendor change (done 2027-01-01)
+PSI replaced Prometric: first exams January 4, 2027. Its Utah bulletin (https://test-takers.psiexams.com/api/content/bulletin/12940) and the outline it links were read on 2027-01-01. The form below follows that outline; the Prometric Series 17-04 weights are no longer used.
 
-### Outline (17-04, 150 questions, effective January 1, 2020)
-1 Insurance regulation 11% (1.1 licensing, 1.2 state regulation, 1.3 federal regulation); 2 General insurance 10%; 3 Property and casualty basics 12% (3.4 Utah laws, regulations and required provisions); 4 Dwelling policy 4%; 5 Homeowners 12%; 6 Auto 13% (6.1 laws, 6.2 personal auto, 6.3 commercial auto); 7 Commercial package policy 11%; 8 Businessowners 8%; 9 Workers' compensation 11% (9.5 rating organization, 31A-19a-301 to 309); 10 Other coverages and options 8% (10.3 surplus lines, 31A-15-103).
+### PSI outline (150 questions, 2.5 hours)
+Insurance Regulation 17%, Federal Laws 2%, General 10%, P&C Basics 21%, Dwelling 3%, Homeowners 10%, Personal Auto 10%, Commercial Auto 6%, Commercial Property 6%, General Liability 6%, Workers' Compensation 3%, BOP 3%, Other 3%.
 
 ## Chosen form
-150 items, the listed question count (whether the 5 experimental questions are inside it is not stated). Pass 70%. Utah offers a combined property and casualty exam, so no combining was needed. The outline is integrated with no general and state split; the state portion is section 1 (11%, about 17 items) plus the Utah-specific lines (3.4, 9.5, 10.3) and the state-law parts of 6.1 auto laws and 9.1 workers' compensation laws: **126 national + 24 Utah**. Unscored experimental items are not modeled.
-
-National picks start from the Virginia (Prometric) selection and follow the Utah weights (homeowners and dwelling 16%, auto 13%, commercial package and businessowners 19%, workers' compensation 11%). Utah items: licensing, gifts, penalties, examinations, rate filing and guaranty association 11; cancellation, nonrenewal, binder and misrepresentation 5; auto limits, PIP and uninsured motorist rejection 4; workers' compensation 3; surplus lines 1.
+150 items, 70% to pass: **111 national + 39 Utah**. On 2027-01-01, 15 Utah insurance regulation items were added from the code sections the PSI outline cites (26 regulation items, 17% of 150), and national picks were moved from topics PSI weighs less to the basics it weighs more. Unscored experimental items are not modeled.
 
 ## Law sources
 Access note: this session's network policy refused direct downloads (HTTP 403 at the proxy) from le.utah.gov, insurance.utah.gov, prometric.com, adminrules.utah.gov and law.cornell.edu, so the curl and pdftotext check could not be run. Every source was read instead through the web fetch tool, which returns a summary with short exact quotes from the page or PDF; some answers came from the tool's stored copy of the same official URL (retrieved between September 14 and December 11, 2026). The fetched text is the documents' own content (section text, exam tables, outline items), not a challenge page.
@@ -64,6 +62,21 @@ Regulator publications: Utah Insurance Department exam page (https://insurance.u
 | PCUT-UTWC-002 | Utah Code 34A-2-205 |
 | PCUT-UTWC-003 | Utah Code 34A-2-211 |
 | PCUT-UTSL-001 | Utah Code 31A-15-103(3)(b), (8)(c) |
+| PCUT-UTLIC-007 | Utah Code 31A-23a-107(4) |
+| PCUT-UTLIC-008 | Utah Code 31A-23a-111(5)(a)(ii) |
+| PCUT-UTLIC-009 | Utah Code 31A-23a-112(2), (4) |
+| PCUT-UTLIC-010 | Utah Code 31A-23a-108(2) |
+| PCUT-UTLIC-011 | Utah Code 31A-23a-203(1) |
+| PCUT-UTLIC-012 | Utah Code 31A-23a-203(3) |
+| PCUT-UTLIC-013 | Utah Code 31A-23a-109(2) |
+| PCUT-UTREG-005 | Utah Code 31A-23a-409(1)(b) |
+| PCUT-UTREG-006 | Utah Code 31A-23a-409(4) |
+| PCUT-UTREG-007 | Utah Code 31A-23a-502(2) |
+| PCUT-UTREG-008 | Utah Code 31A-23a-504(2)(b) |
+| PCUT-UTREG-009 | Utah Code 31A-23a-103(3) |
+| PCUT-UTREG-010 | Utah Code 31A-23a-412(2), (3) |
+| PCUT-UTREG-011 | Utah Code 31A-21-201(3)(b) |
+| PCUT-UTREG-012 | Utah Code 31A-26-303(2)(c) |
 
 ## National exclusions and overrides
 Excluded:
@@ -72,7 +85,7 @@ Excluded:
 - PC-AUTO-030: ISO PAP cancellation grounds after 60 days. Utah Code 31A-21-303(2) adds substantial change in the risk and breach of contractual duties, so the item invites a wrong reading in Utah; the Utah rule is tested by PCUT-UTCAN-002.
 - PC-OTH-014: FAIR plans; not on the Utah outline, and no Utah FAIR plan statute was read.
 
-Not picked only to fit the outline weights (no conflict found): PC-GEN-014, PC-GEN-015, PC-GEN-022, PC-GEN-023, PC-GEN-027, PC-POL-004, PC-POL-006, PC-POL-008, PC-POL-010, PC-POL-013, PC-POL-015, PC-POL-017, PC-POL-019, PC-POL-020, PC-POL-021, PC-POL-022, PC-POL-025, PC-POL-026, PC-POL-027, PC-POL-028, PC-HO-004, PC-HO-009, PC-HO-011, PC-HO-014, PC-HO-016, PC-HO-024, PC-HO-029, PC-HO-030, PC-HO-031, PC-HO-032, PC-HO-033, PC-HO-035, PC-AUTO-002, PC-AUTO-003, PC-AUTO-007, PC-AUTO-009, PC-AUTO-011, PC-AUTO-013, PC-AUTO-014, PC-AUTO-016, PC-AUTO-018, PC-AUTO-022, PC-AUTO-023, PC-AUTO-025, PC-AUTO-027, PC-AUTO-029, PC-AUTO-031, PC-AUTO-032, PC-AUTO-034, PC-AUTO-035, PC-AUTO-036, PC-COM-005, PC-COM-014, PC-COM-017, PC-COM-018, PC-COM-020, PC-COM-023, PC-COM-028, PC-COM-031, PC-LIA-004, PC-LIA-008, PC-LIA-011, PC-LIA-014, PC-LIA-018, PC-LIA-022, PC-OTH-004, PC-OTH-011, PC-OTH-012, PC-OTH-013, PC-OTH-015.
+Other national items not in the form were left out only to fit the outline weights (the list is whatever `tools/pnc/states/ut.json` does not use).
 
 Overrides: none.
 
@@ -97,3 +110,7 @@ PC-GEN-028 (a binder gives temporary coverage until the policy is issued) matche
 | pcLiability | 18 | 3 | 21 |
 | pcOther | 10 | 1 | 11 |
 | Total | 126 | 24 | 150 |
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Moved to the new PSI outline that applies from January 4 2027: 15 Utah insurance law questions added, and the topic mix, exam company, unscored question count and retake rule updated. Source: PSI Utah bulletin dated January 1 2027 and its producer outlines.

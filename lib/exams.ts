@@ -1040,25 +1040,25 @@ const cna: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // NNAAP outline: Physical Care 61% (ADL 14, basic nursing 39, restorative 8),
-  // Psychosocial 13% (emotional 11, spiritual/cultural 2), Role 26%
-  // (communication 8, rights 7, legal/ethical 3, team 8).
+  // NNAAP 2024 outline: Physical Care 64% (ADL 22, basic nursing 35, self-care 7),
+  // Psychosocial 10% (mental health 8, spiritual/cultural 2), Role 26%
+  // (communication 7, rights 8, legal/ethical 5, team 6).
   blueprint: {
-    activitiesDailyLiving: 8,
-    basicNursingSkills: 19,
-    restorativeSkills: 4,
-    emotionalMentalHealth: 5,
+    activitiesDailyLiving: 11,
+    basicNursingSkills: 18,
+    restorativeSkills: 3,
+    emotionalMentalHealth: 4,
     spiritualCultural: 1,
-    communication: 4,
+    communication: 3,
     clientRights: 4,
-    legalEthical: 1,
-    healthCareTeam: 4,
+    legalEthical: 3,
+    healthCareTeam: 3,
   },
   trainingSets: [
-    { setNumber: 1, id: 1101, name: "Daily Living & Restorative Skills", categories: ["activitiesDailyLiving","restorativeSkills"], size: 48, weightLabel: "12 of 50 test questions" },
-    { setNumber: 2, id: 1102, name: "Basic Nursing Skills", categories: ["basicNursingSkills"], size: 76, weightLabel: "19 of 50 test questions", partNames: ["Infection Control, Safety & Emergencies", "Vital Signs, Observation & Care Procedures"] },
-    { setNumber: 3, id: 1103, name: "Psychosocial Care & Communication", categories: ["emotionalMentalHealth","spiritualCultural","communication"], size: 40, weightLabel: "10 of 50 test questions" },
-    { setNumber: 4, id: 1104, name: "Client Rights, Ethics & Teamwork", categories: ["clientRights","legalEthical","healthCareTeam"], size: 36, weightLabel: "9 of 50 test questions" },
+    { setNumber: 1, id: 1101, name: "Daily Living & Restorative Skills", categories: ["activitiesDailyLiving","restorativeSkills"], size: 56, weightLabel: "14 of 50 test questions" },
+    { setNumber: 2, id: 1102, name: "Basic Nursing Skills", categories: ["basicNursingSkills"], size: 72, weightLabel: "18 of 50 test questions", partNames: ["Infection Control, Safety & Emergencies", "Vital Signs, Observation & Care Procedures"] },
+    { setNumber: 3, id: 1103, name: "Psychosocial Care & Communication", categories: ["emotionalMentalHealth","spiritualCultural","communication"], size: 32, weightLabel: "8 of 50 test questions" },
+    { setNumber: 4, id: 1104, name: "Client Rights, Ethics & Teamwork", categories: ["clientRights","legalEthical","healthCareTeam"], size: 40, weightLabel: "10 of 50 test questions" },
   ],
   categoryLabels: {
     activitiesDailyLiving: "Activities of Daily Living",
@@ -1476,11 +1476,10 @@ const cnor: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // CCI CNOR Candidate Handbook (updated 05/2026) and Task & Knowledge Statements (12/2023),
-  // checked November 2026: 200 questions (185 scored) in 3 h 45 min; 1 Assessment 15%,
-  // 2 Plan of Care 8%, 3a Patient Care and Safety 25%, 3b Personnel, Services and Materials 9%,
-  // 4 Communication and Documentation 11%, 5 Infection Prevention and Control 16%,
-  // 6 Emergency Situations 10%, 7 Professional Accountabilities 6%. Scaled to 50: 7/4/13/4/6/8/5/3.
+  // CCI CNOR Candidate Handbook and Task & Knowledge Statements in use since January 2027, read
+  // 2027-01-01: 200 questions (185 scored) in 3 h 45 min; 1 Plan of Care 23% (11 here: assessment 7,
+  // plan 4), 2 Intraoperative Care and Safety 26% (13), 3 Management 13% (7: personnel 4,
+  // accountabilities 3), 4 Communication 11% (6), 5 Infection Prevention 18% (8), 6 Emergencies 9% (5).
   // CCI reports a scaled score (200 to 800, 620 to pass), not a percent; 70% is a readiness line.
   blueprint: {
     cnorAssess: 7,
@@ -1751,7 +1750,7 @@ const foodmgr: ExamConfig = {
   passPct: 70,
   // Certified Food Protection Manager exams (ServSafe Manager, NRFSP,
   // Prometric, StateFoodSafety and other ANAB-CFP accredited programs) on the
-  // FDA Food Code. Typical exam: 80 scored items, 2 hours, 75% to pass.
+  // FDA Food Code. ServSafe Manager: 90 questions, 80 scored, 70% to pass (56 of 80).
   blueprint: {
     foodborneContamination: 8,
     flowOfFood: 12,
@@ -1851,7 +1850,7 @@ const realestate: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Study your state's law, then schedule your exam.",
     ],
-    sourceLine: "Weighted to the Pearson VUE national salesperson outline (2025), which matches PSI's. Your state portion is separate.",
+    sourceLine: "Weighted to the Pearson VUE national salesperson outline (2025). PSI weighs some topics differently. Your state portion is separate.",
     analyticsKey: "realestate",
   },
 };
@@ -9710,7 +9709,7 @@ const cpatcp: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your TCP section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 TCP blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's four areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpatcp",
   },
 };
@@ -10389,7 +10388,7 @@ const cpaisc: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your ISC section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 ISC blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpaisc",
   },
 };
@@ -10475,7 +10474,7 @@ const cpabar: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your BAR section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 BAR blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's three areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpabar",
   },
 };
@@ -18251,7 +18250,7 @@ const huhorgasz: ExamConfig = {
       "Nézd át a hibáidat, és ismételd meg a próbavizsgát, amelyik még nem sikerült.",
       "Minden témakört és próbavizsgát teljesítettél.",
     ],
-    sourceLine: "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2026 alapján. Nem a hivatalos vizsgakérdések.",
+    sourceLine: "Saját kérdések a MOHOSZ állami horgászvizsga-jegyzete, a 133/2013. VM rendelet és az Országos Horgászrend 2027 alapján. Nem a hivatalos vizsgakérdések.",
     analyticsKey: "huhorgasz",
   },
 };
@@ -22004,7 +22003,7 @@ const accalw: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Book your ACCA LW exam.",
     ],
-    sourceLine: "Based on ACCA's LW Global syllabus and study guide for September 2026 to August 2027, the CISG, UNCITRAL texts and UK company legislation. Original questions; not affiliated with ACCA.",
+    sourceLine: "Based on ACCA's LW Global syllabus and study guide for September 2026 to June 2027, the CISG, UNCITRAL texts and UK company legislation. Original questions; not affiliated with ACCA.",
     analyticsKey: "accalw",
   },
 };
@@ -37637,7 +37636,7 @@ const betoelating: ExamConfig = {
       "Herhaal je fouten en test jezelf opnieuw.",
       "Alles groen. Je bent klaar voor het toelatingsexamen.",
     ],
-    sourceLine: "Volgens het leerstofoverzicht KIW 2026 van de Vlaamse overheid, stand november 2026. Eigen vragen, niet uit vroegere examens; 50 per proefexamen, zonder giscorrectie.",
+    sourceLine: "Volgens het leerstofoverzicht KIW 2027 van de Vlaamse overheid, stand januari 2027. Eigen vragen, niet uit vroegere examens; 50 per proefexamen, zonder giscorrectie.",
     analyticsKey: "betoelating",
   },
 };
@@ -38602,7 +38601,7 @@ const fitheory: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act and Traficom's theory test rules. Original questions in English; 50 per test, 86% is Tigertest's target.",
     analyticsKey: "fitheory",
@@ -38677,7 +38676,7 @@ const fimoto: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act and Traficom's theory test and licence rules. Original questions in English; 50 per test, 86% is Tigertest's target.",
     analyticsKey: "fimoto",
@@ -38750,7 +38749,7 @@ const fitruck: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act, the EU driving time and tachograph rules and Traficom's theory test topics. Original questions in English; 50 per test, 80% is Tigertest's target. Not affiliated with Traficom.",
     analyticsKey: "fitruck",
@@ -41058,8 +41057,8 @@ const esvigilante: ExamConfig = {
     fullName: "Spanish private security guard (vigilante de seguridad) licence exam, knowledge test, in Spanish",
   },
   review: { es: "model" },
-  // Real exam (Resolución de 9 de enero de 2026, Secretaría de Estado de Seguridad, BOE 14 Jan
-  // 2026, BOE-A-2026-813; checked 2026-11-06): calls 01, 02 and 03/2026; cuestionario of 100
+  // Real exam (Resolución de 21 de diciembre de 2026, Secretaría de Estado de Seguridad, BOE 26 Dec
+  // 2026, BOE-A-2026-27301; checked 2027-01-01): calls 01, 02 and 03/2027; cuestionario of 100
   // questions, 3 alternatives, one valid, 50 minutes, on the Anexo III common programme;
   // [A - E/(n-1)] x 10/P with n = 3, 0 to 10, minimum 5; physical tests apto / no apto.
   // Categories follow Anexo III's four areas (jurídica split in five); the 4/8/5/8/3/5/9/8 split
@@ -41105,7 +41104,7 @@ const esvigilante: ExamConfig = {
       "Repasa tus fallos y vuelve a hacer el test.",
       "Todo en verde. A por la prueba de conocimientos.",
     ],
-    sourceLine: "Según el programa del anexo III de las bases de 2026 y la Ley 5/2014 de Seguridad Privada, vigentes en noviembre de 2026. Preguntas propias, no de exámenes oficiales; cuatro respuestas y sin la penalización de medio acierto por error.",
+    sourceLine: "Según el programa del anexo III de las bases de 2027 y la Ley 5/2014 de Seguridad Privada, vigentes en enero de 2027. Preguntas propias, no de exámenes oficiales; cuatro respuestas y sin la penalización de medio acierto por error.",
     analyticsKey: "esvigilante",
   },
 };
@@ -42340,7 +42339,7 @@ const cpafar: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit FAR.",
     ],
-    sourceLine: "Based on the AICPA's 2026 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 FAR blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpafar",
   },
 };
@@ -42413,7 +42412,7 @@ const cpareg: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Schedule your REG section.",
     ],
-    sourceLine: "Based on the AICPA's 2026 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
+    sourceLine: "Based on the AICPA's 2027 REG blueprint. Original multiple-choice questions; 50 per test, weighted like the real section's five areas, 75% target. Not affiliated with the AICPA or NASBA.",
     analyticsKey: "cpareg",
   },
 };
@@ -43690,10 +43689,10 @@ const ccaf: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // Claude Certified Architect: Foundations. Domain weights as study guides report them, checked
-  // 2026-11-06 (the official exam guide could not be read): agentic architecture 27%, Claude Code
+  // Claude Certified Architect: Foundations. Domain weights from Anthropic's exam guide version 1.2,
+  // read 2027-01-01: agentic architecture 27%, Claude Code
   // 20%, prompts and structured output 20%, tools and MCP 18%, context and reliability 15%, scaled
-  // to 50: 14/10/10/9/7. The real exam is reported as 60 scenario questions in 120 minutes with
+  // to 50: 14/10/10/9/7. The real exam has 60 scenario questions in 120 minutes with
   // 720/1000 to pass; 70% is a practice target, since a scaled score has no published percentage.
   blueprint: {
     ccafAgentic: 14,
@@ -44003,7 +44002,7 @@ const cpaaud: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Practice simulations, then sit AUD.",
     ],
-    sourceLine: "Based on the AICPA's 2026 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
+    sourceLine: "Based on the AICPA's 2027 AUD blueprint. Original multiple-choice questions; simulations not included. Not affiliated with the AICPA, NASBA or the PCAOB.",
     analyticsKey: "cpaaud",
   },
 };
@@ -45646,7 +45645,7 @@ const ukif1: ExamConfig = {
       "Finish the remaining topics and retake a test to check your progress.",
       "All steps complete. Revisit missed questions or retake a practice test.",
     ],
-    sourceLine: "Based on the CII IF1 syllabus for examinations in 2026. Each practice test is half the length of the official exam.",
+    sourceLine: "Based on the CII IF1 syllabus for examinations in 2027. Each practice test is half the length of the official exam.",
     analyticsKey: "ukif1",
   },
 };
@@ -48302,7 +48301,7 @@ const nzheavy: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Check the current test details with NZTA and book your Class 2 theory test.",
     ],
-    sourceLine: "Original questions written from New Zealand rules for heavy vehicle drivers (2026). 33 of 35 is the reported pass mark; check the real test's pass mark with NZTA. Not affiliated with NZTA Waka Kotahi.",
+    sourceLine: "Original questions written from New Zealand rules for heavy vehicle drivers (2026). NZTA's pass mark is 33 of 35. Not affiliated with NZTA Waka Kotahi.",
     analyticsKey: "nzheavy",
   },
 };

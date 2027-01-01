@@ -10,3 +10,7 @@ These four original national questions and their state versions were checked 202
 | LH-LIFE-001 | [West Virginia Code 33-6-2](https://code.wvlegislature.gov/33-6-2/), subsections (a) and (c), insurable interest when a policy on another person is made. The question stipulates continuing coverage and a valid beneficiary designation after divorce. |
 | LHFL-LIFE-001 | [Florida Statutes 627.404(1)](https://www.flsenate.gov/Laws/Statutes/2025/627.404) and [732.703(2)](https://www.flsenate.gov/Laws/Statutes/2025/732.703). The interest existed when the contract was made. The owner designated herself independently of the insured. |
 | LHTX-LIFE-001 | [Texas Family Code 9.301(a)](https://tcss.legis.texas.gov/resources/FA/pdf/FA.9.pdf) and [Texas Insurance Code 1103.051 and 1103.053](https://tcss.legis.texas.gov/resources/IN/pdf/IN.1103.pdf). The insured did not make the designation. Maria owned the policy at issue and retained it under the divorce decree. |
+
+## Official recheck for 2027
+
+- 

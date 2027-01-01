@@ -181,3 +181,11 @@ GKI app, past paper or provider material was opened or copied. Checked 2026-11-0
   same fact as NZHV-BRK-009 and close to BRK-005; now worn linings), HUGKI-HRS-024 (loading as
   working time, same as NZHV-WRK-007; now waiting known in advance as availability, Directive
   2002/15/EC art. 3(b)).
+
+## Official recheck for 2027
+
+- KAV (kav / vizsgakozpont.hu), GKI curriculum and exam requirements in force 5 November 2026, https://vizsgakozpont.hu/uploads/2026/dokumentumok/tantervi_es_vizsgakovetelmenyek_-_gki_2026.11.05.pdf, fetched 2027-01-01: 40 questions, 40 minutes, 40 points, at least 30, three subjects; case study 120 minutes, 100 points, 60 to pass; course 44, 66 or 35 hours. Format unchanged, edition replaced (ours cited 17 March 2025).
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now names the November 2026 curriculum and exam requirements. Source: https://vizsgakozpont.hu/uploads/2026/dokumentumok/tantervi_es_vizsgakovetelmenyek_-_gki_2026.11.05.pdf

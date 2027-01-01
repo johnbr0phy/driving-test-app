@@ -91,3 +91,7 @@ are not modelled.
   30 m), EMG-003 (vest), EMG-023 (wet road distance), SAU-007 (alcohol leaves only with time),
   SAU-008 (read the medicine leaflet). REG-011 (CAM validity, too close to a question about the
   qualification itself) replaced with licence category D vs D1.
+
+## Official recheck for 2027
+
+- IMT, Despacho n.º 26482/2009 in Diário da República 2.ª série no. 236 (https://files.dre.pt/gratuitos/2s/2009/12/2S236A0000S00.pdf), fetched 2027-01-01: 60 questions, 2 hours, equal weight, 60%, course finished less than two years before. gov.pt read the same day: valid five years, code 95. Regulation (EU) 2026/2704 amends Regulation 181/2011 from 23 October 2027: recheck PTCAM-PAS-010, PAS-011 and PAS-019 then. Unchanged today.

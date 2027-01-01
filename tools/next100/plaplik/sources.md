@@ -129,3 +129,7 @@ text listed here. Checked 2026-11-21 unless noted.
 - EU treaty law (TUE, TFUE) is on the list but not modelled: the bank keeps to Polish statutes.
 - Questions about the entrance exam itself (format, scoring, admission): those facts are on the
   landing only.
+
+## Official recheck for 2027
+
+- 

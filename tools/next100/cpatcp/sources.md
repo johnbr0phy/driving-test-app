@@ -105,3 +105,7 @@ released question, sample test, commercial review course or app item was used. C
   new HSA plan types, 529 K-12 amounts, tips and overtime, the corporate 1% charitable floor),
   and state principal and income allocations of trustee fees (the trust items state the
   allocation in the stem).
+
+## Official recheck for 2027
+
+- AICPA, Uniform CPA Examination Blueprints effective January 1, 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf, fetched 2027-01-01. TCP section compared line by line with the 2026 edition: no difference. 4 hours, 34 + 34 questions, 7 simulations, 50/50 weighting, four areas at 30-40, 30-40, 10-20 and 10-20%. The summary of changes lists no TCP revisions. The H.R. 1 notice makes its 2024 and 2025 provisions testable from July 1, 2026. The bank, config, facts and landing match.

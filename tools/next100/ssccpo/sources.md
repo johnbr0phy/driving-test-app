@@ -51,3 +51,7 @@ paras 12.1, 12.2, 12.9.1.2 ("India and its neighboring countries"), 16.2, 16.3 a
 Every question is original. No item is copied from SSC previous-year papers, guide books or another Tigertest bank;
 stems were checked against the other India banks in data/v2 for repeated facts and numbers. Rupee amounts and Indian
 names in word problems; Indian English spelling.
+
+## Official recheck for 2027
+
+- 

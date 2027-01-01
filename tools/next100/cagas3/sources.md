@@ -112,3 +112,7 @@ practice exam (TSSA Cert and Exam FAQs). Checked 2026-11-23.
   questions. Fees, the renewal fee and dates of curriculum reviews are left out.
 - No CSA B149.1 clearance, venting table or pipe sizing figure is quoted from the CSA code; where a
   computation needs a capacity or input, the stem supplies it.
+
+## Official recheck for 2027
+
+- - TSSA, Certification Examination Preparation Guide (version 16 March 2026), Gas Technician policies and procedures (March 2025) and Gaseous Fuels CAD amendment FS-279-26, read 2027-01-01: Fuels pass mark 75%, 50 to 165 questions and up to 3.5 hours depending on certificate, G.3 modules 1 to 9 (180 hours), CSA B149.1-25 effective 1 June 2026. Unchanged. O. Reg. 212/01 and 215/01 were not re-read.

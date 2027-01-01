@@ -80,3 +80,7 @@ item was used. Stems, facts and numbers were compared on 2026-11-01 with every I
 the batch-4 uptet bank as it then stood, ctet, uppolice and biharpolice for Hindi, rajpolice for Rajasthan GK,
 jnvst and aissee for school maths), the US school banks and the Philippines LET bank; items sharing a fact and
 answer or the same numbers were rewritten.
+
+## Official recheck for 2027
+
+- 

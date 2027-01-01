@@ -83,3 +83,7 @@ to alum settling mud; sloping roofs in heavy rain (aissee) to pucca house; silk 
 (uppolice 9-12-18 sirens) to 10-12-16; successor of the largest 5-digit number (aissee predecessor of 1,00,000) to
 6-digit; clock at 8 o'clock (jnvst) to 10 o'clock. UP is India's largest sugarcane producer (Ministry of Agriculture
 production statistics, as widely reported).
+
+## Official recheck for 2027
+
+- 

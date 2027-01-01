@@ -97,3 +97,7 @@ rests on the official CEN 04/2026 PDF read from the byte copy on Testbook's CDN 
 an RRB host. One wrong key fixed (data sufficiency), 21 items rewritten that repeated another India
 or Nigeria bank's numbers or fact and answer, and two conclusion items given other keys so "Only
 conclusion I follows" is not always right.
+
+## Official recheck for 2027
+
+- 

@@ -38,3 +38,7 @@ Re-read 2026-11-17: regulation 86(4)(a) to (f), 86(5), 86(8), 86(9), 86(11), and
 https://www.gov.za/sites/default/files/gcis_document/201409/35047proc9.pdf
 Re-read 2026-11-17: regulation 16 of the 2012 amendments (Gazette 35047, 17 February 2012): 86(4)(a) written authorisation endorsed by a DFO and stored in a prescribed safe at the place mentioned in it; 86(5)(c) lock-away safe opened only jointly by the designated person and the holder, installed on the premises; 86(8) and (9) "Registrar" replaced by "Designated Firearms Officer".
 Context only, not used as a source for any question: the Constitutional Court refused to confirm the invalidity of sections 24 and 28 in Minister of Safety and Security v SA Hunters [2018] ZACC 14 (official court pages returned 404 or 503 on 2026-11-17), so the consolidated s24(4) wording stands.
+
+## Official recheck for 2027
+
+- SAQA, Unit Standard 117705, https://allqs.saqa.org.za/showUnitStandard.php?id=117705, fetched 2027-01-01: passed end date 2023-06-30, last enrolment 2028-06-30, last achievement 2031-06-30, no replacement. Same day: PFTC quality-assurance page (117705 in Category 1), gov.za Firearms Control Act index (latest amendment Act 14 of 2021), SAPS-hosted Act sections 15, 24, 25, 27, 29, 91 and regulation 86. Unchanged.

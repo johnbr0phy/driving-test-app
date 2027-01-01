@@ -1,0 +1,99 @@
+{
+  "bank": "data/nz-first-aid-questions.json",
+  "sources": "tools/next100/nzfirstaid/sources.md",
+  "items": {
+    "NZFAID-AIR-011": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Infant chest thrusts use the CPR compression point",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-4-airway",
+          "edition": "ANZCOR Guideline 4, read 2027-01-01",
+          "locator": "Airway obstruction, infants",
+          "quote": "To perform chest thrusts, identify the same compression point as for CPR and give up to five chest thrusts."
+        },
+        {
+          "claim": "The CPR compression point is the lower half of the sternum",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 2.0",
+          "quote": "ANZCOR suggests performing chest compressions on the lower half of the sternum"
+        },
+        {
+          "claim": "St John: middle of the chest just below the nipples",
+          "url": "https://www.stjohn.org.nz/first-aid/first-aid-library/choking/",
+          "edition": "Hato Hone St John first aid library, read 2027-01-01",
+          "locator": "Baby under 1",
+          "quote": "Place two fingers in the middle of their chest just below the nipples."
+        },
+        {
+          "claim": "Between the shoulder blades is the site of back blows",
+          "url": "https://www.stjohn.org.nz/first-aid/first-aid-library/choking/",
+          "edition": "Hato Hone St John first aid library, read 2027-01-01",
+          "locator": "Baby under 1",
+          "quote": "Hit them firmly between their shoulder blades up to 5 times."
+        },
+        {
+          "claim": "Abdominal thrusts are not recommended, so the upper abdomen is wrong",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-4-airway",
+          "edition": "ANZCOR Guideline 4, read 2027-01-01",
+          "locator": "Airway obstruction",
+          "quote": "the use of abdominal thrusts in the management of FBAO is not recommended"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f50cf8989e1c0ac6a724e846670220d410a7e90e05e95f4bf64c017094b8a293",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Guideline 4 uses the CPR compression point for chest thrusts, and Guideline 6 puts that on the lower half of the sternum. Upper abdomen is abdominal thrusts, which are not recommended, between the shoulder blades is for back blows, and the left ribcage is not a site. St John's wording matches the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.anzcor.org/home/basic-life-support/guideline-4-airway": "a34d98679064137d84f880d46416db2d13f70e72c8260d64af9a4c88e34dd277",
+        "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions": "6817217b8c69e74cd70866412196d5cc66816d09cc10a0b31eb490faea2e5c8d",
+        "https://www.stjohn.org.nz/first-aid/first-aid-library/choking/": "6d421d5df9a0b7f6758b2bb30e52f370fa3a9ac90b66e6e6d479f25139df38ac"
+      }
+    },
+    "NZFAID-CPR-009": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "One or two hands for a child",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 3.2",
+          "quote": "Either a one or two hand technique can be used for performing chest compressions in children"
+        },
+        {
+          "claim": "Two thumbs is the infant technique",
+          "url": "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions",
+          "edition": "ANZCOR Guideline 6, read 2027-01-01",
+          "locator": "Section 3, infants",
+          "quote": "ANZCOR suggests that chest compression for an infant be performed with the two-thumb encircling technique (Figure 6)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7110ced4ac17b36d45b329da36d4cb2fdcfbed3ef215559a926cba1e2baaf26b",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Guideline 6 s 3.2 accepts a one or two hand technique in children. Two thumbs is its infant technique, and two fingers only and a closed fist are not given for children.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.anzcor.org/home/basic-life-support/guideline-6-compressions": "6817217b8c69e74cd70866412196d5cc66816d09cc10a0b31eb490faea2e5c8d"
+      }
+    }
+  }
+}

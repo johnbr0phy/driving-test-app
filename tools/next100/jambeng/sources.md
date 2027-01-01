@@ -47,3 +47,7 @@ Checked 31 October 2026.
   examFacts rows to stay safe.
 - Every passage and item is original. No past paper, the prescribed text or a commercial app's
   items were used.
+
+## Official recheck for 2027
+
+- JAMB, 2027 activity schedule at https://www.jamb.gov.ng/news and the IBASS syllabus PDF https://ibass.jamb.gov.ng/static/media/Use%20of%20English.d103d53b91e0ef776e71.pdf, fetched 2027-01-01: JAMB dates the 2027 UTME 15 to 25 March 2027, registration 7 December 2026 to 17 January 2027; our page and facts are silent. The current IBASS Use of English syllabus (file dated December 2026) was read and prints the paper structure: 60 questions, 25 comprehension and summary (passage 5, cloze 10, reading text 10), 25 lexis and structure and 10 oral forms. Our counts match, but our page says these are guides' figures, not JAMB's. The 180 total and 2 hours are not on the JAMB pages read. Repair 2027-01-01: Added the 2027 UTME dates and the question counts printed in the JAMB syllabus.

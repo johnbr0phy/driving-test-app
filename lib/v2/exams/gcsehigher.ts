@@ -47,7 +47,7 @@ export const GCSEHIGHER: ExamV2Config = {
       calculator: true,
       modules: [{ module: 1, questionCount: 20, timeLimit: minutes(45) }],
       directions:
-        "A calculator is allowed, as on Papers 2 and 3 of the real exam. Round only at the end and give typed answers to the accuracy the question asks for, with no units. Formulae you need beyond the ones you are expected to know, such as the volume of a cone or sphere, are given in the question.",
+        "A calculator is allowed, as on Papers 2 and 3 of the real exam. Round only at the end and give typed answers to the accuracy the question asks for, with no units. The real papers come with a formulae sheet. Formulae beyond it, such as the volume of a cone or sphere, are given in the question.",
       scale: percentScale(20),
       domains: DOMAINS,
     },

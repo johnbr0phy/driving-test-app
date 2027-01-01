@@ -7,6 +7,8 @@ import type { HomeLanguage } from "@/lib/homeLanguages";
 
 export interface SearchCopy {
   tagline: string;
+  /** The green pill under the tagline, shown once every test is reviewed (allTestsReviewed). */
+  allReviewed: string;
   /** Read after the wordmark on the US page: ": free practice tests for N exams". */
   srExams: (n: number) => string;
   notYet: (q: string) => string;
@@ -38,6 +40,7 @@ const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one :
 
 const en: SearchCopy = {
   tagline: "Any test, anywhere. Start free.",
+  allReviewed: "All tests reviewed for 2027",
   srExams: (n) => `: free practice tests for ${n} exams`,
   notYet: (q) => `We don’t have “${q}” yet. Closest matches:`,
   closest: "Closest matches:",
@@ -66,6 +69,7 @@ const en: SearchCopy = {
 
 const de: SearchCopy = {
   tagline: "Jede Prüfung, überall. Kostenlos starten.",
+  allReviewed: "Alle Tests für 2027 geprüft",
   srExams: (n) => `: kostenlose Übungstests für ${n} Prüfungen`,
   notYet: (q) => `„${q}“ haben wir noch nicht. Ähnliche Treffer:`,
   closest: "Ähnliche Treffer:",
@@ -94,6 +98,7 @@ const de: SearchCopy = {
 
 const es: SearchCopy = {
   tagline: "Cualquier examen, en cualquier lugar. Empieza gratis.",
+  allReviewed: "Todos los tests revisados para 2027",
   srExams: (n) => `: tests de práctica gratis para ${n} exámenes`,
   notYet: (q) => `Aún no tenemos «${q}». Lo más parecido:`,
   closest: "Lo más parecido:",
@@ -122,6 +127,7 @@ const es: SearchCopy = {
 
 const pt: SearchCopy = {
   tagline: "Qualquer exame, em qualquer lugar. Comece grátis.",
+  allReviewed: "Todos os testes revistos para 2027",
   srExams: (n) => `: testes de treino grátis para ${n} exames`,
   notYet: (q) => `Ainda não temos «${q}». O mais parecido:`,
   closest: "O mais parecido:",
@@ -150,6 +156,7 @@ const pt: SearchCopy = {
 
 const fr: SearchCopy = {
   tagline: "Tous les examens, partout. Commence gratuitement.",
+  allReviewed: "Tous les tests vérifiés pour 2027",
   srExams: (n) => ` : tests d’entraînement gratuits pour ${n} examens`,
   notYet: (q) => `Nous n’avons pas encore « ${q} ». Résultats les plus proches :`,
   closest: "Résultats les plus proches :",
@@ -178,6 +185,7 @@ const fr: SearchCopy = {
 
 const it: SearchCopy = {
   tagline: "Ogni esame, ovunque. Inizia gratis.",
+  allReviewed: "Tutti i test verificati per il 2027",
   srExams: (n) => `: test di esercitazione gratuiti per ${n} esami`,
   notYet: (q) => `Non abbiamo ancora «${q}». I risultati più vicini:`,
   closest: "I risultati più vicini:",
@@ -206,6 +214,7 @@ const it: SearchCopy = {
 
 const nl: SearchCopy = {
   tagline: "Elk examen, overal. Gratis beginnen.",
+  allReviewed: "Alle toetsen gecontroleerd voor 2027",
   srExams: (n) => `: gratis oefentoetsen voor ${n} examens`,
   notYet: (q) => `‘${q}’ hebben we nog niet. Wat er het dichtst bij komt:`,
   closest: "Wat er het dichtst bij komt:",
@@ -234,6 +243,7 @@ const nl: SearchCopy = {
 
 const pl: SearchCopy = {
   tagline: "Każdy egzamin, wszędzie. Zacznij za darmo.",
+  allReviewed: "Wszystkie testy sprawdzone na 2027 rok",
   srExams: (n) => `: darmowe testy próbne do ${n} egzaminów`,
   notYet: (q) => `Nie mamy jeszcze „${q}”. Najbliższe wyniki:`,
   closest: "Najbliższe wyniki:",
@@ -262,6 +272,7 @@ const pl: SearchCopy = {
 
 const sv: SearchCopy = {
   tagline: "Alla prov, var som helst. Börja gratis.",
+  allReviewed: "Alla prov granskade inför 2027",
   srExams: (n) => `: gratis övningsprov för ${n} prov`,
   notYet: (q) => `Vi har inte ”${q}” än. Närmaste träffar:`,
   closest: "Närmaste träffar:",
@@ -290,6 +301,7 @@ const sv: SearchCopy = {
 
 const da: SearchCopy = {
   tagline: "Alle prøver, overalt. Start gratis.",
+  allReviewed: "Alle prøver gennemgået for 2027",
   srExams: (n) => `: gratis øvelsesprøver til ${n} prøver`,
   notYet: (q) => `Vi har ikke „${q}“ endnu. Nærmeste resultater:`,
   closest: "Nærmeste resultater:",
@@ -318,6 +330,7 @@ const da: SearchCopy = {
 
 const ja: SearchCopy = {
   tagline: "どこでも気軽に、無料でスタート。",
+  allReviewed: "全テスト2027年向けに確認済み",
   srExams: (n) => `で、${n}種類の試験対策を無料で始められます。`,
   notYet: (q) => `「${q}」はまだありません。関連する試験を表示しています。`,
   closest: "検索条件に近い試験",
@@ -346,6 +359,7 @@ const ja: SearchCopy = {
 
 const nb: SearchCopy = {
   tagline: "Øv til prøven din, uansett hvor du er. Start gratis.",
+  allReviewed: "Alle prøver gjennomgått for 2027",
   srExams: (n) => `: øv gratis til ${plural(n, "prøve", "prøver")}`,
   notYet: (q) => `Vi har ingen prøve som heter «${q}» ennå. Her er de nærmeste treffene.`,
   closest: "Nærmeste treff",
@@ -374,6 +388,7 @@ const nb: SearchCopy = {
 
 const fi: SearchCopy = {
   tagline: "Mikä tahansa koe, missä tahansa. Aloita ilmaiseksi.",
+  allReviewed: "Kaikki kokeet tarkistettu vuodelle 2027",
   srExams: (n) => `: ilmaiset harjoituskokeet ${n} kokeeseen`,
   notYet: (q) => `Meillä ei vielä ole hakua ”${q}” vastaavaa koetta. Lähimmät osumat:`,
   closest: "Lähimmät osumat:",
@@ -402,6 +417,7 @@ const fi: SearchCopy = {
 
 const hu: SearchCopy = {
   tagline: "Bármilyen vizsga, bárhol. Kezdd ingyen.",
+  allReviewed: "Minden teszt 2027-re ellenőrizve",
   srExams: (n) => `: ingyenes gyakorló tesztek ${n} vizsgához`,
   notYet: (q) => `A(z) „${q}” még nincs meg nálunk. A legközelebbi találatok:`,
   closest: "A legközelebbi találatok:",
@@ -430,6 +446,7 @@ const hu: SearchCopy = {
 
 const ro: SearchCopy = {
   tagline: "Orice examen, oriunde. Începe gratuit.",
+  allReviewed: "Toate testele verificate pentru 2027",
   srExams: (n) => `: teste de exersare gratuite pentru ${n} examene`,
   notYet: (q) => `Încă nu avem „${q}”. Cele mai apropiate rezultate:`,
   closest: "Cele mai apropiate rezultate:",
@@ -458,6 +475,7 @@ const ro: SearchCopy = {
 
 const el: SearchCopy = {
   tagline: "Κάθε εξέταση, παντού. Ξεκίνα δωρεάν.",
+  allReviewed: "Όλα τα τεστ ελέγχθηκαν για το 2027",
   srExams: (n) => `: δωρεάν τεστ εξάσκησης για ${n} εξετάσεις`,
   notYet: (q) => `Δεν έχουμε ακόμη «${q}». Τα πιο κοντινά αποτελέσματα:`,
   closest: "Τα πιο κοντινά αποτελέσματα:",
@@ -486,6 +504,7 @@ const el: SearchCopy = {
 
 const vi: SearchCopy = {
   tagline: "Mọi bài thi, ở mọi nơi. Bắt đầu miễn phí.",
+  allReviewed: "Tất cả bài thi đã được kiểm tra cho năm 2027",
   srExams: (n) => `: bài thi thử miễn phí cho ${n} kỳ thi`,
   notYet: (q) => `Chúng tôi chưa có “${q}”. Kết quả gần nhất:`,
   closest: "Kết quả gần nhất:",
@@ -514,6 +533,7 @@ const vi: SearchCopy = {
 
 const ko: SearchCopy = {
   tagline: "어떤 시험이든, 어디서나. 무료로 시작하세요.",
+  allReviewed: "모든 시험 2027년 대비 검토 완료",
   srExams: (n) => `: ${n}개 시험의 무료 모의고사`,
   notYet: (q) => `아직 “${q}” 시험은 없습니다. 가장 비슷한 결과:`,
   closest: "가장 비슷한 결과:",
@@ -542,6 +562,7 @@ const ko: SearchCopy = {
 
 const zh: SearchCopy = {
   tagline: "任何考试，随时随地。免费开始。",
+  allReviewed: "所有测试均已按2027年要求审核",
   srExams: (n) => `：${n} 种考试的免费模拟测试`,
   notYet: (q) => `我们还没有“${q}”。最接近的结果：`,
   closest: "最接近的结果：",

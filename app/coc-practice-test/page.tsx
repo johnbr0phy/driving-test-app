@@ -60,7 +60,7 @@ const faqs = [
   },
   {
     q: "Which code books can I use on the COC exam?",
-    a: "AAPC approves the current year AMA CPT Professional Edition and current year ICD-10-CM and HCPCS Level II books from any publisher, printed or as eBooks, one copy of each. This practice bank does not need code books: it tests the guidelines and rules behind the codes, such as OPPS status indicators, observation billing, facility modifiers and the ICD-10-CM outpatient guidelines.",
+    a: "AAPC approves the AMA CPT Professional Edition and your choice of ICD-10-CM and HCPCS Level II books, printed or as eBooks, one copy of each. It highly recommends current year books and also accepts books from the preceding year. This practice bank does not need code books: it tests the guidelines and rules behind the codes, such as OPPS status indicators, observation billing, facility modifiers and the ICD-10-CM outpatient guidelines.",
   },
   {
     q: "Are these the real COC exam questions?",

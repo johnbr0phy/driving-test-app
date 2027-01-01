@@ -147,3 +147,7 @@ or left to the other banks. Ten near-repeats found by a similarity scan were rew
 rewritten that repeated the fact and answer of `malta-driver-cpc`, `hungary-gki`, `finland-truck-theory`,
 `uk-lgv-theory` or `ireland-truck-bus-theory` items (several identical stems), mostly as worked
 scenarios with other numbers or as other facts from the same regulations.
+
+## Official recheck for 2027
+
+- Autoritatea Rutieră Română, annexes to OMT 1214/2015, https://www.arr.ro/Files/uploads/109-Anexele%201-8%201214-2015.pdf (2015 text as posted by ARR), and ARR's 2027 theory calendar, fetched 2027-01-01: 100 questions, 4 options, 2 hours; 6 case studies, 2 hours; 70% on each; CPI in English in Bucharest on six 2027 dates. Matches; consolidated text on legislatie.just.ro not reachable.

@@ -97,3 +97,7 @@ fact with the same numbers and answer.
   September 1, 2026, the examinations will be referenced to the 2026 NEC"; Master Electrician exam in two
   portions, NEC Knowledge and Calculations. No change: the landing, facts and docs already say Texas moved
   to the 2026 NEC on September 1, 2026, and the ICC national exam the bank models is still on the 2023 NEC.
+
+## Official recheck for 2027
+
+- International Code Council, https://www.iccsafe.org/wp-content/uploads/2024-National_Contractor_Bulletin.pdf (October 12, 2026), and PSI for Texas TDLR, https://test-takers.psiexams.com/api/content/bulletin/5879 (December 1, 2026), fetched 2027-01-01: ICC R16 100 questions, open book, 5 hours, 75 percent, 2023 NEC, nine areas totalling 100; Texas master exam on the 2026 NEC since September 1, 2026, NEC Knowledge 75 items and Calculations 33 items, 70 percent each. Page already states both.

@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     q: "What does the CNOR cover?",
-    a: "CCI's current outline has seven subject areas, with area 3 in two parts: patient care and safety 25%, infection prevention and control of environment, instrumentation and supplies 16%, pre/postoperative patient assessment and diagnosis 15%, communication and documentation 11%, emergency situations 10%, management of personnel, services and materials 9%, plan of care and expected outcomes 8%, and professional accountabilities 6%. These practice tests keep that balance across 50 questions. CCI plans new six-area exam content in 2027.",
+    a: "CCI's January 2027 outline has six subject areas: intraoperative patient care and safety 26%, individualized plan of care development 23%, infection prevention and control 18%, management of personnel, services and materials 13%, communication and documentation 11%, and emergency identification and management 9%. Patient assessment now sits inside the plan of care area, and legal and ethical duties are spread across the areas. These practice tests cover all six across 50 questions.",
   },
   {
     q: "How long is the CNOR credential valid?",
@@ -107,14 +107,12 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Patient Care and Safety", weight: "25%" },
-  { name: "Infection Prevention and Control", weight: "16%" },
-  { name: "Pre/Postoperative Assessment and Diagnosis", weight: "15%" },
+  { name: "Intraoperative Patient Care and Safety", weight: "26%" },
+  { name: "Infection Prevention and Control", weight: "18%" },
+  { name: "Individualized Plan of Care Development", weight: "23%" },
   { name: "Communication and Documentation", weight: "11%" },
-  { name: "Emergency Situations", weight: "10%" },
-  { name: "Management of Personnel, Services and Materials", weight: "9%" },
-  { name: "Plan of Care and Expected Outcomes", weight: "8%" },
-  { name: "Professional Accountabilities", weight: "6%" },
+  { name: "Emergency Identification and Management", weight: "9%" },
+  { name: "Management of Personnel, Services and Materials", weight: "13%" },
 ];
 
 export default function CnorLandingPage() {
@@ -183,7 +181,7 @@ export default function CnorLandingPage() {
                 Built on the CCI CNOR Subject Areas
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                CCI publishes the share of the exam each subject area takes, and every practice test here keeps that balance, scaled to 50 questions. Patient care and safety is the largest area, at 25%. Perioperative educators and CNOR review instructors can set Tigertest as review at{" "}
+                CCI publishes the share of the exam each subject area takes, and every practice test here stays within about two points of it, scaled to 50 questions. Intraoperative patient care and safety is the largest area, at 26%. Perioperative educators and CNOR review instructors can set Tigertest as review at{" "}
                 <Link href="/teach" className="text-brand-dark hover:text-brand-darker underline">tigertest.io/teach</Link>
                 {" "}and see which topics the class misses most.
               </p>

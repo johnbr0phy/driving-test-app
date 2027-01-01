@@ -8,7 +8,7 @@ This is the Arkansas row of `esthetician`. Arkansas law calls the license aesthe
 |---|---|---|
 | Regulator | Arkansas Department of Health, Section of Cosmetology. The State Board of Health makes the rules | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F26562%2FD.3.f+DOH+SBH+Rules+for+Cosmetology+and+Body+Art+in+AR+and+Relevant+Acts.pdf |
 | Vendor | Prov, Inc. | https://provexam.com/test-information/arkansas-board-of-cosmetology |
-| Bulletin | Board of Cosmetology Candidate Information Bulletin, AR CIB 2026.12.21, version 1.18, effective October 31, 2026, last revised December 21, 2026, section 5.4 Esthetics | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
+| Bulletin | Board of Cosmetology Candidate Information Bulletin, AR CIB 2026.12.31, version 1.21, effective October 31, 2026, last revised December 31, 2026, section 5.4 Esthetics | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Exam name | Esthetics and State Law 2025 (NIC esthetics theory plus NIC AR State Law) | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Questions | 125, of which 10 are unscored pilot questions, so 115 scored | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Time | Not stated for this exam in the bulletin or on the Prov page, so practice states no time | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |

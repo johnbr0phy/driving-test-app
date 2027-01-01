@@ -131,3 +131,7 @@ tests or Preparation Suite items, released items, or any commercial review book 
   potassium, fingerstick across the whorls, and others) were replaced with different facts.
   Core facts every patient care bank shares (contact precautions, Stage 1, implied consent in an
   emergency) remain with different scenarios.
+
+## Official recheck for 2027
+
+- National Healthcareer Association, CPCT/A test plan based on the 2025 job analysis, https://info.nhanow.com/hubfs/Products/Certified%20Patient%20Care%20Technician%20%28CPCT%29/Test%20Plan/2025/NHA%202025%20CPCT%20Test%20Plan.pdf, 2018 plan, launch notice https://info.nhanow.com/mediacenter/coming-soon-new-cpcta-certification-exam-study-materials, and candidate handbook, fetched 2027-01-01: 100 scored and 20 pretest items, 2 hours, 43/19/16/12/10 for exams from January 13, 2027, pass 390 of 200 to 500. Page and bank already follow it.

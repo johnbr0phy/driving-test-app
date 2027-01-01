@@ -38,3 +38,7 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 - Exam administration (booking, retakes, vendor details) and the exam questions themselves.
 - Apostille and authentication fees (W.S. 32-3-110): Secretary of State function, not a notary duty.
 - Conviction-notice details under W.S. 32-3-122(c): scope of covered convictions not confirmed.
+
+## Official recheck for 2027
+
+- 

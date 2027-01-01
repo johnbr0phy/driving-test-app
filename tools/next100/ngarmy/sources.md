@@ -107,3 +107,7 @@ numbers were rewritten (several twice, as the other builders were writing at the
   1 December 2026, with no pre-selection computer-based test; no application currently open.
   examFacts, the landing FAQ and docs now name 92RRI alongside the 90th and 91st. The portal
   says nothing about SSC 50/2027, so that was not added.
+
+## Official recheck for 2027
+
+- 

@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     q: "What is on the air brake knowledge test?",
-    a: "MTO says the Official Air Brake Handbook contains the information you need to prepare. It covers how air brakes compare with hydraulic brakes, the air supply, service, spring and trailer brake subsystems, foundation brakes, the demands on brakes while driving, air brake compliance, inspecting components and system operation, and inspecting brake adjustment. MTO does not publish the number of questions or the pass mark; guides say it is multiple choice with a pass mark of about 80%, so Tigertest uses 80% as a target.",
+    a: "MTO says the Official Air Brake Handbook contains the information you need to prepare. It covers how air brakes compare with hydraulic brakes, the air supply, service, spring and trailer brake subsystems, foundation brakes, the demands on brakes while driving, air brake compliance, inspecting components and system operation, and inspecting brake adjustment. DriveTest says knowledge tests for every licence class need at least 80%, so Tigertest uses 80% as its target. Neither MTO nor DriveTest publishes the number of questions.",
   },
   {
     q: "What happens on the practical test?",

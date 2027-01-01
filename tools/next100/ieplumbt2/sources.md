@@ -97,3 +97,7 @@ Fees, allowances and phase dates; anything about the SOLAS papers themselves; ga
 detail beyond the RGI rule (Phase 4 and 6 cover gas); below-ground drainage and wastewater
 treatment beyond trap and branch rules; renewable systems (Phase 6). Irish figures are used
 throughout; UK Water Regulations, Approved Documents and Gas Safe rules are not used.
+
+## Official recheck for 2027
+
+- SOLAS, HEA and QQI Craft Transfer Plan FAQs, SOLAS assessment rules 2023 and the plumbing apprenticeship brochure, fetched 2027-01-01: transfer planned to be completed by the end of 2027, no change before then or to phase length; Phase 2 is 21 weeks; pass grade 50%. Repair 2027-01-01: Added the planned move of curriculum and assessment from SOLAS to the education providers.

@@ -136,3 +136,7 @@ Microsoft 365 and Purview
 - ZAP 48-hour window and Teams group chat exclusions: https://learn.microsoft.com/en-us/defender-office-365/zero-hour-auto-purge
 - HR automation caveat and Standard discovery for Contain device: https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption
 - KQL job limits (30-minute start delay, 5 concurrent jobs rejected not queued, 1-hour timeout with partial results, unsupported operators, _KQL_CL suffix, 15-minute lake latency): https://learn.microsoft.com/en-us/azure/sentinel/datalake/kql-jobs
+
+## Official recheck for 2027
+
+- Microsoft Learn, SC-200 study guide (updated 2026-12-22), Security Operations Analyst certification page and https://learn.microsoft.com/en-us/defender-xdr/threat-analytics, fetched 2027-01-01: weights 40-45/35-40/20-25 before and after January 19, 2027, minor changes only, 700, 100 minutes, 10 languages. SC200-T1-040 updated to the current section names. Repair 2027-01-01: Rewrote one question to match the current sections of a threat analytics report.

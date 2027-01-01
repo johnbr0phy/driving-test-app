@@ -80,3 +80,7 @@ No. 08, s. 2025; the August sitting by Examination Announcement No. 03, s. 2026 
 - Every 1987 Constitution and R.A. 6713 item was re-checked against the article and section cited (Official Gazette,
   Lawphil): Art. IX-B Secs 2(1), 2(2), 2(4), 2(5), 6; Art. VI Sec 2; Art. VII Secs 4, 18; Art. VIII Sec 4(1);
   Art. XI Secs 1 to 3; Art. XVII Sec 2; R.A. 6713 Secs 3(k), 4(d), (f), (h), 5(a), (c), 7, 8, 9, 12. All correct.
+
+## Official recheck for 2027
+
+- CSC, Examination Announcement No. 06, s. 2026 (signed PDF, pages 1 to 5 and 7 to 10 read in Chrome), fetched 2027-01-01: 14 March 2027, both levels, scope table and 80.00 rating match. Items and time not stated on the pages read; the 170/165 item figures stay labelled 2026, as reported.

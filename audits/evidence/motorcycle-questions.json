@@ -1,0 +1,99 @@
+{
+  "bank": "data/motorcycle-questions.json",
+  "sources": "tools/motorcycle/sources.md",
+  "items": {
+    "MC-CTRL-012": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "The front brake can provide 70% or more of stopping power, so 25%, 50% and almost none are wrong.",
+          "url": "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/",
+          "edition": "Utah Motorcycle Handbook, page read 2027-01-01",
+          "locator": "Braking",
+          "quote": "The front brake is more powerful and can provide 70% or more of your total stopping power."
+        },
+        {
+          "claim": "Missouri gives the same share.",
+          "url": "https://dor.mo.gov/forms/2332.pdf",
+          "edition": "Missouri Motorcycle Operator Manual, Form 2332, revised 03-2019",
+          "locator": "Page 13, Braking",
+          "quote": "The front brake is more powerful and can provide at least 70% of your total stopping power."
+        },
+        {
+          "claim": "Both brakes, including the front, are used at every stop, at any speed.",
+          "url": "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/",
+          "edition": "Utah Motorcycle Handbook, page read 2027-01-01",
+          "locator": "Braking",
+          "quote": "Always use both brakes when slowing or stopping."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1e409c66bf275f83c349a4a5905d274a59614ec81537bdc7ea21b580fa6722d6",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "The Utah handbook says the front brake can provide 70% or more of total stopping power and Missouri form 2332 says at least 70%, so C. 25% (A) and 50% (B) are below that, and no speed cutoff near 30 mph (D) appears; both manuals say use both brakes at every stop.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/": "8446a51591824b4236df784222d6cbb4455c13a6c1d70f33ff88c36c0f034eda",
+        "https://dor.mo.gov/forms/2332.pdf": "dd7502f561abaca28c0c4502126bf4015f0c6a802cc91ae117a1581bbefc11e0"
+      }
+    },
+    "MC-CTRL-018": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "With the wheels out of line, releasing a locked rear wheel can cause a high-side crash.",
+          "url": "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/",
+          "edition": "Utah Motorcycle Handbook, page read 2027-01-01",
+          "locator": "Rear-Wheel Skids",
+          "quote": "This occurs when the wheels are out of alignment, and a locked rear wheel is released."
+        },
+        {
+          "claim": "The motorcycle snaps upright and throws the rider. The manual names no brake failure, stall or loss of tire pressure as the danger.",
+          "url": "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/",
+          "edition": "Utah Motorcycle Handbook, page read 2027-01-01",
+          "locator": "Rear-Wheel Skids",
+          "quote": "The motorcycle can abruptly snap upright, throwing the rider into the air ahead of the motorcycle’s path."
+        },
+        {
+          "claim": "Missouri gives the same warning.",
+          "url": "https://dor.mo.gov/forms/2332.pdf",
+          "edition": "Missouri Motorcycle Operator Manual, Form 2332, revised 03-2019",
+          "locator": "Rear-Wheel Skids",
+          "quote": "if the rear wheel is out of alignment with the front, there is a risk of a high-side crash."
+        },
+        {
+          "claim": "Light rear brake pressure prevents the skid.",
+          "url": "https://dor.mo.gov/forms/2332.pdf",
+          "edition": "Missouri Motorcycle Operator Manual, Form 2332, revised 03-2019",
+          "locator": "Braking",
+          "quote": "Apply light-to-lighter pressure to the rear brake pedal to prevent a rear wheel skid."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e093c8fdad6288719c5eca5f436f7c72123d8e0bf975b44120cab82e67ef2340",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Both manuals say releasing a locked rear wheel that is out of line can make the motorcycle snap upright and throw the rider, a high-side crash, so B. Front brake failure (A), a stall (C) and lost tire pressure (D) are not effects they describe. Missouri's light-to-lighter rear pressure advice supports the last sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://dld.utah.gov/motorcycle-handbook-section-4-ride-within-your-abilities/": "8446a51591824b4236df784222d6cbb4455c13a6c1d70f33ff88c36c0f034eda",
+        "https://dor.mo.gov/forms/2332.pdf": "dd7502f561abaca28c0c4502126bf4015f0c6a802cc91ae117a1581bbefc11e0"
+      }
+    }
+  }
+}

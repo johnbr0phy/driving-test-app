@@ -72,3 +72,7 @@ paraphrased. WASSCE past questions are widely posted online; none was opened for
 
 ## Grades
 - WAEC grades WASSCE subjects on the nine-point scale A1 to F9 (WAEC circular reported by GNA: https://www.ghanaweb.com/GhanaHomePage/NewsArchive/WAEC-explains-new-grading-system-under-WASSCE-114576). No WAEC table of marks to grades was found; that is Tigertest's observation.
+
+## Official recheck for 2027
+
+- 2027-01-01: WAEC Nigeria timetable, FAQ and news and WAEC Ghana's school exam page read; times confirmed, counts and marks not. Source: https://www.waecnigeria.org/sites/default/files/2026-08/WASSCE%20%28PC%202%29%202026%20TIME%20TABLE.pdf

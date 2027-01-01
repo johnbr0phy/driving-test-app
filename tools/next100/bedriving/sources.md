@@ -125,3 +125,7 @@ regional variants (speed limits).
 - MRK-012: the green arrow is the fourth light of the head, as in the photo and diagram at article 3.3.2 of the guide
   Geïllustreerd reglement voor de wegbeheerder (OCW-CRR), https://www.brrc.be/sites/default/files/documents/2026-04/geillustr.-regl.-wegbeheerder_2017.pdf
 - MRK-003 has no picture: the official one shows the solid line, which is the answer.
+
+## Official recheck for 2027
+
+- Flemish government page on the category B theory exam and be.brussels driving licence page, fetched 2027-01-01: 50 questions, 41 to pass, 15 seconds a question, age 17, valid 3 years, 12 hours of lessons after two failures; Flemish theory pass needed for the Flemish practical from 1 January 2027 with no transition; Brussels theory pass needed for the Brussels practical. wallonie.be timed out. Repair 2027-01-01: Updated the rule in force from 1 January 2027: the practical exam in Flanders needs a theory pass from Flanders.

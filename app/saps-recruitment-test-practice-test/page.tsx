@@ -58,7 +58,7 @@ const faqs = [
   },
   {
     q: "Who can apply to be a SAPS police trainee?",
-    a: "The 2026/2027 advertisement (reference TRA26/27, closing 13 November 2026) asks for South African citizens aged 18 to 35 at the closing date with a Grade 12 certificate, proficiency in English and one other official language, physical, medical and mental fitness, no criminal convictions or pending cases and no tattoos visible in uniform. Applications are made online through the SAPS e-Recruitment portal. Read the current advertisement on the SAPS website before you apply, and never pay anyone who offers to secure you a post: SAPS says there are no costs to applicants.",
+    a: "The 2026/2027 advertisement (reference TRA26/27, closed on 13 November 2026) asked for South African citizens aged 18 to 35 at the closing date with a Grade 12 certificate, proficiency in English and one other official language, physical, medical and mental fitness, no criminal convictions or pending cases and no tattoos visible in uniform. Applications are made online through the SAPS e-Recruitment portal. Read the current advertisement on the SAPS website before you apply, and never pay anyone who offers to secure you a post: SAPS says there are no costs to applicants.",
   },
   {
     q: "Are these the real SAPS assessment questions?",

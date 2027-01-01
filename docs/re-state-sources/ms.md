@@ -11,7 +11,7 @@ The Mississippi Real Estate Commission (MREC) licenses salespersons; PSI Service
 | Experimental items | 5 to 10 unscored items; their time does not count against the exam | Bulletin |
 | Pass | General 70% (56 of 80); State 75% (30 of 40); portions scored separately | Bulletin, passing scores |
 | Retakes | Retake only the failed portion; both portions must be passed in the same 2-month eligibility period | Bulletin |
-| Failing twice | Salesperson waits 3 months after a second failure before retaking | Bulletin; Miss. Code 73-35-13 |
+| Failing twice | After two failures of the state portion, a salesperson waits 3 months and reapplies; the national portion can be retaken without limit inside the 2-month period | Bulletin; Miss. Code 73-35-13 |
 | Education | 60 course hours before licensing; 30-hour post-license course within 12 months; 16 CE hours per 2-year renewal | Miss. Code 73-35-7, 73-35-14.5, 73-35-18 |
 
 ### National outline (PSI, salesperson percentages)
@@ -124,3 +124,11 @@ Other national items were left out only for weight, not conflict.
 - Justia Miss. Code 89-1-503 (2025); FindLaw Miss. Code 89-1-527; MREC PCDS informational page.
 
 Build: `python3 -I tools/statefamily/build.py realestate`, from `tools/realestate/states/ms.json` (scratch generator /root/tt-work/re-states/ms/build.py and items.py).
+
+## Official recheck for 2027
+
+- 2027-01-01: PSI Mississippi Candidate Information Bulletin (10/1/2023), https://www.mrec.ms.gov/sites/mrec/files/PSI/MREC_PSI_Candidate_Information_Bulletin_10-01-2023.pdf, still linked from the MREC applicant page. 80 + 40 items, 2.5 h + 1.5 h, pass 56 and 30, state items 4/4/4/8/4/4/6/3/3. Three-month wait after two failures applies to the state portion only. Conclusion: format unchanged, our retake line needs correcting. Statutes not re-read.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The three-month wait now applies only to two failures of the state portion. Source: https://www.mrec.ms.gov/sites/mrec/files/PSI/MREC_PSI_Candidate_Information_Bulletin_10-01-2023.pdf

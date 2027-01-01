@@ -168,3 +168,7 @@ used. Fetched 2026-11-22 unless noted.
   Allegato A of D.D. 131/2022: no item copies a ministerial statement or reuses a catalogue item's
   option set; the remaining shared facts (definitions such as opera viva, lascare, ancora incattivita)
   are asked in our own wording with our own distractors.
+
+## Official recheck for 2027
+
+- D.M. 10 agosto 2021 n. 323 in Gazzetta Ufficiale n. 232 (https://www.gazzettaufficiale.it/eli/gu/2021/09/28/232/sg/pdf), fetched 2027-01-01: quiz base 20/16/30 minutes, carteggio 5/4/20, vela 5/4/15. MIT rules page (https://www.mit.gov.it/temi/patenti-mezzi-abilitazioni/patenti-nautiche/normativa) read the same day: newest entry D.D. 228 of 11 December 2026 (Venice speed device), no change for categories A, B, C. Normattiva: D.Lgs. 171/2005 updated to 7 August 2026, D.M. 146/2008 to 21 September 2024. Unchanged.

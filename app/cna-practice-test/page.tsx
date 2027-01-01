@@ -50,11 +50,11 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "How many questions are on the CNA written exam?",
-    a: "On the NNAAP exam used by most states, the written test has 70 multiple-choice questions, 60 scored and 10 unscored, with about 90 minutes to finish. Most states pass at roughly 70 percent, and you must also pass a separate skills evaluation. States that use Prometric or Headmaster have a similar format.",
+    a: "On the NNAAP exam used by most states, the written test has 70 multiple-choice questions, 60 scored and 10 unscored, with up to 2 hours to finish. Most states pass at roughly 70 percent, and you must also pass a separate skills evaluation. States that use Prometric or Headmaster have a similar format.",
   },
   {
     q: "What topics does the CNA exam cover?",
-    a: "Physical care skills are 61 percent (basic nursing skills 39, activities of daily living 14, restorative skills 8), psychosocial care skills 13 percent, and the role of the nurse aide 26 percent (communication, client rights, legal and ethical behavior, and being a member of the health care team).",
+    a: "Physical care skills are 64 percent (basic nursing skills 35, activities of daily living 22, self-care and independence 7), psychosocial care skills 10 percent, and the role of the nurse aide 26 percent (communication, client rights, legal and ethical behavior, and being a member of the health care team).",
   },
   {
     q: "Does this cover the skills test?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Is the Tigertest CNA practice test free?",
-    a: "Yes. Start for free with no account required: every training set and practice test is free except the final one of each, which is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
+    a: "Yes. Start for free with no account required: the first half of the training sets and practice tests is free, and the rest is part of Tigertest Premium (one payment, no subscription). Create a free account if you want your progress saved across devices.",
   },
 ];
 
@@ -102,14 +102,14 @@ const jsonLd = {
 };
 
 const contentAreas = [
-  { name: "Basic Nursing Skills", weight: "39%" },
-  { name: "Activities of Daily Living", weight: "14%" },
-  { name: "Emotional & Mental Health Needs", weight: "11%" },
-  { name: "Communication", weight: "8%" },
-  { name: "Member of the Health Care Team", weight: "8%" },
-  { name: "Restorative Skills", weight: "8%" },
-  { name: "Client Rights", weight: "7%" },
-  { name: "Legal & Ethical Behavior", weight: "3%" },
+  { name: "Basic Nursing Skills", weight: "35%" },
+  { name: "Activities of Daily Living", weight: "22%" },
+  { name: "Emotional & Mental Health Needs", weight: "8%" },
+  { name: "Communication", weight: "7%" },
+  { name: "Member of the Health Care Team", weight: "6%" },
+  { name: "Self-Care & Independence", weight: "7%" },
+  { name: "Client Rights", weight: "8%" },
+  { name: "Legal & Ethical Behavior", weight: "5%" },
   { name: "Spiritual & Cultural Needs", weight: "2%" },
 ];
 
@@ -235,8 +235,8 @@ export default function CnaLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Know your state&apos;s format</h3>
               <p>
-                Most states use the NNAAP exam from Pearson VUE: 70 multiple-choice questions, 60 scored,
-                about 90 minutes, roughly 70 percent to pass, plus a separate skills evaluation. Some
+                Most states use the NNAAP exam, run by Credentia: 70 multiple-choice questions, 60 scored,
+                2 hours, roughly 70 percent to pass, plus a separate skills evaluation. Some
                 states use Prometric or Headmaster with a similar outline. Check your state registry.
               </p>
             </div>

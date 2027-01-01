@@ -1516,14 +1516,14 @@
     "state": "ALL",
     "questionId": "CPC-URO-001",
     "category": "cpcUro",
-    "question": "The global obstetric package includes antepartum care, delivery and:",
+    "question": "The CPT 2027 code set reports maternity care in four phases: antepartum, labor management, delivery and:",
     "optionA": "Postpartum care",
     "optionB": "Newborn care",
     "optionC": "Ultrasound studies",
     "optionD": "Care of complications",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Global obstetric codes cover routine antepartum care, delivery and postpartum care. Complications, ultrasounds and newborn care are reported separately."
+    "explanation": "CPT 2027, in force from January 1, 2027, deleted the global obstetric codes. Antepartum care, labor management, delivery and postpartum care are now reported separately."
   },
   {
     "type": "CPC",
@@ -1586,14 +1586,14 @@
     "state": "ALL",
     "questionId": "CPC-URO-006",
     "category": "cpcUro",
-    "question": "When one physician provides only part of a patient's obstetric care, the coder reports:",
-    "optionA": "The global code with 52",
-    "optionB": "Codes for the parts provided",
-    "optionC": "The global code anyway",
-    "optionD": "An unlisted procedure",
+    "question": "Under CPT 2027, an antepartum visit is reported with:",
+    "optionA": "One global code at delivery",
+    "optionB": "An E/M code for that encounter",
+    "optionC": "An add-on code to the delivery",
+    "optionD": "An unlisted procedure code",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "CPT has separate codes for antepartum care only, delivery only and postpartum care only."
+    "explanation": "The antepartum care codes were deleted for 2027. Each antepartum encounter is reported with an E/M code, so the usual E/M rules apply."
   },
   {
     "type": "CPC",
@@ -1628,14 +1628,14 @@
     "state": "ALL",
     "questionId": "CPC-URO-009",
     "category": "cpcUro",
-    "question": "Routine antepartum care in the obstetric package includes:",
-    "optionA": "Routine visits and urinalysis",
-    "optionB": "Ultrasounds and amniocentesis",
-    "optionC": "Treating gestational diabetes",
-    "optionD": "Care for an unrelated illness",
+    "question": "Under CPT 2027, labor management is reported:",
+    "optionA": "Once per calendar date",
+    "optionB": "Once per pregnancy",
+    "optionC": "Once per hour of labor",
+    "optionD": "Only with a cesarean delivery",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Antepartum care includes routine visits, recording weight, blood pressure and fetal heart tones, and routine chemical urinalysis. Other tests and complications are separate."
+    "explanation": "The 2027 labor management codes are reported once per calendar date, with separate codes for the initial day and subsequent days, each straightforward or complex."
   },
   {
     "type": "CPC",

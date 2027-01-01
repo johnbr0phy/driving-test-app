@@ -162,3 +162,7 @@ Checked 2026-11-22 unless noted.
   scenario and answer), one wrong sign description, and weak keys; ids, categories and count kept.
   Core riding facts shared by every motorcycle bank (front brake, countersteering, ABS, slippery
   markings, helmet for the passenger) stay, written in this bank's own scenarios.
+
+## Official recheck for 2027
+
+- 

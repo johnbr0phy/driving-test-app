@@ -23,15 +23,15 @@ const description =
 const faqs = [
   {
     q: "How many questions are in JAMB Use of English?",
-    a: "Use of English is the compulsory UTME subject and has 60 questions, while each of your other three subjects has 40, so the whole UTME is 180 questions in 2 hours on a computer. Each subject is scored out of 100, giving a total out of 400. Tigertest practice tests have the full 60 Use of English questions in 40 minutes, which is English's share of the 2 hours if you split the time by questions.",
+    a: "Use of English is the compulsory UTME subject and has 60 questions, while each of your other three subjects has 40, so guides give the whole UTME as 180 questions in 2 hours on a computer. Each subject is scored out of 100, giving a total out of 400. Tigertest practice tests have the full 60 Use of English questions in 40 minutes, which is English's share of the 2 hours if you split the time by questions.",
   },
   {
     q: "What topics does the Use of English syllabus cover?",
-    a: "The JAMB syllabus has three sections: Comprehension and Summary (passages, a cloze passage and the prescribed reading text), Lexis and Structure (synonyms, antonyms, sentence interpretation, idioms, concord, tenses, question tags, punctuation and spelling) and Oral Forms (vowels, consonants, rhymes, word stress, emphatic stress and intonation). Guides say the paper has about 25 comprehension, 25 lexis and structure and 10 oral forms questions.",
+    a: "The JAMB syllabus has three sections: Comprehension and Summary (passages, a cloze passage and the prescribed reading text), Lexis and Structure (synonyms, antonyms, sentence interpretation, idioms, concord, tenses, question tags, punctuation and spelling) and Oral Forms (vowels, consonants, rhymes, word stress, emphatic stress and intonation). JAMB's syllabus gives the paper 25 comprehension and summary, 25 lexis and structure and 10 oral forms questions.",
   },
   {
     q: "Does Tigertest include questions on the JAMB novel?",
-    a: "No. JAMB names a prescribed reading text for each UTME cycle (guides list The Lekki Headmaster by Kabir Alabi Garba for 2026), and guides say about 10 questions come from it. The text changes and is copyrighted, so Tigertest replaces those questions with two extra original comprehension passages. Read the current prescribed text yourself and check JAMB's brochure for the cycle you are writing.",
+    a: "No. JAMB names a prescribed reading text for each UTME cycle (guides list The Lekki Headmaster by Kabir Alabi Garba for 2026), and JAMB's syllabus gives it 10 questions. The text changes and is copyrighted, so Tigertest replaces those questions with two extra original comprehension passages. Read the current prescribed text yourself and check JAMB's brochure for the cycle you are writing.",
   },
   {
     q: "What score do I need in the UTME?",

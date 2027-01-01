@@ -87,3 +87,7 @@ and options are in Italian (as on the real exam); explanations are in English.
   school exam). Every statistic, place, organization and person in the texts is invented and labelled so.
 - Left out: real current events, real officeholders, real statistics about Italy, prices and fees, and any
   question about the exam itself.
+
+## Official recheck for 2027
+
+- College Board, AP Italian Course and Exam Description effective fall 2026, Clarifications and Corrections (August 2026) and exam page (https://apcentral.collegeboard.org/courses/ap-italian-language-and-culture/exam), read 2027-01-01: fully digital, 55 questions in 80 minutes, Reading 30 in 40 minutes, six units; exam May 3, 2027. No change.

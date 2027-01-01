@@ -43,3 +43,7 @@ banks do not share items. Checked 2026-10-30.
   qualified dividends, REIT 90% payout, IRA 10% penalty and the higher education exception,
   SECURE 2.0 RMD age 73 (born 1951 to 1959) and 75 (born 1960 or later), Roth 5-year rule,
   one 60-day IRA rollover per 12 months, Section 1035, 529 plans.
+
+## Official recheck for 2027
+
+- - FINRA exam page https://www.finra.org/registration-exams-ce/qualification-exams/series7, its content outline and Regulatory Notice 26-18, fetched 2027-01-01: 125 scored and 5 unscored items, 3 hours 45 minutes, pass 72, functions 9, 11, 91 and 14, cost $395. Retake waits fall to 15 and 60 days on January 19, 2027. No change to the format.

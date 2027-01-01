@@ -106,7 +106,7 @@ const jsonLd = {
           name: "Is the Series 3 taken at a test center?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "FINRA's Series 3 page says NFA exams must be taken in a test center, with remote testing considered only for people who live more than 150 miles from a center or who face certain health risks. Enrollment, scheduling and the exam fee are handled through FINRA, and waiting periods apply after a failed attempt, so confirm the current details on the NFA and FINRA pages.",
+            text: "FINRA's Series 3 page says NFA exams must be taken in a test center, with remote testing considered only for people who live more than 150 miles from a center or whose disability accommodation needs a center cannot meet. Enrollment, scheduling and the exam fee are handled through FINRA, and waiting periods apply after a failed attempt, so confirm the current details on the NFA and FINRA pages.",
           },
         },
         classFaqJsonLd("series3"),
@@ -300,7 +300,7 @@ export default function Series3LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is the Series 3 taken at a test center?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              FINRA&apos;s Series 3 page says NFA exams must be taken in a test center, with remote testing considered only for people who live more than 150 miles from a center or who face certain health risks. Enrollment, scheduling and the exam fee are handled through FINRA, and waiting periods apply after a failed attempt, so confirm the current details on the NFA and FINRA pages.
+              FINRA&apos;s Series 3 page says NFA exams must be taken in a test center, with remote testing considered only for people who live more than 150 miles from a center or whose disability accommodation needs a center cannot meet. Enrollment, scheduling and the exam fee are handled through FINRA, and waiting periods apply after a failed attempt, so confirm the current details on the NFA and FINRA pages.
             </p>
           </div>
           <ExamClassFaq examId="series3" />

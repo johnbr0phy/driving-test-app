@@ -66,3 +66,7 @@ upsc.gov.in still resets connections from this environment. The notice copy abov
 05/2026-CSE; two compulsory papers of 200 marks and two hours each; 33% qualifying in Paper II; one-third (0.33) of
 a question's marks deducted per wrong answer. All landing, config and examFacts figures match it. Question counts
 (100 and 80) remain "as guides list".
+
+## Official recheck for 2027
+
+- UPSC, Civil Services (Preliminary) Examination 2026 notice, https://www.upsc.gov.in/uploads/2026/05/Civil-Services-Preliminary-Examination-2026-Notice-E.pdf, plus the 2026 Paper I and II booklets and the 2027 calendar (https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf), fetched 2027-01-01: two papers of 200 marks, two hours each, one-third penalty, CSAT 33%, 100 and 80 questions, Prelims 23 May 2027, notice due 13 January 2027. Unchanged.

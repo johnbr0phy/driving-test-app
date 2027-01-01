@@ -24,3 +24,11 @@ Checked October 2026.
 All 160 questions, the three prose passages and the two poems are original. No CTET past paper items were
 used. Language II is not modelled. Exact stems were checked against every other bank in data/ (two generic
 stems that matched NAPLAN and 11+ items were rewritten).
+
+## Official recheck for 2027
+
+- 2027-01-01: CBSE, CTET September 2026 Information Bulletin, https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf: 150 MCQs, 150 marks, 2.5 hours, five sections of 30, no negative marking, 60% to qualify, 27 languages. Format unchanged; landing said twenty languages.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Language count corrected to 27, and concessions described as the recruiter's choice. Source: https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf

@@ -142,3 +142,7 @@ re-checked by the reviewer.
   number sets, same key with shared content words, and the key appearing in another bank's stem (reversed
   questions). 21 items that repeated another bank's fact and answer or its numbers were rewritten in place (same ids).
 
+
+## Official recheck for 2027
+
+- NTA, AISSEE-2027 Information Bulletin (sec. 3.3, 4.4, 5.2), fetched 2027-01-01: Class VI January 31, 2027, 2:00 to 4:30 pm, 125 questions, 300 marks, 150 minutes, 25/50/25/25, no negative marking, 25% and 40% minimums. Everything matches.

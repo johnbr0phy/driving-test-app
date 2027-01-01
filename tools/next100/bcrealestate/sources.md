@@ -70,3 +70,7 @@ Fees, commissions rates, tax rates (property transfer tax, GST), the 0.25% resci
 penalty amounts, compensation fund limits, insured-mortgage limits, the Applied Practice Course contents, the
 BC Assessment cycle (page failed to load), mortgage broker rules, rental property and strata management
 licensing (separate exams), and anything about the exam itself.
+
+## Official recheck for 2027
+
+- BCFSA, Becoming Licensed page, and UBC Sauder, Real Estate Trading Services Licensing Course page (https://www.sauder.ubc.ca/programs/real-estate/licensing-registration-courses/bc-licensing-courses/real-estate-trading-services-licensing), read in Chrome 2027-01-01: 100 questions, 3 hours, 70%, applied practice course after the exam. April 2027 change is for other licence types.

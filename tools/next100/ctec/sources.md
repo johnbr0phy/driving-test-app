@@ -115,3 +115,7 @@ classification (AB5) detail beyond what CP23A names; anything about the QE final
 Local python3 is 3.9, so tools/check_sources.py was run through a copy with
 `from __future__ import annotations` added (its `Path | None` hint needs 3.10); the check itself
 is unchanged and passed.
+
+## Official recheck for 2027
+
+- - CTEC provider newsletter July 2026, https://ctec.org/wp-content/uploads/2026/08/Provider-July-2026-Newsletter.pdf, CP13A and CP23A (revised 07/24/2026), fetched 2027-01-01: perjury declaration before each final from January 1, 2027; at least 215 federal, 10 ethics and 75 California questions, 70 percent; topics cover the 2025/2026 guidelines. Count, pass mark and topics match. Repair 2027-01-01: Added the 2027 rule that students declare they did the course without help before the final.

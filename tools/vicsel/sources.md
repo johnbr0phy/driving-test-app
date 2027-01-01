@@ -30,3 +30,7 @@ downloaded.
   people.
 - Honey bees (R0-A): brood kept near 34 to 35 °C; shivering to warm; fanning, water
   evaporation and clustering outside to cool.
+
+## Official recheck for 2027
+
+- Victorian Government selective entry page and ACER exam day page, fetched 2027-01-01: exam Saturday 5 June 2027; applications 15 February to 2pm 9 April 2027; 60, 55 and 40 minute parts; no calculators; 85% standard merit places. Repair 2027-01-01: Added the exact 2027 exam date and application window.

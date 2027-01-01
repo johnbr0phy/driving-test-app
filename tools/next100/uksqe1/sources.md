@@ -132,3 +132,7 @@ and Water Regulations banks were grepped so no fact-and-answer pair repeats.
 - Repeats: every stem and key was compared with every v1 and v2 bank (word overlap and same key);
   the wrongful trading and counter-offer items repeated CeMAP 1 facts and were rewritten (s.214(3)
   defence; request for information, Stevenson v McLean).
+
+## Official recheck for 2027
+
+- SRA, Important changes to SQE1 for January 2027 onwards (10 September 2026) and Understanding your SQE1 results, fetched 2027-01-01: 170 questions per FLK, 85 per session, 2 hours 33 minutes each, 340 in all, blueprint unaffected, pass at a scaled 300 of 500, six years from the first attempt. The SRA gives effect as the January 2027 sitting.

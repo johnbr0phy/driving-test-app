@@ -1,0 +1,150 @@
+{
+  "bank": "data/cna-ok-questions.json",
+  "sources": "tools/cna/sources.md",
+  "items": {
+    "CNAOK-RST-014": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Training uses a bathroom schedule that is followed consistently.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 2-4",
+          "quote": "establish schedule for use of bathroom, at least q2h 3. explain training schedule to resident 4. follow schedule consistently"
+        },
+        {
+          "claim": "Fluids are encouraged, so a 500 mL limit is wrong.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 276, Guidelines for bladder training, 12",
+          "quote": "encourage or increase fluid intake, if permitted"
+        },
+        {
+          "claim": "The aide is encouraging about progress and accidents.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 277, Guidelines for bladder training, 16",
+          "quote": "be positive with success and understanding of accidents"
+        },
+        {
+          "claim": "A resident in retraining may wear a product for leaks, and the goal is still continence, so briefs do not replace the toilet.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Guidance, section 483.25(e), bladder rehabilitation",
+          "quote": "may wear incontinence products for episodic urine leakage, and has a goal to maintain his/her highest level of continence and decrease urine leakage."
+        },
+        {
+          "claim": "A catheter needs a clinical reason, which an accident during training is not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.25(e)(2)(i)",
+          "quote": "is not catheterized unless the resident’s clinical condition demonstrates that catheterization was necessary;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cfe0fff8eeeb065ea753d643adfc74d8527462692bfc976caddae6e8426333eb",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 276 builds bladder training on a bathroom schedule followed consistently, B. Keeping her in briefs (A) replaces the scheduled trips, 500 mL a day (C) contradicts encouraging fluids, and 483.25(e)(2)(i) allows a catheter only for a clinical condition, not for accidents (D). Oklahoma: 483.25(e) applies in Oklahoma and offering the toilet on schedule is basic aide work, so no delegation rule changes it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be"
+      }
+    },
+    "CNAOK-EMH-010": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Wandering is answered with a safe place to walk and redirection to an activity.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 243, Responses to wandering or pacing, b",
+          "quote": "appropriate responses to wandering or pacing i. provide safe place for wandering/pacing ii. maintain toileting schedule iii. offer snacks iv. redirect to other activities"
+        },
+        {
+          "claim": "Staff walk with the resident.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 39, Alternatives to restraints",
+          "quote": "take resident for walk"
+        },
+        {
+          "claim": "Federal rules bar involuntary seclusion and verbal abuse.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(1)",
+          "quote": "Not use verbal, mental, sexual, or physical abuse, corporal punishment, or involuntary seclusion;"
+        },
+        {
+          "claim": "Locking her in her room is involuntary seclusion.",
+          "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf",
+          "edition": "CMS State Operations Manual, Appendix PP, file read 2027-01-01",
+          "locator": "Section 483.12(a)(1), Definitions",
+          "quote": "“Involuntary seclusion” is defined as separation of a resident from other residents or from her/his room or confinement to her/his room (with or without roommates) against the resident’s will"
+        },
+        {
+          "claim": "Restraints may not be used for convenience, so tying her in a chair is wrong.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf",
+          "edition": "42 CFR part 483, 10-1-25 edition",
+          "locator": "Section 483.12(a)(2)",
+          "quote": "Ensure that the resident is free from physical or chemical restraints imposed for purposes of discipline or convenience and that are not required to treat the resident’s medical symptoms."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "aaa0b6f8a40152cd3000f8d4f3c0c7985e8ab171ef2ad0671f630e7056f8cb9b",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 243 answers wandering with a safe place to walk and redirection to activities, and page 39 lists taking the resident for a walk, so D. Tying her to a chair (A) is a restraint for convenience barred by 483.12(a)(2), locking her in (B) meets the CMS definition of involuntary seclusion, and scolding (C) is not among the responses and risks verbal abuse under 483.12(a)(1). Oklahoma: the federal seclusion and restraint bars bind certified facilities in Oklahoma; a state rule can add protection, not permit A or B.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol5/pdf/CFR-2025-title42-vol5-part483.pdf": "d2b277f98ed7a8cec4202c3cc96a4b79f98ddc95dfd2e51ced923f2c9178f5be",
+        "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/som107ap_pp_guidelines_ltcf.pdf": "510239296026021a4bd88724024743cff9ac1d777901367d8c4d35a5a3a51a01"
+      }
+    },
+    "CNAOK-COM-005": {
+      "author": "evidence-collector-2027-drive",
+      "citations": [
+        {
+          "claim": "Turn it off when not in use, store it in a labeled container in a cool, dry place and keep the batteries dry. Soaking it, leaving it in during sleep or wrapping it in a tissue does not follow this.",
+          "url": "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf",
+          "edition": "Virginia Board of Nursing, Nurse Aide Curriculum",
+          "locator": "Page 239, Guidelines for caring for hearing aids, ii-v",
+          "quote": "turn off when not in use iii. store in labeled container in a cool, dry place iv. check batteries frequently to ensure they are in working order v. do not get batteries wet"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "85bbcc3c6fa9347c62490feef2a74fe891f54db9e0b3fe116c1085f3ff94337f",
+        "reviewer": "source-reader-2027-e2",
+        "reason": "Virginia page 239 says turn the aid off when not in use, store it in a labeled container in a cool dry place and keep the batteries dry, which B follows. Soaking (A) wets it, leaving it in during sleep (C) is neither off nor stored, and a tissue on the tray (D) is not a container. Oklahoma: hearing aid care is basic personal care and I see no delegation or scope rule in Oklahoma that could change it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://ris.dls.virginia.gov/uploads/18VAC90/forms/Curriculum-20210111144916.pdf": "1363dc0ce0375c252644e0a8e580c11f4287b78024e48870d5e08097e7b388d6"
+      }
+    }
+  }
+}

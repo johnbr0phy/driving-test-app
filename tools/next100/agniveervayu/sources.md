@@ -59,3 +59,7 @@ Checked 1 November 2026.
 - Marking arithmetic: with +1 / -0.25 and four options, a blind guess is worth 0.25 x 1 - 0.75 x 0.25 = +0.0625 marks on
   average, so the landing and scoreNote no longer say it gains nothing.
 - Phase II shortlisting is described as state-wise (para 27) without the unsupported reason about vacancy allotment.
+
+## Official recheck for 2027
+
+- 

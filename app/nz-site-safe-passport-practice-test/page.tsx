@@ -104,6 +104,14 @@ const jsonLd = {
         },
         {
           "@type": "Question",
+          name: "Is New Zealand health and safety law changing in 2027?",
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: "Yes. Amendments to the Health and Safety at Work Act 2015 take effect on 1 April 2027. WorkSafe says businesses with fewer than 20 workers will be required to manage critical risks, larger businesses must still manage all risks but put critical ones first, and the rules on which injuries and illnesses must be notified will be clearer. These questions follow the law in force until then.",
+          },
+        },
+        {
+          "@type": "Question",
           name: "Are these the real Site Safe questions?",
           acceptedAnswer: {
             "@type": "Answer",
@@ -299,6 +307,12 @@ export default function NzsitesafeLandingPage() {
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long does a Site Safety Card last?</h3>
             <p className="text-gray-600 dark:text-gray-300">
               Completing the Foundation Passport earns a Site Safety Card with the green foundation indicator, valid for two years. Site Safe says you need to complete another Site Safe course every two years to keep the card current.
+            </p>
+          </div>
+          <div>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Is New Zealand health and safety law changing in 2027?</h3>
+            <p className="text-gray-600 dark:text-gray-300">
+              Yes. Amendments to the Health and Safety at Work Act 2015 take effect on 1 April 2027. WorkSafe says businesses with fewer than 20 workers will be required to manage critical risks, larger businesses must still manage all risks but put critical ones first, and the rules on which injuries and illnesses must be notified will be clearer. These questions follow the law in force until then.
             </p>
           </div>
           <div>

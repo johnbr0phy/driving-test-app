@@ -60,3 +60,7 @@
   developments under 10 years old, 80% for 10 years or older (syllabus 4.3.1; long-standing rule).
 - Not used, as they change often: stamp duty and ABSD rates, SSD holding period, LTV, TDSR and MSR
   percentages, CPF housing limits, option fees, CPD credit counts, penalties in dollars.
+
+## Official recheck for 2027
+
+- CEA, Prepare for the RES examination page (updated 31 December 2026) and RES Exam Syllabus 1.0 of 1 January 2027, fetched 2027-01-01: 2 papers, 60 MCQs (60 marks) + 20 case MCQs (40 marks), 2.5 hours each, pass mark 60, course of at least 65 hours, no format change in 2027. Bank already follows this edition.

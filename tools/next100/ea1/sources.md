@@ -132,3 +132,7 @@ review course, book or app item was used, reworded or adapted. Checked 2026-11-1
   life and health and LLQP) for the same fact and answer; repeats (unrecaptured 1250 rate,
   like-kind 45 days, grantor trust income, installment-sale numbers, NOL carryforward) were
   rewritten to other facts or numbers.
+
+## Official recheck for 2027
+
+- - PSI Candidate Information Bulletin for the IRS SEE (revised October 9, 2026), https://test-takers.psigov.us/api/content/bulletin/12238, fetched 2027-01-01: window to February 28, 2027, no testing in March and April; 85 scored of 100, 3.5 hours, 500 to pass; Part 1 domains of 14, 17, 17, 15, 11 and 11. No change.

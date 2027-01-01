@@ -55,7 +55,7 @@ const faqs = [
   },
   {
     q: "Which edition of the Mechanical Code does my exam use?",
-    a: "The one your state or city has adopted, which is often older than the newest model code. ICC publishes a new International Mechanical Code every three years, and 2024 is the current one; many boards still test on the 2018 or 2021 edition, and some amend it. These questions follow the 2024 text, so check any number against the edition your bulletin names.",
+    a: "The one your state or city has adopted, which is often older than the newest model code. ICC publishes a new International Mechanical Code every three years, and 2027 is the newest; many boards still test on the 2018, 2021 or 2024 edition, and some amend it. These questions follow the 2024 text, so check any number against the edition your bulletin names.",
   },
   {
     q: "What does this practice test cover?",

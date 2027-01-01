@@ -8,7 +8,7 @@ State version `security-ca` of the security guard family. A California guard reg
 |---|---|---|
 | Regulator | Bureau of Security and Investigative Services (BSIS), California Department of Consumer Affairs | https://www.bsis.ca.gov/forms_pubs/guard_fact.shtml |
 | Who gives the exam | The course instructor: a private patrol operator for its own employees or applicants, or a BSIS-approved training facility (B&P 7583.7; SB 652) | https://www.bsis.ca.gov/forms_pubs/sb_652.pdf |
-| Exam | Final exam of the Power to Arrest and Appropriate Use of Force course; open book; BSIS publishes no question count | https://www.bsis.ca.gov/forms_pubs/poa.pdf |
+| Exam | Final exam of the Power to Arrest and Appropriate Use of Force course; open book; 52 questions in the BSIS written examination. Tigertest uses 60 | https://www.bsis.ca.gov/forms_pubs/poa.pdf |
 | Pass score | 100%; a trainee who misses items reviews the material and corrects the answers (16 CCR 628(b)) | https://www.bsis.ca.gov/about_us/laws/bsis_regulations.pdf |
 | Course length | 8 hours: Power to Arrest 3 hours, Appropriate Use of Force 5 hours (B&P 7583.7) | https://www.bsis.ca.gov/industries/g_train.shtml |
 | When | Before BSIS issues the registration; since Jan 1, 2026 within six months before applying, taught in full and certified by one instructor | https://www.bsis.ca.gov/forms_pubs/sb_652.pdf |
@@ -83,3 +83,11 @@ leginfo.legislature.ca.gov could not be read from this session, so statute text 
 | SECCA-CAINS-002 | Manual Part A s.2 (Inspections) |
 
 Thirteen role, observation, report, emergency and safety picks were swapped on Dec 12, 2026 for other national items in the same categories, so the key is not most often the second-longest option (tools/check_length_rank.py). The swapped-in items are general guard practice that California law does not change.
+
+## Official recheck for 2027
+
+- - California BSIS, Powers to Arrest and Appropriate Use of Force Written Examination, https://www.bsis.ca.gov/forms_pubs/poa_appropriate_force.pdf, fetched 2027-01-01: 52 questions, 100 percent to pass. Our form has 60 and said no count is published. Only the count and pass mark were used; no exam question was copied.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now says the BSIS written examination has 52 questions. Source: https://www.bsis.ca.gov/forms_pubs/poa_appropriate_force.pdf

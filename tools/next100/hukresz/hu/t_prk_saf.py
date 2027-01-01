@@ -172,9 +172,9 @@ T = {
         "Lakott területen kívül az úttesten vagy a leállósávon álló meghibásodott autót elakadásjelző háromszöggel kell megjelölni, amelyet mögötte úgy kell elhelyezni, hogy mások kellő időben észrevegyék.",
     ),
     "HUKRZ-SAF-017": (
-        "Az autója lakott területen hibásodik meg. Ott az elakadásjelző háromszög használata:",
-        "Megengedett, de nem kötelező", "Mindig kötelező", "Lakott területen tilos", "Csak éjjel kötelező",
-        "Lakott területen a meghibásodott járművet megjelölheti elakadásjelző háromszöggel; lakott területen kívül ez kötelező. A vészvillogó mellette is használható.",
+        "Egy 15 éves legfeljebb 25 km/óra sebességre képes motoros rollerrel szeretne közlekedni. A KRESZ szerint ez:",
+        "Becsatolt sisakkal megengedett", "16 éves korig tilos", "Sisak nélkül is megengedett", "Csak a járdán megengedett",
+        "2027. január 1-jétől a 25 km/óránál gyorsabban haladni nem képes motoros rollerrel 14 éves kortól lehet közlekedni, a kerékpáros szabályok szerint. 18 éves kor alatt kötelező a becsatolt kerékpáros vagy motoros sisak, és a vezető szervezetében nem lehet alkohol.",
     ),
     "HUKRZ-SAF-018": (
         "Lakott területen egy motoros nappal, jó időben közlekedik. Hogyan kell világítania a motorkerékpárnak?",

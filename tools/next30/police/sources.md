@@ -38,3 +38,7 @@ every vendor format; no vendor's own weights are copied.
 - 88 ft/s = 60 mph (1 mph = 1.4667 ft/s).
 - Recording police in public: generally protected in the US (federal circuit decisions); the item
   says "generally".
+
+## Official recheck for 2027
+
+- 

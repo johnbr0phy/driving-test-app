@@ -80,7 +80,7 @@ const jsonLd = {
           name: "How many questions are in the Class 2 theory test and what is the pass mark?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The heavy vehicle learner theory test is reported to be 35 multiple-choice questions with 33 needed to pass. NZTA's own pages could not be read when this practice test was written, so check the current count and pass mark with NZTA before you book. The practice tests here are 35 questions with 33 needed to pass.",
+            text: "The heavy vehicle learner theory test has 35 multiple-choice questions, and NZTA says you need at least 33 right to pass. If you fail twice on the same day, you wait 10 working days before the next try. The practice tests here use the same 35 questions and 33 to pass.",
           },
         },
         {
@@ -172,7 +172,7 @@ export default function NzClass2LicenceLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Practice Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Five 35-question tests with a 33 out of 35 target, the pass mark reported for the heavy vehicle learner test, and an explanation of the right answer and the common wrong pick on every question.
+                Five 35-question tests with a 33 out of 35 target, the pass mark NZTA sets for the heavy vehicle learner test, and an explanation of the right answer and the common wrong pick on every question.
               </p>
             </div>
           </div>
@@ -240,7 +240,7 @@ export default function NzClass2LicenceLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">1. Aim for 33 out of 35 or better</h3>
               <p>
-                Keep retaking each practice test until you score at least 33 of 35 before you book, and check the official count and pass mark with NZTA.
+                Keep retaking each practice test until you score at least 33 of 35 before you book. That is NZTA&apos;s pass mark.
               </p>
             </div>
             <div>
@@ -280,7 +280,7 @@ export default function NzClass2LicenceLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are in the Class 2 theory test and what is the pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The heavy vehicle learner theory test is reported to be 35 multiple-choice questions with 33 needed to pass. NZTA&apos;s own pages could not be read when this practice test was written, so check the current count and pass mark with NZTA before you book. The practice tests here are 35 questions with 33 needed to pass.
+              The heavy vehicle learner theory test has 35 multiple-choice questions, and NZTA says you need at least 33 right to pass. If you fail twice on the same day, you wait 10 working days before the next try. The practice tests here use the same 35 questions and 33 to pass.
             </p>
           </div>
           <div>

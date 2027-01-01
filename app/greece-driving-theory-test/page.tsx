@@ -17,7 +17,7 @@ const title = "Greece Driving Theory Test 2027 in English - Free Category B Prac
 const metaDescription =
   "Free Greek driving theory test practice in English: 200 original category B questions on Greek road rules and signs, six 30-question mock tests and every answer explained.";
 const description =
-  "Free practice in English for the Greek driving theory test, category B: 200 original questions on Greek road signs, markings, priority at junctions and roundabouts, the 2025 Highway Code speed limits, overtaking, parking, alcohol limits, safety and emergencies. Six 30-question mock tests at the 29 of 30 pass line guides report, and five training sets.";
+  "Free practice in English for the Greek driving theory test, category B: 200 original questions on Greek road signs, markings, priority at junctions and roundabouts, the 2025 Highway Code speed limits, overtaking, parking, alcohol limits, safety and emergencies. Six 30-question mock tests at the official pass line of 29 out of 30, and five training sets.";
 
 export const metadata: Metadata = {
   title,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is the Greek driving theory test like?",
-    a: "It is a multiple-choice test taken on a computer at a Transport Directorate exam centre. Questions are drawn at random from the Ministry of Infrastructure and Transport's question bank and cover road signs, priority, speed, overtaking, parking, safety and what to do in an emergency. Guides and the Greek motoring press describe the category B test as 30 questions in 35 minutes, with a pass at 29 correct, so only one mistake is allowed. Check the current rule with your driving school.",
+    a: "It is a multiple-choice test taken on a computer at a Transport Directorate exam centre. Questions are drawn at random from the Ministry of Infrastructure and Transport's question bank and cover road signs, priority, speed, overtaking, parking, safety and what to do in an emergency. The ministerial decision on driving licences sets 30 questions in 35 minutes for category B and allows at most one wrong answer, so you need 29 correct.",
   },
   {
     q: "Can I take the Greek theory test in English?",
@@ -160,7 +160,7 @@ export default function GreeceDrivingTheoryLandingPage() {
             <div className="bg-gray-50 dark:bg-gray-950 rounded-2xl p-8 pt-12 text-center">
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">Real-Length Mock Tests</h3>
               <p className="text-gray-600 dark:text-gray-300">
-                Six tests of 30 questions, the length guides report for category B, with a pass at 29. No question repeats across tests, and every answer explains the rule and the common wrong pick.
+                Six tests of 30 questions, the official length for category B, with a pass at 29. No question repeats across tests, and every answer explains the rule and the common wrong pick.
               </p>
             </div>
           </div>

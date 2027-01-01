@@ -109,3 +109,7 @@ Musteraufgaben"), Testhelden or any other commercial learning app. Checked 2026-
   After the switch to a fully digital exam, tasks of a new type (Lückentext-Dropdown) are used
   from February 2026; a demo with two such tasks is on the DIHK-Bildungs-GmbH site. Added to
   examFacts, the landing and docs as not modelled; no question changed.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: IHK Köln AEVO exam page and section 4 AEVO on gesetze-im-internet.de.

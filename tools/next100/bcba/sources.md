@@ -84,3 +84,7 @@ behavior-analytic usage as the outline names it, checked against these primary p
 - Every fact-and-answer pair in data/rbt-questions.json; the bank was checked against it and
   overlapping items were rewritten (for example avoidance instead of a plain negative
   reinforcement scenario, and an 85% IOA item instead of an 80% one).
+
+## Official recheck for 2027
+
+- Behavior Analyst Certification Board, BCBA Handbook (Updated 1/2027), https://www.bacb.com/wp-content/uploads/2026/12/BCBAHandbook_261215-2-a.pdf, fetched 2027-01-01: 185 questions (175 scored, 10 unscored), 4 hours, 104 tasks, nine areas 8/24/21/13/22/23/25/20/19, 6th ed. outline, 8 attempts in 2 years, 30 days apart; only Pathways 1 and 2 remain from 2027-01-01. The 7-year supervision record rule in the bank matches. No change needed.

@@ -106,3 +106,7 @@ fact or angle.
 - Checked against the 2027 specifications PDF and the handbook text: 10 cases, 130 to 150 questions,
   30 to 50 field-test items, 225 minutes, 100 to 500 with 360 to pass; current form 11 cases, 225
   minutes, one 15-minute break after the fifth case.
+
+## Official recheck for 2027
+
+- National Board for Certified Counselors, NCMHCE Content Outline (revised October 8, 2025), https://www.nbcc.org/assets/exam/ncmhce_content_outline.pdf, candidate handbook (revised November 20, 2025), https://nbcc.org/assets/exam/handbooks/ncmhce.pdf, and 2027 specifications, https://www.cce-global.org/Assets/exams/NCMHCE_exam_spec_2027.pdf, fetched 2027-01-01: 11 cases with one unscored, 100 scored, 225 minutes, break after case five; from July 1, 2027 10 cases, 130 to 150 questions, 360 on a 100 to 500 scale. Current page and dated notice both match. ACA 2027 Code effective February 15, 2027 renumbers sections cited in explanations.

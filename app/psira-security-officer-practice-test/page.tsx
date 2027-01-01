@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What do I need to register with PSIRA as a security officer?",
-    a: "Under section 20 of the Private Security Industry Regulation Act 56 of 2001, nobody may work as a security officer for pay unless registered with the Private Security Industry Regulatory Authority (PSIRA). Section 23 says a person applying must be a fit and proper person, a South African citizen or permanent resident, at least 18, mentally sound, and must have met the prescribed training requirements, with no conviction for an offence listed in the Act's Schedule in the 10 years before applying (the Amendment Act 18 of 2014 drops that time limit once it comes into operation). The training is done at a PSIRA-accredited training centre.",
+    a: "Under section 20 of the Private Security Industry Regulation Act 56 of 2001, nobody may work as a security officer for pay unless registered with the Private Security Industry Regulatory Authority (PSIRA). Section 23 says a person applying must be a fit and proper person, a South African citizen or permanent resident, at least 18, mentally sound, and must have met the prescribed training requirements, with no conviction for an offence listed in the Act's Schedule in the 10 years before applying (the Amendment Act 18 of 2014 drops that time limit once it comes into operation). The training is done at a PSIRA-accredited training centre, and since 5 January 2026 new entrants must pre-register on the ePSiRA system before it starts.",
   },
   {
     q: "How many questions are in the PSIRA Grade E, D or C assessment and what is the pass mark?",

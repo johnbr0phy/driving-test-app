@@ -103,3 +103,15 @@ tentativa, agresión ilegítima, coacciones, robo vs hurto, art. 259 LECrim, Par
 Commission initiative or PRL art. 21). Kept clear in substance of the English security banks
 (`security`, `uksia`, `iepsa`, `aesira`, `zapsira`, `caguard`): this bank is Spanish law and
 Spanish practice.
+
+## Official recheck for 2027
+
+- Secretaría de Estado de Seguridad, Resolución of 21 December 2026 with the 2027 rules (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301), fetched 2027-01-01 and compared with the 2026 rules: 100 questions, 3 options, 50 minutes, minimum 5 of 10, same Anexo III (57 topics), calls 01/2027 (4 to 18 January), 02/2027 (1 to 14 April) and 03/2027 (1 to 14 September). Orden INT/1068/2026 (https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21144), fetched the same day: RD 393/2007 no longer applies, so ESVIG-TEC-017 must change.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page and facts show the 2027 rules and calls, and the self-protection question covers the new Directriz Básica. Source: https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27301
+
+## Evidence sources read 2027-01-01
+
+- Ley 39/2015, BOE texto consolidado: https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565 (BOE consolidated text, read 2027-01-01)

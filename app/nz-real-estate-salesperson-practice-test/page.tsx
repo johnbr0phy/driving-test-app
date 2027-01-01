@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What do I need to become a real estate salesperson in New Zealand?",
-    a: "You need a licence from the Real Estate Authority (REA). For a salesperson licence REA accepts the New Zealand Certificate in Real Estate (Salesperson) (Level 4), which is available from approved providers. You must also be at least 18, be a fit and proper person and consent to a criminal conviction history check. A salesperson must work under the supervision of a licensed agent or branch manager.",
+    a: "You need a licence from the Real Estate Authority (REA). For a salesperson licence REA accepts the New Zealand Certificate in Real Estate (Salesperson) (Level 4), which is available from approved providers. Version 3 of the certificate is replacing version 2, whose last assessment date is 31 May 2027, so ask your provider which version you are enrolled in. You must also be at least 18, be a fit and proper person and consent to a criminal conviction history check. A salesperson must work under the supervision of a licensed agent or branch manager.",
   },
   {
     q: "How is the qualification assessed, and what score do I need?",

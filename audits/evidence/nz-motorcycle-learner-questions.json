@@ -1,0 +1,41 @@
+{
+  "bank": "data/nz-motorcycle-learner-questions.json",
+  "sources": "tools/next100/nzmoto/sources.md",
+  "items": {
+    "NZMOTO-LIC-006": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Above 250 cc the bike must be under the 660 cc limit and within 150 kW per tonne, so 750 cc fails at any weight and 650 cc can qualify",
+          "url": "https://www.rideforever.co.nz/bike-and-gear/buying-a-bike/choosing-a-lams-approved-bike",
+          "edition": "ACC Ride Forever, current page, read 2027-01-01",
+          "locator": "LAMS rules",
+          "quote": "you can ride any bikes with an engine capacity under 660cc, or with an electric motor, that do not exceed a 150kW per tonne power-to-weight ratio."
+        },
+        {
+          "claim": "Small bikes such as 125 cc are open to learner and restricted riders unless prohibited",
+          "url": "https://www.rideforever.co.nz/bike-and-gear/buying-a-bike/choosing-a-lams-approved-bike",
+          "edition": "ACC Ride Forever, current page, read 2027-01-01",
+          "locator": "LAMS rules",
+          "quote": "Those on a learner or restricted licence can ride any motorcycle under 250cc except for a list of prohibited, highly-powerful machines."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "bb43190e58dd99acde7c5682e3ee88f679ddc19cc57c643a9d3829c1e39475e3",
+        "reviewer": "source-reader-2027-world",
+        "reason": "ACC's Ride Forever page limits learner and restricted riders to under 250cc bikes not on the prohibited list, or bikes under 660cc within 150 kW per tonne. Only 750 cc exceeds the limit at any weight. 125 cc is allowed, and 250 and 650 cc can qualify.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.rideforever.co.nz/bike-and-gear/buying-a-bike/choosing-a-lams-approved-bike": "076a87c567e7ffb2a516a5f9dcf210ead632a590a9e3afaf118a7fc5792b0985"
+      }
+    }
+  }
+}

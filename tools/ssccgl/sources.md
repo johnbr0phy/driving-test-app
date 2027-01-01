@@ -13,3 +13,7 @@
 
 Every question is original. No item is copied from SSC previous-year papers or from another Tigertest bank.
 Rupee amounts and Indian names in word problems; Indian English spelling.
+
+## Official recheck for 2027
+
+- 

@@ -38,3 +38,7 @@ is published), following the Chapter 6 JPR groupings.
 
 Not verified against the paywalled NFPA 1010 text itself: exact Chapter 6 JPR numbering. The bank
 cites no paragraph numbers.
+
+## Official recheck for 2027
+
+- NFPA, NFPA 1010 page (https://www.nfpa.org/codes-and-standards/nfpa-1010-standard-development/1010), read 2027-01-01: current edition 2024, status active, combining NFPA 1001, 1002, 1003 and 1005. The standard's text needs a sign-in or purchase and was not read.

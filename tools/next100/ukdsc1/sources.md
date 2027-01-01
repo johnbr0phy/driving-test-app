@@ -51,3 +51,11 @@ Every question in this bank is original, written from the primary law, official 
 - Pending changes to the Deer (Scotland) Act 1996 by 2026 asp 6 (close seasons s. 5 and night shooting s. 18, not yet applied on legislation.gov.uk).
 - Photo and video identification, the live-fire shooting test and the walk-through safety path (modelled as text scenarios only where they teach a rule).
 - Deer Initiative guides last updated before 2023 where a figure could have changed; Chinese water deer and muntjac details not on an official page; Northern Ireland law.
+
+## Official recheck for 2027
+
+- DMQ, DSC1 page, https://dmq.org.uk/qualifications/deer-stalking-qualification-1/, and https://dmq.org.uk/who-are-dmq/, fetched 2027-01-01: written 50 questions, 40 to pass; visual 20 images, 16; hygiene 40 questions, 32; safety and shooting modules. Format unchanged. DMQ's 11 members include the British Deer Society, not the Deer Initiative, so our 'run by' wording needed correcting. legislation.gov.uk returned 503, so deer law was not rechecked.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): Awarding body wording corrected 2027-01-01. legislation.gov.uk was down, so the Scottish deer law questions were not rechecked and there is no badge.

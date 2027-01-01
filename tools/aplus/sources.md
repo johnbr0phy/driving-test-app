@@ -27,3 +27,7 @@ These are original Tigertest questions. This record covers the 2026-12-15 wordin
 - [Schneider Electric, UPS and surge strips](https://www.apc.com/us/en/faqs/FA158852/) fetched 2026-12-15. Battery backup in T1-155.
 - [Microsoft, File System Functionality Comparison](https://learn.microsoft.com/en-us/windows/win32/fileio/filesystem-functionality-comparison) and [Seagate, Optional Formatting and Partitioning](https://www.seagate.com/manuals/one-touch-ssd/optional-formatting/) fetched 2026-12-15. File size limits and Mac/Windows compatibility in T1-157.
 - [Apple, Time Machine](https://support.apple.com/en-us/104984) and [Apple, Force Quit](https://support.apple.com/en-us/102586) fetched 2026-12-15. Hourly backups in T1-179 and closing an unresponsive app in D-011.
+
+## Official recheck for 2027
+
+- CompTIA, https://www.comptia.org/en-us/certifications/a/core-1-v15/, fetched 2027-01-01 in a browser. 220-1201 and 220-1202 (V15), maximum 90 questions and 90 minutes each, pass 675 and 700 of 900, Core 1 domains 13/23/25/11/28%, Core 2 domains 28/28/23/21%. Core 2 was read at https://www.comptia.org/en-us/certifications/a/core-2-v15/. CompTIA estimates retirement in 2028. The bank, config, facts and landing match.

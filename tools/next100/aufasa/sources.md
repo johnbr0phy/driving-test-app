@@ -129,3 +129,11 @@ against for similarity; the course assessment's questions were not seen.
   permit details are asked beyond SAPOL's statement that DEW manages hunting permits.
 - The practical handling assessment, range commands of particular clubs, and course logistics.
 - Anything about the course assessment itself (no question asks about the test).
+
+## Official recheck for 2027
+
+- SAPOL Firearms Branch licence pages, https://www.police.sa.gov.au/services-and-events/firearms-and-weapons/firearm-licenses/apply-for-a-license , and Firearms Act 2015 (version 19.2.2026) and Firearms Regulations 2017 (version 8.7.2021) on legislation.sa.gov.au, read 2027-01-01: no change; TAFE SA site down for maintenance.
+
+## Official recheck for 2027
+
+- 

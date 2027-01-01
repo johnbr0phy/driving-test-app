@@ -1,0 +1,62 @@
+{
+  "bank": "data/v2/sc200/questions.json",
+  "sources": "tools/next100/sc200/sources.md",
+  "items": {
+    "SC200-T1-040": {
+      "author": "evidence-collector-2027-world",
+      "citations": [
+        {
+          "claim": "Endpoints exposure shows the exposure level",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics",
+          "edition": "Microsoft Learn, current page, read 2027-01-01",
+          "locator": "Endpoints exposure",
+          "quote": "The Endpoints exposure section provides your organization's Exposure level to the threat."
+        },
+        {
+          "claim": "It also shows update deployment status",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics",
+          "edition": "Microsoft Learn, current page, read 2027-01-01",
+          "locator": "Endpoints exposure",
+          "quote": "This section also provides the deployment status of supported software security updates for vulnerabilities found on onboarded devices."
+        },
+        {
+          "claim": "The Analyst report is the write-up of the threat",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics",
+          "edition": "Microsoft Learn, current page, read 2027-01-01",
+          "locator": "Analyst report",
+          "quote": "In the Analyst report section, you can read through the detailed expert write-up."
+        },
+        {
+          "claim": "Secure configurations are under Recommended actions",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics",
+          "edition": "Microsoft Learn, current page, read 2027-01-01",
+          "locator": "Recommended actions",
+          "quote": "The list of tracked mitigations includes supported security configurations"
+        },
+        {
+          "claim": "The Related incidents tab lists incidents only",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics",
+          "edition": "Microsoft Learn, current page, read 2027-01-01",
+          "locator": "Related incidents",
+          "quote": "provides the list of all incidents related to the tracked threat"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a1558b32934caf03dcb5fac7d110e4ad272556d7f65c70943cf42a350f1f8c4a",
+        "reviewer": "source-reader-2027-world",
+        "reason": "Microsoft says Endpoints exposure gives the exposure level and the deployment status of security updates. The Analyst report is the write-up of the threat, Related incidents lists incidents, and an attack story belongs to one incident. Recommended actions holds security configurations.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://learn.microsoft.com/en-us/defender-xdr/threat-analytics": "887ef51ec2e165e7a7778c2123a200aaa1b724293ab1f9d28ad350227ff874d7"
+      }
+    }
+  }
+}

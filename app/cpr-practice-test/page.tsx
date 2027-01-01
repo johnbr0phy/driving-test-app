@@ -245,7 +245,7 @@ export default function CprLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">2. Know what changes by age</h3>
               <p>
-                Infants get two fingers or two thumbs, a brachial pulse check, back slaps and chest thrusts for choking, and a neutral head position. Children get one or two hands and abdominal thrusts. A lone rescuer calls first for an adult but gives 2 minutes of CPR first for an unwitnessed child or infant collapse with no phone. Exams love these contrasts.
+                Infants get two thumbs with the hands around the chest or the heel of one hand, a brachial pulse check, back blows and chest thrusts for choking, and a neutral head position. Children get one or two hands, and back blows alternating with abdominal thrusts for choking. A lone rescuer calls first for an adult but gives 2 minutes of CPR first for an unwitnessed child or infant collapse with no phone. Exams love these contrasts.
               </p>
             </div>
             <div>

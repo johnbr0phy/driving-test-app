@@ -91,3 +91,7 @@ simulation, commercial review course or question bank was copied. Checked 2026-1
 Stems compared (token overlap above 50%) against every `data/*-questions.json`, including
 `cpa-far-questions.json` and `cpa-reg-questions.json`: no repeat. FAR's subsequent-events accounting
 items and REG's Circular 230 and preparer ethics are avoided; AUD items take the auditor's side.
+
+## Official recheck for 2027
+
+- - AICPA Uniform CPA Examination Blueprints, effective January 2027, https://assets.ctfassets.net/rb9cdnjh59cm/71s84dkfo3KEsoLlz4vv6G/c4c2a547b9c16f737b75e5e465031d3c/2609-168676_PA_Pipe_2027_CPAExam_Blueprints_Final.pdf, and the summary of revisions approved September 16, 2026, fetched 2027-01-01: 4 hours, 78 multiple choice and 7 simulations at 50/50, areas 15-25, 25-35, 30-40 and 10-20 percent. PCAOB QC 1000 also becomes testable: the original standard in the first quarter of 2027 and its September 2026 amendments in the third quarter. Our page did not mention it. The bank tests SQMS 1 and 2, which are unchanged, and has no PCAOB quality control item. Repair 2027-01-01: Moved the page to the AICPA Blueprints in force from January 1 2027 and added the PCAOB quality control change.

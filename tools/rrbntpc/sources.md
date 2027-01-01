@@ -50,3 +50,7 @@ Constitutional articles and amendments (Articles 18, 21, 53, 58, 74, 108, 109, 1
 Banking dates (RBI 1935, bank nationalisation 1969 and 1980, SBI 1955, NABARD 1982). Geography facts are standard
 NCERT class 9 to 11 content (Contemporary India, India: Physical Environment). Science to NCERT class 10.
 Calendar items were computed: 1 January 2026 is a Thursday and 15 August 2026 a Saturday.
+
+## Official recheck for 2027
+
+- 

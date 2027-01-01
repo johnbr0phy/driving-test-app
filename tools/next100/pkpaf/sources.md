@@ -78,3 +78,7 @@ number set as another bank (VIGILANT, SCARCE, EXPAND, TEMPORARY, the idiom "keep
 resistance, the most-symmetric shape, paper folded twice, the odd number out) and the electricity
 items that matched ASVAB EI (12 V across 4 Ω, two 10 Ω resistors, the fuse, the diode, the
 transformer's AC rule).
+
+## Official recheck for 2027
+
+- 2027-01-01: portal did not load; nothing read. Source: https://joinpaf.gov.pk/

@@ -79,7 +79,7 @@ const jsonLd = {
         {
           "@type": "Question",
           name: "Which IF1 syllabus do these questions follow?",
-          acceptedAnswer: { "@type": "Answer", text: "The practice bank follows the syllabus for exams taken from 1 January to 31 December 2026. The CII publishes a separate edition for 2027." },
+          acceptedAnswer: { "@type": "Answer", text: "The practice bank follows the syllabus for exams taken from 1 January to 31 December 2027. The learning outcomes and question weights are the same as in the 2026 edition." },
         },
         {
           "@type": "Question",
@@ -174,7 +174,7 @@ export default function Ukif1LandingPage() {
                 What Each IF1 Practice Test Covers
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                These are the topic weights on a 50-question practice test. They follow the CII 2026 syllabus, with the two risk outcomes grouped and the weights rounded to whole questions.
+                These are the topic weights on a 50-question practice test. They follow the CII 2027 syllabus, with the two risk outcomes grouped and the weights rounded to whole questions.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -278,7 +278,7 @@ export default function Ukif1LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which IF1 syllabus do these questions follow?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The practice bank follows the syllabus for exams taken from 1 January to 31 December 2026. The CII publishes a separate edition for 2027.
+              The practice bank follows the syllabus for exams taken from 1 January to 31 December 2027. The learning outcomes and question weights are the same as in the 2026 edition.
             </p>
           </div>
           <div>

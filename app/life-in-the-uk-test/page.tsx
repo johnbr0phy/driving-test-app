@@ -94,10 +94,10 @@ const jsonLd = {
         },
         {
           "@type": "Question",
-          name: "Has the Life in the UK test changed for 2026?",
+          name: "Has the Life in the UK test changed for 2027?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Not yet. The government has signalled that it wants to update the test, and its 2025 earned settlement proposals keep passing it as a requirement for settlement, but as of October 2026 no new handbook or format has been published: GOV.UK still points to the official Guide for New Residents, 24 questions in 45 minutes, with a 75 percent pass mark. Where the handbook is out of date, for example on the monarch or the name of the Welsh Parliament, the explanations here give the current fact as well.",
+            text: "Not yet. The government has signalled that it wants to update the test, and its 2025 earned settlement proposals keep passing it as a requirement for settlement, but as of January 2027 no new handbook or format has been published: GOV.UK still points to the official Guide for New Residents, 24 questions in 45 minutes, with a 75 percent pass mark. Where the handbook is out of date, for example on the monarch or the name of the Welsh Parliament, the explanations here give the current fact as well.",
           },
         },
         {
@@ -293,9 +293,9 @@ export default function LifeInTheUkLandingPage() {
             </p>
           </div>
           <div>
-            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Has the Life in the UK test changed for 2026?</h3>
+            <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Has the Life in the UK test changed for 2027?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Not yet. The government has signalled that it wants to update the test, and its 2025 earned settlement proposals keep passing it as a requirement for settlement, but as of October 2026 no new handbook or format has been published: GOV.UK still points to the official Guide for New Residents, 24 questions in 45 minutes, with a 75 percent pass mark. Where the handbook is out of date, for example on the monarch or the name of the Welsh Parliament, the explanations here give the current fact as well.
+              Not yet. The government has signalled that it wants to update the test, and its 2025 earned settlement proposals keep passing it as a requirement for settlement, but as of January 2027 no new handbook or format has been published: GOV.UK still points to the official Guide for New Residents, 24 questions in 45 minutes, with a 75 percent pass mark. Where the handbook is out of date, for example on the monarch or the name of the Welsh Parliament, the explanations here give the current fact as well.
             </p>
           </div>
           <div>

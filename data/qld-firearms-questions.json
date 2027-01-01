@@ -690,14 +690,14 @@
     "state": "ALL",
     "questionId": "AUFAQLD-STO-002",
     "category": "fqStorage",
-    "question": "A container for storing category A, B or C firearms must be a rigid structure made of:",
+    "question": "Which container material meets the rules for storing category A, B or C firearms?",
     "optionA": "Aluminium or a light alloy",
-    "optionB": "Solid steel or solid timber",
+    "optionB": "Solid steel",
     "optionC": "Chipboard or MDF sheeting",
     "optionD": "Toughened glass or acrylic",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Section 94(5)(b) requires solid steel or solid timber. The QPS storage brochure says aluminium and alloys are not compliant, and nor are chipboard, particle board, MDF or plasterboard."
+    "explanation": "Solid steel is accepted under section 94(5)(b). Solid timber is also allowed until Act No. 4 of 2026, which removes it, takes effect. The QPS storage brochure says aluminium and alloys are not compliant, and nor are chipboard, particle board, MDF or plasterboard."
   },
   {
     "type": "AUFAQLD",
@@ -711,7 +711,7 @@
     "optionD": "Any material, if locked",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Section 94(5)(a) requires a rigid structure of solid steel, bolted to the frame or floor of a permanent building. Timber is allowed only for other categories."
+    "explanation": "Section 94(5)(a) requires a rigid structure of solid steel, bolted to the frame or floor of a permanent building. Timber is not accepted for these categories."
   },
   {
     "type": "AUFAQLD",
@@ -830,14 +830,14 @@
     "state": "ALL",
     "questionId": "AUFAQLD-STO-012",
     "category": "fqStorage",
-    "question": "Which timber does QPS accept for a category A, B or C storage container?",
-    "optionA": "Particle board of any thickness",
-    "optionB": "MDF lined with steel mesh",
-    "optionC": "Pine with ventilation holes",
-    "optionD": "Marine ply at least 16 mm",
+    "question": "Which of these cabinets does the QPS storage brochure rule out for a category A firearm?",
+    "optionA": "A solid steel safe fixed to the floor",
+    "optionB": "A 200 kg solid steel safe with a key",
+    "optionC": "A fixed solid steel safe with a combination",
+    "optionD": "A locked particle board cabinet",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The QPS brochure accepts species of hardwood timber and marine ply of at least 16 mm, and rules out chipboard, particle board, MDF and plasterboard."
+    "explanation": "The QPS brochure rules out chipboard, particle board, MDF and plasterboard, even when locked. Solid steel with a sturdy keyed or combination lock meets the rules, fixed to the building if it weighs less than 150 kg."
   },
   {
     "type": "AUFAQLD",

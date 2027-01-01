@@ -50,3 +50,7 @@ Every question in this bank is original, written by Tigertest from the learning 
 
 - Health and Safety (Safety Signs and Signals) Regulations 1996, Schedule 1 (shape and colour of prohibitory, warning, mandatory, emergency escape and fire-fighting signs), https://www.legislation.gov.uk/uksi/1996/341/schedule/1/made, fetched 2026-11-30.
 - Ask for Angela (the scheme the unit content names as a current safety initiative: a discreet way to ask venue staff for help), https://askforangela.co.uk/, fetched 2026-11-30.
+
+## Official recheck for 2027
+
+- SIA, consultation notice (28 August 2026) and specifications page, plus Pearson's security officer specification, fetched 2027-01-01: 2021 specifications still current, final new ones due winter 2026, new qualifications launching later in 2027. Exams 72, 60 and 20 questions in 110, 90 and 30 minutes. Repair 2027-01-01: Added when the new SIA qualifications are due: later in 2027.

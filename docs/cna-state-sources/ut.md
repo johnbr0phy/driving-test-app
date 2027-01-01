@@ -33,3 +33,7 @@ From the official pages below, read 2026-12-12.
 
 - The national bank's client rights and legal and ethical items are left out of the Utah bank: the 11 Utah items cover those areas from Utah law instead.
 - No reused national care rule conflicts with Utah law. Restraints need a practitioner's authorization (R432-150-14), as CNA-BNS-022 teaches, and residents may refuse treatment (R432-150-12(3)(c)), as CNA-EMH-018 teaches. UNAR's scope page keeps CNAs under a licensed nurse's direction with no medication task.
+
+## Official recheck for 2027
+
+- 

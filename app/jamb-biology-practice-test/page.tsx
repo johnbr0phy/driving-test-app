@@ -23,7 +23,7 @@ const description =
 const faqs = [
   {
     q: "How many questions are in JAMB Biology?",
-    a: "Biology, like every UTME subject except Use of English, has 40 questions. The whole UTME is 180 questions in 2 hours on a computer: 60 in Use of English and 40 in each of your three other subjects. Each subject is scored out of 100, giving a total out of 400. Tigertest practice tests have 40 Biology questions in 30 minutes, which is one subject's share of the 2 hours if you split the time by questions.",
+    a: "Guides give Biology, like every UTME subject except Use of English, 40 questions, and the whole UTME as 180 questions in 2 hours on a computer: 60 in Use of English and 40 in each of your three other subjects. Each subject is scored out of 100, giving a total out of 400. Tigertest practice tests have 40 Biology questions in 30 minutes, which is one subject's share of the 2 hours if you split the time by questions.",
   },
   {
     q: "What topics does the JAMB Biology syllabus cover?",

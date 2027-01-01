@@ -158,6 +158,30 @@ class EvidenceTests(unittest.TestCase):
         self.src.write_text(URL + "-unrelated")
         self.assertIn("missing from", self.status()["one"])
 
+    def test_question_with_its_own_source_list(self):
+        own = self.root / "tools/next100/other/sources.md"
+        own.parent.mkdir(parents=True)
+        other = "https://example.org/statute"
+        own.write_text(other + " fetched 2027-01-01\n")
+        book = v.read(self.log)
+        book["items"]["two"]["sources"] = str(own.relative_to(self.root))
+        v.write(self.log, book)
+        with self.assertRaises(ValueError):
+            v.make_packet(self.root, BANK, self.rows, self.packet)  # its URL is only in the bank's list
+        book["items"]["two"]["citations"][0]["url"] = other
+        v.write(self.log, book)
+        self.complete()
+        self.assertEqual({"one": "verified", "two": "verified"}, self.status())
+        self.commit()
+        own.write_text(own.read_text() + "edited\n")
+        self.assertEqual("verified", self.status()["one"])
+        self.assertNotEqual("verified", self.status()["two"])
+        self.assertFalse(gate(self.root, "HEAD"))
+        own.write_text(other + " fetched 2027-01-01\n")
+        self.src.write_text(self.src.read_text() + "edited\n")
+        self.assertNotEqual("verified", self.status()["one"])
+        self.assertEqual("verified", self.status()["two"])
+
     def test_fact_sheet_and_tag_changes(self):
         v.write(self.src.with_name("spec.json"), dict(bankFile=BANK))
         self.src.with_name("facts.py").write_text("FACTS = []")

@@ -174,3 +174,7 @@ Training sets: set 1 (property and ownership) 20, set 2 (contracts and agency) 5
 - dsps.wi.gov approved forms WB-1, WB-11 (2026), WB-44, WB-46.
 
 Build: `python3 -I tools/statefamily/build.py realestate`, from `tools/realestate/states/wi.json` (69 national rows plus 71 Wisconsin items). The national pick list is also saved here as wi-national.json (total 140).
+
+## Official recheck for 2027
+
+- - Pearson VUE, Wisconsin Real Estate Content Outlines #095006 (11/2026) and Candidate Handbook #095000 (rev 06/2026), https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/095006.pdf, fetched 2027-01-01: outline effective January 1, 2027, 140 scored plus 5 to 10 pretest, same ten sections, 4 hours, scaled 75. No change to what the page states.

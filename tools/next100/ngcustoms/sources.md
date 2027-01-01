@@ -92,3 +92,7 @@ Yaounde, N'Djamena and Mali were dropped because `ngarmy` asks them.
   Malacca and IMF items replaced by Kiel Canal, Mombasa, Jebel Ali, Shanghai and Afreximbank;
   lucid, frugal, lenient, scarce and meticulous replaced by succinct, illicit, covert, conspicuous
   and lax; deny + gerund and "between you and me" replaced by "object to" and "except him".
+
+## Official recheck for 2027
+
+- 2027-01-01: Customs CBT press release and recruitment portal read; no official count, time, pass mark or subjects. Source: https://updates.customs.gov.ng/trn/

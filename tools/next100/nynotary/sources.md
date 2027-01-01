@@ -101,3 +101,7 @@ and Electronic Notarization 7, Legal Terms 6 (per 50).
   credential-analysis and public key infrastructure standards, and the translated disclaimers.
 - Anything from other states' notary law: journals, bonds and thumbprints are not New York
   requirements and appear only as wrong options.
+
+## Official recheck for 2027
+
+- 2027-01-01: https://dos.ny.gov/jan-march-2027-notary-written-exam-info-and-schedule fetched 2027-01-01. The January to March 2027 notice states a one-hour multiple-choice exam, pass or fail results by mail valid for two years, a $15 fee and six translated languages; attorneys and court clerks stay exempt. The License Law booklet is still the September 2026 edition our bank uses. All match.

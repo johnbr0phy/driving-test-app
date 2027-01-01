@@ -82,3 +82,7 @@ All checked 5 November 2026.
 Checked against `data/security-guard-questions.json`, `data/ontario-security-guard-questions.json`,
 `data/sia-door-supervisor-questions.json`, the first aid banks and `data/uae-rta-questions.json`;
 13 near-repeats (stem similarity over 0.8) were rewritten with Dubai scenarios and different angles.
+
+## Official recheck for 2027
+
+- 

@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "CPA FAR Practice Test 2027 - Free Questions with Explanations";
 const metaDescription =
-  "Free CPA Exam FAR practice: 200 original multiple-choice questions on the AICPA 2026 blueprint, four 50-question tests weighted by content area, every answer and calculation explained.";
+  "Free CPA Exam FAR practice: 200 original multiple-choice questions on the AICPA 2027 blueprint, four 50-question tests weighted by content area, every answer and calculation explained.";
 const description =
-  "Free practice for the Financial Accounting and Reporting (FAR) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA Blueprints effective January 1, 2026. Four 50-question tests weighted like the real section's three content areas, and seven training sets covering financial statements and consolidation, not-for-profit and government reporting, public company reporting and ratios, cash, receivables and inventory, PP&E, intangibles and investments, liabilities and equity, accounting changes, revenue, income taxes, fair value and leases.";
+  "Free practice for the Financial Accounting and Reporting (FAR) section of the Uniform CPA Examination: 200 original multiple-choice questions written from the AICPA Blueprints, checked against the edition effective January 1, 2027. Four 50-question tests weighted like the real section's three content areas, and seven training sets covering financial statements and consolidation, not-for-profit and government reporting, public company reporting and ratios, cash, receivables and inventory, PP&E, intangibles and investments, liabilities and equity, accounting changes, revenue, income taxes, fair value and leases.";
 
 export const metadata: Metadata = {
   title,
@@ -53,8 +53,8 @@ const faqs = [
     a: "FAR is a 4-hour section with 50 multiple-choice questions in two testlets of 25 and 7 task-based simulations in three testlets. Multiple-choice questions and simulations each count for 50% of the score. Scores run from 0 to 99 and 75 passes, but a 75 is not 75% correct: the AICPA scales scores for question difficulty. The tests here use a 75% line as a readiness target.",
   },
   {
-    q: "What content does FAR cover in 2026 and 2027?",
-    a: "The AICPA Blueprints effective January 1, 2026 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). The January 1, 2027 blueprint adds NCGA statements and interpretations to the state and local government references. The three area weights stay the same. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
+    q: "What content does FAR cover in 2027?",
+    a: "The AICPA Blueprints effective January 1, 2027 split FAR into three areas: Financial Reporting (30 to 40%), Select Balance Sheet Accounts (30 to 40%) and Select Transactions (25 to 35%). This edition adds NCGA statements and interpretations to the state and local government references. The three area weights stay the same. Business combinations, goodwill and other indefinite-lived intangibles, internally developed software, research and development, foreign currency translation, derivatives and hedging, stock compensation, lessor accounting and employee benefit plan statements are tested in the BAR Discipline section, not FAR.",
   },
   {
     q: "Does this practice test include task-based simulations?",
@@ -169,7 +169,7 @@ export default function CpaFarLandingPage() {
                 Built on the AICPA FAR Blueprint
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The AICPA Blueprints effective January 1, 2026 give FAR three content areas. Each test here has 17 Financial Reporting, 18 Balance Sheet Accounts and 15 Select Transactions questions. The 7 task-based simulations are not modelled.
+                The AICPA Blueprints effective January 1, 2027 give FAR three content areas. Each test here has 17 Financial Reporting, 18 Balance Sheet Accounts and 15 Select Transactions questions. The 7 task-based simulations are not modelled.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

@@ -68,3 +68,7 @@ TV4): unchanged. Items rewritten to avoid unverified detail: the anhållan time 
 figure did not match the 48-hour request and 96-hour hearing rules; now asks who decides on
 anhållan), the belastningsregister (all convictions, not only serious ones), the island-count claim,
 the minority-language rights (only in förvaltningsområden), the first mosque (Göteborg 1976).
+
+## Official recheck for 2027
+
+- 

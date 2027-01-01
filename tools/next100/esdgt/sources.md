@@ -94,3 +94,7 @@ art 86.2 (the overtaken driver must slow if the overtake turns dangerous), art 9
 whistle, flags, arm angled down from a vehicle). Exam format (30 questions, three options,
 30 minutes, up to three mistakes) consistent across guides found by search on 2026-11-01; dgt.es
 itself states only that its practice tests match the real exam's format and length.
+
+## Official recheck for 2027
+
+- 

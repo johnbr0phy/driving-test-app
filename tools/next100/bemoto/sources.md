@@ -147,3 +147,11 @@ and the exam brochures above. No figures are asserted beyond the Code's.
 
 - Every sign was compared with its picture in the Highway Code (Royal Decree of 1 December 1975, wegcode.be). Numbers are in
   `tools/practice/signpics/pics.py`. F111 says Zone cyclable, as in the code.
+
+## Official recheck for 2027
+
+- 
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The page now gives the Flemish rule in force since January 1 2027: theory must be passed in Flanders before the practical exam there. Source: https://www.vlaanderen.be/departement-mobiliteit-en-openbare-werken/nieuwsberichten/praktisch-rijexamen-in-vlaanderen-vanaf-januari-2027-alleen-na-theorie-in-vlaanderen

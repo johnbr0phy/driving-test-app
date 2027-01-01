@@ -232,3 +232,45 @@ test('a refusal is logged with its reason but nothing quoted from the request', 
   assert.equal(refusalReason(JSON.stringify({ error: { message: 'messages.3: Invalid `signature` in "secret text" block' } })), 'messages.3: Invalid `...` in "..." block');
   assert.equal(refusalReason('not json'), '');
 });
+
+const inToolResult = (block) => ({ ...ask, messages: [
+  { role: 'assistant', content: [{ type: 'tool_use', id: 'read', name: 'Read', input: {} }] },
+  { role: 'user', content: [{ type: 'tool_result', tool_use_id: 'read', content: [block] }] },
+] });
+
+test('a picture is sent to Claude and reserved at its token ceiling, not by its bytes', () => configured(async () => {
+  const { MAX_IMAGE_TOKENS, inputTokenBound } = require('../lib/ai/media.ts');
+  const data = 'A'.repeat(2_000_000);
+  const withPicture = inToolResult({ type: 'image', source: { type: 'base64', media_type: 'image/png', data } });
+  const { tokens, images } = inputTokenBound(withPicture);
+  assert.equal(images, 1);
+  assert.ok(tokens >= MAX_IMAGE_TOKENS && tokens < MAX_IMAGE_TOKENS + 2000, String(tokens));
+  let sent;
+  const ai = new AiSession(ledger(), 'question-audit', 1, async (_url, init) => { sent = JSON.parse(init.body); return Response.json(reply); });
+  await ai.create(withPicture);
+  assert.equal(sent.messages[1].content[0].content[0].source.data, data, 'the picture arrives whole');
+  // OpenAI gets text only, so it is never asked to judge a picture it cannot see.
+  let calls = 0;
+  const noClaude = new AiSession(ledger({ claude: 0, openai: 5 }), 'question-audit', 1, async () => { calls++; return Response.json(openaiReply); });
+  await assert.rejects(noClaude.create(withPicture), AiUnavailable);
+  assert.equal(calls, 0);
+}));
+
+test('a whole PDF becomes a note, so the run goes on', () => configured(async () => {
+  const { PDF_NOTE } = require('../lib/ai/media.ts');
+  let sent;
+  const ai = new AiSession(ledger(), 'question-audit', 1, async (_url, init) => { sent = JSON.parse(init.body); return Response.json(reply); });
+  await ai.create(inToolResult({ type: 'document', source: { type: 'base64', media_type: 'application/pdf', data: 'B'.repeat(5000) } }));
+  assert.deepEqual(sent.messages[1].content[0].content, [{ type: 'text', text: PDF_NOTE }]);
+}));
+
+test('a Claude reservation covers the dearest charge and no more', () => configured(async () => {
+  const { inputTokenBound } = require('../lib/ai/media.ts');
+  let reserved;
+  const l = { available: async () => 100, reserve: async (_p, usd) => { reserved = usd; return async () => {}; } };
+  const big = { ...ask, model: 'claude-opus-test', max_tokens: 16000 };
+  await new AiSession(l, 'question-audit', 100, async () => Response.json(reply)).create(big);
+  const p = claudePrices(big.model);
+  const dearest = ((inputTokenBound(big).tokens + 8192) * p.input * 2 + 16000 * p.output) / 1e6;
+  assert.ok(Math.abs(reserved - dearest) < 1e-3, `${reserved} against ${dearest}`);
+}));

@@ -2,6 +2,7 @@ import { appendFileSync } from 'node:fs';
 import { createServer } from 'node:http';
 import type { AiSession } from '@/lib/server/ai';
 import { AiRejected, AiUnavailable } from '@/lib/ai/budget';
+import { inputTokenBound, withoutDocuments } from '@/lib/ai/media';
 import type { Reply } from '@/lib/ai/protocol';
 
 function events(reply: Reply): string {
@@ -36,13 +37,13 @@ export function createAiGateway(ai: Pick<AiSession, 'create'>, token: string) {
       const buffers: Buffer[] = []; let size = 0;
       for await (const chunk of req) {
         size += chunk.length;
-        if (size > 8_000_000) throw new Error('Request too large');
+        if (size > 32_000_000) throw new Error('Request too large');
         buffers.push(chunk);
       }
       const body = JSON.parse(Buffer.concat(buffers).toString());
       if (req.url?.split('?')[0] === '/v1/messages/count_tokens') {
         res.setHeader('Content-Type', 'application/json');
-        res.end(JSON.stringify({ input_tokens: Buffer.byteLength(JSON.stringify(body)) + 8192 })); return;
+        res.end(JSON.stringify({ input_tokens: inputTokenBound(withoutDocuments(body)).tokens + 8192 })); return;
       }
       if (req.url?.split('?')[0] !== '/v1/messages') { res.writeHead(404).end(); return; }
       // Strip client-only settings and unsupported provider fallback/pricing hints.

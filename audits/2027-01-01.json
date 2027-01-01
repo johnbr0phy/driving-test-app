@@ -1,6 +1,6 @@
 {
- "runId": "2027-01-01-2bd5ac",
- "at": "2027-01-01T13:17:50.435Z",
+ "runId": "2027-01-01-22d929",
+ "at": "2027-01-01T19:39:15.538Z",
  "model": "claude-opus-5-5",
  "blindModel": "claude-haiku-5-5",
  "batchOutcomes": {
@@ -8,91 +8,169 @@
  },
  "checked": 10,
  "blindChecked": 10,
- "disagreements": 7,
+ "disagreements": 5,
  "adjudicated": 10,
  "findings": [
   {
-   "examId": "crat",
-   "questionId": "CRAT-VEN-006",
-   "verdict": "typo",
-   "confidence": "medium",
-   "reason": "The key is right. A PVC that falls between two sinus beats, with the sinus beats keeping their usual spacing and no compensatory pause, is an interpolated PVC. Option A (compensatory PVC) is wrong by definition, since a compensatory pause would be present. The only defect is the image description, which calls the ECG strip 'a picture of a road sign', a labeling error the independent examiner also flagged.",
-   "fix": "Change the image description from 'The question shows a picture of a road sign:' to 'The question shows a rhythm strip:'. Leave the stem, options, key (D) and explanation unchanged.",
-   "correctAnswer": [
-    "D"
-   ],
-   "modelAnswer": "D",
+   "examId": "huelsoseg",
+   "questionId": "HUELS-GYE-013",
+   "verdict": "unclear",
+   "confidence": "high",
+   "reason": "Az ERC 2025 gyermek-alapszintű újraélesztési algoritmusa öt kezdeti befúvást ír elő a mellkasi kompressziók előtt, ezért az A kulcs helyes. A magyarázatban a „mindig” túl kategorikus: ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.",
+   "fix": "A kulcs marad A. Új kérdésszöveg: „Egy gyermek nem reagál és nem lélegzik normálisan. Ha tud befúvást végezni, mivel kezdi az újraélesztést az ERC 2025 gyermek-alapszintű algoritmusa szerint?” Új magyarázat: „Gyermekeknél a keringésmegállás gyakran légzési eredetű, ezért az ERC 2025 gyermek-alapszintű algoritmusa szerint öt kezdeti befúvást adunk a mellkasi kompressziók előtt. Ha a segélynyújtó nem tud vagy nem hajlandó befúvást végezni, csak mellkasi kompressziókkal végezzen újraélesztést.”",
+   "modelAnswer": "A",
    "trigger": [
     "stats"
    ],
-   "signalExamId": "crat",
-   "runId": "2026-12-28-ad31ad",
-   "status": "open",
-   "createdAt": "2026-12-28T16:50:45.532Z",
+   "signalExamId": "huelsoseg",
+   "runId": "2026-11-28-28cabf",
+   "createdAt": "2026-11-28T13:41:11.113Z",
    "sheetNote": {
-    "action": "reword",
-    "why": "The picture description, which screen readers use, calls the heart rhythm strip a road sign.",
-    "change": "Change the description to: The question shows a rhythm strip. Leave everything else.",
+    "action": "explain",
+    "why": "The answer, 5 rescue breaths first, is right. The Hungarian explanation says always, but someone who cannot give breaths should do compressions only.",
+    "change": "Drop always and add the compressions-only case.",
     "at": "2026-12-31T05:20:00Z"
    },
-   "fixNotes": [
-    {
-     "at": "2026-12-31T06:26:03.610Z",
-     "runId": "52914759608",
-     "status": "dismissed",
-     "note": "Nothing to fix in the question: the words \"road sign\" are added by our audit script when it describes any picture, and students never see them.",
-     "found": "The description students and screen readers get is of the heart rhythm strip and does not mention a road sign. The University of Arkansas EKG handbook, the source on file for this question, says an interpolated PVC falls between two normal sinus beats without a compensatory pause, which supports the answer.",
-     "sources": [
-      "https://uark.pressbooks.pub/ekgmanual/chapter/ventricular-arrhythmias/"
-     ]
-    }
-   ],
-   "attempts": 1,
-   "id": "crat__CRAT-VEN-006",
-   "file": "data/crat-questions.json",
-   "question": "The question shows a picture, described here for you only (the wording is not in the bank): A narrow rhythm with P waves. One wide beat falls between two normal beats. The normal beats around it stay close to their usual spacing, with no pause.\n\nQuestion: Look at the timing of the sinus beats around the wide beat on this strip. What is the wide beat?\nA) Compensatory PVC\nB) Ventricular fusion beat\nC) Escape beat\nD) Interpolated PVC\n\nAnswer key: D\nExplanation: An interpolated PVC is sandwiched between two normally timed sinus beats with no pause after it.",
+   "attempts": 0,
+   "status": "open",
+   "id": "huelsoseg__HUELS-GYE-013",
+   "file": "data/hungary-first-aid-questions.json",
+   "question": "Question: Egy gyermek nem reagál és nem lélegzik. Mivel kezdi az újraélesztést?\nA) 5 befúvással\nB) 30 kompresszióval\nC) 2 befúvással\nD) 15 kompresszióval\n\nAnswer key: A\nExplanation: Gyermeknél a keringésmegállás oka többnyire légzési eredetű, ezért az ERC 2025 szerint mindig 5 befúvással kell kezdeni.",
    "carried": true
   },
   {
-   "examId": "hklesfi1",
-   "questionId": "HKLE1-LIC-008",
-   "verdict": "unclear",
-   "confidence": "medium",
-   "reason": "Key D is correct. SFO Part V (s.113 definitions, s.120) uses the term 'principal' for the licensed corporation to which a licensed representative is accredited, and the representative may act only for that principal. Option A is wrong because a representative cannot act for a corporation to which they are not accredited. However, the explanation wrongly says an individual licence is accredited to only one principal: the SFO and the SFC Licensing Handbook allow a licensed representative to be accredited to more than one licensed corporation at the same time.",
-   "fix": "Keep key D. Replace the explanation with: \"Under the SFO, a licensed representative is accredited to a licensed corporation, called their 'principal', and may carry on regulated activities only on behalf of a principal to which they are accredited. A representative can be accredited to more than one principal, but cannot simply act for any licensed corporation they choose.\" Optionally reword D to: \"The licensed corporation(s) to which they are accredited (their principal)\".",
-   "correctAnswer": [
-    "D"
-   ],
-   "modelAnswer": "D",
+   "examId": "jnvst",
+   "questionId": "JNVST-T2-004",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "On a standard clock with hands, a mirror directly in front reflects the hand positions left to right, so 12:00 − 4:30 = 7:30 and B is correct. The stem does not specify that the clock has hands; a digital clock would show mirrored digits, not 7:30.",
+   "fix": "Replace the stem with: “A clock with hour and minute hands shows 4:30. What time do the hands appear to show in a mirror held directly in front of the clock?”",
+   "modelAnswer": "B",
    "trigger": [
     "stats"
    ],
-   "signalExamId": "hklesfi1",
-   "runId": "2026-12-30-d137b0",
-   "status": "open",
-   "createdAt": "2026-12-30T12:20:51.599Z",
+   "signalExamId": "jnvst",
+   "runId": "2026-11-28-28cabf",
+   "createdAt": "2026-11-28T13:41:11.113Z",
    "sheetNote": {
-    "action": "explain",
-    "why": "The answer is right, but the explanation says a representative can have only one principal. The bot says more than one is allowed.",
-    "change": "Correct the explanation: a representative can be accredited to more than one principal, but cannot act for any firm they choose.",
+    "action": "reword",
+    "why": "A digital clock would not show 7:30 in a mirror.",
+    "change": "Say: a clock with hour and minute hands.",
     "at": "2026-12-31T05:20:00Z"
    },
-   "fixNotes": [
-    {
-     "at": "2026-12-31T06:26:03.610Z",
-     "runId": "52914759608",
-     "status": "fixed",
-     "note": "Explanation corrected: a representative may be accredited to more than one principal, but can act only for those they are accredited to. The answer and options did not change.",
-     "found": "The Hong Kong regulator's Licensing Handbook (July 2025) says a licensed representative can act only for the licensed corporation or corporations they are accredited to, their principal or principals. It also lists a fee for adding accreditation that covers any number of new principals, so the old wording \"one principal\" was wrong.",
-     "sources": [
-      "https://www.sfc.hk/en/Rules-and-standards/Codes-and-guidelines/Guidelines/licensing-handbook"
-     ]
-    }
+   "attempts": 0,
+   "status": "open",
+   "id": "jnvst__JNVST-T2-004",
+   "file": "data/v2/jnvst/questions.json",
+   "question": "Question: A clock shows 4:30. What time does the clock seem to show when you look at it in a mirror?\nA) 8:30\nB) 7:30\nC) 4:30\nD) 6:30\n\nAnswer key: B\nExplanation: For a mirror clock, take the time away from 12:00. 12:00 - 4:30 = 7:30. Check: 4:30 + 7:30 = 12:00.",
+   "carried": true
+  },
+  {
+   "examId": "phlto",
+   "questionId": "PHLTO-SPD-003",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "RA 4136 § 35(b)(3) sets a 30 km/h maximum for passenger cars on city and municipal streets with light traffic when those streets are not designated as through streets. The explanation includes that condition, but the stem omits it. Section 35(b)(2) sets a separate 40 km/h maximum for designated through streets or boulevards that are clear of traffic and have no blind corners.",
+   "fix": "Replace the stem with: “Under RA 4136, what is the maximum speed for passenger cars on city and municipal streets with light traffic that are not designated as through streets?” Keep C (30 km/h) as the key.",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
    ],
-   "attempts": 2,
-   "id": "hklesfi1__HKLE1-LIC-008",
-   "file": "data/hk-le-paper-1-questions.json",
-   "question": "Question: A licensed representative carries on regulated activities on behalf of:\nA) Any licensed corporation they choose\nB) Themselves, as a sole trader\nC) SFC, as their regulator\nD) Their accredited principal\n\nAnswer key: D\nExplanation: An individual licence is accredited to one principal, a licensed corporation, and the representative acts only for that principal.",
+   "signalExamId": "phlto",
+   "runId": "2026-11-28-28cabf",
+   "createdAt": "2026-11-28T13:41:11.113Z",
+   "sheetNote": {
+    "action": "reword",
+    "why": "The 30 km/h limit applies only to streets that are not through streets, and the question leaves that out.",
+    "change": "Add to the question: that are not designated as through streets. Keep 30 km/h.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "attempts": 0,
+   "status": "open",
+   "id": "phlto__PHLTO-SPD-003",
+   "file": "data/philippines-lto-questions.json",
+   "question": "Question: What is the RA 4136 speed limit for cars on city and municipal streets with light traffic?\nA) 20 km/h\nB) 40 km/h\nC) 30 km/h\nD) 50 km/h\n\nAnswer key: C\nExplanation: City and municipal streets with light traffic, not designated as through streets, allow 30 km/h.",
+   "carried": true
+  },
+  {
+   "examId": "dmv",
+   "questionId": "NY-019",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "Under New York Vehicle and Traffic Law § 1192-a, 0.02% is the minimum BAC at which the Zero Tolerance Law applies to drivers under 21. C states that threshold, while D names the policy and is defensible because the stem does not explicitly ask for a percentage. The explanation should call 0.02% an enforcement threshold, not a permitted BAC.",
+   "fix": "Replace the stem with: “What is the minimum BAC at which New York’s Zero Tolerance Law applies to drivers under 21?” Keep the options and key C. Replace the explanation with: “Under New York Vehicle and Traffic Law § 1192-a, the minimum BAC for a Zero Tolerance Law violation is 0.02%.”",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "dmv",
+   "runId": "2026-11-29-e21d93",
+   "createdAt": "2026-11-29T13:50:14.279Z",
+   "sheetNote": {
+    "action": "reword",
+    "why": "Zero tolerance is the name of the law, so option D can be defended.",
+    "change": "Ask: What is the minimum BAC at which New York's Zero Tolerance Law applies to drivers under 21? Keep 0.02%.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "attempts": 0,
+   "status": "open",
+   "id": "dmv__NY-019",
+   "file": "data/questions.json",
+   "question": "Question: What is the legal BAC limit for drivers under 21 in New York?\nA) 0.08%\nB) 0.04%\nC) 0.02%\nD) Zero tolerance\n\nAnswer key: C\nExplanation: The legal BAC limit for drivers under 21 is 0.02%.",
+   "carried": true
+  },
+  {
+   "examId": "huelsoseg",
+   "questionId": "HUELS-VER-010",
+   "verdict": "unclear",
+   "confidence": "high",
+   "reason": "A B válasz helyes: az NHS orrvérzésről szóló útmutatója az orr puha részének 10–15 percig tartó, megszakítás nélküli összeszorítását javasolja. A megadott ERC-összefoglaló a seb közvetlen nyomását tárgyalja, de nem támasztja alá sem az orrvérzésre megadott időtartamot, sem a 20 perces küszöböt.",
+   "fix": "A B kulcs marad. A magyarázat helyére: „Orrvérzéskor üljön le, hajoljon előre, és az orr puha részét szorítsa össze 10–15 percig megszakítás nélkül. Ha a vérzés ezután sem áll el, kérjen sürgős orvosi segítséget. Forrás: NHS, Nosebleed (https://www.nhs.uk/conditions/nosebleed/).”",
+   "modelAnswer": "B",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "huelsoseg",
+   "runId": "2026-11-29-e21d93",
+   "createdAt": "2026-11-29T13:50:14.279Z",
+   "sheetNote": {
+    "action": "explain",
+    "why": "The answer, 10 to 15 minutes, is right. The bot says the source we cite does not cover nosebleeds.",
+    "change": "Cite the NHS nosebleed page instead.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "attempts": 0,
+   "status": "open",
+   "id": "huelsoseg__HUELS-VER-010",
+   "file": "data/hungary-first-aid-questions.json",
+   "question": "Question: Meddig nyomja folyamatosan a vérző orrot?\nA) Kb. 1 percig\nB) Kb. 10–15 percig\nC) Kb. 30 másodpercig\nD) Egy teljes órán át\n\nAnswer key: B\nExplanation: Az ERC elsősegély-irányelve legalább 10–15 perc folyamatos nyomást javasol. Ha a vérzés 20 perc után sem áll el, orvoshoz kell fordulni.",
+   "carried": true
+  },
+  {
+   "examId": "afpsat",
+   "questionId": "AFPSAT-GRM-011",
+   "verdict": "ambiguous",
+   "confidence": "high",
+   "reason": "C is the usual choice in modern English: when ‘to’ is a preposition after ‘accustomed,’ it can take an -ing form. But the less common infinitive construction is also attested, especially in older or formal English, as in ‘He was accustomed to rise early.’ That makes A defensible and the explanation too absolute.",
+   "fix": "Replace A) ‘to wake’ with A) ‘wake’ and keep C as the key. Replace the explanation with: ‘In “accustomed to waking early,” “to” is a preposition, and “waking early” is its complement.’",
+   "modelAnswer": "C",
+   "trigger": [
+    "stats"
+   ],
+   "signalExamId": "afpsat",
+   "runId": "2026-11-30-76b13a",
+   "createdAt": "2026-11-30T19:26:56.431Z",
+   "sheetNote": {
+    "action": "reword",
+    "why": "Accustomed to wake is old-fashioned but does exist, so option A can be defended.",
+    "change": "Replace option A with: wake. Keep the answer.",
+    "at": "2026-12-31T05:20:00Z"
+   },
+   "attempts": 0,
+   "status": "open",
+   "id": "afpsat__AFPSAT-GRM-011",
+   "file": "data/afpsat-questions.json",
+   "question": "Question: \"The recruits are accustomed ___ early.\" Which option best fills the gap?\nA) to wake\nB) waking\nC) to waking\nD) for waking\n\nAnswer key: C\nExplanation: \"Accustomed to\" is followed by a noun or an -ing form, so \"to waking\" is correct.",
    "carried": true
   }
  ],

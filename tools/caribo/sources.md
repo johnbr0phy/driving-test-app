@@ -127,3 +127,7 @@ fact changed.
   3-month wait after the second failed attempt (was an 8-month wait); the providers listed are the
   Insurance Institute of Canada and the Insurance Brokers Association of Ontario. Facts and doc
   updated; no question states either rule, so the bank is unchanged.
+
+## Official recheck for 2027
+
+- Registered Insurance Brokers of Ontario, https://www.ribo.com/getting-a-license/individual-licenses/new-applicants/examinations/, its Level 1 page and its online exam discontinuation notice, fetched 2027-01-01: in person only from January 1, 2027; 100 questions in three hours, areas 25, 25, 25, 20 and 5, 15 piloted, pass 75 percent, three-month wait after two failed attempts. Facts already match. No change needed.

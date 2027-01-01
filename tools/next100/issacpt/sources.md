@@ -132,7 +132,3 @@ https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabe
 
 - American Diabetes Association, Hypoglycemia in Diabetes, 2023, read 2026-12-21. https://professional.diabetes.org/sites/dpro/files/2023-12/hypoglycemia_in_diabetes.pdf
   ISSA-SPC-014, ISSA-SPC-015
-
-## Official recheck for 2027
-
-- ISSA, FAQ (https://www.issaonline.com/pages/faqs), CPT product page and https://issaonline.com/blog/post/how-to-study-for-a-personal-trainer-test, read 2027-01-01: open note, no time limit, not proctored, 70% minimum, 3 to 5 business days for written sections, six domains. No change.

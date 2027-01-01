@@ -78,7 +78,7 @@ commercial item. The official Belgian question bank is not public.
   goods vehicles use motorways unless necessary; 48bis2 signs C24a/b/c ban them); 51 (triangle 30 m on ordinary roads, 100 m on
   motorways; reflective vest; 51.3 fallen load signalled like a broken-down vehicle); signs C21 (laden mass), C23 (goods vehicles), C25/C27/C29 (length,
   width, height including load), C35 and C39 (C39: no overtaking by goods vehicles over 3,5 t).
-  Art. 87: the 1975 regulation ceases on 1 June 2027, replaced by federal and regional codes; the
+  Art. 87: the 1975 regulation ceases on 1 January 2028 (put off from 1 June 2027, wegcode.be 9 December 2026), replaced by federal and regional codes; the
   bank follows the text in force in November 2026 and avoids figures the regions set differently.
 - Alcohol: Law of 16 March 1968, art. 34: 0,5 g/l blood (0,22 mg/l exhaled air); professional
   drivers 0,2 g/l (0,09 mg/l) since 1 January 2015. Federal Police (read 2026-11-01 by bedriving):

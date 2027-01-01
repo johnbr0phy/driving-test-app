@@ -83,7 +83,3 @@ North Carolina statutes and board rules control every answer that names North Ca
 | CBLNC-PAY-001 | G.S. 22C-3; G.S. 22C-6. |
 | CBLNC-PAY-002 | G.S. 22C-5; G.S. 22C-6. |
 | CBLNC-PAY-003 | G.S. 22C-2; G.S. 22C-6. |
-
-## Official recheck for 2027
-
-- - PSI, North Carolina contractor bulletin https://test-takers.psiexams.com/api/content/bulletin/454 (updated 11/9/2026), and G.S. 87, 44A and 113A at ncleg.gov, fetched 2027-01-01: 40 questions, 90 minutes, 70 percent, open book, subject counts unchanged. No change.

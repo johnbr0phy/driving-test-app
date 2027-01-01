@@ -80,7 +80,3 @@ Item 3.6.14.4 excludes legislation taking effect after 21 September 2026 and sub
 - Lei 9.504/1997, Lei das Eleições, fetched 2026-12-16. Electoral rules and qualifications. <https://www2.camara.leg.br/legin/fed/lei/1997/lei-9504-30-setembro-1997-365408-normaatualizada-pl.html>
 
 Primary passages for the revised questions were checked on 2026-12-20.
-
-## Official recheck for 2027
-
-- OAB, Edital de Abertura do 48º Exame de Ordem Unificado, 21 September 2026 (https://s.oab.org.br/arquivos/2026/09/fb43fb37-838e-4d33-a863-99fa1f98b921.pdf) and Calendário (https://examedeordem.oab.org.br/Calendario), read 2027-01-01: 80 questions, five hours, 50% to pass, first phase 10 January 2027; 49th notice due 22 January 2027, first phase 9 May 2027.

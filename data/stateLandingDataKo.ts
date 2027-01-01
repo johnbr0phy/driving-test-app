@@ -60,14 +60,15 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
   },
   WA: {
     retakeWaitTime: "1일",
-    retakeInfo: "불합격하면 재응시 전에 대기 기간이 있을 수 있습니다. 시험 장소에 문의하세요.",
+    retakeInfo: "워싱턴 지식 시험에 불합격하면 두 번째 응시까지 최소 4시간을 기다려야 합니다. 세 번째 응시부터는 하루에 한 번만 볼 수 있습니다.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "워싱턴은 18세 미만 초보 운전자 전원에게 중간 단계 면허(IDL)를 요구하며, 승객과 야간 운전에 제한이 적용됩니다.",
       "임시 면허 소지자는 면허를 최소 6개월간 보유하고 승인된 운전 교육을 이수해야 합니다.",
       "워싱턴은 최소 50시간의 보호자 동반 운전 연습(야간 10시간)을 요구합니다.",
-      "2026년 11월 1일부터 워싱턴 면허를 처음 신청하는 25세 미만 신청자는 면허를 받으려면 공사 구역 및 긴급 출동 인력 안전에 관한 무료 온라인 과정을 통과해야 합니다."
+      "2026년 11월 1일부터 워싱턴 면허를 처음 신청하는 25세 미만 신청자는 면허를 받으려면 공사 구역 및 긴급 출동 인력 안전에 관한 무료 온라인 과정을 통과해야 합니다.",
+      "2027년 1월 1일부터 워싱턴 면허를 처음 신청하는 18세는 운전 교육을 이수해야 합니다. 이 규정은 매년 한 연령씩 확대되어 2030년에는 22세 미만 전원에게 적용됩니다."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "워싱턴 지식 시험은 운전 교육 및 시험 장소에서 예약하세요."
@@ -104,7 +105,8 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "메릴랜드는 도로주행 시험 전에 60시간의 보호자 동반 운전(야간 10시간)을 요구합니다."
+      "메릴랜드는 도로주행 시험 전에 60시간의 보호자 동반 운전(야간 10시간)을 요구합니다.",
+      "메릴랜드 지식 시험에는 이제 오토바이 안전에 관한 문제가 나옵니다."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "아니요. 메릴랜드 지식 시험은 MVA 사무소에서 봐야 합니다."

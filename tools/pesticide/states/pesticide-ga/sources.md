@@ -71,7 +71,3 @@ Where a rule page prints two versions, only the one effective December 21, 2026 
   PESTGA-HAZ-002.
 - [49 CFR 172.504, revised as of October 1, 2024](https://www.govinfo.gov/content/pkg/CFR-2024-title49-vol2/pdf/CFR-2024-title49-vol2-sec172-504.pdf), read 2026-12-22. Used for 1 question.
   PESTGA-STO-004.
-
-## Official recheck for 2027
-
-- 2027-01-01: https://gapestexam.com/examInfo.cfm fetched 2027-01-01. The exam page states a 2.5 hour limit, 70 percent to pass and $45, with no question count published, as we say. Rule 40-21-3-.01, in the version effective December 21, 2026, requires age 18 and a written exam score of 70 percent. All match.

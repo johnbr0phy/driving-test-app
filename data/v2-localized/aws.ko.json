@@ -1411,7 +1411,7 @@
         "explanation": "통합 결제는 조직 전체에 청구서 하나를 제공하고 여러 계정의 사용량을 합산하므로 구간별 요금과 예약 인스턴스 또는 Savings Plans 할인을 더 폭넓게 적용할 수 있습니다. Support 플랜은 포함되지 않으며 여전히 계정별로 구매하고 청구합니다.",
         "options": [
           "모든 멤버 계정에 대한 단일 청구서",
-          "모든 계정에 무료 Business Support 제공",
+          "모든 계정에 무료 Business Support+ 제공",
           "대량 사용 요금 적용을 위한 사용량 합산",
           "인스턴스의 적정 크기 자동 조정",
           "IAM 사용자마다 별도 청구서 발급"
@@ -1704,7 +1704,7 @@
         "options": [
           "AWS Enterprise Support",
           "AWS Business Support+",
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support"
         ],
         "skillLabel": "지원 플랜"
@@ -1799,9 +1799,9 @@
       },
       "AWS-D-032": {
         "stem": "새 AWS 계정에서 아직 Support 플랜을 구매하지 않았습니다. 추가 비용 없이 이미 제공되는 Support 플랜은 무엇인가요?",
-        "explanation": "Basic Support는 모든 AWS 계정에 포함되며 계정 및 결제 고객 서비스, 설명서, AWS re:Post, AWS Health와 Trusted Advisor 핵심 검사를 제공합니다. Developer Support는 입문용 플랜처럼 보이지만 유료입니다.",
+        "explanation": "Basic Support는 모든 AWS 계정에 포함되며 계정 및 결제 고객 서비스, 설명서, AWS re:Post, AWS Health와 Trusted Advisor 핵심 검사를 제공합니다. Business Support+는 기술 지원용 입문 플랜처럼 보이지만 유료입니다.",
         "options": [
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support",
           "AWS Business Support+",
           "AWS Enterprise Support"

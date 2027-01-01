@@ -226,7 +226,3 @@ Florida Statutes 2026, reached through the Florida Senate title index, fetched 2
 - [Florida Statutes 718.1265(1)(h)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0700-0799/0718/Sections/0718.1265.html) limits evacuation immunity to injuries arising from failure or refusal to evacuate under the board requirement during a local evacuation order.
 
 Primary passages for the revised questions were checked on 2026-12-20.
-
-## Official recheck for 2027
-
-- 2027-01-01: DBPR Community Association Manager Candidate Information Booklet (effective March 2024), https://www2.myfloridalicense.com/servop/testing/documents/cam_cib.pdf. 100 MC, areas 20/25/25/12/18%, scaled 75 to pass; F.S. 468.433 (2026) also read. Conclusion: unchanged. Chapters 718 and 720 not re-read.

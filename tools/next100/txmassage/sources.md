@@ -140,7 +140,3 @@ Information from the NHS website is licensed under the [Open Government Licence 
 - [National Library of Medicine, MedlinePlus Genetics, Prothrombin thrombophilia, Jan 14, 2025](https://medlineplus.gov/genetics/condition/prothrombin-thrombophilia/), checked 2026-12-18. F062.
 - [Sub-Working Group on Claims, Technical document on cosmetic claims, Jul 3, 2017, nonbinding guidance endorsed by the Working Group on Cosmetic Products](https://webgate.ec.europa.eu/circabc-ewpp/rest/download/83d29cfc-b5c8-4496-bee3-2e25f08e2e73), checked 2026-12-18. F033.
 - [NIH National Heart, Lung, and Blood Institute, Venous Thromboembolism, Symptoms, Sep 19, 2022](https://www.nhlbi.nih.gov/health/venous-thromboembolism/symptoms), checked 2026-12-18. F151.
-
-## Official recheck for 2027
-
-- 2027-01-01: https://www.tdlr.texas.gov/mas/masexam.htm fetched 2027-01-01. TDLR still says the Texas exam includes law and rules, and that the MBLEx route needs the separate jurisprudence exam, as our page states. Our page gives no official count, time or pass mark and calls its topic mix its own. The PSI bulletin does publish them (100 scored items, 150 minutes, 70 percent, 10 unscored, full topic weights), so they could be added.

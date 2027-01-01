@@ -181,7 +181,3 @@ do not vary by state, never for state law.
 | REBRFL-MKT-001 | California Department of Real Estate Reference Book, chapter 15, Principle of supply and demand |
 | REBRFL-MKT-002 | California Department of Real Estate Reference Book, chapter 4, Township and section measurements |
 | REBRFL-MKT-003 | California Department of Real Estate Reference Book, chapter 4, Land measurements |
-
-## Official recheck for 2027
-
-- 2027-01-01: DBPR Real Estate Broker Candidate Information Booklet (effective March 2024), https://www2.myfloridalicense.com/servop/testing/documents/RE_broker_cib.pdf. 100 MC, 3.5 hours, 75 points, areas 43/9/6/11/4/12/5/4/1/1/1/3%. Conclusion: unchanged. Chapter 475 not re-read.

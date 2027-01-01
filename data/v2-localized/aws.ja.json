@@ -1411,7 +1411,7 @@
         "explanation": "組織の請求書を1つにまとめ、使用量を合算するため段階料金やRI、Savings Plansの割引をより広く適用できます。サポートプランは含まれず、引き続きアカウント単位で購入、請求されます。",
         "options": [
           "全メンバーアカウントを1枚の請求書に集約",
-          "全アカウントに無料のビジネスサポート",
+          "全アカウントに無料のBusiness Support+",
           "使用量を合算してボリューム料金を適用",
           "インスタンスのサイズを自動適正化",
           "IAMユーザーごとに個別請求"
@@ -1704,7 +1704,7 @@
         "options": [
           "AWS Enterprise Support",
           "AWS Business Support+",
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support"
         ],
         "skillLabel": "サポートプラン"
@@ -1799,9 +1799,9 @@
       },
       "AWS-D-032": {
         "stem": "新規AWSアカウントでサポートプランを購入していません。追加費用なしで既に利用できるのはどれですか。",
-        "explanation": "Basic Supportは全アカウントに付属し、アカウントと請求の顧客対応、ドキュメント、AWS re:Post、AWS Health、Trusted Advisorの基本チェックを含みます。Developer Supportは入門プランですが有料です。",
+        "explanation": "Basic Supportは全アカウントに付属し、アカウントと請求の顧客対応、ドキュメント、AWS re:Post、AWS Health、Trusted Advisorの基本チェックを含みます。Business Support+は技術サポートの入門プランですが有料です。",
         "options": [
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support",
           "AWS Business Support+",
           "AWS Enterprise Support"

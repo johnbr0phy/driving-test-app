@@ -227,7 +227,3 @@ Each line is one page of the tpub.com copy of NAVEDTRA 14104 named above, fetche
   vapor compression plant are used.
 - MARPOL Annex V garbage rules and Annex VI air emissions: not read in this run.
 - No NMC sample exam, past paper or commercial QMED prep was opened.
-
-## Official recheck for 2027
-
-- US Coast Guard, 46 CFR 12.505 and Table 1 (eCFR as of Dec. 30, 2026) and NMC examinations page (https://www.dco.uscg.mil/nmc/examinations/), read 2027-01-01: same Oiler subjects, modules Q804 and Q805 still listed. No change.

@@ -112,7 +112,3 @@ where the Virginia wording says more.
 | PESTVA-STO-005 | PESTICIDE-STO-015 |
 | PESTVA-APP-001 | PESTICIDE-APP-011 |
 | PESTVA-APP-002 | PESTICIDE-APP-017 |
-
-## Official recheck for 2027
-
-- 2027-01-01: https://www.vdacs.virginia.gov/pesticide-commercial-applicator.shtml fetched 2027-01-01. The VDACS commercial applicator page and packet still describe the Core then category exams, the 5B exception, the $25 fee and the DMV, VDACS and Everblue testing options. They state no count, time or pass mark, and our page says so; 70 percent is a declared practice target.

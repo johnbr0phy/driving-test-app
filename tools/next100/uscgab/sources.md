@@ -155,7 +155,3 @@ and person overboard 5 (28 for module Q451).
   Telegraph. The two facts the deferral note asked for (answering pointer wrong, still or
   between sectors: repeat the operation on the lever first; telegraph casualty: the engine room
   takes orders over the sound-powered phones) were cut by the fact gate and are not on the sheet.
-
-## Official recheck for 2027
-
-- US Coast Guard, 46 CFR 12.403, 12.405 and 12.407 (eCFR as of Dec. 30, 2026) and NMC page AB01 (https://www.dco.uscg.mil/nmc/exams/deck_ratings_able_seaman/), read 2027-01-01: same exam subjects, sea service and modules Q450 and Q451. No change.

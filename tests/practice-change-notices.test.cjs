@@ -14,7 +14,7 @@ test("producer exam changes only apply to their own jurisdiction and license", (
     const vendor = state => facts[prefix + "-" + state].rows.find(row => row.label === "Vendor");
     assert.match(vendor("ca").value, /January 1, 2027.*in person/);
     assert.doesNotMatch(vendor("ca").value, /online remote/);
-    assert.match(vendor("ut").value, /December 28, 2026.*PSI.*January 4, 2027/);
+    assert.match(vendor("ut").value, /PSI.*January 4, 2027.*Prometric.*December 28, 2026/);
   }
 });
 

@@ -90,3 +90,7 @@ pace (190 min for 120 items is about 1.6 min each).
 - Left out on purpose: dollar thresholds that are indexed each year (HOEPA and QM points-and-fees
   limits, conforming and FHA limit amounts), fees, state-specific rules, and anything about the test
   itself.
+
+## Official recheck for 2027
+
+- - NMLS MLO Testing Handbook sections 1.0 and 10.0 and content outline, https://mortgage.nationwidelicensingsystem.org/knowledge/Products/nmls/pubs/testingHbk/education/mlo_testing/mlo_test_guide/mlo_testing_hbk_intro.html, fetched 2027-01-01: 120 questions (115 scored), 190 minutes, 75 percent; $110, then $120 from March 1, 2027; 24/11/20/27/18 percent; 30, 30 then 180 days. No change.

@@ -141,7 +141,3 @@ The first word in each fact's source tag identifies a publication below. The res
 - `cmpa_virtual` [Protecting patient privacy when delivering care virtually](https://www.cmpa-acpm.ca/en/advice-publications/browse-articles/2013/protecting-patient-privacy-when-delivering-care-virtually) (November 2026), fetched 2026-12-16. Discussion and documentation of consent and limitations in virtual care (F072).
 
 Primary passages for the revised questions were checked on 2026-12-20.
-
-## Official recheck for 2027
-
-- - Medical Council of Canada, MCCQE page, exam-day page, results page and blueprint graphic, read 2027-01-01: 230 MCQs, two sections of 115, 2 h 40 min each, optional 45-minute break, scale 300 to 600 with pass score 439, blueprint 45/35/10/10 and 20/35/30/15 (each plus or minus 5). News to 21 December 2026 shows no format change. Unchanged.

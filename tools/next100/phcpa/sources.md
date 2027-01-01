@@ -91,7 +91,3 @@ Use the rules in force for the stated period, not the timing of a future change.
 - Revised Corporation Code, RA 11232, fetched 2026-12-21. F122, F123, F124, F125, F126, F127, F128, F129, F130, F131, F132, F143, F144, F145, F146, F147. https://lawphil.net/statutes/repacts/ra2019/ra_11232_2019.html
 - BIR Revenue Regulations 7-2025 digest, fetched 2026-12-21. F153, F170. https://bir-cdn.bir.gov.ph/BIR/pdf/RR%207-2025.pdf
 - TRAIN, RA 10963, fetched 2026-12-21. F148, F149, F150, F151, F154, F155, F156, F157, F158. https://lawphil.net/statutes/repacts/ra2017/ra_10963_2017.html
-
-## Official recheck for 2027
-
-- Professional Regulation Commission, 2027 schedule https://www.prc.gov.ph/2027-schedule-examination and https://www.prc.gov.ph/sites/default/files/2022-30%20BOA%20TOS%20Final.pdf, fetched 2027-01-01: May 26 to 28 and October 22 to 24. The 2022 tables (five papers of 70 items, one of 100), RA 9298 section 16 (75% average, none under 65%) and Board Resolution 20 s. 2026 (revised tables apply from calendar 2029) match; the landing already states the 2029 change. No change.

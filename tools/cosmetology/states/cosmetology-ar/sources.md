@@ -4,7 +4,7 @@ All 115 questions are original Tigertest practice material. This state form reus
 
 ## Exam format
 
-The Arkansas Department of Health licenses cosmetologists and [Prov, Inc.](https://provexam.com/test-information/arkansas-board-of-cosmetology) delivers the examinations. The [Candidate Information Bulletin](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf), document AR CIB 2026.12.31, version 1.21, effective October 31, 2026 and last revised December 31, 2026, gives the written Cosmetology exam as 125 questions in 100 minutes with a passing score of 70. Ten questions are unscored pilot questions. The Prov page gives the outline as counts.
+The Arkansas Department of Health licenses cosmetologists and [Prov, Inc.](https://provexam.com/test-information/arkansas-board-of-cosmetology) delivers the examinations. The [Candidate Information Bulletin](https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf), document AR CIB 2026.12.21, version 1.18, effective October 31, 2026 and last revised December 21, 2026, gives the written Cosmetology exam as 125 questions in 100 minutes with a passing score of 70. Ten questions are unscored pilot questions. The Prov page gives the outline as counts.
 
 | Area in outline order | Official count | Practice count |
 | --- | --- | --- |

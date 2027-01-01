@@ -29,7 +29,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "Siguiente día hábil",
     retakeInfo: "Los adolescentes tienen tres intentos para aprobar el examen en un plazo de 12 meses.",
-    handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
+    handbookUrl: "https://azdot.gov/mvd/services/driver-services/tests-manuals-and-driving-schools/manuals",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
       "Las licencias de conducir de Arizona no vencen hasta los 65 años.",
@@ -266,7 +266,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland requiere 60 horas de conducción supervisada (10 de noche) antes de tomar el examen práctico de manejo."
+      "Maryland requiere 60 horas de conducción supervisada (10 de noche) antes de tomar el examen práctico de manejo.",
+      "El examen de conocimientos de Maryland ahora incluye preguntas sobre seguridad ante motocicletas."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "No. El examen de conocimientos de Maryland se toma en una oficina de la MVA."
@@ -303,7 +304,8 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota prohíbe todo uso de teléfono celular (de mano y manos libres) para conductores menores de 18 años.",
       "Los titulares de licencia provisional menores de 18 años no pueden conducir entre la medianoche y las 5:00 AM durante los primeros 6 meses.",
-      "Minnesota requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 6 meses y completen 50 horas de conducción supervisada (40 si un padre toma la clase para padres), 15 de ellas de noche."
+      "Minnesota requiere que los titulares de permiso menores de 18 años mantengan el permiso por al menos 6 meses y completen 50 horas de conducción supervisada (40 si un padre toma la clase para padres), 15 de ellas de noche.",
+      "Desde el 1 de enero de 2027, la ley de Minnesota exige que el examen de conocimientos incluya la seguridad en zonas de obras."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "En parte. Supervisores externos aprobados administran el examen de conocimientos Clase D en sus propias sedes, y las estaciones de examen del DVS también. No se presenta en casa."
@@ -535,14 +537,15 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: ""
   },
   TN: {
-    retakeWaitTime: "7 días",
+    retakeWaitTime: "1 día",
     retakeInfo: "Tras reprobar el examen en línea, debes esperar 24 horas. Puedes tomar el examen en línea dos veces como máximo.",
     handbookUrl: "https://www.tn.gov/content/dam/tn/safety/documents/DL_Manual.pdf",
     handbookName: "Tennessee Comprehensive Driver License Manual",
     notableRules: [
       "Tennessee requiere que los titulares de permiso mantengan el permiso por al menos 180 días antes de tomar el examen práctico de manejo.",
       "Los titulares de licencia restringida intermedia menores de 18 años no pueden conducir entre las 11:00 PM y las 6:00 AM.",
-      "Tennessee requiere 50 horas de conducción supervisada (10 de noche) para titulares de permiso menores de 18 años."
+      "Tennessee requiere 50 horas de conducción supervisada (10 de noche) para titulares de permiso menores de 18 años.",
+      "Desde el 1 de enero de 2027, la licencia de Tennessee obtenida con el examen escrito en un idioma distinto del inglés dura 36 meses y no se puede renovar. Para obtener otra, debes aprobar el examen escrito en inglés."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
     onlineTestInfo: "Sí, para edades de 15 a 17 años. Un padre o tutor legal supervisa el examen en línea en casa. Los demás se examinan en un centro de servicios para conductores."
@@ -601,14 +604,15 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
   },
   WA: {
     retakeWaitTime: "1 día",
-    retakeInfo: "Si no apruebas, puede haber un período de espera antes de repetir el examen. Pregunta en tu centro de exámenes.",
+    retakeInfo: "Si repruebas el examen de conocimientos de Washington, espera al menos 4 horas antes del segundo intento. A partir del tercer intento, puedes examinarte una vez por día.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington requiere una licencia intermedia (IDL) para todos los conductores nuevos menores de 18 años, con restricciones de pasajeros y conducción nocturna.",
       "Los titulares de permiso deben mantener el permiso por al menos 6 meses y completar un entrenamiento de conducción aprobado.",
       "Washington requiere un mínimo de 50 horas de práctica de conducción supervisada (10 de noche).",
-      "Desde el 1 de noviembre de 2026, quienes solicitan su primera licencia de Washington antes de cumplir 25 años deben aprobar un curso gratuito en línea sobre seguridad en zonas de obras y ante personal de emergencia para obtener la licencia."
+      "Desde el 1 de noviembre de 2026, quienes solicitan su primera licencia de Washington antes de cumplir 25 años deben aprobar un curso gratuito en línea sobre seguridad en zonas de obras y ante personal de emergencia para obtener la licencia.",
+      "Desde el 1 de enero de 2027, quienes solicitan su primera licencia de Washington a los 18 años deben completar un curso de educación vial. La regla sumará una edad por año hasta cubrir a todos los menores de 22 años en 2030."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Programa el examen de conocimientos de Washington en un centro de capacitación y exámenes de conducir."

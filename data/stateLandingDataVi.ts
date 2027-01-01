@@ -10,7 +10,7 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "Ngày làm việc kế tiếp",
     retakeInfo: "Thanh thiếu niên có ba lần thi để đậu trong vòng 12 tháng.",
-    handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
+    handbookUrl: "https://azdot.gov/mvd/services/driver-services/tests-manuals-and-driving-schools/manuals",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
       "Bằng lái xe của Arizona không hết hạn cho đến khi bạn 65 tuổi.",
@@ -63,7 +63,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe."
+      "Maryland yêu cầu 60 giờ lái xe có giám sát (10 giờ vào ban đêm) trước khi tham gia bài thi thực hành lái xe.",
+      "Bài thi kiến thức của Maryland hiện có câu hỏi về an toàn khi lái xe gần xe máy."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "Không. Bài thi kiến thức của Maryland được thi tại văn phòng MVA."
@@ -76,7 +77,8 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota cấm mọi hình thức sử dụng điện thoại di động (cầm tay và rảnh tay) đối với tài xế dưới 18 tuổi.",
       "Người có bằng lái tạm thời dưới 18 tuổi không được lái xe trong khoảng thời gian từ nửa đêm đến 5:00 sáng trong 6 tháng đầu.",
-      "Minnesota yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 6 tháng và hoàn thành 50 giờ lái xe có giám sát (40 giờ nếu cha mẹ tham gia lớp dành cho phụ huynh), trong đó 15 giờ vào ban đêm."
+      "Minnesota yêu cầu người có giấy phép tập lái dưới 18 tuổi giữ giấy phép ít nhất 6 tháng và hoàn thành 50 giờ lái xe có giám sát (40 giờ nếu cha mẹ tham gia lớp dành cho phụ huynh), trong đó 15 giờ vào ban đêm.",
+      "Từ ngày 1 tháng 1 năm 2027, luật Minnesota yêu cầu bài thi kiến thức phải có nội dung về an toàn tại khu vực thi công đường."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Một phần. Các đơn vị giám thị bên thứ ba được phê duyệt tổ chức bài thi kiến thức hạng D tại địa điểm của họ, và các trạm thi của DVS cũng vậy. Bài thi không làm tại nhà."

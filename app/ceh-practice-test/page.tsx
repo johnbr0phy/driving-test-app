@@ -35,7 +35,7 @@ const faqs = [
   },
   {
     q: "Is CEH v13 the current version?",
-    a: "Yes. EC-Council says CEH is currently on version 13 and that it releases new versions every 12 to 18 months. No successor has been announced, so v13 is the version to study for.",
+    a: "Yes. EC-Council says CEH is currently on version 13 and that it releases new versions every 12 to 18 months. The exam itself is changing: EC-Council offers a new exam on Blueprint v6 from February 1, 2027, and the last day for the current Blueprint v5 exam is November 1, 2027. These practice tests follow v5.",
   },
   {
     q: "Is this practice test the same format as the real exam?",

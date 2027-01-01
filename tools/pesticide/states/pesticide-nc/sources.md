@@ -129,7 +129,3 @@ All 100 questions are original Tigertest practice items: 31 adapted from the nat
 | PESTNC-APP-006 | new | [National Pesticide Applicator Certification Core Manual, 2nd edition, 2014](https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf), Chapter 11, PDF page 177. |
 | PESTNC-APP-007 | adapted from PESTICIDE-APP-010 | [National Pesticide Applicator Certification Core Manual, 2nd edition, 2014](https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf), Appendix C, PDF page 206; [National Pesticide Applicator Certification Core Manual, 2nd edition, 2014](https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf), Chapter 11, PDF page 180. |
 | PESTNC-APP-008 | new | [National Pesticide Applicator Certification Core Manual, 2nd edition, 2014](https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf), Chapter 10, PDF page 161. |
-
-## Official recheck for 2027
-
-- 2027-01-01: https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/pesticide/licensing-and-certification/exam fetched 2027-01-01. The state exam pages confirm a closed-book Core exam, offered in Spanish too, with the rules in force after July 1, 2025 tested. Rule 02 NCAC 09L .0517 still sets grade 70 to pass. No question count is published, as our page says; the four hours on the page is the length of an in-person session.

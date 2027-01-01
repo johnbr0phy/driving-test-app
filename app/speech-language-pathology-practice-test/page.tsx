@@ -74,7 +74,7 @@ const jsonLd = {
           name: "How long is the Praxis SLP test?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "ETS allows 150 minutes for 132 selected-response questions. Some questions may be unscored. The shorter Tigertest sets have 50 scored questions each.",
+            text: "The Praxis test ETS gave through December 26, 2026 had 132 selected-response questions in 150 minutes. ASHA says the format stays the same with PSI from January 11, 2027. Some questions may be unscored. The shorter Tigertest sets have 50 scored questions each.",
           },
         },
         {
@@ -272,7 +272,7 @@ export default function Praxis5331LandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How long is the Praxis SLP test?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              ETS allows 150 minutes for 132 selected-response questions. Some questions may be unscored. The shorter Tigertest sets have 50 scored questions each.
+              The Praxis test ETS gave through December 26, 2026 had 132 selected-response questions in 150 minutes. ASHA says the format stays the same with PSI from January 11, 2027. Some questions may be unscored. The shorter Tigertest sets have 50 scored questions each.
             </p>
           </div>
           <div>

@@ -113,3 +113,7 @@ top of its source file before the bank is built.
   cfa-level-1, enrolled-agent parts 1 to 3, cpa-reg, cpa-tcp, cpa-far, cpa-bar, life-health,
   llqp, cemap, nmls and real-estate banks for shared fact-and-answer pairs and shared numbers;
   about 40 items were rewritten.
+
+## Official recheck for 2027
+
+- - CFP Board exam statistics, https://www.cfp.net/certification-process/exam-requirement/about-the-cfp-exam/scoring-and-results/exam-statistics, exam format, topics and Competency Standards update (revised September 1, 2026), fetched 2027-01-01: November 2026 pass rate 63 percent; 170 questions; 8/15/11/17/14/18/10/7 percent; experience changes Q4 2027. Pass rate updated. Repair 2027-01-01: Updated the pass rate to 63 percent, from the November 2026 exam.

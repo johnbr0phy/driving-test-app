@@ -126,7 +126,3 @@ Policy amounts, events, security conditions, waiting periods, valuation scales, 
 
 The selection samples all five initial tasks. It omits withdrawn terms 2e.13 and 1h.32, unlisted numbers, PE-only material, unverified industry codes, universal benefit maxima, specialist hunting permissions and private insurer processes. Government and CDFD documents supply scope, format and legal facts. No past or sample questions, proprietary guidance, policy text, images, logos or training-provider materials are reproduced.
 
-
-## Official recheck for 2027
-
-- CDFD, Initieel examen Schadeverzekeringen particulier (https://cdfd.nl/initieel-examen-schadeverzekeringen-particulier/), candidate brochure 2.1 and news of 3 December 2026, fetched 2027-01-01: 48 questions, 71 points, 25 KB, 1 PG, 22 VC, 120 minutes, 68 percent; new toetstermen from 1 April 2027 in consultation. Unchanged until 31 March 2027.

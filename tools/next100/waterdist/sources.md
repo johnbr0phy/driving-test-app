@@ -44,7 +44,3 @@ Primary passages for the revised questions were checked on 2026-12-20.
 - U.S. Government Publishing Office, 29 CFR 1910.146, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-146.pdf (fetched 2026-12-20).
 
 - U.S. Government Publishing Office, 29 CFR 1910.147, 2025 edition. https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1910-147.pdf (fetched 2026-12-20).
-
-## Official recheck for 2027
-
-- Water Professionals International, 2025 Need-to-Know Criteria index (https://gowpi.org/services/2025-need-to-know-criteria/) and Water Distribution Operator Class I document, read 2027-01-01: 100 questions, areas 35/30/15/20, nine calculations, up to 10 pre-test items. No change.

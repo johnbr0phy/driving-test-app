@@ -10,6 +10,9 @@ Every new exam follows [Current exam sources](../current-exam-sources.md). Befor
 verify the applicable editions against official updates and record the decisions in `sources.md`.
 The private [standalone v1 review](../codex-build-tests.md#independent-review) and the
 [full evidence protocol](../../tools/evidence/README.md) bind this record to their review.
+Saved evidence is bound to the exact text of `sources.md`, so a later dated recheck of a bank with a
+ledger in `audits/evidence/` goes in `recheck-2027.md` (one per year) beside it. Any edit to
+`sources.md` voids every review of that bank.
 A recent fetch alone cannot settle a conflict between a handbook and the law. The independent
 source reader checks both. The evidence gate checks the review on new original banks
 without requiring it retroactively for translations or edits to existing exams.

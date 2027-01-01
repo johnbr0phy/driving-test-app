@@ -184,7 +184,3 @@ https://www.mom.gov.sg/-/media/mom/documents/employment-practices/pwm/faq-on-stc
 
 - Ministry of Manpower, FAQs on STC recommendations, read 2026-12-21. https://www.mom.gov.sg/-/media/mom/documents/employment-practices/pwm/faq-on-stc-recommendations-nov-2023.pdf
   SGSEC-LAW-026, SGSEC-LAW-027
-
-## Official recheck for 2027
-
-- Singapore Police Force, security officer licence page, PWM requirements page (17 September 2026) and enhanced training FAQ, fetched 2027-01-01: four mandatory units, equipment unit due by 31 December 2026 to stay deployable from 1 January 2027, 5-year licence, Differentiated Refresher Quiz by grade for licences expiring on or after 1 April 2027. Repair 2027-01-01: Added the refresher quiz for licences that expire from 1 April 2027 and updated the equipment unit deadline.

@@ -1089,7 +1089,7 @@
     "correct": [
       3
     ],
-    "explanation": "Trusted Advisor's cost optimization checks flag idle load balancers, underutilized EC2 instances, unassociated Elastic IPs and other waste (the full set needs Business Support or higher). CloudTrail records API activity, not cost."
+    "explanation": "Trusted Advisor's cost optimization checks flag idle load balancers, underutilized EC2 instances, unassociated Elastic IPs and other waste (the full set needs Business Support+ or higher). CloudTrail records API activity, not cost."
   },
   {
     "id": "SAA-T1-053",

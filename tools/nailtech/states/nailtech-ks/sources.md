@@ -150,7 +150,3 @@ All 100 questions are original Tigertest practice items: 7 mapped to national so
 | NAILKS-SVC-018 | Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1: Onycholysis; Onychomycosis; Paronychia. |
 | NAILKS-SVC-019 | Reinecke JK, Hinshaw MA, Nail health in women, Int J Womens Dermatol 2020;6(2):73-79, PMC7105659 version 1: Onycholysis. |
 | NAILKS-CON-011 [NAIL-CON-011] | American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage: Introduction. |
-
-## Official recheck for 2027
-
-- 2027-01-01: https://cosmetologykansas.com/handbooks.cfm fetched 2027-01-01. The Manicurist handbook dated September 2025 is still the current one listed, with no upcoming edition: 100 questions, 2 hours, 75 to pass, English only, $75, weights 25/40/6/6/2/21, and the written practical has 125 questions in 2 hours. All match.

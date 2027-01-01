@@ -64,7 +64,7 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   AZ: {
     retakeWaitTime: "",
     retakeInfo: "Teens get three attempts to pass the test within 12 months.",
-    handbookUrl: "https://azdot.gov/mvd/driver-services/driver-license-information/arizona-driver-license-manual",
+    handbookUrl: "https://azdot.gov/mvd/services/driver-services/tests-manuals-and-driving-schools/manuals",
     handbookName: "Arizona Driver License Manual",
     notableRules: [
       "Arizona driver licenses do not expire until age 65.",
@@ -342,7 +342,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test."
+      "Maryland requires 60 hours of supervised driving (10 at night) before taking the road test.",
+      "The Maryland knowledge test now includes questions on motorcycle safety awareness."
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "No. The Maryland knowledge test is taken at an MVA office."
@@ -379,7 +380,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Minnesota prohibits all cell phone use (handheld and hands-free) for drivers under 18.",
       "Provisional license holders under 18 cannot drive between midnight and 5:00 AM for the first 6 months.",
-      "Minnesota requires permit holders under 18 to hold the permit for at least 6 months and complete 50 hours of supervised driving (40 if a parent takes the parent class), 15 of them at night."
+      "Minnesota requires permit holders under 18 to hold the permit for at least 6 months and complete 50 hours of supervised driving (40 if a parent takes the parent class), 15 of them at night.",
+      "Since January 1, 2027, Minnesota law requires the knowledge test to cover work zone safety."
     ],
     neighboringSlugs: ["wisconsin", "iowa", "south-dakota", "north-dakota"],
     onlineTestInfo: "Partly. Approved third-party proctors give the Class D knowledge test at their own sites, and DVS exam stations give it too. It is not taken at home."
@@ -547,7 +549,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Ohio's Digest of Motor Vehicle Laws",
     notableRules: [
       "Temporary permit holders must hold the permit for at least 6 months and log 50 hours of supervised driving (10 at night).",
-      "Probationary license holders may not drive between midnight and 6 a.m. or carry more than one non-family passenger, unless a parent or guardian is with them."
+      "Probationary license holders may not drive between midnight and 6 a.m. or carry more than one non-family passenger, unless a parent or guardian is with them.",
+      "Since March 20, 2026, license applicants under 21, not only those under 18, must complete an approved driver training course."
     ],
     neighboringSlugs: ["michigan", "indiana", "kentucky", "west-virginia", "pennsylvania"],
     onlineTestInfo: "Yes. You can take the knowledge test through Ohio BMV Online Services. Applicants aged 15 and a half to 18 need a supervising adult present, and some applicants must test in person."
@@ -634,7 +637,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Tennessee requires permit holders to hold the permit for at least 180 days before taking the road test.",
       "Intermediate restricted license holders under 18 cannot drive between 11:00 PM and 6:00 AM.",
-      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18."
+      "Tennessee requires 50 hours of supervised driving (10 at night) for permit holders under 18.",
+      "Since January 1, 2027, a Tennessee license earned with the written test in a language other than English lasts 36 months and cannot be renewed. To get another license you must pass the written test in English."
     ],
     neighboringSlugs: ["kentucky", "virginia", "north-carolina", "georgia", "alabama", "mississippi", "arkansas"],
     onlineTestInfo: "Yes, for ages 15 to 17. A parent or legal guardian proctors the online test at home. Everyone else tests at a Driver Services Center."
@@ -693,14 +697,15 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
   },
   WA: {
     retakeWaitTime: "",
-    retakeInfo: "If you do not pass, there may be a waiting period before you can retest. Ask your testing location.",
+    retakeInfo: "If you fail the Washington knowledge test, wait at least 4 hours before your second attempt. From the third attempt on, you may test once per day.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington requires an intermediate license (IDL) for all new drivers under 18, with passenger and nighttime restrictions.",
       "Permit holders must hold the permit for at least 6 months and complete approved driver training.",
       "Washington requires a minimum of 50 hours of supervised driving practice (10 at night).",
-      "Since November 1, 2026, first-time Washington license applicants under 25 must pass a free online work zone and first responder safety course to get their license."
+      "Since November 1, 2026, first-time Washington license applicants under 25 must pass a free online work zone and first responder safety course to get their license.",
+      "Since January 1, 2027, 18-year-olds applying for their first Washington license must complete driver education. The rule extends one age a year until it covers everyone under 22 in 2030."
     ],
     neighboringSlugs: ["oregon", "idaho", "alaska", "hawaii"],
     onlineTestInfo: "Schedule the Washington knowledge test at a driver training and testing location."

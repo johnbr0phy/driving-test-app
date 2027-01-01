@@ -48302,7 +48302,7 @@ const nzheavy: ExamConfig = {
       "Review your mistakes, then retake any test you haven't passed.",
       "All done. Check the current test details with NZTA and book your Class 2 theory test.",
     ],
-    sourceLine: "Original questions written from New Zealand rules for heavy vehicle drivers (2026). 33 of 35 is the reported pass mark; check the real test's pass mark with NZTA. Not affiliated with NZTA Waka Kotahi.",
+    sourceLine: "Original questions written from New Zealand rules for heavy vehicle drivers (2026). NZTA's pass mark is 33 of 35. Not affiliated with NZTA Waka Kotahi.",
     analyticsKey: "nzheavy",
   },
 };

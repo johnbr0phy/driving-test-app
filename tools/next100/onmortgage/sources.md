@@ -89,7 +89,3 @@ Every page below was fetched again on 2026-12-22 with the repo's evidence fetche
 - No fact was added or changed. The 11 questions named in DEFERRED.md need replacements in DIS 2, ETH 4, FRD 1, LAW 2, LIC 1 and MTG 1. Approved facts still have room there for DIS 18, ETH 9, FRD 8, LAW 28, LIC 19 and MTG 13 more questions, at two questions a fact.
 - Facts with a role, condition or exception that suit the four ETH replacements: F178, F181, F182, F193, F194.
 - There is no topic plan (`topics.json`) for this exam; the deferral did not ask for one, so none was added.
-
-## Official recheck for 2027
-
-- - Mortgage Professionals Canada, Ontario licensing course page, and FSRA mortgage agent level 1 page, read 2027-01-01: final exam of 50 multiple-choice questions, 60% to pass; four approved providers, same curriculum, 18 or older, apply within two years. Unchanged. CMHC and FINTRAC rules used by the bank were not re-read.

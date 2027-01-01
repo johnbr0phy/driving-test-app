@@ -198,7 +198,3 @@ The bulletin names commercial textbooks as references. Those were not available,
 | ENH-017 | new | [South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398](https://files.eric.ed.gov/fulltext/ED264398.pdf), V-TECS 91 to 95 |
 | ENH-018 | new | [South Carolina Department of Education, V-TECS Guide for Cosmetology (1985), ERIC ED264398](https://files.eric.ed.gov/fulltext/ED264398.pdf), V-TECS 91 to 95 |
 | ENH-019 | new | [American Academy of Dermatology, Artificial nails: dermatologists' tips for reducing nail damage](https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/reduce-artificial-nail-damage), Artificial nails |
-
-## Official recheck for 2027
-
-- 

@@ -91,7 +91,3 @@ https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a
 
 - NJFF Sauda, Informasjon ang. jaktkort 2023, read 2026-12-21. https://www.njff.no/rogaland/sauda/jakt/_/attachment/inline/c6dfbcec-e079-4848-a60d-22ef048afcc0%3A5a8128669d1fd85793f4e28e4afbf0525371192c/Informasjon%20ang%20jaktkort%202023.pdf
   NOJEG-ART-016
-
-## Official recheck for 2027
-
-- Landbruksdirektoratet, Jegerprøve: Kurs og eksamen (https://www.landbruksdirektoratet.no/nb/jakt-og-fangst/jegerproven/jegerprove-kurs-og-eksamen, updated 1 October 2026), exam instruction on jegerproveeksamen.no, Stavanger kommune, and Lovdata texts of viltressursloven, FOR-2002-03-22-313 and FOR-2022-01-21-128, fetched 2027-01-01: 30 hours, nine sessions, 50 questions, 50 minutes, 40 to pass, from the year of turning 14; law last amended 1 July 2026. Unchanged.

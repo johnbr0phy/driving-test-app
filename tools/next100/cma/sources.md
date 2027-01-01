@@ -67,3 +67,7 @@ practice exams or any commercial review.
   as nptepta PTA-EQP-003; now elbow flexion at the handgrips), CMA-LAB-004 (hematocrit definition,
   same as phlebotomy PHL-SPEC-016; now a raised WBC count) and CMA-LAB-010 (centrifuge balance tube,
   same as phlebotomy PHL-PROC-001; now external controls on a new lot of a CLIA-waived kit).
+
+## Official recheck for 2027
+
+- - AAMA certification page, https://www.aama-ntl.org/certification, current outline (Rev 1/26) and outline effective July 2027, fetched 2027-01-01: 200 questions, 180 scored, 160 minutes, 405 to pass; 106/38/36 until July 2027, then 117/36/27 (65/20/15 percent). Bank and tests stay on the current outline until then.

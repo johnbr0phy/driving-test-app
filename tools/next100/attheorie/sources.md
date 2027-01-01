@@ -116,7 +116,3 @@ JUSLINE reprints the RIS consolidated federal law (Bundesrecht konsolidiert) wor
 - StVO § 29a, JUSLINE reprint, re-read 2026-12-13: Abs. 2 unchanged. ATTH-TAU-011 options reworded so only the key opens with "Auf der Fahrbahn"; waiting between two groups delays the crossing and walking along the carriageway is not covered.
 
 Primary passages for the revised questions were checked on 2026-12-20.
-
-## Official recheck for 2027
-
-- Austrian RIS, FSG-PV consolidated text of 01.01.2027 (https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012725) and oesterreich.gv.at Fahrprüfung page (updated 01.09.2026), fetched 2027-01-01: modules GW and B, at least 20 main questions each, 30 minutes, 80 percent of points, languages German, English, Croatian, Slovenian and sign language, practical test within 18 months. Unchanged.

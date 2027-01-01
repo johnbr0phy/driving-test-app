@@ -120,3 +120,7 @@ commercial practice question was used, and no prep provider is named. Checked 20
 - The COBIT 2019 publications themselves are complimentary downloads that need an ISACA login;
   copies on third-party sites were not used.
 - Anything about COBIT 7, the exam fee, delivery or retakes (never asked in questions).
+
+## Official recheck for 2027
+
+- - ISACA COBIT Foundation page, https://www.isaca.org/credentialing/cobit/cobit-foundation, fetched 2027-01-01: last purchase June 30, 2027; 75 questions, 2 hours, 65 percent; domains 30/23/13/12/8/7/4/3 percent. No change.

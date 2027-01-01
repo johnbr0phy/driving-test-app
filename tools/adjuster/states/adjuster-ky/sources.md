@@ -190,7 +190,3 @@ were read 2026-12-22 for the [shared sources](../../sources.md).
   ADJKY-WLIA-714.
 - Saylor Academy, Risk Management for Enterprises and Individuals, open textbook, web edition read 2026-12-22. <https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s13-02-requirements-of-a-contract.html> , fetched 2026-12-22.
   ADJKY-WPRV-242.
-
-## Official recheck for 2027
-
-- - Kentucky Department of Insurance, Adjuster Examination Study Outline linked from https://insurance.ky.gov/PPC/new_docs.aspx?cat=188, 806 KAR 9:025 and KRS 304, fetched 2027-01-01: 50 items, same unit weights, 70 percent, no published time. No change.

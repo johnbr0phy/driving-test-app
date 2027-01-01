@@ -112,7 +112,3 @@ https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf
 
 - NJ Office of the Attorney General, Safe Firearm Storage, read 2026-12-21. https://www.nj.gov/education/broadcasts/2026/sep/16/NJOAGSafeFirearmStorage.pdf
   NJCARRY-STO-005
-
-## Official recheck for 2027
-
-- 2027-01-01: New Jersey State Police CCARE protocol, carry FAQ and prohibited places list (12-11-25) read. Range course, two-year permit, 10-round definition and places match. No change.

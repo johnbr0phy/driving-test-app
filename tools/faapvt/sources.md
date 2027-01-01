@@ -45,3 +45,7 @@ navigation 7, human factors and ADM 6 (= 60). Pools (tests 1, 2 and drill-only):
 ## Facts deliberately avoided
 BasicMed aircraft and occupant limits (the FAA Reauthorization Act of 2024 changes them, rulemaking pending),
 domestic versus ICAO VFR flight plan forms, HIWAS and Flight Watch (decommissioned), parachute repack days.
+
+## Official recheck for 2027
+
+- Federal Aviation Administration, https://www.faa.gov/training_testing/testing/November_2026_Special_Edition_ATCA.pdf, the December 2026 edition, and https://www.faa.gov/training_testing/testing/acs/acs_knowledge_test_table.pdf, fetched 2027-01-01: PAR 60 questions, age 15, 2.0 hours, 70 percent; FAA-S-ACS-6C current; PSI platform goes live January 26, 2027, no scheduling or testing January 23 to 25, existing appointments move automatically. Page matches. No exam content change.

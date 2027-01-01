@@ -48,7 +48,3 @@ The federal project guides are study sources. Bring only references permitted by
 - [UFGS 07 60 00 Flashing and Sheet Metal, August 2023, Change 1, May 2025](https://www.wbdg.org/FFC/DOD/UFGS/UFGS%2007%2060%2000.pdf), fetched 2026-12-18. F085, F087, F088, F089, F093, F096, F097, F098, F103, F104, F105, F106, F107, F110, F111, F115, F116.
 
 The source tags in the bank identify the applicable section for each decision. The question evidence includes the text supporting each claim. Dimensions, crew arrangements and other job inputs in the cases are hypothetical.
-
-## Official recheck for 2027
-
-- 2027-01-01: https://oklahoma.gov/content/dam/ok/en/cib/documents/your-industry/psi-candidate-information-bulletin-2023.pdf fetched 2027-01-01. The PSI bulletin effective December 15, 2026 states 50 scored items, 150 minutes, 70 percent to pass, open book, topics 5/15/9/6/8/7 and one to ten unscored experimental items. The CIB notice moves exams from December 15, 2026 to the new codes (2024 IBC), as our page says. All match.

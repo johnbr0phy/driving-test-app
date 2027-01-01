@@ -512,7 +512,7 @@
   },
   "SAA-T1-052": {
    "stem": "Una revisión de costos descubre decenas de volúmenes EBS sin asociar y balanceadores de carga inactivos que quedaron de proyectos antiguos. ¿Qué servicio identifica estos gastos innecesarios con comprobaciones integradas?",
-   "explanation": "Las comprobaciones de optimización de costos de Trusted Advisor detectan balanceadores inactivos, instancias EC2 infrautilizadas y direcciones Elastic IP sin asociar, entre otros gastos innecesarios. El conjunto completo requiere Business Support o superior. CloudTrail registra la actividad de las API y no los costos.",
+   "explanation": "Las comprobaciones de optimización de costos de Trusted Advisor detectan balanceadores inactivos, instancias EC2 infrautilizadas y direcciones Elastic IP sin asociar, entre otros gastos innecesarios. El conjunto completo requiere Business Support+ o superior. CloudTrail registra la actividad de las API y no los costos.",
    "options": [
     "Hallazgos de Amazon GuardDuty",
     "AWS CloudTrail",

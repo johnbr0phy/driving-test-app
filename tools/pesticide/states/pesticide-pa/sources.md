@@ -79,7 +79,3 @@ Questions appear in bank order.
 - The page gives no time limit for one exam and does not say in so many words that the core is closed book.
 - Fees, exam booking and insurance amounts are not tested.
 - The 16-year minimum age for technicians and private applicators in Chapter 128 is not tested, because the federal minimum in 40 CFR part 171 is 18.
-
-## Official recheck for 2027
-
-- 2027-01-01: https://www.pa.gov/agencies/pda/plants-land-water/plant-industry/pesticide-programs/pesticide-applicators-registered-technicians-and-certification-exams fetched 2027-01-01. The PDA page still states 50 multiple-choice questions, 35 of 50 (70 percent) to pass, 3-hour sessions, computer testing through Metro Institute and open book only for the private and category 2 exams. All match. 7 Pa. Code 128.43 was not re-read.

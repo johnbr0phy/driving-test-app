@@ -137,7 +137,3 @@ https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-v
 
 - 33 CFR 83.17, 2025 edition, GPO, read 2026-12-21. https://www.govinfo.gov/content/pkg/CFR-2025-title33-vol1/pdf/CFR-2025-title33-vol1-sec83-17.pdf
   OUPV-ROR-014
-
-## Official recheck for 2027
-
-- US Coast Guard, 46 CFR 11.467 (eCFR as of Dec. 30, 2026) and version history of 11.910, read 2027-01-01: vessel size, passenger limit, routes and sea service unchanged; 11.910 not amended since January 2025. No change.

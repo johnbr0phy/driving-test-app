@@ -96,7 +96,3 @@ Federal regulations checked against the printed CFR on 2026-12-21.
 
 - Harrington SMR Series Motorized Trolley manual, December 2024. https://www.harringtonhoists.com/download/2021/03/12/9g91f8alsa_SMR_Owners_Manual.pdf
   NCOVH-LDH-024, NCOVH-LDH-027, NCOVH-LDH-034, NCOVH-SHD-003
-
-## Official recheck for 2027
-
-- CCO, handbook index (https://ccocert.org/en/handbooks-forms/) and Overhead Crane Operator candidate handbook REV 01/25, read 2027-01-01: 65 questions, 60 minutes, calculator permitted, domains 30/30/33/7%, age 18. No change.

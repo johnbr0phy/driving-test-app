@@ -2711,7 +2711,7 @@
     "stem": "A company with 15 AWS accounts turns on consolidated billing in AWS Organizations. Which benefits does it gain? (Choose two.)",
     "options": [
       "One bill for all member accounts",
-      "Free Business Support for every account",
+      "Free Business Support+ for every account",
       "Combined usage for volume pricing",
       "Automatic rightsizing of instances",
       "Separate bills for each IAM user"
@@ -3275,7 +3275,7 @@
     "options": [
       "AWS Enterprise Support",
       "AWS Business Support+",
-      "AWS Developer Support",
+      "AWS Unified Operations",
       "AWS Basic Support"
     ],
     "correct": [
@@ -3462,7 +3462,7 @@
     "skill": "Support plans",
     "stem": "A new AWS account has not purchased any Support plan. Which Support plan does it already have at no extra cost?",
     "options": [
-      "AWS Developer Support",
+      "AWS Unified Operations",
       "AWS Basic Support",
       "AWS Business Support+",
       "AWS Enterprise Support"
@@ -3470,7 +3470,7 @@
     "correct": [
       1
     ],
-    "explanation": "Basic Support comes with every AWS account and covers account and billing customer service, documentation, AWS re:Post, AWS Health and the core Trusted Advisor checks. Developer Support is tempting as the entry-level plan, but it is a paid plan."
+    "explanation": "Basic Support comes with every AWS account and covers account and billing customer service, documentation, AWS re:Post, AWS Health and the core Trusted Advisor checks. Business Support+ is tempting as the entry-level plan for technical cases, but it is a paid plan."
   },
   {
     "id": "AWS-D-033",

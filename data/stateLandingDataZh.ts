@@ -60,14 +60,15 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
   },
   WA: {
     retakeWaitTime: "1天",
-    retakeInfo: "如果未通过，重考前可能有等待期。请咨询您的考试点。",
+    retakeInfo: "如果未通过华盛顿州的知识考试，第二次考试前须至少等待4小时。从第三次考试起，每天只能考一次。",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "华盛顿州要求所有18岁以下的新驾驶人持有中级驾照（IDL），并对搭载乘客和夜间驾驶有限制。",
       "临时驾照持有人必须持证至少6个月，并完成经批准的驾驶培训。",
       "华盛顿州要求至少50小时有人监督的驾驶练习（其中10小时为夜间驾驶）。",
-      "自2026年11月1日起，25岁以下首次申请华盛顿州驾照的人必须通过一门免费的施工区和应急救援人员安全网上课程，才能取得驾照。"
+      "自2026年11月1日起，25岁以下首次申请华盛顿州驾照的人必须通过一门免费的施工区和应急救援人员安全网上课程，才能取得驾照。",
+      "自2027年1月1日起，首次申请华盛顿州驾照的18岁申请人必须完成驾驶教育课程。该规定每年扩大一个年龄段，到2030年覆盖所有22岁以下的申请人。"
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "请在驾驶培训和考试点预约华盛顿州的知识考试。"
@@ -90,7 +91,8 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     handbookUrl: "https://mva.maryland.gov/licenses-ids/driver-education-safety/maryland-drivers-manuals",
     handbookName: "Maryland Driver's Manual",
     notableRules: [
-      "马里兰州要求在参加路考之前完成60小时有人监督的驾驶（其中10小时为夜间驾驶）。"
+      "马里兰州要求在参加路考之前完成60小时有人监督的驾驶（其中10小时为夜间驾驶）。",
+      "马里兰州的知识考试现在包含摩托车安全意识方面的题目。"
     ],
     neighboringSlugs: ["delaware", "pennsylvania", "virginia", "west-virginia", "district-of-columbia"],
     onlineTestInfo: "不可以。马里兰州的知识考试须在MVA办公室参加。"

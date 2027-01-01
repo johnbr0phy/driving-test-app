@@ -619,6 +619,3 @@ Three web searches; every page below was returned by a search in this session.
 
 Primary passages for the revised questions were checked on 2026-12-20.
 CFA Institute Standard V(A), fetched 2026-12-20 https://www.cfainstitute.org/standards/professionals/code-ethics-standards/standards-of-practice-v-a
-## Official recheck for 2027
-
-- CFA Institute, Level II exam page (https://cfainstitute.org/programs/cfa-program/candidate-resources/level-ii-exam) and 2027 Level II Curriculum Errata Notice, December 2026, read 2027-01-01: 22 item sets, 88 questions, two 132-minute sessions, same ten topic weights; no erratum touches a question here. The combined 2027 topic outline needs a sign-in and was not read.

@@ -27,3 +27,7 @@ outline topics; none copied from the Security+ bank or any published question ba
 Checked by web search 2026-10-30: secondary sources (reporting ISC2's outline page as of April 2026)
 confirm the April 15, 2024 outline, CAT 100 to 150 items and 3 hours. ISC2's own page was not opened
 directly; the exam fee is not stated anywhere in this exam's copy.
+
+## Official recheck for 2027
+
+- ISC2, CISSP exam outline page https://www.isc2.org/certifications/cissp/cissp-certification-exam-outline and the 2027 outline PDF linked there, fetched 2027-01-01: current 2024 outline figures match; new weights from April 15, 2027 are 13.6/12/12.8/12.8/13.6/11.2/12.8/11.2, still 3 hours, 100 to 150 items, 700. No change until then.

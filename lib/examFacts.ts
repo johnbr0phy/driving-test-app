@@ -1728,7 +1728,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   jpip: {
     answer:
-      "The Japanese IT Passport exam has 100 questions in 120 minutes. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
+      "The Japanese IT Passport exam has 100 questions in 120 minutes. From April 2027 IPA uses a new exam system with three new fields (business, technology, and security and ethics); this practice follows the current system, which runs through March 2027. IPA uses 92 questions for scoring. You need 600 out of 1,000 overall and 300 out of 1,000 in each of three fields. IPA uses item response theory, so a raw count from a 50-question practice test cannot predict your official score.",
     rows: [
       { label: "Set by", value: "IPA, Japan" },
       { label: "Questions", value: "100, including 92 scored" },
@@ -2002,7 +2002,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   praxis5331: {
     answer:
-      "The Praxis Speech-Language Pathology test (5331) has 132 selected-response questions in 150 minutes. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
+      "The Praxis Speech-Language Pathology test (5331), given by ETS through December 26, 2026, has 132 selected-response questions in 150 minutes. From January 11, 2027 PSI gives it as the National Speech-Language Pathology Examination, with the same content, format and passing standard. ASHA requires a scaled score of 162 on a 100 to 200 scale for certification. State requirements can differ.",
     rows: [
       { label: "Questions", value: "132 selected-response items, including possible unscored items" },
       { label: "Time", value: "2 hours and 30 minutes" },
@@ -2929,9 +2929,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   awsmla: {
     answer:
-      "The AWS Certified Machine Learning Engineer - Associate exam now runs as MLA-C02, which replaced MLA-C01 in English after September 28, 2026. The exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. During the MLA-C02 beta the exam has 85 questions in 170 minutes.",
+      "The AWS Certified Machine Learning Engineer - Associate exam is moving from MLA-C01 to MLA-C02. AWS lists January 13, 2027 as the last day for MLA-C01 in every language, and the updated exam is open now as an English-only beta, ME1-C02. The MLA-C02 exam guide gives 50 scored and 15 unscored multiple-choice and multiple-response questions, scored from 100 to 1,000 with 720 needed to pass. The ME1-C02 beta has 85 questions in 170 minutes.",
     rows: [
-      { label: "Exam code", value: "MLA-C02 (MLA-C01 ended in English on Sept 28, 2026)" },
+      { label: "Exam code", value: "MLA-C02, in beta as ME1-C02 (MLA-C01 ends January 13, 2027)" },
       { label: "Questions", value: "50 scored and 15 unscored; the beta has 85 in 170 minutes" },
       { label: "Question types", value: "Multiple choice and multiple response" },
       { label: "Passing score", value: "720 on a scale of 100 to 1,000" },
@@ -3956,8 +3956,9 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Delivery", value: "Classroom, online or VR" },
       { label: "Card", value: "Site Safety Card (green foundation indicator), valid 2 years" },
       { label: "Pass mark", value: "Not published by Site Safe; the 80% line here is Tigertest's target" },
+      { label: "From 1 April 2027", value: "Changes to the Health and Safety at Work Act 2015 put critical risks first. These questions follow the law in force until then." },
     ],
-    basedOn: "Site Safe's Foundation Passport - Building Construction course page, checked November 2026",
+    basedOn: "Site Safe's Foundation Passport - Building Construction course page and WorkSafe's notice on the law changes, checked 1 January 2027",
     source: { name: "Site Safe: Foundation Passport - Building Construction", url: "https://www.sitesafe.org.nz/training/course/passport-building-construction/" },
   },
   bloodborne: {
@@ -6705,7 +6706,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Time", value: "90 minutes" },
       { label: "Passing score", value: "700 on a 100 to 1000 scale" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
-      { label: "Exam languages", value: "German and Italian available through December 31, 2026" },
+      { label: "Exam languages", value: "German and Italian versions retired after December 31, 2026" },
     ],
     basedOn: "the AWS CLF-C02 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-cloud-practitioner/" },
@@ -7764,17 +7765,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   gcsescience: {
     answer:
-      "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and for the 2025 to 2027 exams every candidate is given a physics equation sheet.",
+      "GCSE Combined Science is a double award worth two GCSEs, taken by most students in England at the end of Year 11 and graded 9-9 down to 1-1. Students sit six written papers, two each for biology, chemistry and physics; on the most widely taken specification each paper lasts 1 hour 15 minutes, is worth 70 marks and counts for a sixth of the grade. There are Foundation (grades 1-1 to 5-5) and Higher (up to 9-9) tiers, calculators are allowed, and every candidate is given a physics equation sheet, which Ofqual has confirmed will continue from 2028 for the life of the current GCSE.",
     rows: [
       { label: "AQA exams from 2027", value: "When a multi-step calculation says “show your working”, write down the steps. A correct answer alone earns only one mark." },
       { label: "Who takes it", value: "Most Year 11 students in England, in May and June" },
       { label: "Papers", value: "Six: two biology, two chemistry, two physics" },
       { label: "Time", value: "1 hour 15 minutes a paper on the largest specification" },
       { label: "Grades", value: "9-9 to 1-1 (double award); Foundation tier up to 5-5" },
-      { label: "Given on the day", value: "Calculator; physics equation sheet (2025 to 2027)" },
+      { label: "Given on the day", value: "Calculator; physics equation sheet (also confirmed for 2028 onwards)" },
       { label: "Set by", value: "Exam boards (AQA, Pearson Edexcel, OCR, Eduqas) on DfE subject content" },
     ],
-    basedOn: "the Department for Education GCSE combined science subject content and the 2024 decision on equation sheets for 2025 to 2027",
+    basedOn: "the Department for Education GCSE combined science subject content and the Ofqual decisions on equation sheets for 2025 to 2027 and for 2028 onwards",
     source: { name: "Department for Education: GCSE combined science subject content", url: "https://www.gov.uk/government/publications/gcse-combined-science" },
     tigertest:
       "Tigertest has two timed practice tests (20 biology, 20 chemistry and 20 physics questions each) and six drills split by paper 1 and paper 2 topics, four of which start with short lessons on the maths skills. All of it is free with no account required.",
@@ -8122,7 +8123,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Passing score", value: "720 on a 100 to 1000 scale" },
       { label: "Fee", value: "150 USD" },
       { label: "Given by", value: "AWS, at Pearson VUE or online" },
-      { label: "Exam languages", value: "Italian available through December 31, 2026" },
+      { label: "Exam languages", value: "Italian version retired after December 31, 2026" },
     ],
     basedOn: "the AWS SAA-C03 exam guide",
     source: { name: "AWS", url: "https://aws.amazon.com/certification/certified-solutions-architect-associate/" },
@@ -11079,7 +11080,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   tgsi: {
     answer:
-      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The 2026 SI test was held on 29 November 2026 at 335 centres, with Aadhaar facial authentication of candidates used for the first time; the preliminary key follows on www.tgprb.in, and qualifiers go on to the physical tests and a Final Written Examination of four papers.",
+      "The Telangana Police Sub-Inspector Preliminary Written Test is set by the Telangana State Level Police Recruitment Board (TSLPRB, www.tgprb.in). Its 2026 notification (29 July 2026, 275 SI and equivalent posts) sets one 3-hour paper of 200 objective questions for 200 marks: Arithmetic and Test of Reasoning / Mental Ability 100 and General Studies 100, including the Telangana Movement and State Formation. A wrong answer, or more than one bubble marked, costs 20% of the question's marks, and a blank scores zero. To qualify you need 30% (OC and EWS), 25% (BC) or 20% (SC, ST and Ex-Servicemen). Questions are set in English-Telugu and English-Urdu, with the English version final. The 2026 SI test was held on 29 November 2026 at 335 centres, with Aadhaar facial authentication of candidates used for the first time; the preliminary key was released on 9 December 2026 on www.tgprb.in, with objections taken until 12 December, and qualifiers go on to the physical tests and a Final Written Examination of four papers.",
     rows: [
       { label: "Questions", value: "200 objective (1 mark each, 200 marks)" },
       { label: "Time", value: "3 hours, one paper on an OMR sheet" },
@@ -11087,7 +11088,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Negative marking", value: "20% of a question's marks for each wrong answer" },
       { label: "Qualifying marks", value: "30% OC and EWS, 25% BC, 20% SC, ST and Ex-Servicemen" },
       { label: "Languages", value: "English-Telugu and English-Urdu (English version final)" },
-      { label: "Last test", value: "SI test held 29 November 2026 (2026 recruitment); preliminary key next" },
+      { label: "Last test", value: "SI test held 29 November 2026 (2026 recruitment); preliminary key released 9 December 2026" },
       { label: "Next stages", value: "PMT and PET, then a Final Written Examination of four papers" },
       { label: "Given by", value: "Telangana State Level Police Recruitment Board (TSLPRB)" },
     ],
@@ -11735,16 +11736,16 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   nzheavy: {
     answer:
-      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the pass mark reported for the heavy learner test; check the official count and pass mark with NZTA.",
+      "The Class 2 theory test is the computer test you pass in New Zealand to get a learner licence for a medium rigid truck: a rigid vehicle over 6,000 kg and up to 18,000 kg gross laden weight or a combination up to 12,000 kg (NZTA sets different limits for some low and zero-emission vehicles). You need a full Class 1 licence first. It covers the heavy vehicle Road Code, including work time and logbook rules. Tigertest's practice tests are 35 questions with 33 to pass, the same count and pass mark as NZTA's heavy vehicle learner test.",
     rows: [
       { label: "Licence", value: "Class 2 learner licence (medium rigid vehicles)" },
       { label: "You need first", value: "A full Class 1 (car) licence" },
       { label: "Vehicles covered", value: "Rigid over 6,000 kg up to 18,000 kg GLW; combinations up to 12,000 kg (different limits for some low and zero-emission vehicles)" },
-      { label: "Practice target", value: "33 of 35 (reported; check with NZTA)" },
+      { label: "Questions and pass mark", value: "35 questions, 33 to pass" },
       { label: "Work time", value: "5.5 h then 30 min break; 13 h a work day; 70 h then 24 h off" },
       { label: "Run by", value: "NZTA Waka Kotahi" },
     ],
-    basedOn: "New Zealand heavy vehicle rules as in force November 2026; NZTA's test page could not be read",
+    basedOn: "New Zealand heavy vehicle rules as in force November 2026 and NZTA's theory test page, checked January 2027",
     source: { name: "NZTA Waka Kotahi heavy vehicle licences", url: "https://www.nzta.govt.nz/driver-licences/getting-a-licence/" },
   },
   nziqn: {
@@ -12996,14 +12997,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cfp: {
     answer:
-      "The CFP Certification Examination is the exam CFP Board requires, with education, experience and ethics requirements, to become a CERTIFIED FINANCIAL PLANNER professional. It has 170 multiple-choice questions in two 3-hour sections, including stand-alone questions, short scenarios and longer case studies, and is given three times a year in 8-day windows at Prometric test centers. It is pass or fail on the total score, with no published percentage pass mark; the July 2026 pass rate was 66%. Questions follow CFP Board's eight Principal Knowledge Domains from its 2021 practice analysis, led by retirement savings and income planning (18%) and investment planning (17%).",
+      "The CFP Certification Examination is the exam CFP Board requires, with education, experience and ethics requirements, to become a CERTIFIED FINANCIAL PLANNER professional. It has 170 multiple-choice questions in two 3-hour sections, including stand-alone questions, short scenarios and longer case studies, and is given three times a year in 8-day windows at Prometric test centers. It is pass or fail on the total score, with no published percentage pass mark; the November 2026 pass rate was 63%. Questions follow CFP Board's eight Principal Knowledge Domains from its 2021 practice analysis, led by retirement savings and income planning (18%) and investment planning (17%).",
     rows: [
       { label: "Questions", value: "170 multiple choice" },
       { label: "Time", value: "Two 3-hour sections, 40-minute break" },
       { label: "Passing score", value: "Pass/fail on total score (no published percentage)" },
       { label: "Format", value: "Stand-alone items, short scenarios, case studies" },
       { label: "Largest domain", value: "Retirement Savings and Income Planning, 18%" },
-      { label: "Pass rate", value: "66% (July 2026)" },
+      { label: "Pass rate", value: "63% (November 2026)" },
       { label: "Certification experience", value: "From Q4 2027, Standard Pathway experience must cover at least three financial planning steps. Up to 500 qualifying pro bono hours count toward the 6,000 hours." },
     ],
     basedOn: "CFP Board exam pages (format, topics, scoring, exam statistics), checked November 2026",

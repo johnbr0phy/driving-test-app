@@ -236,7 +236,3 @@ https://www.govinfo.gov/content/pkg/USCOURTS-nyed-1_24-cv-02168/pdf/USCOURTS-nye
 
 - National Institute of Mental Health, Warning Signs of Suicide, read 2026-12-21. https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide
   NYCCW-SUI-003
-
-## Official recheck for 2027
-
-- 2027-01-01: NY Minimum Standards for Firearm Safety Training (2022-08-23) and Penal Law 400.00(19), 265.01-e and 265.45 read. 16 h + 2 h, 80% written, 4 of 5 at 4 yards. No change. 265.45 storage law changes 2027-01-19. https://gunsafety.ny.gov/firearm-safety-training-standards

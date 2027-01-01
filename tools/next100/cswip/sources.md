@@ -212,7 +212,3 @@ Rechecked the following items against the primary sources listed below.
 
 - TWI Job Knowledge 130, Welder qualification comparison, read 2026-12-21. https://www.twi-global.com/technical-knowledge/job-knowledge/a-comparison-of-bs-en-287-part-12011-with-bs-en-iso-9606-part-1-130
   CSWIP-WPQ-013
-
-## Official recheck for 2027
-
-- TWI Certification, CSWIP-WI-6-92 17th Edition June 2024, still the edition linked from https://cswip.com/certification/welding-inspection, read 2027-01-01: Theory 80 questions in 2 hours and 40 in 1 h 30, eight specimens, 70% on every part. No change.

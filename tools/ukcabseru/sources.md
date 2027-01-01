@@ -23,3 +23,7 @@ Transport for London, *Taxi and Private Hire notices and consultations*, checked
 ## Practice design
 
 The two practice tests cover the four published question formats. Each uses six items from each of six study topics. Each complete item is worth one point, giving a practice threshold of 22 correct out of 36. TfL does not specify those topic weights or an item-by-item marking scheme in the cited documents. Reading tasks use newly written passages, and the handbook is linked for reference. No official sample, past or commercial questions were used.
+
+## Official recheck for 2027
+
+- TfL, Taxi and private hire driver policy (sections 3.10 and 4.7.5) and TPH Notice 06/25, fetched 2027-01-01: all taxis must display TfL signage from 4 January 2027; 36 questions, about one hour, 60% to pass, handbook provided.

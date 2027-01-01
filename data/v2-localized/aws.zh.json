@@ -1411,7 +1411,7 @@
         "explanation": "整合账单为整个组织提供一张账单，将各账户的使用量合并计算，让阶梯定价及预留实例或 Savings Plans 折扣更广泛地适用。它不包含支持计划，支持计划仍按账户购买和计费。",
         "options": [
           "所有成员账户共用一张账单",
-          "每个账户免费享受 Business Support",
+          "每个账户免费享受 Business Support+",
           "合并使用量以享受批量定价",
           "自动调整实例规格",
           "每个 IAM 用户单独出账"
@@ -1704,7 +1704,7 @@
         "options": [
           "AWS Enterprise Support",
           "AWS Business Support+",
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support"
         ],
         "skillLabel": "支持计划"
@@ -1799,9 +1799,9 @@
       },
       "AWS-D-032": {
         "stem": "一个新的 AWS 账户没有购买任何支持计划。该账户已免费享有哪项支持计划？",
-        "explanation": "每个 AWS 账户都包含 Basic Support，涵盖账户和账单客户服务、文档、AWS re:Post、AWS Health 和 Trusted Advisor 核心检查。Developer Support 作为入门级计划容易误选，但需要付费。",
+        "explanation": "每个 AWS 账户都包含 Basic Support，涵盖账户和账单客户服务、文档、AWS re:Post、AWS Health 和 Trusted Advisor 核心检查。Business Support+ 作为技术支持的入门级计划容易误选，但需要付费。",
         "options": [
-          "AWS Developer Support",
+          "AWS Unified Operations",
           "AWS Basic Support",
           "AWS Business Support+",
           "AWS Enterprise Support"

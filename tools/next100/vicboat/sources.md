@@ -25,7 +25,3 @@ These Safe Transport Victoria pages summarise state rules and, where relevant, t
 Questions on general speeds require ordinary recreational use, no special local rule, no access lane, exclusive event or approved competition. Do not apply Victorian figures on the NSW side of the border. Skip fees, fines, expiry dates, conditional exemptions not covered in the stem and the precise age-21 alcohol boundary.
 
 Primary passages for the revised questions were checked on 2026-12-20.
-
-## Official recheck for 2027
-
-- VicRoads marine and boat licence page, https://www.vicroads.vic.gov.au/licences/boat-motorbike-other-licences/marine-boat-licence , and Safe Transport Victoria handbook, licensing, navigation, lifejacket and jet ski pages, read 2027-01-01: 30 questions, 26 to pass, separate PWC test, 2024 handbook still current. Unchanged; lifejacket standard change dated 1 July 2028.

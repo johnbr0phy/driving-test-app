@@ -155,11 +155,3 @@ in questions.
 
 - Government of Western Australia, How to manage and control asbestos in the workplace Code of Practice (2022). https://www.worksafe.wa.gov.au/system/files/migrated/sites/default/files/atoms/files/221183_cp_manageasbestos.pdf
   AUASB-DUT-023, AUASB-FND-003, AUASB-FND-019, AUASB-FND-020, AUASB-FND-021, AUASB-FND-028, AUASB-REG-011, AUASB-REG-021, AUASB-REG-023
-
-## Official recheck for 2027
-
-- 
-
-## Official recheck for 2027
-
-- WorkSafe ACT asbestos awareness training, https://www.worksafe.act.gov.au/health-and-safety-portal/safety-topics/dangerous-goods-and-hazardous-substances/asbestos/asbestos-awareness-training , CIT course SA-TS90 and Safe Work Australia's model code page, read 2027-01-01: 11084NAT listed 19/08/2022 to 18/08/2027, 4 hours face to face, 2027 dates on sale; code amended 6 November 2026 for the exposure limit wording. Unchanged; recheck before 18 August 2027. training.gov.au offline.

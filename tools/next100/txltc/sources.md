@@ -174,7 +174,3 @@ https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
 
 - California DOJ Firearm Safety Certificate Study Guide, 2025, read 2026-12-21. https://oag.ca.gov/system/files/media/fsc-study-guide.pdf
   TXLTC-SAF-018
-
-## Official recheck for 2027
-
-- 

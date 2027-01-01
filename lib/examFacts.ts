@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  krdrive: {
+    answer:
+      "제2종 보통 학과시험은 100점 만점에 60점 이상이면 합격합니다. 이 연습에서는 맞힌 문항 수와 정답률만 확인할 수 있습니다.",
+    rows: [
+      { label: "대상", value: "대한민국 제2종 보통 운전면허" },
+      { label: "연습 분량", value: "총 200문항 · 40문항씩 5회" },
+      { label: "풀이 방식", value: "글로 읽고 네 보기 중 한 가지 선택" },
+      { label: "해설", value: "모든 문항에 한국어 해설 제공" },
+    ],
+    basedOn: "도로교통법과 시행령·시행규칙, 한국교통안전공단 자동차검사 안내",
+    source: { name: "도로교통법 시행령 제46조·제47조·제50조", url: "https://portal.scourt.go.kr/pgp/main.on?w2xPath=PGP1021M04&jisCntntsSrno=2026000050707&c=900" },
+  },
   ab900: {
     answer:
       "Microsoft AB-900 is the exam for Microsoft 365 Certified Copilot and Agent Administration Fundamentals. It covers Microsoft 365 services, data protection and day-to-day management of Copilot and agents. Microsoft allows 45 minutes for the proctored assessment.",

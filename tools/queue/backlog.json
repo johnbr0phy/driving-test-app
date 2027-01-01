@@ -2,6 +2,22 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "krdrive",
+      "name": "제2종 보통 운전면허 학과시험 연습",
+      "owner": "한국도로교통공단",
+      "region": "KR",
+      "engine": "v1",
+      "siblings": [
+        "jpkarimen"
+      ],
+      "search": [
+        "운전면허 필기시험",
+        "2종 보통",
+        "Korean driving theory"
+      ],
+      "notDuplicate": "South Korean ordinary licence, Class 2. Local legal syllabus and nationwide car licence audience. The other Korean exams cover history or international credentials. Text-only original practice."
+    },
+    {
       "id": "aucada",
       "region": "AU",
       "name": "CASA CPL Aerodynamics (Aeroplane) CADA",

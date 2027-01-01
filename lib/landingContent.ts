@@ -115,6 +115,7 @@ import jpjdlaJa from "@/lib/landings/jpjdla.ja.json";
 import huvadaszHu from "@/lib/landings/huvadasz.hu.json";
 import mxgtoEs from "@/lib/landings/mxgto.es.json";
 import krhistKo from "@/lib/landings/krhist.ko.json";
+import krdriveKo from "@/lib/landings/krdrive.ko.json";
 
 const LANDINGS: Record<string, TranslatedLandingContent> = {
   "nocarb.nb": nocarbNb as TranslatedLandingContent,
@@ -201,6 +202,7 @@ const LANDINGS: Record<string, TranslatedLandingContent> = {
   "huvadasz.hu": huvadaszHu as TranslatedLandingContent,
   "mxgto.es": mxgtoEs as TranslatedLandingContent,
   "krhist.ko": krhistKo as TranslatedLandingContent,
+  "krdrive.ko": krdriveKo as TranslatedLandingContent,
 };
 
 /** The landing content of `examId` in `lang`, if one is registered. */

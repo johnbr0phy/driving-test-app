@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    krdRdw: "Road use and priority",
+    krdSaf: "Safe driving and pedestrians",
+    krdPrk: "Parking, motorways and collisions",
+    krdLic: "Licences and driver duties",
+    krdChk: "Vehicle checks",
     ab900Services: "Microsoft 365 services",
     ab900Security: "Identity and threat protection",
     ab900Grounding: "Copilot data access",

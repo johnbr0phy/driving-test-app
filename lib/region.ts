@@ -140,6 +140,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  krdrive: "KR",
   ab900: "GLOBAL",
   aucada: "AU",
   prompca: "GLOBAL",
@@ -1173,12 +1174,12 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
   KR: {
-    title: "한능검 기본 모의고사와 자격증 연습 문제 | Tigertest",
-    description: "한국사능력검정시험 기본 모의고사 4회와 시대별 연습 문제를 풀어 보세요. 국제 자격증 시험도 한국어로 연습할 수 있습니다.",
-    lead: "한국사능력검정시험 기본 200문항을 시대별로 연습하거나 50문항씩 모의고사로 풀어 보세요.",
+    title: "2종 보통 운전면허 필기시험 연습과 한능검 기본 모의고사 | Tigertest",
+    description: "2종 보통 운전면허 학과시험을 위한 글 중심의 연습 문제 200문항과 한국사능력검정시험 기본 모의고사 4회를 한국어로 풀어 보세요.",
+    lead: "운전면허 교통법규와 차량 점검을 글로 연습하거나 한국사능력검정시험 기본 모의고사를 풀어 보세요.",
     cta: { label: "한능검 기본 연습하기", href: "/kr/hanneunggeom-gibon" },
-    testsTitle: "한국사와 국제 자격증",
-    testsSub: "한능검 기본과 AWS, Microsoft Azure, PMP 등의 시험을 한국어로 준비하세요.",
+    testsTitle: "운전면허, 한국사와 국제 자격증",
+    testsSub: "제2종 보통 학과시험, 한능검 기본과 AWS, Microsoft Azure, PMP 등을 한국어로 준비하세요.",
   },
   JP: {
     title: "仮免学科・ITパスポート試験・G検定の練習問題 | Tigertest",

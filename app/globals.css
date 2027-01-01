@@ -12910,6 +12910,20 @@
     --brand-gradient-to: 87 40% 96%;
   }
 
+  /* Dark teal for Ireland PPL Aircraft General Knowledge */
+  [data-theme="iepplgen"] {
+    --brand: 173 82% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 173 40% 96%;
+    --brand-hover: 173 82% 5%;
+    --brand-dark: 173 82% 5%;
+    --brand-darker: 173 77% 4%;
+    --brand-muted: 173 30% 68%;
+    --brand-border: 173 30% 80%;
+    --brand-border-light: 173 25% 90%;
+    --brand-gradient-to: 163 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -12956,6 +12970,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="iepplgen"] {
+    --brand: 173 82% 28.3%;
+    --brand-hover: 173 82% 20.3%;
+    --brand-light: 173 40% 13%;
+    --brand-gradient-to: 163 40% 11%;
+    --brand-border-light: 173 25% 24%;
+    --brand-border: 173 30% 34%;
+    --brand-muted: 173 30% 45%;
+    --brand-dark: 173 82% 65%;
+    --brand-darker: 173 77% 78%;
   }
 
   .dark [data-theme="mxgto"] {

@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieAgkAirframe: "Airframe and controls",
+    ieAgkElectrics: "Electrics and radio",
+    ieAgkPiston: "Piston engines and fuel",
+    ieAgkPower: "Power and cockpit indications",
+    ieAgkInstruments: "Flight instruments",
     mxgtoMov: "Preferencia de paso",
     mxgtoVia: "Circulación y estacionamiento",
     mxgtoSen: "Señales de tránsito",

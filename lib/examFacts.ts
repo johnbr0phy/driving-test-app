@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  iepplgen: {
+    answer:
+      "The Irish Aviation Authority gives you 30 minutes for 20 questions on PPL(A) Aircraft General Knowledge. The pass mark is 75%. On each Tigertest practice paper that means 15 correct answers.",
+    rows: [
+      { label: "Exam", value: "P80 Aircraft General Knowledge" },
+      { label: "Questions", value: "20" },
+      { label: "Time allowed", value: "30 minutes" },
+      { label: "Pass mark", value: "75%" },
+    ],
+    basedOn: "IAA PPL Examinations and Part-FCL FCL.025",
+    source: { name: "IAA PPL Examinations", url: "https://www.iaa.ie/personnel-licensing/pilot-licences-%28eu-regulations%29/examination-dates---multiple-choice-questions-%28mcq%29/ppl-examinations" },
+  },
   mxgto: {
     answer:
       "The Guanajuato Class A car theory exam has 30 multiple-choice questions. The passing grade is 8.0 out of 10.",

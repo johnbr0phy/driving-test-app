@@ -185,6 +185,11 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieAgkAirframe: "Airframe and controls",
+    ieAgkElectrics: "Electrics and radio",
+    ieAgkPiston: "Piston engines and fuel",
+    ieAgkPower: "Power and cockpit indications",
+    ieAgkInstruments: "Flight instruments",
     mxgtoMov: "Right of way",
     mxgtoVia: "Driving and parking",
     mxgtoSen: "Traffic signs and signals",

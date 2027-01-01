@@ -134,3 +134,13 @@ export const countryNames: Record<string, string> = {
   AE: "아랍에미리트", ZA: "남아프리카공화국", NG: "나이지리아", KE: "케냐", PK: "파키스탄", SA: "사우디아라비아", ES: "스페인", PT: "포르투갈", RO: "루마니아", SE: "스웨덴", GR: "그리스", DK: "덴마크",
   HU: "헝가리", BE: "벨기에", FI: "핀란드", MT: "몰타", DE: "독일", IT: "이탈리아", FR: "프랑스", PL: "폴란드", NL: "네덜란드", AT: "오스트리아",
 };
+
+// Keep the original catalog group names for links to /tests.
+export const groupTitlesKO: Record<string, string> = {
+  "South Korea certification exams": "국내 자격시험",
+  "Workplace & job certifications": "직무 자격증",
+  "Accounting, CPA and finance exams": "회계·공인회계사·금융 시험",
+  "Graduate school admissions": "대학원 입학시험",
+  "English language tests": "영어 능력 시험",
+  "IT certifications": "IT 자격증",
+};

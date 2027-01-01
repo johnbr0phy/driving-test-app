@@ -15,9 +15,9 @@ const siteUrl = SITE_URL;
 
 const title = "LE Paper 1 Practice Test 2027 - Free HKSI Licensing Exam Questions (Hong Kong)";
 const metaDescription =
-  "Free practice for HKSI LE Paper 1, Fundamentals of Securities and Futures Regulation: 200 original questions on the SFO, licensing, the Code of Conduct, AML and market misconduct, three 60-question mock tests, every answer explained.";
+  "Free practice for HKSI LE Paper 1, Fundamentals of Securities and Futures Regulation: 215 original questions on the SFO, licensing, the Code of Conduct, AML and market misconduct, three 60-question mock tests, every answer explained.";
 const description =
-  "Free practice for Paper 1 of the Licensing Examination for Securities and Futures Intermediaries (LE), the Hong Kong regulatory paper set by the HKSI Institute: 200 original questions on Hong Kong's regulators, company law, the Securities and Futures Ordinance, licensing and client asset rules, the SFC Code of Conduct, internal control and anti-money laundering, the exchanges, listing and takeovers, and market misconduct. Three real-length 60-question mock tests and six training sets by syllabus topic.";
+  "Free practice for Paper 1 of the Licensing Examination for Securities and Futures Intermediaries (LE), the Hong Kong regulatory paper set by the HKSI Institute: 215 original questions on Hong Kong's regulators, company law, the Securities and Futures Ordinance, licensing and client asset rules, the SFC Code of Conduct, internal control and anti-money laundering, the exchanges, listing and takeovers, and market misconduct. Three real-length 60-question mock tests and six training sets by syllabus topic.";
 
 export const metadata: Metadata = {
   title,
@@ -50,7 +50,7 @@ const faqs = [
   },
   {
     q: "How many questions are on LE Paper 1 and what is the pass mark?",
-    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. Version 3.5 applies from 30 June 2026 through 14 February 2027. Use Version 3.6 for exams from 15 February 2027.",
+    a: "The HKSI Institute lists Paper 1 as 60 multiple-choice questions in 90 minutes, with a pass mark of 70%. It is a computer-based exam, taken at the Hong Kong Examination Centre or a global examination centre, with questions in English or Traditional Chinese. Version 3.5 applies from 30 June 2026 through 14 February 2027. Version 3.6 applies to exams from 15 February 2027 and adds the uncertificated securities market and approved securities registrars. These questions follow Version 3.6.",
   },
   {
     q: "Do I need Paper 1 for my licence?",
@@ -62,7 +62,7 @@ const faqs = [
   },
   {
     q: "Are these the real HKSI exam questions?",
-    a: "No. Every question is original, written by Tigertest from the Paper 1 syllabus, the Securities and Futures Ordinance and its subsidiary rules, the SFC's codes and guidelines, the Companies Ordinance, the anti-money laundering laws and the Personal Data (Privacy) Ordinance as they stand in November 2026. It is free practice, not affiliated with the HKSI Institute, the SFC or HKEX, and it does not replace the official study manual.",
+    a: "No. Every question is original, written by Tigertest from the Paper 1 syllabus, the Securities and Futures Ordinance and its subsidiary rules, the SFC's codes and guidelines, the Companies Ordinance, the anti-money laundering laws and the Personal Data (Privacy) Ordinance as they stand in January 2027. It is free practice, not affiliated with the HKSI Institute, the SFC or HKEX, and it does not replace the official study manual.",
   },
 ];
 
@@ -78,7 +78,7 @@ const jsonLd = {
       operatingSystem: "Any",
       offers: examOffers("hklesfi1", "HKD"),
       featureList: [
-        "200 LE Paper 1 practice questions",
+        "215 LE Paper 1 practice questions",
         "3 real-length mock tests of 60 questions",
         "6 training sets by syllabus topic",
         "Instant feedback with explanations",
@@ -125,7 +125,7 @@ export default function LePaper1LandingPage() {
           <ExamLandingHero
             dashboardHref="/le-paper-1/dashboard"
             shortName="LE Paper 1"
-            subtitle="200 HKSI Paper 1 questions and three 60-question mock tests. Free to start, no account needed."
+            subtitle="215 HKSI Paper 1 questions and three 60-question mock tests. Free to start, no account needed."
             shots={{ mobile: "/landing/hklesfi1-mobile.png", desktop: "/landing/hklesfi1-desktop.png" }}
           />
         </div>
@@ -173,7 +173,7 @@ export default function LePaper1LandingPage() {
                 Built on the Paper 1 Syllabus
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass. These practice tests follow the nine topics of Version 3.5. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
+                The real paper is 60 multiple-choice questions in 90 minutes with 70% to pass. These practice tests follow the nine topics of Version 3.6, the syllabus for exams from 15 February 2027. The HKSI Institute publishes no topic weights, so each mock test here uses Tigertest&apos;s own split:
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (
@@ -274,7 +274,7 @@ export default function LePaper1LandingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-brand-light to-white dark:to-transparent pointer-events-none" />
         <div className="relative max-w-4xl mx-auto px-6 py-16 md:py-24 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-6">Ready to Pass LE Paper 1?</h2>
-          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 200 questions across all nine Paper 1 topics.</p>
+          <p className="text-lg text-gray-600 dark:text-gray-300 mb-10">Start for free. No account required. 215 questions across all nine Paper 1 topics.</p>
           <ExamLandingCTA dashboardHref="/le-paper-1/dashboard" />
         </div>
       </div>

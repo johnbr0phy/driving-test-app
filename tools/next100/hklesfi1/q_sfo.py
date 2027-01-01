@@ -90,4 +90,13 @@ Q = [
 ("Part IIIA of the SFO deals with:",
  "OTC derivative transactions", ["Takeovers and mergers", "Investor compensation", "Licensing of share registrars"],
  "Part IIIA, added in 2014, provides for mandatory reporting, clearing and record keeping of OTC derivative transactions."),
+("Legal title to a listed company's shares is to be transferred without a paper instrument. This can be done only through:",
+ "Approved registrar's UNSRT system", ["Issuer's own shareholder website", "Stock Exchange's trading system", "Seller's broker account in CCASS"],
+ "Under Part IIIAA of the SFO, title can be transferred without an instrument only through the uncertificated securities registration and transfer (UNSRT) system run by the approved securities registrar for those securities. CCASS records who holds an interest inside the clearing system, not legal title on the register."),
+("Which Stock Exchange-listed product is a prescribed security under the uncertificated securities regime in Part IIIAA of the SFO?",
+ "Depositary receipt", ["Derivative warrant", "Callable bull/bear contract", "Inline warrant"],
+ "Prescribed securities include listed shares and depositary receipts. Listed structured products, such as derivative warrants and callable bull/bear contracts, are outside the regime."),
+("A company incorporated and listed in Hong Kong has articles that conflict with Part IIIAA of the SFO. Which prevails?",
+ "SFO, as far as they conflict", ["Articles, until next amended", "Articles, if filed before the regime", "SFO, only for shares issued later"],
+ "Part IIIAA says its title and transfer provisions, and the rules made under it, prevail over a corporation's constitution and terms of issue to the extent of any conflict."),
 ]

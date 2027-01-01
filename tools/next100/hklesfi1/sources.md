@@ -57,7 +57,7 @@
 - SFC Fit and Proper Guidelines; Management, Supervision and Internal Control Guidelines;
   Manager-In-Charge circular (eight core functions, 2016-2017); Guideline on AML/CFT;
   Fund Manager Code of Conduct; Corporate Finance Adviser Code; CRA Code; Code on OFCs;
-  Code of Conduct for Share Registrars; Code on REITs (90% distribution); Takeovers Code and
+  Code of Conduct for Approved Securities Registrars (section below); Code on REITs (90% distribution); Takeovers Code and
   Share Buy-backs Code (30% / 2% creeper, non-statutory).
 - Anti-Money Laundering and Counter-Terrorist Financing Ordinance (Cap. 615) (CDD records kept
   5 years after the relationship ends; PEPs); OSCO (Cap. 455); DTROP (Cap. 405); UNATMO (Cap. 575);
@@ -131,3 +131,80 @@ and PDPO direct marketing facts were rewritten. No money figures, no officeholde
   corporation and cannot apply to be licensed independently. Fee table, addition of accreditation
   (SFO s.122): one fee per application whatever the number of new principals, so a representative
   can have more than one. The explanation said "one principal"; corrected, key unchanged.
+
+## Syllabus Version 3.6 (exams from 15 February 2027), 2027-01-01
+
+All questions are original.
+
+- [HKSI Institute, LE overview](https://www.hksi.org/en/qualification/practising-qualifications/licensing-examination-for-securities-and-futures-intermediaries/overview/), fetched 2027-01-01. Format unchanged: 60 questions, 90 minutes, 70%.
+  Version 3.5 applies to exams through 14 February 2027 and Version 3.6 from 15 February 2027.
+- [Paper 1 syllabus Version 3.6](https://www.hksi.org/media/9468/p1-syllabus_eng-v36_clean.pdf) and its [mark-up against 3.5](https://www.hksi.org/media/9469/p1-syllabus_eng-v36_markup.pdf), fetched 2027-01-01.
+  New: SFO Part IIIAA (Topic 3); "Uncertificated securities market" and "Approved securities
+  registrars" (Topic 4). Changed: the registrar code in Topic 5 is now the Code of Conduct for
+  Approved Securities Registrars. Dropped: only the Code of Conduct for Share Registrars. Other
+  edits are wording ("structured products", "the Chinese Mainland"). HKSI's study guide is sold to
+  candidates and was not read. Compared with [Version 3.5](https://www.hksi.org/media/8902/p1-syllabus_eng-v35_clean.pdf), fetched 2027-01-01.
+- [Securities and Futures and Companies Legislation (Amendment) Ordinance 2021](https://www.legco.gov.hk/yr20-21/english/ord/2021ord017-e.pdf), Ord. No. 17
+  of 2021, fetched 2027-01-01. Adds SFO Part IIIAA (ss. 101AA to 101AAM) and Schedule 3A (prescribed securities).
+- [Securities and Futures (Uncertificated Securities Market) Rules](https://www.legco.gov.hk/yr2025/english/subleg/negative/2025ln015-e.pdf), L.N. 15 of 2025, fetched 2027-01-01.
+  Rules 11, 13, 22, 28, 30 and the Schedule of places.
+- [Securities and Futures (Approved Securities Registrars) Rules](https://www.legco.gov.hk/yr2025/english/subleg/negative/2025ln016-e.pdf), L.N. 16 of 2025, fetched 2027-01-01. Rules 17, 18 and 21.
+- [Companies (Amendment) (No. 2) Ordinance 2025](https://www.legco.gov.hk/yr2025/english/ord/2025ord014-e.pdf), Ord. No. 14 of 2025, fetched 2027-01-01. Section 262 changes only
+  the Schedule (notification of change) of the Approved Securities Registrars Rules. No question rests on that Schedule.
+- [Code of Conduct for Approved Securities Registrars](https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/Code-of-Conduct-for-Approved-Securities-Registrars/ASR-Code-English--FINAL-10-Nov-2026.pdf?rev=bdaf1219bd594c789f49029f1bdcad54), fetched 2027-01-01. Supersedes the Code of
+  Conduct for Share Registrars. Paras 1.2, 1.3, 5.5 and 7.2.
+- [Commencement Notice](https://www.legco.gov.hk/yr2026/english/subleg/negative/2026ln044-e.pdf), L.N. 44 of 2026, fetched 2027-01-01. Controlling text for 16 November 2026.
+- [SFC page on the uncertificated securities market](https://www.sfc.hk/en/Rules-and-standards/Uncertificated-Securities-Market), fetched 2027-01-01. Holding through CCASS gives no legal title.
+- [Government notice on commencement](https://www.info.gov.hk/gia/general/202604/30/P2026043000273.htm), fetched 2027-01-01. The regime began on 16 November 2026.
+- [SFC questions and answers on the regime](https://www.sfc.hk/en/Rules-and-standards/Uncertificated-Securities-Market/Frequently-asked-questions-about-USM), fetched 2027-01-01. Scope, including derivative warrants and callable
+  bull/bear contracts being outside it.
+
+```source-review
+[
+  {
+    "kind": "exam",
+    "topic": "LE Paper 1, scope and format",
+    "authority": "https://www.hksi.org/en/qualification/practising-qualifications/licensing-examination-for-securities-and-futures-intermediaries/overview/",
+    "crossCheck": "https://www.hksi.org/media/9468/p1-syllabus_eng-v36_clean.pdf",
+    "edition": "Syllabus Version 3.5 through 14 February 2027, Version 3.6 from 15 February 2027",
+    "checked": "2027-01-01",
+    "effective": "2026-06-30",
+    "until": "2027-02-15",
+    "outcome": "confirmed",
+    "finding": "The format is the same in both versions. Version 3.6 adds the uncertificated securities market and approved securities registrars. The law behind both is already in force, so the bank covers them now."
+  },
+  {
+    "kind": "law",
+    "topic": "SFO Part IIIAA and the Uncertificated Securities Market Rules",
+    "authority": "https://www.legco.gov.hk/yr2025/english/subleg/negative/2025ln015-e.pdf",
+    "crossCheck": "https://www.info.gov.hk/gia/general/202604/30/P2026043000273.htm",
+    "edition": "L.N. 15 of 2025, with Part IIIAA added by Ord. No. 17 of 2021",
+    "checked": "2027-01-01",
+    "effective": "2026-11-16",
+    "outcome": "confirmed",
+    "finding": "The commencement notice brought Part IIIAA and the Rules into force on 16 November 2026."
+  },
+  {
+    "kind": "law",
+    "topic": "Approved Securities Registrars Rules",
+    "authority": "https://www.legco.gov.hk/yr2025/english/subleg/negative/2025ln016-e.pdf",
+    "crossCheck": "https://www.legco.gov.hk/yr2025/english/ord/2025ord014-e.pdf",
+    "edition": "L.N. 16 of 2025, as amended by Ord. No. 14 of 2025",
+    "checked": "2027-01-01",
+    "effective": "2026-11-16",
+    "outcome": "confirmed",
+    "finding": "The 2025 amendment touches only the Schedule on notification of changes, which no question uses."
+  },
+  {
+    "kind": "guidance",
+    "topic": "Code of Conduct for Approved Securities Registrars",
+    "authority": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/codes/Code-of-Conduct-for-Approved-Securities-Registrars/ASR-Code-English--FINAL-10-Nov-2026.pdf?rev=bdaf1219bd594c789f49029f1bdcad54",
+    "crossCheck": "https://www.hksi.org/media/9468/p1-syllabus_eng-v36_clean.pdf",
+    "edition": "SFC code effective 16 November 2026",
+    "checked": "2027-01-01",
+    "effective": "2026-11-16",
+    "outcome": "confirmed",
+    "finding": "The code supersedes the Code of Conduct for Share Registrars, and syllabus Version 3.6 names it in Topic 5."
+  }
+]
+```

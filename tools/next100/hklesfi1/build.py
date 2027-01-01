@@ -4,7 +4,7 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 ORDER = ["ovr", "law", "sfo", "lic", "cnd", "ops", "exc", "cap", "mis"]
-POOLS = {"ovr": 20, "law": 16, "sfo": 30, "lic": 30, "cnd": 30, "ops": 28, "exc": 16, "cap": 16, "mis": 14}
+POOLS = {"ovr": 20, "law": 16, "sfo": 33, "lic": 39, "cnd": 33, "ops": 28, "exc": 16, "cap": 16, "mis": 14}
 out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "data", "hk-le-paper-1-questions.json")
 rows = []
 for m in ORDER:

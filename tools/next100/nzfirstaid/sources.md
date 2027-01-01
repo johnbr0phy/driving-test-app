@@ -102,3 +102,7 @@ no provider is named in any question. Checked 2026-11-23.
   employers, not by NZQA).
 - Format: there is no national exam, question count or pass mark. Each provider assesses the
   standards with simulated incidents, graded Achieved. Tigertest's 80% is a readiness line.
+
+## Official recheck for 2027
+
+- NZQA, November 2025 first aid review summary and skill standards 41052 and 41053, fetched 2027-01-01: old unit standards expire 31 December 2027; 1 credit each; simulated incidents; ANZCOR guidelines.

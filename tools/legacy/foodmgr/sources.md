@@ -24,3 +24,7 @@ was copied.
   chlorine figures are unchanged.
 - ServSafe 9th Edition coursebook page, https://info.servsafe.com/coursebook9e/ (checked 2026-12-09):
   "The 9th Edition is Now Available", built on the 2022 FDA Food Code.
+
+## Official recheck for 2027
+
+- ServSafe Manager FAQ, ninth edition coursebook page, National Restaurant Association article and FDA 2026 Food Code announcement and summary of changes, fetched 2027-01-01: 90 questions, 10 of them pilot; pass is 70%, 56 of 80; ninth edition follows the 2022 Food Code; 2026 code issued 17 September 2026. Repair 2027-01-01: Corrected the ServSafe Manager pass mark to 70 percent, 56 of 80, and removed a time limit no official page states.

@@ -122,15 +122,16 @@ export const stateLandingDataVi: Record<string, StateLandingInfo> = {
     onlineTestInfo: "Bài thi kiến thức của Virginia được thi trên máy tính tại trung tâm dịch vụ khách hàng của DMV hoặc trong lớp học tại trường trung học tham gia chương trình."
   },
   WA: {
-    retakeWaitTime: "1 ngày",
-    retakeInfo: "Nếu không đậu, có thể có thời gian chờ trước khi bạn được thi lại. Hãy hỏi địa điểm thi của bạn.",
+    retakeWaitTime: "4 giờ",
+    retakeInfo: "Nếu không đậu bài thi kiến thức của Washington, hãy chờ ít nhất 4 giờ trước lần thi thứ hai. Từ lần thi thứ ba, bạn có thể thi mỗi ngày một lần.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",
     notableRules: [
       "Washington yêu cầu bằng lái trung cấp (Intermediate Driver License, IDL) cho tất cả tài xế mới dưới 18 tuổi, với các hạn chế về hành khách và lái xe ban đêm.",
       "Người có giấy phép tập lái phải giữ giấy phép ít nhất 6 tháng và hoàn thành khóa đào tạo lái xe được phê duyệt.",
       "Washington yêu cầu tối thiểu 50 giờ lái xe có giám sát (10 giờ vào ban đêm).",
-      "Từ ngày 1 tháng 11 năm 2026, người dưới 25 tuổi xin bằng lái Washington lần đầu phải đậu một khóa học trực tuyến miễn phí về an toàn tại khu vực thi công và khi gặp lực lượng ứng cứu khẩn cấp thì mới được cấp bằng."
+      "Từ ngày 1 tháng 11 năm 2026, người dưới 25 tuổi xin bằng lái Washington lần đầu phải đậu một khóa học trực tuyến miễn phí về an toàn tại khu vực thi công và khi gặp lực lượng ứng cứu khẩn cấp thì mới được cấp bằng.",
+      "Từ ngày 1 tháng 1 năm 2027, người 18 tuổi xin bằng lái Washington lần đầu phải hoàn thành khóa học lái xe. Quy định này mở rộng thêm một độ tuổi mỗi năm cho đến khi áp dụng cho mọi người dưới 22 tuổi vào năm 2030."
     ],
     neighboringSlugs: ["oregon", "idaho"],
     onlineTestInfo: "Hãy đặt lịch thi kiến thức của Washington tại một địa điểm đào tạo và sát hạch lái xe."

@@ -44,3 +44,7 @@ All 200 questions are original, written from the documents below. No City & Guil
 - Underground pipe cover depths (often quoted as 750 mm to 1350 mm) are in Regulator's guidance not read here; left out, and they belong to ukwater.
 - Ladder 1 m above a landing: HSE's page gives 1 m above the working position, which is what the question uses.
 - Copper tube tables, clip spacings, pipe sizing and fluid category detail (BS, WRAS guide, paid) not asked. Gas content left to ukgas, unvented to ukg3, BS 7671 detail to uk18ed.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: City and Guilds 6035 page, 6035-02 handbook v5.12 (September 2026), Skills England ST0303 v1.2 page and its end-point assessment plan.

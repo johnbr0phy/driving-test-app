@@ -81,7 +81,7 @@ const jsonLd = {
           name: "How many questions are on the ServSafe Manager exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75 percent pass line. The other accredited exams are similar in length and pass line. This practice bank uses 50-question tests weighted the same way.",
+            text: "The ServSafe Manager exam has 90 questions, 80 scored, and you need 70 percent to pass, which is 56 of 80. Other accredited exams set their own length and pass mark. This practice bank uses 50-question tests weighted the same way.",
           },
         },
         {
@@ -260,7 +260,7 @@ export default function FoodmgrLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Drill your weak area</h3>
               <p>
-                Tigertest tracks your accuracy by content area. After each practice test, drill the questions you missed, retrain your weakest topic and retake until you clear 75 percent, the pass line on the accredited exams, with room to spare.
+                Tigertest tracks your accuracy by content area. After each practice test, drill the questions you missed, retrain your weakest topic and retake until you clear 70 percent, the ServSafe Manager pass mark, with room to spare.
               </p>
             </div>
           </div>
@@ -282,7 +282,7 @@ export default function FoodmgrLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the ServSafe Manager exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75 percent pass line. The other accredited exams are similar in length and pass line. This practice bank uses 50-question tests weighted the same way.
+              The ServSafe Manager exam has 90 questions, 80 scored, and you need 70 percent to pass, which is 56 of 80. Other accredited exams set their own length and pass mark. This practice bank uses 50-question tests weighted the same way.
             </p>
           </div>
           <div>

@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What is on the Victorian Selective Entry exam?",
-    a: "The exam is sat on paper in June of Year 8, in three parts: Mathematics and Quantitative Reasoning (60 minutes, multiple choice), a 20-minute break, Reading and Verbal Reasoning (55 minutes, multiple choice), a short break, and Writing (two tasks in 40 minutes). Calculators are not allowed, and no section needs knowledge beyond the Year 8 curriculum. The Tigertest practice test covers both multiple-choice sections at the real times.",
+    a: "The exam is sat on paper in June of Year 8. For Year 9 entry in 2028 it is on Saturday 5 June 2027, with applications open from 15 February to 9 April 2027. It has three parts: Mathematics and Quantitative Reasoning (60 minutes, multiple choice), a 20-minute break, Reading and Verbal Reasoning (55 minutes, multiple choice), a short break, and Writing (two tasks in 40 minutes). Calculators are not allowed, and no section needs knowledge beyond the Year 8 curriculum. The Tigertest practice test covers both multiple-choice sections at the real times.",
   },
   {
     q: "How many questions are on the exam?",

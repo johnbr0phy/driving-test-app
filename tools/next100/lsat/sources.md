@@ -74,3 +74,7 @@ item or commercial prep item was used, quoted or paraphrased. Passages are inven
 - Fees, test dates, delivery (remote or test centre) and accommodations are not stated in the
   bank or copy; the landing tells readers to check LSAC.
 - Analytical Reasoning (logic games) is not included: it left the LSAT in August 2024.
+
+## Official recheck for 2027
+
+- LSAC August 2027 announcement, types of questions, scoring and Argumentative Writing pages, fetched 2027-01-01: current four-section format through June 2027; from August 2027 RC 52 minutes and 40 questions, LR 45 minutes and 32 questions each; scored counts stay 27, 25 and 25; new practice material due February 2027.

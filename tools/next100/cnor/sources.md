@@ -184,3 +184,7 @@ tests were not opened, so no similarity check against official items was possibl
   relief handoff (CAR-029), industry reps give technical advice only (MGT-006), rapid robotic
   undocking drills (EMG-018), mask in the restricted zone (INF-026; CDC 1999 masks when sterile
   items are exposed), labeling medications on the field (CAR-034/035).
+
+## Official recheck for 2027
+
+- CCI, CNOR page https://www.cc-institute.org/cnor/, CNOR Candidate Handbook version 1.2027 (https://f.hubspotusercontent30.net/hubfs/2447632/Handbooks/CNOR%20Candidate%20Handbook.pdf, last updated 2027-01-01) and Task & Knowledge Statements, fetched 2027-01-01: six areas 23/26/13/11/18/9 percent (42/49/24/20/33/17 of 185), 200 items, 3 h 45 min, 620 scaled. Landing, facts and blueprint moved to the six areas. Repair 2027-01-01: Moved the page to the six subject areas CCI uses since January 2027.

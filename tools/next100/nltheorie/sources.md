@@ -156,3 +156,7 @@ and official Rijksoverheid, RDW and CBR pages. Checked 2026-11-21 unless noted.
   board with white "fietspad" (non-mandatory cycle path).
 - Items rewritten to stay clear of other EU and v1 driving banks (same scenario and answer),
   and number distractors rebalanced so keys sit at an end slot about half the time.
+
+## Official recheck for 2027
+
+- 

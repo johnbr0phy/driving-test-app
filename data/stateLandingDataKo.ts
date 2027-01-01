@@ -59,7 +59,7 @@ export const stateLandingDataKo: Record<string, StateLandingInfo> = {
     onlineTestInfo: "버지니아 지식 시험은 DMV 고객 서비스 센터의 컴퓨터 또는 참여 고등학교의 교실에서 봅니다."
   },
   WA: {
-    retakeWaitTime: "1일",
+    retakeWaitTime: "4시간",
     retakeInfo: "워싱턴 지식 시험에 불합격하면 두 번째 응시까지 최소 4시간을 기다려야 합니다. 세 번째 응시부터는 하루에 한 번만 볼 수 있습니다.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",

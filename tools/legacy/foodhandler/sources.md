@@ -23,3 +23,7 @@ course, exam or commercial question bank was copied.
   https://www.fda.gov/food/food-defense/food-defense-training-education (checked 2026-12-09), no longer
   lists ALERT. FH-CON-037 rewritten from ALERT to the letter T of Employees FIRST in every language
   (en, es, ko, vi); same id and category.
+
+## Official recheck for 2027
+
+- FDA 2026 Food Code announcement and summary of changes, and ServSafe Food Handler FAQ, fetched 2027-01-01: model code issued 17 September 2026, adopted state by state; no question count or pass mark on the ServSafe FAQ.

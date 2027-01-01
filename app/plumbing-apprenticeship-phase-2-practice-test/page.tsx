@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     q: "How is Phase 2 assessed, and what is the pass mark?",
-    a: "Apprentices are assessed by theory exams, practical assessments and skills demonstrations, and must pass every phase exam. SOLAS sets the papers and marking schemes centrally and the training centre marks them out of 100. The SOLAS pass grade is 50%, and results are graded fail, pass, merit or distinction. An apprentice who falls short is referred and can sit again.",
+    a: "Apprentices are assessed by theory exams, practical assessments and skills demonstrations, and must pass every phase exam. SOLAS sets the papers and marking schemes centrally and the training centre marks them out of 100. The SOLAS pass grade is 50%, and results are graded fail, pass, merit or distinction. An apprentice who falls short is referred and can sit again. Responsibility for curriculum and assessment is due to move from SOLAS to the education providers by the end of 2027; SOLAS says nothing changes for apprentices before then.",
   },
   {
     q: "How many questions are on the Phase 2 theory exams?",

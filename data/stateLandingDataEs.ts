@@ -603,7 +603,7 @@ export const stateLandingDataEs: Record<string, StateLandingInfo> = {
     onlineTestInfo: "El examen de conocimientos de Virginia se toma en una computadora en un centro de servicio al cliente del DMV o en un aula de una escuela secundaria participante."
   },
   WA: {
-    retakeWaitTime: "1 día",
+    retakeWaitTime: "4 horas",
     retakeInfo: "Si repruebas el examen de conocimientos de Washington, espera al menos 4 horas antes del segundo intento. A partir del tercer intento, puedes examinarte una vez por día.",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",

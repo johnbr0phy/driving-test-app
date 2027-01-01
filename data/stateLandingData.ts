@@ -290,7 +290,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     handbookName: "Kansas Driving Handbook",
     notableRules: [
       "Restricted license holders who are 16 may drive anywhere only from 5 a.m. to 9 p.m.; 15-year-olds may drive only to or from work, school or religious activities, or with a licensed adult.",
-      "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading."
+      "Kansas requires permit holders under 16 to hold their permit for 12 months before upgrading.",
+      "Kansas bans handheld phone use in active school zones and in signed construction zones while workers are present. Officers give warnings until July 1, 2027."
     ],
     neighboringSlugs: ["nebraska", "missouri", "oklahoma", "colorado"],
     onlineTestInfo: "Yes. Kansas offers a web-based written test at ks.knowtodrive.com. The in-office test is still available."
@@ -394,7 +395,8 @@ export const stateLandingData: Record<string, StateLandingInfo> = {
     notableRules: [
       "Mississippi allows learner's permits at age 15 with parental consent.",
       "For the first 6 months, license holders under 18 may drive unsupervised only from 6:00 AM to 10:00 PM Sunday to Thursday and 6:00 AM to 11:30 PM Friday and Saturday.",
-      "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license."
+      "Mississippi requires permit holders to hold the permit for at least 12 months before testing for a full license.",
+      "From July 1, 2027, you must show proof of a completed certified driver education course to get a regular Class R license."
     ],
     neighboringSlugs: ["alabama", "tennessee", "arkansas", "louisiana"],
     onlineTestInfo: "No. All knowledge exams must be taken in person."

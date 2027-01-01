@@ -58,3 +58,7 @@ from a study guide, a license manual or a prep site.
 
 - The five G7-1 schematic questions (no figure support in the v1 engine).
 - Exam fees (each VEC sets its own) and session logistics, which are on the landing only.
+
+## Official recheck for 2027
+
+- NCVEC https://ncvec.org/index.php/2023-2027-general-question-pool-release and ARRL https://www.arrl.org/question-pools, fetched 2027-01-01: current pool valid to June 30, 2027, 6th errata is the latest; the 2027-2031 pool was released December 23, 2026 at https://ncvec.org/index.php/2027-2031-general-pool-and-syllabus for use from July 1, 2027.

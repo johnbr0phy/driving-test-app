@@ -1476,11 +1476,10 @@ const cnor: ExamConfig = {
   testCount: 4,
   questionsPerTest: 50,
   passPct: 70,
-  // CCI CNOR Candidate Handbook (updated 05/2026) and Task & Knowledge Statements (12/2023),
-  // checked November 2026: 200 questions (185 scored) in 3 h 45 min; 1 Assessment 15%,
-  // 2 Plan of Care 8%, 3a Patient Care and Safety 25%, 3b Personnel, Services and Materials 9%,
-  // 4 Communication and Documentation 11%, 5 Infection Prevention and Control 16%,
-  // 6 Emergency Situations 10%, 7 Professional Accountabilities 6%. Scaled to 50: 7/4/13/4/6/8/5/3.
+  // CCI CNOR Candidate Handbook and Task & Knowledge Statements in use since January 2027, read
+  // 2027-01-01: 200 questions (185 scored) in 3 h 45 min; 1 Plan of Care 23% (11 here: assessment 7,
+  // plan 4), 2 Intraoperative Care and Safety 26% (13), 3 Management 13% (7: personnel 4,
+  // accountabilities 3), 4 Communication 11% (6), 5 Infection Prevention 18% (8), 6 Emergencies 9% (5).
   // CCI reports a scaled score (200 to 800, 620 to pass), not a percent; 70% is a readiness line.
   blueprint: {
     cnorAssess: 7,
@@ -1751,7 +1750,7 @@ const foodmgr: ExamConfig = {
   passPct: 70,
   // Certified Food Protection Manager exams (ServSafe Manager, NRFSP,
   // Prometric, StateFoodSafety and other ANAB-CFP accredited programs) on the
-  // FDA Food Code. Typical exam: 80 scored items, 2 hours, 75% to pass.
+  // FDA Food Code. ServSafe Manager: 90 questions, 80 scored, 70% to pass (56 of 80).
   blueprint: {
     foodborneContamination: 8,
     flowOfFood: 12,
@@ -37637,7 +37636,7 @@ const betoelating: ExamConfig = {
       "Herhaal je fouten en test jezelf opnieuw.",
       "Alles groen. Je bent klaar voor het toelatingsexamen.",
     ],
-    sourceLine: "Volgens het leerstofoverzicht KIW 2026 van de Vlaamse overheid, stand november 2026. Eigen vragen, niet uit vroegere examens; 50 per proefexamen, zonder giscorrectie.",
+    sourceLine: "Volgens het leerstofoverzicht KIW 2027 van de Vlaamse overheid, stand januari 2027. Eigen vragen, niet uit vroegere examens; 50 per proefexamen, zonder giscorrectie.",
     analyticsKey: "betoelating",
   },
 };
@@ -38602,7 +38601,7 @@ const fitheory: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act and Traficom's theory test rules. Original questions in English; 50 per test, 86% is Tigertest's target.",
     analyticsKey: "fitheory",
@@ -38677,7 +38676,7 @@ const fimoto: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act and Traficom's theory test and licence rules. Original questions in English; 50 per test, 86% is Tigertest's target.",
     analyticsKey: "fimoto",
@@ -38750,7 +38749,7 @@ const fitruck: ExamConfig = {
       "Master each set, then take a mock test.",
       "Keep going. Take a mock test to see where you stand.",
       "Review your mistakes, then retake any mock test you haven't passed.",
-      "All done. Book your theory test at Ajovarma.",
+      "All done. Book your theory test with your area's service provider.",
     ],
     sourceLine: "Based on the Finnish Road Traffic Act, the EU driving time and tachograph rules and Traficom's theory test topics. Original questions in English; 50 per test, 80% is Tigertest's target. Not affiliated with Traficom.",
     analyticsKey: "fitruck",

@@ -63,7 +63,7 @@ const faqs = [
   },
   {
     q: "Are these the real exam questions?",
-    a: "No. Every question is original, written by Tigertest from the Fish and Wildlife Conservation Act, 1997, the Hunting regulation (O. Reg. 665/98) as consolidated in 2026 and the ministry's 2026 Hunting Regulations Summary, without copying the course manual or its exam. Tigertest is not affiliated with the Ontario Ministry of Natural Resources or the Ontario Hunter Education Program. Changes to tags and apprentices take effect on January 1, 2027, so check the current summary before you hunt.",
+    a: "No. Every question is original, written by Tigertest from the Fish and Wildlife Conservation Act, 1997, the Hunting regulation (O. Reg. 665/98) as consolidated in 2026 and the ministry's 2026 Hunting Regulations Summary, without copying the course manual or its exam. Tigertest is not affiliated with the Ontario Ministry of Natural Resources or the Ontario Hunter Education Program. Changes to tags and apprentices took effect on January 1, 2027: tags can be digital, and a 15-year-old can hunt as an apprentice in an elk party or in a controlled deer hunt outside the bow-only season. Check the current summary before you hunt.",
   },
 ];
 

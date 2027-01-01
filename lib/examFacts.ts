@@ -4753,7 +4753,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "Phase 2 of the SOLAS National Plumbing Apprenticeship is the first off-the-job phase: 21 weeks in an Education and Training Board (ETB) training centre. It has four modules: Thermal Processes and Mild Steel Pipework, Domestic Hot and Cold Water Services, Central Heating, and Communications and Team Leadership. Apprentices are assessed by theory exams, practical assessments and skills demonstrations, set centrally by SOLAS, marked out of 100 by the training centre and graded fail, pass, merit or distinction. The SOLAS pass grade is 50%; an apprentice who falls short is referred and may sit again. SOLAS does not publish the number of questions or the time for each theory paper. The whole apprenticeship takes at least four years and leads to a Level 6 Advanced Certificate Craft - Plumbing.",
     rows: [
-      { label: "Run by", value: "SOLAS, delivered in ETB training centres" },
+      { label: "Run by", value: "SOLAS, delivered in ETB training centres. Curriculum and assessment are due to move to the education providers by the end of 2027" },
       { label: "Phase 2 length", value: "21 weeks off the job" },
       { label: "Modules", value: "Thermal processes and mild steel pipework; domestic hot and cold water; central heating; communications and team leadership" },
       { label: "Assessment", value: "Theory exams, practical assessments and skills demonstrations" },
@@ -4986,19 +4986,19 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   cnor: {
     answer:
-      "The CNOR exam is the Competency & Credentialing Institute's (CCI) certification for perioperative registered nurses. It has 200 multiple-choice questions, 185 scored and 15 unscored pretest questions, with 3 hours 45 minutes to finish, at PSI test centers or by remote proctoring. The largest subject area is patient care and safety (25%), then infection prevention and control (16%), pre/postoperative assessment and diagnosis (15%), communication and documentation (11%), emergency situations (10%), management of personnel, services and materials (9%), plan of care (8%) and professional accountabilities (6%). Scores are scaled from 200 to 800 and 620 passes, which is not a percentage. Candidates need a current RN license and 2 years and 2,400 hours of perioperative experience, at least 1,200 of them intraoperative. CCI plans new CNOR exam content with six areas in 2027.",
+      "The CNOR exam is the Competency & Credentialing Institute's (CCI) certification for perioperative registered nurses. It has 200 multiple-choice questions, 185 scored and 15 unscored pretest questions, with 3 hours 45 minutes to finish, at PSI test centers or by remote proctoring. The January 2027 outline has six subject areas: intraoperative patient care and safety (26%), individualized plan of care development (23%), infection prevention and control (18%), management of personnel, services and materials (13%), communication and documentation (11%) and emergency identification and management (9%). Scores are scaled from 200 to 800 and 620 passes, which is not a percentage. Candidates need a current RN license and 2 years and 2,400 hours of perioperative experience, at least 1,200 of them intraoperative.",
     rows: [
       { label: "Questions", value: "200 (185 scored, 15 pretest)" },
       { label: "Time", value: "3 hours 45 minutes" },
       { label: "Passing score", value: "620 on a 200 to 800 scale" },
-      { label: "Largest area", value: "Patient care and safety, 25%" },
+      { label: "Largest area", value: "Intraoperative patient care and safety, 26%" },
       { label: "Eligibility", value: "RN license, 2 years and 2,400 perioperative hours (1,200 intraoperative)" },
       { label: "Where", value: "PSI test centers or remote proctoring" },
       { label: "Valid for", value: "5 years" },
-      { label: "Upcoming change", value: "New six-area content outline in 2027" },
+      { label: "Outline", value: "Six subject areas, in use since January 2027" },
       { label: "Given by", value: "Competency & Credentialing Institute (CCI)" },
     ],
-    basedOn: "CCI's CNOR page, CNOR Candidate Handbook (updated May 2026) and Task & Knowledge Statements (December 2023), checked November 2026",
+    basedOn: "CCI's CNOR page, CNOR Candidate Handbook (updated January 2027) and Task & Knowledge Statements, checked January 2027",
     source: { name: "CCI: Certified Perioperative Nurse (CNOR)", url: "https://www.cc-institute.org/cnor/" },
   },
   crat: {
@@ -6537,12 +6537,11 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   foodmgr: {
     answer:
-      "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, with 2 hours and a 75% pass line; the others are similar. The exam is proctored and accepted by health departments nationwide.",
+      "Certified Food Protection Manager exams (ServSafe Manager, NRFSP, Prometric and other ANAB-accredited exams) test the FDA Food Code. The ServSafe Manager exam has 90 questions, 80 scored, and you need 70% to pass (56 of 80); the others set their own length and pass mark. The exam is proctored and accepted by health departments nationwide.",
     rows: [
       { label: "ServSafe Manager", value: "For the ninth edition, study how managers build a food safety culture and put food safety management systems into daily practice." },
       { label: "Questions", value: "About 90 (ServSafe: 80 scored)" },
-      { label: "Time", value: "About 2 hours" },
-      { label: "Passing score", value: "75% (ServSafe Manager)" },
+      { label: "Passing score", value: "70%, or 56 of 80 (ServSafe Manager)" },
       { label: "Format", value: "Proctored, in person or online" },
     ],
     basedOn: "the FDA Food Code",
@@ -10227,10 +10226,10 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   fitheory: {
     answer:
-      "The Finnish category B theory test (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
+      "The Finnish category B theory test (teoriakoe) is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 15 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (11, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. You can take it one month before reaching the licence age, normally 18. A passed theory test is valid for one year, and you take it before the driving test.",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "15 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "11 of 15, 43 of 50 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10240,14 +10239,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Minimum age (car)", value: "18 (17 with an age exception permit)" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination page and Driving Licence Act reform page, and the Road Traffic Act 729/2018 as consolidated to April 2026, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fimoto: {
     answer:
-      "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
+      "The Finnish motorcycle theory test (teoriakoe) for categories A1, A2 and A is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 20 multiple choice questions, 50 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 43 and 4). The test is offered in Finnish, Swedish and English, with an oral test of 60 minutes in some cases. A passed theory test is valid for one year; a handling test and a driving test follow. A1 is open from 16, A2 from 18 and A from 24, or 20 after two years on A2.",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "20 multiple choice, 50 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 43 of 50 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10258,14 +10257,14 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest mock tests", value: "4 x 50 questions, 86% target" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination, motorcycle licence and upgrade pages, and the Road Traffic Act 729/2018 as consolidated to April 2026, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fitruck: {
     answer:
-      "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken on a tablet at an Ajovarma service point, run for Traficom by A-Katsastus. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
+      "The Finnish theory test for truck and bus categories C, CE, D and DE (teoriakoe) is taken as a supervised group session at a Traficom service point, run since January 2027 by Ajovarma, CityKuljettajat or DEKRA Ajolupa depending on the place. It has three parts in 30 minutes: 20 multiple choice questions, 30 picture questions about traffic situations and 5 risk recognition questions, and you must reach the minimum in each part (14, 26 and 4). Traficom's rules name Finnish, Swedish and English as the test languages; check the language for your category when you book. You need a valid category B licence, and you can take the test one month before the minimum age (21 for C and CE, or 18 with a basic professional qualification; 24 for D and DE). A passed theory test is valid for one year. Drivers in commercial transport also need professional competence (code 95).",
     rows: [
-      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expire on 31 December 2026." },
-      { label: "Run by", value: "Traficom, at Ajovarma (A-Katsastus) service points" },
+      { label: "From 1 January 2027", value: "If you were ordered to take an oral test before 29 May 2026, you may now take the standard theory test. Old exemptions from interpreter qualification rules expired on 31 December 2026." },
+      { label: "Run by", value: "Traficom, through Ajovarma, CityKuljettajat and DEKRA Ajolupa service points" },
       { label: "Format", value: "20 multiple choice, 30 traffic picture questions, 5 risk recognition" },
       { label: "Pass marks", value: "14 of 20, 26 of 30 and 4 of 5, each part separately" },
       { label: "Time", value: "30 minutes (60 for an oral test)" },
@@ -10275,7 +10274,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Tigertest mock tests", value: "4 x 50 questions, 80% target" },
     ],
     basedOn: "Traficom regulation on the driving theory test (TRAFICOM/523973/03.04.03.00/2019), Traficom's driving examination, lorry licence and bus licence pages, the Road Traffic Act 729/2018 and EU Regulation 561/2006 as amended, checked November 2026",
-    source: { name: "Traficom: Driving examination", url: "https://traficom.fi/en/drivers-and-vehicles/driving-licenses/driving-examination" },
+    source: { name: "Traficom: Service points for driving examinations", url: "https://www.traficom.fi/en/drivers-and-vehicles/driving-licenses/service-points-road-transport-examination-and-licensing-services" },
   },
   fihygiene: {
     answer:
@@ -10432,7 +10431,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "2027 dates", value: "Medicine 2 July, dentistry 3 July" },
       { label: "Tigertest mock tests", value: "4 x 50 questions in Dutch, 35 as the target" },
     ],
-    basedOn: "Flemish government pages on the admission exams (exam parts, answer sheet, schedule, 2026 FAQ), the KIW 2026 syllabus and the University of Antwerp's guidance, checked November 2026",
+    basedOn: "Flemish government pages on the admission exams (exam parts, answer sheet, schedule, 2026 FAQ), the KIW 2027 syllabus and the University of Antwerp's guidance, checked January 2027",
     source: { name: "Vlaamse overheid: Toelatingsexamens arts, tandarts en dierenarts (Dutch)", url: "https://www.vlaanderen.be/toelatingsexamens" },
   },
   befsmavz: {
@@ -13088,7 +13087,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   ccrn: {
     answer:
-      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center; AACN suspended live remote proctoring indefinitely in November 2026. AACN has also paused all exam administration while it investigates, and expects testing may start to resume toward the end of the first quarter of 2027, at PSI testing centers only. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
+      "CCRN (Adult) is the acute and critical care nursing certification of AACN Certification Corporation, for RNs and APRNs who care for acutely or critically ill adults. The exam has 150 multiple-choice questions in 3 hours; 125 are scored and 25 are unscored pretest items. It is taken by computer at a PSI testing center; AACN suspended live remote proctoring indefinitely in November 2026. CCRN (Adult) testing is suspended because exam content was exposed. AACN expects it to resume toward the end of the first quarter of 2027, at PSI testing centers only, and is canceling appointments booked through February 28, 2027. The passing point is a raw number of correct answers set by a modified Angoff study, not a percentage. Under the Adult test plan for exams taken on and after November 12, 2025, 80% is Clinical Judgment (Cardiovascular 13%, Respiratory 12%, Endocrine, Hematology/Immunology, GI, Renal/GU and Integumentary 21%, Musculoskeletal, Neurological and Behavioral/Psychosocial 18%, Multisystem 16%) and 20% is Professional Caring and Ethical Practice. Certification lasts 3 years.",
     rows: [
       { label: "Questions", value: "150 multiple choice (125 scored, 25 unscored)" },
       { label: "Time", value: "3 hours" },
@@ -13532,7 +13531,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "To work as a real estate salesperson in New Zealand you need a licence from the Real Estate Authority (REA, Te Mana Papawhenua), and the qualification REA accepts for a salesperson licence is the New Zealand Certificate in Real Estate (Salesperson) (Level 4), 50 credits, offered by approved providers such as REINZ, Skills Institute, Strategi, Open Polytechnic and Toi Ohomai. You must also be at least 18, a fit and proper person and consent to a criminal conviction history check. A salesperson must be supervised by a licensed agent or branch manager. Training providers write and mark their own assessments, and no national question count or pass mark is published, so Tigertest's mock tests use an 80% readiness target.",
     rows: [
-      { label: "Qualification", value: "New Zealand Certificate in Real Estate (Salesperson) (Level 4), NZQA reference 3111, 50 credits" },
+      { label: "Qualification", value: "New Zealand Certificate in Real Estate (Salesperson) (Level 4), NZQA reference 3111, 50 credits. Version 3 replaces version 2, which can be assessed until 31 May 2027" },
       { label: "Assessment", value: "Set by the approved provider; no national question count or pass mark" },
       { label: "Licence", value: "Real Estate Authority (REA), under the Real Estate Agents Act 2008" },
       { label: "Minimum age", value: "18" },
@@ -13546,7 +13545,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
     answer:
       "To work as a crowd controller, property guard or personal guard for a security company in New Zealand you need a certificate of approval (COA) from the Private Security Personnel Licensing Authority (PSPLA). Before the COA is granted you must complete the minimum training: NZQA skill standards 40146 (security industry knowledge), 40145 (conflict management theory) and 40147 (conflict management in practice), or the unit standards 27364, 27360 and 27361 they replaced, 12 credits in all. The New Zealand Certificate in Security (Level 3 or 4) also meets it. A temporary COA lets you work for 3 months while you train. Accredited training providers assess each standard as Achieved; no national question count or pass mark is published, so Tigertest's mock tests use an 80% readiness target.",
     rows: [
-      { label: "Training", value: "NZQA skill standards 40146, 40145 and 40147 (or unit standards 27364, 27360 and 27361), 12 credits" },
+      { label: "Training", value: "NZQA skill standards 40146, 40145 and 40147 (or unit standards 27364, 27360 and 27361, which can be assessed until 31 December 2027), 12 credits" },
       { label: "Assessment", value: "Set by the training provider, graded Achieved; 40147 is a practical role play" },
       { label: "Pass mark", value: "None published; 80% is Tigertest's readiness target" },
       { label: "Approval", value: "Certificate of approval from the PSPLA, under the Private Security Personnel and Private Investigators Act 2010" },
@@ -13700,7 +13699,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Topics", value: "Safety and equipment, laws, responsibilities, wildlife management, techniques, wildlife identification" },
       { label: "Pass mark", value: "No provincial pass mark published; the online course's final exam needs at least 80%, and instructor-led exams are set by the course" },
       { label: "Question count", value: "Not published by the ministry" },
-      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14)" },
+      { label: "Needed for", value: "Buying Ontario hunting licences and tags, and the apprentice program (ages 12 to 14, and 15 in two cases since January 1, 2027)" },
       { label: "After passing", value: "Register accreditation at ServiceOntario, or online from December 10, 2026" },
       { label: "Gun hunting", value: "Also needs a PAL, minor's licence or CFSC proof" },
     ],

@@ -59,7 +59,7 @@ export const stateLandingDataZh: Record<string, StateLandingInfo> = {
     onlineTestInfo: "可以。您可以在线或在RMV服务中心参加学习许可考试。在线考试需要使用带摄像头的电脑，不能使用手机或平板电脑。"
   },
   WA: {
-    retakeWaitTime: "1天",
+    retakeWaitTime: "4小时",
     retakeInfo: "如果未通过华盛顿州的知识考试，第二次考试前须至少等待4小时。从第三次考试起，每天只能考一次。",
     handbookUrl: "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-guides",
     handbookName: "Washington Driver Guide",

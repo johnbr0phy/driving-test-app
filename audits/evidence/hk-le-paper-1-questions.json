@@ -1,0 +1,48 @@
+{
+  "bank": "data/hk-le-paper-1-questions.json",
+  "sources": "tools/next100/hklesfi1/sources.md",
+  "items": {
+    "HKLE1-LIC-008": {
+      "author": "evidence-collector-hklesfi1",
+      "citations": [
+        {
+          "claim": "A licensed representative can act only for a licensed corporation they are accredited to, called their principal; not for any corporation they choose, and not for the SFC.",
+          "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf",
+          "edition": "SFC Licensing Handbook, July 2025",
+          "locator": "Paragraph 7.11.4",
+          "quote": "you can only act for the licensed corporation(s) to which you are accredited, i.e. your principal(s), in carrying out your licensed regulated activity or activities."
+        },
+        {
+          "claim": "An individual cannot be licensed independently, so a representative cannot act as a sole trader.",
+          "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf",
+          "edition": "SFC Licensing Handbook, July 2025",
+          "locator": "Footnote 22 to the heading Accreditation to a licensed corporation",
+          "quote": "S/he cannot apply to be licensed independently."
+        },
+        {
+          "claim": "Accreditation can be added to a licence for one or several new principals, so a representative may be accredited to more than one.",
+          "url": "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf",
+          "edition": "SFC Licensing Handbook, July 2025",
+          "locator": "Fee table, Addition of accreditation (Section 122)",
+          "quote": "regardless of the number of new principals proposed in an application."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "869cdbedf70cd9a43ba90f3887a2544cfe47f3bf54a8b3e487c8caf59c3645a1",
+        "reviewer": "second-reader-hklesfi1",
+        "reason": "SFC Licensing Handbook, July 2025 (listed by the SFC as the edition in force), para 7.11.4 limits a licensed representative to acting for the licensed corporation(s) they are accredited to, their principal(s), which gives D and excludes A (any corporation they choose). Footnote 22 says an individual must be attached to and act on behalf of a licensed corporation and cannot be licensed independently, which excludes B and C. The plural wording in 7.11.4 and the section 122 fee for adding accreditation, whatever the number of new principals, support the statement that there may be more than one principal. No computation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.sfc.hk/-/media/EN/assets/components/codes/files-current/web/licensing-handbook/LIC-Handbook-2025-Eng.pdf": "acfba8619a1b0a5d414771d355b0cbe570b57168d5ee307c5c06184b8aeac995"
+      }
+    }
+  }
+}

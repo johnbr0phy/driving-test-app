@@ -11245,7 +11245,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Sittings", value: "Twice a year: NDA (I) in April, NDA (II) in September" },
       { label: "Given by", value: "Union Public Service Commission" },
     ],
-    basedOn: "UPSC Examination Notice No. 10/2026-NDA-II of 20 May 2026 (exam 13 September 2026); question counts per the question papers",
+    basedOn: "UPSC Examination Notice No. 3/2027 of 2 December 2026 (NDA and NA I, exam 11 April 2027); question counts per the September 2026 question papers",
     source: { name: "Union Public Service Commission", url: "https://upsc.gov.in" },
   },
   agniveer: {
@@ -11955,8 +11955,8 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Results", value: "Percentiles across sessions" },
       { label: "Given by", value: "State Common Entrance Test Cell, Maharashtra" },
     ],
-    basedOn: "State CET Cell syllabus and marking scheme for MHT-CET 2026 and its PCM result notices of 16 and 19 June 2026",
-    source: { name: "State Common Entrance Test Cell, Maharashtra", url: "https://cetcell.mahacet.org" },
+    basedOn: "State CET Cell syllabus and marking scheme for MHT-CET 2027 (published 18 November 2026) and its PCM result notices of 16 and 19 June 2026",
+    source: { name: "State Common Entrance Test Cell, Maharashtra", url: "https://cet.maharashtra.gov.in" },
   },
   kcet: {
     answer:
@@ -13637,17 +13637,17 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   caairbrake: {
     answer:
-      "In Ontario you need an air brake (Z) endorsement on your driver's licence to drive a vehicle with an air brake or air-over-hydraulic brake system. The Ministry of Transportation (MTO) offers two routes: an air brake endorsement course from a vehicle fleet owner, community college or safety organization, or tests at a DriveTest centre, an air brake knowledge test followed by a practical test. MTO says its Official Air Brake Handbook contains what you need for the knowledge test. MTO does not publish the number of questions or the pass mark; guides say it is multiple choice with a pass mark of about 80%. Since September 1, 2023, renewals use an online air brake learning module instead of the knowledge test.",
+      "In Ontario you need an air brake (Z) endorsement on your driver's licence to drive a vehicle with an air brake or air-over-hydraulic brake system. The Ministry of Transportation (MTO) offers two routes: an air brake endorsement course from a vehicle fleet owner, community college or safety organization, or tests at a DriveTest centre, an air brake knowledge test followed by a practical test. MTO says its Official Air Brake Handbook contains what you need for the knowledge test. DriveTest says knowledge tests for every licence class need at least 80%; the number of questions is not published. Since September 1, 2023, renewals use an online air brake learning module instead of the knowledge test.",
     rows: [
       { label: "Run by", value: "Ontario Ministry of Transportation, at DriveTest centres" },
       { label: "Needed for", value: "Vehicles with air brakes or air-over-hydraulic brakes" },
       { label: "Tests", value: "Knowledge test, then a practical test (or an approved course)" },
       { label: "Study guide", value: "The Official Air Brake Handbook (MTO)" },
-      { label: "Pass mark", value: "Not published by MTO; guides say about 80%" },
+      { label: "Pass mark", value: "At least 80% (DriveTest, all knowledge tests)" },
       { label: "Renewal", value: "Online learning module; from age 80, module and practical test each year" },
       { label: "Tigertest mock tests", value: "4 x 50 questions, 80% target" },
     ],
-    basedOn: "MTO's Official Air Brake Handbook and its Get a truck driver's licence page, checked November 2026",
+    basedOn: "MTO's Official Air Brake Handbook, its Get a truck driver's licence page and DriveTest's knowledge test page, read January 2027",
     source: { name: "Ontario: The Official Air Brake Handbook", url: "https://www.ontario.ca/document/official-air-brake-handbook" },
   },
   iehcap: {

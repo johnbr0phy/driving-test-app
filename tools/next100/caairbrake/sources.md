@@ -80,3 +80,7 @@ prep-site practice test or question pool was used, even reworded. All sources fe
 ## Official recheck for 2027
 
 - - MTO Official Air Brake Handbook and Ontario.ca Get a truck driver's licence (updated 21 September 2026), read 2027-01-01: endorsement routes, referral envelope within 6 months, 552 to 1000 kPa range, 380 kPa warning and 414 kPa spring brake figures unchanged. No question count or Z-specific pass mark is published; DriveTest's general page gives at least 80% for knowledge tests in all licence classes.
+
+## Official recheck for 2027
+
+- 2027-01-01 (repair): The 80 percent pass mark now cites DriveTest, which asks for at least 80 percent on knowledge tests in every licence class. The page says the question count is not published.

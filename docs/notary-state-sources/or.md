@@ -10,18 +10,18 @@ From the official pages below, read 2026-12-12. These rows feed the state landin
 
 | Fact | Value | Source |
 |---|---|---|
-| Exam provider | Oregon Secretary of State (Corporation Division); exam given by SOS or an approved entity | ORS 194.325; SOS Notary Qualifications page, https://sos.oregon.gov/business/Pages/notary-qualification.aspx |
+| Exam provider | Oregon Secretary of State (Corporation Division); exam given by SOS or an approved entity | ORS 194.325; SOS Notary Qualifications page, https://sos.oregon.gov/business/notary/Pages/notary-qualification.aspx |
 | Format | Online, open book; yes/no, true/false and multiple choice; retakes unlimited | Oregon Notary Public Guide Ch. 1, https://sos.oregon.gov/business/notary/Documents/notary-guide.pdf |
-| Pass score | Miss no more than 4 of 20 (stated on the SOS exam form; may be an older version) | SOS notary-commission-app-exam.pdf, https://sos.oregon.gov/business/Documents/notary-forms/notary-commission-app-exam.pdf |
+| Pass score | Miss no more than 4 of 20 (stated on the SOS exam form; may be an older version) | SOS notary-commission-app-exam.pdf, https://sos.oregon.gov/business/notary/Documents/notary-commission-app-exam.pdf |
 | Required course | Notary Basics, completed within 6 months before applying; required before every new commission from Jan 1, 2025 | SOS Notary Training page; Guide FAQ 4-5, https://sos.oregon.gov/business/notary/Pages/notary-training.aspx |
-| Study source | Oregon Notary Public Guide, ORS chapter 194, OAR chapter 160 division 100 | SOS exam form; Guide, https://sos.oregon.gov/business/Documents/notary-forms/notary-commission-app-exam.pdf |
+| Study source | Oregon Notary Public Guide, ORS chapter 194, OAR chapter 160 division 100 | SOS exam form; Guide, https://sos.oregon.gov/business/notary/Documents/notary-commission-app-exam.pdf |
 
 ## Sources
 
-1. Oregon SOS, Notary Public Qualifications. https://sos.oregon.gov/business/Pages/notary-qualification.aspx (fetched 2026-12-12). Eligibility list; training within 6 months; must pass SOS exam; background check.
+1. Oregon SOS, Notary Public Qualifications. https://sos.oregon.gov/business/notary/Pages/notary-qualification.aspx (fetched 2026-12-12). Eligibility list; training within 6 months; must pass SOS exam; background check.
 2. Oregon SOS, Notary Training. https://sos.oregon.gov/business/notary/Pages/notary-training.aspx (fetched 2026-12-12). Notary Basics required with application and exam; course formats; approved providers; SOS training free.
 3. Oregon SOS, Oregon Notary Public Guide (PDF). https://sos.oregon.gov/business/notary/Documents/notary-guide.pdf (fetched 2026-12-12). Term, oath deadline, bond optional, fees, ID rules, credible witnesses, journal, stamp, certificates, corrections, misconduct, RON location, advertising.
-4. Oregon SOS, Notary commission application and exam form (PDF). https://sos.oregon.gov/business/Documents/notary-forms/notary-commission-app-exam.pdf (fetched 2026-12-12). Exam instructions only (count, open book, pass rule); exam questions were not read or used.
+4. Oregon SOS, Notary commission application and exam form (PDF). https://sos.oregon.gov/business/notary/Documents/notary-commission-app-exam.pdf (fetched 2026-12-12). Exam instructions only (count, open book, pass rule); exam questions were not read or used.
 5. Oregon Revised Statutes chapter 194. https://www.oregonlegislature.gov/bills_laws/ors/ors194.html (fetched 2026-12-12). ORS 194.215-194.990: acts, ID, refusal, signing for another, remote acts, certificates, stamp, journal, commission, prohibited acts, fees, penalties.
 6. Oregon Administrative Rules 160-100 (official OARD). https://secure.sos.state.or.us/oard/displayDivisionRules.action?selectedDivision=497 (fetched 2026-12-12). Stamp imprint, embosser, lost stamp, change notices, journal form, records disposition, fees, sanctions, ID rules, KBA, RON recording retention.
 

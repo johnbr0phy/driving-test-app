@@ -263,6 +263,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
   praxis5422: "US",
   faaiar: "US",
   faaadx: "US",
+  jpkarimen: "JP",
   jpjdla: "JP",
   nold: "NO",
   pecivilwr: "US",
@@ -1168,12 +1169,12 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "한능검 기본과 AWS, Microsoft Azure, PMP 등의 시험을 한국어로 준비하세요.",
   },
   JP: {
-    title: "ITパスポート試験の練習問題 | Tigertest",
-    description: "ITパスポート試験に向けて、ストラテジ系、マネジメント系、テクノロジ系の問題を日本語で練習できます。全問に解説があり、アカウントなしで無料で始められます。",
+    title: "仮免学科・ITパスポート試験・G検定の練習問題 | Tigertest",
+    description: "ITパスポート試験の3分野と、G検定の人工知能やディープラーニングの問題を日本語で練習できます。全問に解説があり、アカウントなしで無料で始められます。",
     lead: "仕事での情報技術の活用から、プロジェクトの進め方、情報セキュリティまで。身近な事例で考え、解説で確かめましょう。",
     cta: { label: "ITパスポート試験", href: "/jp/it-passport" },
     testsTitle: "日本の資格試験",
-    testsSub: "ITパスポート試験の3分野を学べます。分野別の練習セットと、各50問の練習テストが4回分あります。",
+    testsSub: "普通仮免許の学科試験は50問ずつ4回分あります。ITパスポート試験ではストラテジ系・マネジメント系・テクノロジ系の3分野を、G検定では機械学習の仕組みやAIの活用に関わる法律・倫理を学べます。",
   },
   NO: {
     title: "Gratis øvingsprøver til norske prøver | Tigertest",

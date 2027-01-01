@@ -1,0 +1,2208 @@
+{
+  "author": "jp-build",
+  "novice": "finalnovice-lastread-two",
+  "choices": "options",
+  "reviewer": "jp-subject-a-b",
+  "items": {
+    "KARI-ROAD-105": {
+      "mistakes": {
+        "0": "幅の二等分線を法的な中央と誤解する。"
+      },
+      "defence": "中央線の有無で基準が変わることを知る必要がある。",
+      "revision": "72a66e414705749fdcceefde716e593d0ed706e3cf2f7d9bff440ea0caa7c3a7",
+      "novice": "knowledge",
+      "rule": "Offset centreline versus physical midpoint",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-025": {
+      "mistakes": {
+        "1": "タイヤが摩耗しても停止距離への影響は小さいと考える。"
+      },
+      "defence": "路面とタイヤの条件を合わせた倍率の知識を問う。",
+      "revision": "0291b136b65b627bb9bcf9f7fcb05008cf793e45e7825176b437e886d0cc0442",
+      "novice": "knowledge",
+      "rule": "Wet worn tyre stopping distance ratio",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-089": {
+      "mistakes": {
+        "1": "二通行帯の場合の左側通行を三通行帯に広げる。"
+      },
+      "defence": "通行帯数による走行位置の違いが判断材料になる。",
+      "revision": "3a517d4fe1062f677f95645bf8a2640d2c7c6cb27c97810a92d07cb3a43c151a",
+      "novice": "knowledge",
+      "rule": "Middle lane use with three lanes",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-085": {
+      "mistakes": {
+        "1": "環状交差点への進入時に出す合図と混同する。"
+      },
+      "defence": "出口の順番に応じた左合図の開始時点を問う。",
+      "revision": "95517dbcf592e378ce2a5d9af287c40997b106a196eaf044ba39403c4ddfeb72",
+      "novice": "knowledge",
+      "rule": "Second exit timing at roundabout",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-001": {
+      "mistakes": {
+        "1": "積載重量は運転者だけが責任を負うと考える。"
+      },
+      "defence": "過積載を求める側の禁止行為の範囲を問う。",
+      "revision": "3a1ad48b2433d73b1219d0cde631ec8adb6556efb1bee2d5952e15f25742c5f5",
+      "novice": "knowledge",
+      "rule": "Shipper duty regarding overloading",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-009": {
+      "mistakes": {
+        "1": "故障車にも通常のトレーラーの重量基準を適用する。"
+      },
+      "defence": "重量の例外と故障車の例外が独立することを問う。",
+      "revision": "c22489d844453167bb7d129f0fa515795d405213ccb28b38db876b4cdd58848c",
+      "novice": "knowledge",
+      "rule": "Disabled car tow exemption",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-029": {
+      "mistakes": {
+        "0": "巻き込み防止のため大きく外に振ってから曲がると思う。"
+      },
+      "defence": "左折時の寄せ方と内輪差対策の区別を要する。",
+      "revision": "6fa7f5f578db12e70eb293a08648f2551fcf9e7f81892809b12ad048ff05022c",
+      "novice": "knowledge",
+      "rule": "Left turn approach position and wheel tracking",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-013": {
+      "mistakes": {
+        "0": "住宅地で見かける指定速度を法定速度と混同する。"
+      },
+      "defence": "現行の生活道路の法定速度を知る必要がある。",
+      "revision": "0a87ff97e75de49f5afc6961088af9117b0be89b5e553e8d918b6a3e898ffbb8",
+      "novice": "knowledge",
+      "rule": "Unmarked residential road speed default",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-005": {
+      "mistakes": {
+        "1": "分けて踏む目的は滑りを防ぐことだけだと考える。"
+      },
+      "defence": "反復制動による灯火と後車への作用を問う。",
+      "revision": "164d2f4d67cd39c25d523b47912e06e58882c378e7d21b65f96176414e1774d7",
+      "novice": "knowledge",
+      "rule": "Brake light feedback from phased braking",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-001": {
+      "mistakes": {
+        "1": "後続車向けに後部だけ表示すれば足りると考える。"
+      },
+      "defence": "練習標識の法定の表示箇所を問う。",
+      "revision": "842c52352432bba82844aa8317b77c5cf8156074a2af04f37ffa7011187a5fa8",
+      "novice": "knowledge",
+      "rule": "Learner plate placement at both ends",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-009": {
+      "mistakes": {
+        "0": "安全上望ましい措置を二つとも法定義務とみなす。"
+      },
+      "defence": "歩行者の側方通過の選択要件を知る必要がある。",
+      "revision": "e8d54da2e0e04d9e133c94d9ec7548b8fb31a021c06747d76eaf53634dcc97ae",
+      "novice": "knowledge",
+      "rule": "Clearance versus slowing by pedestrians",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-017": {
+      "mistakes": {
+        "1": "店への進入なら交差点のように中央へ寄らないと思う。"
+      },
+      "defence": "道路外へ右折する際の道路別の位置を問う。",
+      "revision": "8dbd45d1668de1681f2fdc6b86decc2c05c20c42bbe8a63e4431cb6b14fe5243",
+      "novice": "knowledge",
+      "rule": "Two-way position for off-road right turn",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-025": {
+      "mistakes": {
+        "0": "歩行者への注意を連想して警戒標識とする。"
+      },
+      "defence": "場所を示す本標識の正式な分類を問う。",
+      "revision": "4bc773871026dbf1b7d33483933b6533be5e8df60155dc542fbcf3088c433f05",
+      "novice": "knowledge",
+      "rule": "Sign category for crossing location",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-037": {
+      "mistakes": {
+        "0": "教習時の徐行の目安を法律上の上限とみなす。"
+      },
+      "defence": "実用的な目安と教則上の定義の識別を要する。",
+      "revision": "6b3570d5ab61cbe155bfff670e3f3cfd4e0a6c5951d52e77dec4e01a60b6031e",
+      "novice": "knowledge",
+      "rule": "Functional versus fixed low-speed threshold",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-033": {
+      "mistakes": {
+        "1": "半ドアを防ぐため初めから勢いよく引くと考える。"
+      },
+      "defence": "乗車後のドアの閉め方の推奨手順を問う。",
+      "revision": "33d62ecf034df7931e2e622ede8a76a23cc37e18c89d342f1e3e8089a61f472e",
+      "novice": "knowledge",
+      "rule": "Two-stage door closing technique",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-061": {
+      "mistakes": {
+        "1": "交差点の中心のすぐ内側を通る原則を絶対視する。"
+      },
+      "defence": "右折の原則と指定経路の優先関係を問う。",
+      "revision": "a276db240e5d7c6cd6c725f0e44ffbde1cbdb41109836410fb262b353f51cdd5",
+      "novice": "knowledge",
+      "rule": "Marked right turn path precedence",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-093": {
+      "mistakes": {
+        "0": "携帯電話の保持とナビ画面の注視の要件を混同する。"
+      },
+      "defence": "機器の保持と画像注視の規制の違いを問う。",
+      "revision": "1be0d9e3ba57c72b076bee6f5c62bc0533cde2860eb02ee084745d2467e42cf1",
+      "novice": "knowledge",
+      "rule": "Fixed navigation display gaze ban",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-037": {
+      "mistakes": {
+        "0": "手信号の優先権は警察官だけにあると考える。"
+      },
+      "defence": "交通巡視員に認められる信号の効力を問う。",
+      "revision": "16af1d430b3fb530f8639f3de910195cefdc8597a2d4e978f14880a5fd801aee",
+      "novice": "knowledge",
+      "rule": "Traffic warden versus automatic signals",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-013": {
+      "mistakes": {
+        "0": "けん引免許の免除範囲を七百五十キロ未満と読む。"
+      },
+      "defence": "境界値を含むかどうかは免許の重量条件で決まる。",
+      "revision": "436bd0fe78030a435a3b87130fcf2b361698905279d7112a648d8c4e629b21b7",
+      "novice": "knowledge",
+      "rule": "Trailer threshold equality at 750 kg",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-109": {
+      "mistakes": {
+        "0": "最初の安全確認が済めば合図の後はすぐ発進できると思う。"
+      },
+      "defence": "発進時の合図と再確認の順序を問う。",
+      "revision": "bd2a472480cdea7b30ae7f8b902ce44b19227e9b733bda01ca63a5c1c18690d6",
+      "novice": "knowledge",
+      "rule": "Final departure check relative to signal",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-033": {
+      "mistakes": {
+        "0": "黄色の矢印にも青矢印と同じ効力があると思う。"
+      },
+      "defence": "矢印の色ごとの対象車種を問う。",
+      "revision": "45b1da3b8a18bc6fcbf40dd0089ddc20a9f6dffae21f9af2ee43de8cd1dcad06",
+      "novice": "knowledge",
+      "rule": "Yellow arrow vehicle class",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-049": {
+      "mistakes": {
+        "0": "先に車線を走っていれば指定車線へ移る前車にも優先すると考える。"
+      },
+      "defence": "進行方向別の指定と急操作の例外を見分ける必要がある。",
+      "revision": "91670df847bb245f894e77e76e5acb68b3bd5c218557b88f03e4a88d0f854f61",
+      "novice": "knowledge",
+      "rule": "進行方向別通行区分に従う前車の進路変更を妨げてはならない場合を判断する。",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-029": {
+      "mistakes": {
+        "0": "現実に交通が止まって初めて道路上の禁止行為になると思う。"
+      },
+      "defence": "交通の妨げを条件とする別の項目との区別が必要。",
+      "revision": "171fa98eeb0a9ac585bcd97f593048a7a281e201dbbfa07b08dc106d7cd4e57b",
+      "novice": "knowledge",
+      "rule": "Road play ban without actual delay",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-005": {
+      "mistakes": {
+        "1": "カードを目視させれば免許確認の手続は終わると考える。"
+      },
+      "defence": "マイナ免許証特有の記録確認の扱いを問う。",
+      "revision": "2d27ea1c4cb5c1faa4dc3115c8ae360c5952beae85a2f887594df69f6b111289",
+      "novice": "knowledge",
+      "rule": "Cooperation with digital licence checks",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-125": {
+      "mistakes": {
+        "0": "短い警音器の使用は意思疎通として許されると思う。"
+      },
+      "defence": "警音器を使える目的の範囲を問う。",
+      "revision": "b5de387364c0652572da419c39528515c9e333b90a9f49eab8914453f0dc04d9",
+      "novice": "knowledge",
+      "rule": "Horn use to prompt departure",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-073": {
+      "mistakes": {
+        "0": "追越し車線を空けるのは速い後続車がいる場合だけと考える。"
+      },
+      "defence": "追越し終了時に生じる車線復帰義務を問う。",
+      "revision": "bd9081433144086d74c331380046ef6fa2443d1990f7cde44a03f78b6f4b046d",
+      "novice": "knowledge",
+      "rule": "Leaving passing lane when road is empty",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-097": {
+      "mistakes": {
+        "0": "ペダルの全行程に脚の伸びを合わせるべきと思う。"
+      },
+      "defence": "座席位置の基準となる膝の状態を問う。",
+      "revision": "53d89c1b74df86929291ba7572a31b3118171d7f63abd9605dc70824269f23d0",
+      "novice": "knowledge",
+      "rule": "Knee flexion at full clutch travel",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-113": {
+      "mistakes": {
+        "0": "余裕を取るための五秒を標準の合図時間と考える。"
+      },
+      "defence": "追越し時の合図の時間基準を知らなければ選べない。",
+      "revision": "dd4ee8286886127640fb5d58c5394a1f43fadc1c2daaa436d448315d53c2ea1e",
+      "novice": "knowledge",
+      "rule": "Signal interval for overtaking lane change",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-057": {
+      "mistakes": {
+        "0": "制動距離と停止距離を同義と考える。"
+      },
+      "defence": "距離の名称ごとの起点を問う。",
+      "revision": "4017def64666cfa77d9b32ef933e1efa5968843315dcf10fa675e96589603c24",
+      "novice": "knowledge",
+      "rule": "Braking versus total stopping distance",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-041": {
+      "mistakes": {
+        "1": "空調の使用は駆動力に関係しないと思う。"
+      },
+      "defence": "空調作動時のエンジン回転と発進リスクの関係を問う。",
+      "revision": "e36813dfb4db1a7fa93e1a0a1d0b66eb5b4fdec26444e44f0efa737a0e4c2e11",
+      "novice": "knowledge",
+      "rule": "Air conditioner effect on automatic creep",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-065": {
+      "mistakes": {
+        "1": "ペダルに足を掛けた時点で空走が終わると考える。"
+      },
+      "defence": "ペダル操作から制動開始までの区分を問う。",
+      "revision": "a81a22636562aaa449908295cf9e77d98209dd0c1427ebe14f2e7e6858421749",
+      "novice": "knowledge",
+      "rule": "Brake lag inside reaction distance",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-001": {
+      "mistakes": {
+        "1": "交差点でも他の場所と同様に進路を譲るだけでよいと思う。"
+      },
+      "defence": "救急車に譲る際の場所ごとの停止要件を問う。",
+      "revision": "8ed0b437f26e12e05642a6fe2b2e079b0f57a91efdd5f637fc1041b74b9255f8",
+      "novice": "knowledge",
+      "rule": "Ambulance yielding near intersection",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-117": {
+      "mistakes": {
+        "0": "追越し禁止と右側へのはみ出し禁止を取り違える。"
+      },
+      "defence": "曲がり角で禁止される操作の範囲を問う。",
+      "revision": "a4d4b12ca8c46e51da4521260d53d140103d1f5dc6454d188612dabd0f2c0d1c",
+      "novice": "knowledge",
+      "rule": "Corner passing within left half",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-005": {
+      "mistakes": {
+        "0": "車検証上の車幅だけで最大幅を判断する。"
+      },
+      "defence": "最大幅規制で積載物が算入されるかを問う。",
+      "revision": "265996baeff69cab984ea530f94c52bebfd9fc2deddf5bb45896bab146a1bd76",
+      "novice": "knowledge",
+      "rule": "Load projection in width restrictions",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-053": {
+      "mistakes": {
+        "0": "右側から先に接近する車が優先と考える。"
+      },
+      "defence": "同格の道路の交差点で優先される側を問う。",
+      "revision": "ca87fd552ffab2116fbe863c998cd7a40c9a8c1f1c92fa46f66993b8c9782ee4",
+      "novice": "knowledge",
+      "rule": "Equal uncontrolled junction lateral priority",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-021": {
+      "mistakes": {
+        "1": "対面通行なら工事で狭くなっても中央を越えられないと考える。"
+      },
+      "defence": "左側通行の例外と逸脱できる範囲を問う。",
+      "revision": "0e688095c5ed609748bd1448ca818ea4c4d09f9bde8f81d2e6d0c5890be009e9",
+      "novice": "knowledge",
+      "rule": "Necessary encroachment during roadworks",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-009": {
+      "mistakes": {
+        "0": "右向き矢印を右折専用とみなして転回を除外する。"
+      },
+      "defence": "右矢印が許す動作と別個の禁止規制を区別する必要がある。",
+      "revision": "ab19733092e1aa4a1848507896b8aa3bff0a5f3727af1c7a36239cb777b655a1",
+      "novice": "knowledge",
+      "rule": "U-turn scope of right arrow",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-HAZARD-001": {
+      "mistakes": {
+        "1": "危険な崖側の車から先に通すべきだと考える。"
+      },
+      "defence": "平らな山道でどちらの車が停止するかを問う。",
+      "revision": "749e62edc62f55162179d327ffe46efb4fc398888cee88eac4250b35a8943083",
+      "novice": "knowledge",
+      "rule": "Cliff-side yielding on narrow roads",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-021": {
+      "mistakes": {
+        "0": "前方を自車がこのまま進む先の区間と解釈する。"
+      },
+      "defence": "補助標識の前方が指す道路を知る必要がある。",
+      "revision": "4f12db253f0ef82c3429ece0d8f24757b756022b854e2db370b758271a119a94",
+      "novice": "knowledge",
+      "rule": "Priority road ahead plate meaning",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-077": {
+      "mistakes": {
+        "1": "道路の左半分であればどこを走ってもよいと考える。"
+      },
+      "defence": "通行帯のない道路で求められる寄せ方を問う。",
+      "revision": "e1b95a7bbc83f3c5aed77e6084ac22ac1b4cd5fbfe0c1b3145d8bed0f56e9258",
+      "novice": "knowledge",
+      "rule": "Left positioning without marked lanes",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-101": {
+      "mistakes": {
+        "1": "高齢者マークと同じく普通車だけを保護すると思う。"
+      },
+      "defence": "マークごとに保護される車種の違いを問う。",
+      "revision": "29fea92293707a1aafed7e82df73898bc8bb9d6891a91608f978291c972a4d13",
+      "novice": "knowledge",
+      "rule": "Hearing impairment protection by vehicle class",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-081": {
+      "mistakes": {
+        "0": "一般道では後席ベルトの着用は任意と考える。"
+      },
+      "defence": "運転者が負う着用確保の範囲を問う。",
+      "revision": "e1ad464887c727992aa2cccc092848248235291c3862223413f6858a0572c991",
+      "novice": "knowledge",
+      "rule": "Rear belt responsibility on ordinary roads",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-041": {
+      "mistakes": {
+        "1": "矢印を単なる一方通行の方向表示と考える。"
+      },
+      "defence": "白と青の配色に応じた赤信号時の効果を問う。",
+      "revision": "b1e75dd8f1b3e220ebb6cc58db706acca1041f5bb841ce2ec3cdd96ed06763cd",
+      "novice": "knowledge",
+      "rule": "White left-turn permission panel",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-013": {
+      "mistakes": {
+        "1": "路面に描いたものだけが標示になると考える。"
+      },
+      "defence": "道路標示に含まれる設置方法を問う。",
+      "revision": "4f262c6ba12baed39799e1bad47e4b8c98172e7f8bbd47c5fa781974f9612d3c",
+      "novice": "knowledge",
+      "rule": "Road studs as legal markings",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-045": {
+      "mistakes": {
+        "1": "通行止めと車両通行止めの対象を同一視する。"
+      },
+      "defence": "通行止めの名称別の規制対象を問う。",
+      "revision": "70bddc1548921f936d71906bee2f70e53c87b581e3bfa63d9e004f38c3c1ab7f",
+      "novice": "knowledge",
+      "rule": "Pedestrians under full road closure",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-017": {
+      "mistakes": {
+        "0": "左折中にも交差道路の赤信号で停止すべきと考える。"
+      },
+      "defence": "交差点進入後に従うべき信号の扱いを問う。",
+      "revision": "6ffc9c172b01e7185852a442005cf617802b78c06923a7d2675d600bdf614226",
+      "novice": "knowledge",
+      "rule": "Completing a left turn after signal change",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-121": {
+      "mistakes": {
+        "0": "タイヤが接触しなければ車体も当たらないと思う。"
+      },
+      "defence": "大型車の張り出しと発進時の軌跡の関係を問う。",
+      "revision": "80d73f11b9e424a20db818232e3bfb5c97ece7b12666124c4f1ab4da25dd39ce",
+      "novice": "knowledge",
+      "rule": "Overhang sweep on vehicle departure",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-069": {
+      "mistakes": {
+        "0": "後退への切替前に制動を解くと思う。"
+      },
+      "defence": "自動変速車の後退時のペダルとレバーの操作順を問う。",
+      "revision": "1ed9e7bededd3e9fa7598b917f44ae34dcf6e10b6d239a66c4a006a972b22eba",
+      "novice": "knowledge",
+      "rule": "Brake use during reverse selection",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-045": {
+      "mistakes": {
+        "0": "一般の自動車の追越し方法を路面電車にも当てはめる。"
+      },
+      "defence": "路面電車に特有の追越し位置を問う。",
+      "revision": "178216fc076bcfb5843c5c73227037c252c688e9c1ad168d05ade8d650f7f51c",
+      "novice": "knowledge",
+      "rule": "道路中央の軌道を走る路面電車を追い越すときは、原則としてその左側を通る。",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-129": {
+      "mistakes": {
+        "1": "路線バスにはどんな急操作をしてでも譲ると思う。"
+      },
+      "defence": "路線バスに対する進路妨害禁止の例外を問う。",
+      "revision": "d806b2501bbaa15201d178ceee66e7fd830117011e8e0a7caecb1f252babfb62",
+      "novice": "knowledge",
+      "rule": "Bus departure sudden brake exception",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-038": {
+      "mistakes": {
+        "0": "進む向きを教えるので指示標識だと考える。"
+      },
+      "defence": "案内と指示という標識区分の意味を問う。",
+      "revision": "2cea0f9bc4e8f927fc25ea8acb39eadb7e8cf1958ab5623eb594a856b1b0d37e",
+      "novice": "knowledge",
+      "rule": "Directional distance sign classification",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-006": {
+      "mistakes": {
+        "1": "軌道敷の横断にも常に通行可の標識が要ると思う。"
+      },
+      "defence": "軌道上の走行と右折に伴う横断の扱いを問う。",
+      "revision": "7e445c95a77f1b5ff36c5d6f99fed00abf89cd0b0c88f9ad790608b2a8ac0dea",
+      "novice": "knowledge",
+      "rule": "Crossing tracks versus driving along tracks",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-014": {
+      "mistakes": {
+        "1": "警察官の立っている位置の直前で足りると考える。"
+      },
+      "defence": "停止線等がない単路での手信号の停止距離を問う。",
+      "revision": "262f80000f0dcc7a9df3bbe6ef1fe15243abcfeebb96335326a83521d004593b",
+      "novice": "knowledge",
+      "rule": "Police stop offset away from junctions",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-034": {
+      "mistakes": {
+        "1": "歩行者が見えた場合だけ一時停止が必要と思う。"
+      },
+      "defence": "沿道施設への出入りで停止する条件を問う。",
+      "revision": "0595a1e1f4c0c5dc9c162540a8ecf26b438eb7608f463ea3428b4f708cb0b1b1",
+      "novice": "knowledge",
+      "rule": "Stop before crossing empty pavement",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-054": {
+      "mistakes": {
+        "0": "着座位置が高いほど近くの死角も小さいと考える。"
+      },
+      "defence": "運転席からの死角の車種別の大小を問う。",
+      "revision": "93fe20adb3acade8c695390f3e82583867fd99c161e4da26b1456682cc6279b8",
+      "novice": "knowledge",
+      "rule": "Large vehicle blind spot comparison",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-022": {
+      "mistakes": {
+        "1": "右折先が赤なら普通車も二段階右折のように待つと思う。"
+      },
+      "defence": "既に右折中の車の進行条件と車種の例外を問う。",
+      "revision": "8f70dd3eaa7d631202cd0270cd521f7f2d509a50915f1ae416b820de0fa4a5d9",
+      "novice": "knowledge",
+      "rule": "Finishing an ongoing right turn on red",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-018": {
+      "mistakes": {
+        "1": "歩行者等には無人の小型車は入らないと考える。"
+      },
+      "defence": "標識の「等」に含まれる移動主体を問う。",
+      "revision": "3847dda45de6d730233caec6dd6aedbaab31233179bd8f8fd4dd9641cdb745fa",
+      "novice": "knowledge",
+      "rule": "Remote small vehicles under crossing ban",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-074": {
+      "mistakes": {
+        "1": "バス専用なら左折時も隣の車線から直接曲がると思う。"
+      },
+      "defence": "専用通行帯に入れる目的を見分ける必要がある。",
+      "revision": "66a30499c1ec969aaf767c3c85d26e433b6b03bf325eca7967cb3d8a9d5e5eac",
+      "novice": "knowledge",
+      "rule": "Bus lane access for left turns",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-114": {
+      "mistakes": {
+        "1": "車速が等しければ空走距離も同じと考える。"
+      },
+      "defence": "疲労が反応時間を通じて影響する距離の区分を問う。",
+      "revision": "ddcb655049403dbdf30a96d32dd28a63fdf4483eadda7f64120164e4a31916e1",
+      "novice": "knowledge",
+      "rule": "Fatigue effect on reaction travel",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-006": {
+      "mistakes": {
+        "0": "通行帯を指し示す機能を指示標示の分類と混同する。"
+      },
+      "defence": "路面標示の規制と指示の分類基準を問う。",
+      "revision": "c364d9cd88b0d13a191a97837711eec12f707533fc3e2c71156a925e2e2a6ee9",
+      "novice": "knowledge",
+      "rule": "Bus-only marking classification",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-066": {
+      "mistakes": {
+        "1": "左右が見えなければ優先道路も徐行義務があると考える。"
+      },
+      "defence": "見通しによる徐行義務の適用除外を問う。",
+      "revision": "8f4c7c26e6d2348190460bf0d0072f8abed909938f6795a04477d8d6f522841e",
+      "novice": "knowledge",
+      "rule": "Blind junction priority road exception",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-030": {
+      "mistakes": {
+        "1": "進路を変える追越しだけに速度調整の規定があると考える。"
+      },
+      "defence": "自転車の追抜きに適用される側方間隔の規定を問う。",
+      "revision": "e6a152d525202a2f781dc7f6ce45951d25365ce87b492a3b54ee86905e59d2a5",
+      "novice": "knowledge",
+      "rule": "Cyclist passing speed without lane change",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-HAZARD-002": {
+      "mistakes": {
+        "0": "カーブの深さを見て曲がり始めてから制動すると考える。"
+      },
+      "defence": "カーブでの操舵と減速の順序を問う。",
+      "revision": "794276910433c5880f89aa5ce567c940f8ccf422143db7f2a6fd3779c20066ef",
+      "novice": "knowledge",
+      "rule": "Braking sequence before a bend",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-046": {
+      "mistakes": {
+        "0": "腕を下ろす動作が信号の切替を表すと考える。"
+      },
+      "defence": "腕を下ろした際の手信号の継続条件を問う。",
+      "revision": "82f304bbea13d0445302a57075736943dbb3da852d459016df3ef057cdca324f",
+      "novice": "knowledge",
+      "rule": "Lowered arm without body rotation",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-030": {
+      "mistakes": {
+        "0": "交差する信号は同時に赤と青が入れ替わると思う。"
+      },
+      "defence": "全赤時間や時差式の存在を知る必要がある。",
+      "revision": "d2a97eda6aafc2cb47921e339eec564b70b657fccee67b9ae4ec1630a7bdc5e8",
+      "novice": "knowledge",
+      "rule": "All-red interval between crossing phases",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-122": {
+      "mistakes": {
+        "0": "周囲に知らせてから安全を調べればよいと考える。"
+      },
+      "defence": "車線変更での最初の安全確認の時点を問う。",
+      "revision": "aad43ab88d5068668c2f6bb838550b4bd7b09ebdca3518c353ddf908c426100a",
+      "novice": "knowledge",
+      "rule": "Rear check sequence for lane changes",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-014": {
+      "mistakes": {
+        "1": "小型特殊免許を別に取得する必要があると思う。"
+      },
+      "defence": "普通免許が運転を許す他の車種を問う。",
+      "revision": "5eb894196fe77c72c3fafee2138be97779b5f332452037e1a1cf4017f1d768d6",
+      "novice": "knowledge",
+      "rule": "Small special vehicles under ordinary licence",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-102": {
+      "mistakes": {
+        "1": "前車が追越し中でなければ自分も追い越せると思う。"
+      },
+      "defence": "後車の動きが自身の追越しに及ぼす制限を問う。",
+      "revision": "cdec292bae11ee6c7c607736a4527cab9ac8637dd5cd3390715b5910b5db1253",
+      "novice": "knowledge",
+      "rule": "Passing while being overtaken",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-014": {
+      "mistakes": {
+        "1": "速度を上げなければ進路を譲る措置は不要と思う。"
+      },
+      "defence": "追い越される側の幅不足時の対応を問う。",
+      "revision": "a2cf1ee0be7aa95d4169799a0c38aba481c3e2f7a6657aaf32075997786a7509",
+      "novice": "knowledge",
+      "rule": "Yielding laterally to a passing vehicle",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-094": {
+      "mistakes": {
+        "0": "両方の専用帯に同じ原付の例外があると考える。"
+      },
+      "defence": "専用帯の種類による対象原付の違いを問う。",
+      "revision": "c7c35b4169d70b28e52e16b183ad6aace9b5ea25ed1f5631997ec234100d5579",
+      "novice": "knowledge",
+      "rule": "Moped access in cycle versus bus lanes",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-006": {
+      "mistakes": {
+        "0": "後続車に知らせれば初心者表示は十分と考える。"
+      },
+      "defence": "初心期間中に必要な表示の位置を問う。",
+      "revision": "db8dcfd9ec80351309144f4de4449dfccf3251af16109c28a30e4a9c6be8dffd",
+      "novice": "knowledge",
+      "rule": "Novice plate front and rear placement",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-098": {
+      "mistakes": {
+        "0": "車体の重さがブレーキを踏むまでの距離を延ばすと思う。"
+      },
+      "defence": "積載重量が影響する停止過程の区分を問う。",
+      "revision": "73126c8dfb79732e9fe65e9d0083f2614553e4102175ba0f9bd9a103af554496",
+      "novice": "knowledge",
+      "rule": "Payload effect on braking versus reaction",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-018": {
+      "mistakes": {
+        "1": "優先標識がなければ道幅が違っても同格と考える。"
+      },
+      "defence": "交差道路の幅に起因する徐行条件を問う。",
+      "revision": "4e3ed90ae1482dcb6939c58d462e701d3736b629ca0c2603760eb46786bd343a",
+      "novice": "knowledge",
+      "rule": "Uncontrolled crossing with wider road",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-010": {
+      "mistakes": {
+        "1": "腕を遮断棒とみなし腕に沿う方向を赤と思う。"
+      },
+      "defence": "手信号の身体の向きと通行方向の対応を問う。",
+      "revision": "92553ff7e976d1dc6a1a3e34e0ecc250c6af2cb7c1eb0aff1e7b9c4aa76fea71",
+      "novice": "knowledge",
+      "rule": "Police horizontal arm parallel traffic",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-042": {
+      "mistakes": {
+        "1": "白い横帯を一時停止後に進める合図と考える。"
+      },
+      "defence": "標識の図柄から進入に対する効力を判断する必要がある。",
+      "revision": "46052b35c66e1cef1fa367412e222e5c548d3e1185ab14bb794e0e2752392bc7",
+      "novice": "knowledge",
+      "rule": "赤地に白い横帯の標識は車両進入禁止を示し、標識に向かう車両は進入できない。",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-090": {
+      "mistakes": {
+        "0": "六メートル以下まで例外があると考える。"
+      },
+      "defence": "追越し時のはみ出しが許される幅の境界を問う。",
+      "revision": "7fb8c35dd3ebb882379955e94f6e26e3ad78792abb40a0a4671815dd988a94a4",
+      "novice": "knowledge",
+      "rule": "Exact six metre overtaking boundary",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-042": {
+      "mistakes": {
+        "1": "乗降する側と反対なら普通の速度で通れると思う。"
+      },
+      "defence": "通園バスの側方通過に必要な措置を問う。",
+      "revision": "61a764279f4bcf3fb0690127e82a16d63b4c133a67f714afacb131853c1c9ae9",
+      "novice": "knowledge",
+      "rule": "園児が乗降中の通園バスのそばで求められるのが一時停止か徐行かを区別する。",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-010": {
+      "mistakes": {
+        "1": "歩行者が足を踏み出してから止まれば足りると思う。"
+      },
+      "defence": "横断意思による停止と停止線の優先を問う。",
+      "revision": "c37933d65a4f19779b9080624516e600237b9741a5838b955dd899691a77bfcf",
+      "novice": "knowledge",
+      "rule": "Stop line precedence at occupied crossing",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-002": {
+      "mistakes": {
+        "0": "交差点直前を優先して横断歩道を越えると考える。"
+      },
+      "defence": "停止線の代わりになる施設の優先順を問う。",
+      "revision": "941c28fee7124d9c27a3649e1b33d9ff17e42b26def5f0cb5ec90e376e8af13d",
+      "novice": "knowledge",
+      "rule": "Crosswalk stop point without line",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-086": {
+      "mistakes": {
+        "1": "優先道路の追越し例外を踏切にも適用する。"
+      },
+      "defence": "踏切前の禁止範囲と対象車種の知識を問う。",
+      "revision": "aca286b276c3c06c4f2d3b25f9ce0ce675e58403346b78143f3c8075547ab121",
+      "novice": "knowledge",
+      "rule": "Rail crossing passing distance on priority road",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-046": {
+      "mistakes": {
+        "0": "進路を変えない追抜きなら横断歩道前でもよいと思う。"
+      },
+      "defence": "横断歩道手前での追抜きと追越しの規制を問う。",
+      "revision": "59c1cbc7712e99b3530fc506f4ae18f3178f32662b3e972a98787b4f5488e4ee",
+      "novice": "knowledge",
+      "rule": "Same-lane passing before pedestrian crossings",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-022": {
+      "mistakes": {
+        "0": "右寄せを完了した車と右へ動こうとする車を混同する。"
+      },
+      "defence": "右折車の進路変更の段階別の追越し可否を問う。",
+      "revision": "66d8be7f6176d53033218b76dc7e89c10a3e87787eedfefa197990f268686119",
+      "novice": "knowledge",
+      "rule": "Passing before rightward move is complete",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-130": {
+      "mistakes": {
+        "0": "進路変更の約三秒前という基準を転回に使う。"
+      },
+      "defence": "転回の合図を距離で判断する規則を問う。",
+      "revision": "295788d70680c77c53a62a8404ff73e58803a43a6657b7dc31cbc3bdf92c08c6",
+      "novice": "knowledge",
+      "rule": "Distance versus time for U-turn signal",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-026": {
+      "mistakes": {
+        "0": "要請直後は状況を見るより手動操作の開始が先と思う。"
+      },
+      "defence": "自動運行からの引継ぎの初動を問う。",
+      "revision": "a566b117f7186f9b53eeae02504038781507f8c4749b30df4aca225d5d17cf1a",
+      "novice": "knowledge",
+      "rule": "Situation check before manual takeover",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-062": {
+      "mistakes": {
+        "0": "自転車の姿が見えるときだけ追越し禁止と考える。"
+      },
+      "defence": "自転車横断帯による場所の規制を問う。",
+      "revision": "f91130cc6b3d1660fe7c261532168f6592de644f648687756733d33923858de9",
+      "novice": "knowledge",
+      "rule": "Passing restriction before cycle crossing",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-118": {
+      "mistakes": {
+        "1": "幼児なら病気でも必ず固定しなければならないと思う。"
+      },
+      "defence": "幼児用補助装置の使用義務の例外を問う。",
+      "revision": "0443050b23a85bde4f16852b90cd2802290630c6824abf63500cfa9b32fa66a1",
+      "novice": "knowledge",
+      "rule": "Illness exemption for child restraints",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-110": {
+      "mistakes": {
+        "1": "白線があるため両側から変更できると考える。"
+      },
+      "defence": "並行する二色の線をどちら側から読むかを問う。",
+      "revision": "883abccdf6f2e4af493f0241ef8d51be301d5b58a4afa4b56284df1b45c95d6b",
+      "novice": "knowledge",
+      "rule": "Yellow boundary on driver's side",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-026": {
+      "mistakes": {
+        "1": "赤の点滅と同じ一時停止が必要と考える。"
+      },
+      "defence": "点滅信号の色による進行条件を問う。",
+      "revision": "45940286f93fcb55d0232f4d58220d931c857d72d105aafb8048b7b8649f77bc",
+      "novice": "knowledge",
+      "rule": "Flashing yellow caution rule",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-002": {
+      "mistakes": {
+        "1": "準中型免許の初心者は準中型車にだけ表示すると思う。"
+      },
+      "defence": "取得免許と実際に運転する車種の組合せを問う。",
+      "revision": "d99035d372572139e6b4460cbe952ccece5a1ce35bfb803053393ff99087c230",
+      "novice": "knowledge",
+      "rule": "Novice semi-medium driver in ordinary car",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-058": {
+      "mistakes": {
+        "0": "後退時のブレーキ操作を後退を知らせる合図と混同する。"
+      },
+      "defence": "灯火の種類と知らせる動作の対応を問う。",
+      "revision": "4d921e904a1b4671c81a7a6dd84e111b8ea863c79e154154f6b74de91a9f3c45",
+      "novice": "knowledge",
+      "rule": "Reverse indication versus brake lights",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-126": {
+      "mistakes": {
+        "1": "工事によるはみ出しと同じ最小限の条件があると考える。"
+      },
+      "defence": "一方通行だけに適用されない条件を問う。",
+      "revision": "a01b987f209a553d8ae7ff9d8988451fde210eea1e1a100e61c1194509eee126",
+      "novice": "knowledge",
+      "rule": "One-way encroachment width exception",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-106": {
+      "mistakes": {
+        "0": "バス優先通行帯の退避規則を専用通行帯にも使う。"
+      },
+      "defence": "バスの専用規制と優先規制の区別を問う。",
+      "revision": "4440406539cfc767e2a365a0162fa7c6f546f5084bafcccf6a7f2bac562fa227",
+      "novice": "knowledge",
+      "rule": "Exclusive versus priority bus lanes",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-078": {
+      "mistakes": {
+        "0": "駐車位置のＰで最後の制動を行えると思う。"
+      },
+      "defence": "駐車時の完全停止とＰ操作の前後関係を問う。",
+      "revision": "23231f5f9d46d114ef87376477ad63cb89ccd7d58c2c1bc6a73231cac16f6712",
+      "novice": "knowledge",
+      "rule": "Park selection relative to complete stop",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-070": {
+      "mistakes": {
+        "1": "急勾配という条件を上り坂の頂上にも掛けて読む。"
+      },
+      "defence": "上りと下りで異なる徐行の場所を問う。",
+      "revision": "9ef974f2d17134c44a0478bedd33b33c4dd3cfb3d74e4dac2e9bdf1977ae42fd",
+      "novice": "knowledge",
+      "rule": "Hill crest slow rule independent of gradient",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-034": {
+      "mistakes": {
+        "1": "手信号の一メートル手前を信号機にも適用する。"
+      },
+      "defence": "単路の赤信号で基準になる停止位置を問う。",
+      "revision": "5eee9e6f2e66828aa7ab5277323fd137b2e2031c63296ca0f11c6199b61d7c71",
+      "novice": "knowledge",
+      "rule": "Isolated traffic light stop position",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-010": {
+      "mistakes": {
+        "0": "眠くなければ三時間まで運転を続けるのが目安と思う。"
+      },
+      "defence": "計画的な休息間隔と臨時の休息の区別を問う。",
+      "revision": "7f716fbd51e8f7a7d4b49822d4162eac4bac8c191d4ca80eaf7225fd01d032ed",
+      "novice": "knowledge",
+      "rule": "Recommended rest interval without fatigue",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-082": {
+      "mistakes": {
+        "1": "一般の交差点の左方優先を環状交差点にも使う。"
+      },
+      "defence": "環状交差点の進入時の優先関係を問う。",
+      "revision": "9ad54a71ec7f0d5b8bc24ffc2f79f6be78cd4341f2bef26800d997324de0bdbf",
+      "novice": "knowledge",
+      "rule": "Entry speed and circulating priority",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-050": {
+      "mistakes": {
+        "1": "一時停止標識の柱の手前が常に停止位置と思う。"
+      },
+      "defence": "停止線を欠く場合の一時停止の基準を問う。",
+      "revision": "432ebb5b4c90a5bc63e6f990f8672ff6b6f5adf250826088f019ffc3f53498b8",
+      "novice": "knowledge",
+      "rule": "Stop position without stop line",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-038": {
+      "mistakes": {
+        "1": "ＡＣＣは速度一定だけで車間距離を調整しないと思う。"
+      },
+      "defence": "運転支援装置の略称と機能の対応を問う。",
+      "revision": "17076009530976f64958659eda727b55a39e0585666fc43bc3e66ad9b8e569ea",
+      "novice": "knowledge",
+      "rule": "ACC speed and spacing functions",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-002": {
+      "mistakes": {
+        "1": "バスの接近前なら混雑していても優先帯に入れると思う。"
+      },
+      "defence": "優先帯の進入時点で退避可能性を判断する要件を問う。",
+      "revision": "b08f369d781e6a3a0737b39830000ee7ca277a81cbddef0d39d001697fce16a4",
+      "novice": "knowledge",
+      "rule": "Bus priority lane when exit blocked",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-091": {
+      "mistakes": {
+        "1": "下りの急勾配条件を上りにも適用する"
+      },
+      "defence": "坂の向きで禁止条件が変わることが判定の根拠。",
+      "revision": "da34795a957a648e88201935e586c456f4f590c1f3fa8d0d9ea8b995adf17a72",
+      "novice": "knowledge",
+      "rule": "Hilltop passing on gentle inclines",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-003": {
+      "mistakes": {
+        "0": "大型特殊を大型免許の上位資格と考える"
+      },
+      "defence": "免許名の大小からは普通車の運転範囲は決められない。",
+      "revision": "ad216aff770f2912942db18f752cf356921937aa41e2c3260c5c90687eecaf16",
+      "novice": "knowledge",
+      "rule": "Scope of heavy special vehicle licence",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-047": {
+      "mistakes": {
+        "0": "普通車の小回り右折を自転車にも当てはめる"
+      },
+      "defence": "青色でも車種別の右折方法を知る必要がある。",
+      "revision": "bbe3fc2e1c7852f686fa2921990567ba790d68a51ca35db37726899fea715b84",
+      "novice": "knowledge",
+      "rule": "Bicycle two-stage turn geometry",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-115": {
+      "mistakes": {
+        "0": "標示は標識の補足にすぎないと考える"
+      },
+      "defence": "路面の指示が単独で持つ効力を問う。",
+      "revision": "df5322d76e2c15ec15fc603a2027578fe1e0928a97b4ff975d4cd6145d054d0f",
+      "novice": "knowledge",
+      "rule": "Independent force of U-turn markings",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-023": {
+      "mistakes": {
+        "0": "正面に平行という表現を対面方向と読む"
+      },
+      "defence": "警察官の姿勢と車の進行軸を対応させる必要がある。",
+      "revision": "f6e4d19a555530b435965965c7a5e03e270d78101097b30e683333780f8232b1",
+      "novice": "knowledge",
+      "rule": "Raised arm viewed head on",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-039": {
+      "mistakes": {
+        "1": "交差点では停止時間によらずＤ保持が推奨と思う"
+      },
+      "defence": "長い信号待ちでの推奨レンジは選択肢から読めない。",
+      "revision": "3791c24c9cf600c24798032645224387fe9de3276a0d588a47a29c206ad1d8d9",
+      "novice": "knowledge",
+      "rule": "Neutral selection for prolonged stops",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-047": {
+      "mistakes": {
+        "1": "Ｐなら始動時のペダル操作は不要と思う"
+      },
+      "defence": "ＡＴ始動前に確認する項目と操作順の知識が要る。",
+      "revision": "f6685f523aab1167c9e950ec8e18b2786ccc11369238a9160776fa2180e88a66",
+      "novice": "knowledge",
+      "rule": "Parking brake and selector for engine start",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-063": {
+      "mistakes": {
+        "1": "トンネル全般を一律に追越し禁止と覚える"
+      },
+      "defence": "通行帯の有無で禁止場所の範囲が変わる点を問う。",
+      "revision": "faa821ad6348dcc11744edefce0c642e30c9776b9e4716fd5515f797954b85dd",
+      "novice": "knowledge",
+      "rule": "Tunnel passing with traffic lanes",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-071": {
+      "mistakes": {
+        "0": "通常の右側追越しを例外にも使う"
+      },
+      "defence": "先行車の目的による通過側の変更を知る必要がある。",
+      "revision": "b3764afd2551205e97c49c3faf23c4dca72e0ddb9bc3cedb6851f3dd01b82d53",
+      "novice": "knowledge",
+      "rule": "Passing side for positioned right-turner",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-087": {
+      "mistakes": {
+        "0": "対面通行から施設へ入る手順を使う"
+      },
+      "defence": "道路外に出る場合の位置と速度を別々に判断する。",
+      "revision": "73034a1559cc484ee2fbe71fc922a9723caed8889b504e252768ad7a554e1d89",
+      "novice": "knowledge",
+      "rule": "One-way right turn into property",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-111": {
+      "mistakes": {
+        "0": "表示の40が原付上限を引き上げると思う"
+      },
+      "defence": "指定速度と車種ごとの上限との関係を問う。",
+      "revision": "13861a47183eb0f769e4b6f25d21165586f69661b107e9d0ffb72608fe7571a1",
+      "novice": "knowledge",
+      "rule": "Moped limit versus posted limit",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-039": {
+      "mistakes": {
+        "1": "重量制限の境界値も禁止に含める"
+      },
+      "defence": "同じ重量が許されるかは標識の定義で決まる。",
+      "revision": "4bc32db6d97615b61147d2409b928565bf39c717a1c2d4c5cc08f46c893b3807",
+      "novice": "knowledge",
+      "rule": "Whether mass limit includes equality",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-055": {
+      "mistakes": {
+        "1": "妊娠中は肩ベルトを外す方がよいと考える"
+      },
+      "defence": "妊婦の正しい三点式ベルトの使い方が必要。",
+      "revision": "b31968e4519b1c37628ee3d70cf37ec623732759d8be6d4dd698eb7faf7e323b",
+      "novice": "knowledge",
+      "rule": "Pregnancy and shoulder belt use",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-015": {
+      "mistakes": {
+        "1": "別の高齢者向け制度の75歳と混同する"
+      },
+      "defence": "教則が推奨を始める年齢の記憶を問う。",
+      "revision": "83881bdadb24a482733036ec19e192910f85496a538c3ede87a473ad8de1e7ac",
+      "novice": "knowledge",
+      "rule": "Age guidance for senior marking",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-011": {
+      "mistakes": {
+        "0": "補助板は同じ規制を言い換えただけと考える"
+      },
+      "defence": "標識の組合せで規制対象が変わることを問う。",
+      "revision": "8a4b43724f01d249c87eb2a868731796c6ea3e16da3ba237a2333e9d006a7089",
+      "novice": "knowledge",
+      "rule": "右側にはみ出さない追越しまで禁止されるかを補助標識の有無で判断する。",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-059": {
+      "mistakes": {
+        "0": "車体後端の外振りを後輪の軌跡と混同する"
+      },
+      "defence": "同じ側の前後輪が描く半径の違いを問う。",
+      "revision": "8a8ebfe1116750d54132118d7a64e60471a76a945c24af5e49e9af7a81c5c35b",
+      "novice": "knowledge",
+      "rule": "Left rear wheel turning radius",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-003": {
+      "mistakes": {
+        "0": "通常のポンピング操作を緊急時にも用いる"
+      },
+      "defence": "ＡＢＳの作動に必要な踏力の維持を知る必要がある。",
+      "revision": "48174e31d27c6f7502752c99bbbb649d871e1efc3da2e2164f87b58774bb811e",
+      "novice": "knowledge",
+      "rule": "Emergency braking technique with ABS",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-007": {
+      "mistakes": {
+        "0": "走行していないと騒音運転にならないと思う"
+      },
+      "defence": "騒音規制がどのエンジン操作を含むかを問う。",
+      "revision": "c557debac42b7b18fa0faf6dc1990b4307ff0eb93240227cdb98253cd9096796",
+      "novice": "knowledge",
+      "rule": "Stationary revving under noise rules",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-051": {
+      "mistakes": {
+        "1": "一方通行でも中央から右折と考える"
+      },
+      "defence": "進入前の位置と交差点内の経路の両方が判断材料。",
+      "revision": "e93791bd54ce5dc4a57b157e260060aacd0fc0a3c4c073ae6681d5e929a3574a",
+      "novice": "knowledge",
+      "rule": "One-way approach and turning path",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-031": {
+      "mistakes": {
+        "1": "並進可なら道幅に応じて何台でもよいと思う"
+      },
+      "defence": "許可標識に伴う台数の上限を知る必要がある。",
+      "revision": "3d13e54f9718039e7fc6b43fbbc78e5d2122ac18c735829f82f1ecdcf224696f",
+      "novice": "knowledge",
+      "rule": "Side-by-side cycling number limit",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-007": {
+      "mistakes": {
+        "0": "資格者が車内にいれば座席は自由と思う"
+      },
+      "defence": "指導者資格と着席位置の要件を区別する必要がある。",
+      "revision": "943c8123db1a4d6c43f36cb92f82748f407cf870dc9cb5cc89eda163682165b5",
+      "novice": "knowledge",
+      "rule": "Supervisor seat in learner practice",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-123": {
+      "mistakes": {
+        "1": "右方向の操作をすべて30メートル前の合図とする"
+      },
+      "defence": "右折と右への進路変更で合図の基準が異なる。",
+      "revision": "e3e628e6e10ef55bcd868ff0c661fd7fe23332144efc3b4c199ee0cd2f417c72",
+      "novice": "knowledge",
+      "rule": "Advance timing for lane change signal",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-027": {
+      "mistakes": {
+        "1": "車両の一時停止を歩行者にも要求する"
+      },
+      "defence": "赤点滅の効力を交通参加者別に区別する。",
+      "revision": "dda8cebe3085b26ee69d5ca384a19465fa5cc9fc9b92522096b54ca28ae7a31d",
+      "novice": "knowledge",
+      "rule": "Pedestrian response to flashing red",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-019": {
+      "mistakes": {
+        "0": "黄点滅の注意進行と赤点滅を混同する"
+      },
+      "defence": "点滅の色で停止の要否を判断する知識が必要。",
+      "revision": "c5ad9e732c60eebb35a02afa574ecf668393b5539e10141dce33256756403d69",
+      "novice": "knowledge",
+      "rule": "Vehicle response to flashing red",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-043": {
+      "mistakes": {
+        "0": "走行場所だけで従う信号を決める"
+      },
+      "defence": "自転車専用表示が対象者に及ぼす効果を問う。",
+      "revision": "093d589e5d2b5f2ca8023ed6db73f317644be8a03bad47831753d4c79a45c8c3",
+      "novice": "knowledge",
+      "rule": "Dedicated cycle signal on carriageway",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-031": {
+      "mistakes": {
+        "0": "狭路でも障害物への先着が優先と思う"
+      },
+      "defence": "どちらの進路が塞がるかと譲る側の関係を問う。",
+      "revision": "4d2cf1948982780142ea99e5212e3e1de273ae61910e78a414b89089a184d615",
+      "novice": "knowledge",
+      "rule": "Obstacle side versus first arrival",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-015": {
+      "mistakes": {
+        "0": "標識の総区分と本標識の内訳を混同する"
+      },
+      "defence": "分類数が正しくても四種類の名称の照合が必要。",
+      "revision": "e0e923481dcb1abcb85a069f59768dc56e678f2117630c3205b44a9e401a84ef",
+      "novice": "knowledge",
+      "rule": "Main and supplementary sign taxonomy",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-003": {
+      "mistakes": {
+        "1": "横断禁止を左折での施設進入にも適用する"
+      },
+      "defence": "左折を伴う出入りの例外を知る必要がある。",
+      "revision": "71595f0a44e21f9757593727d03dd0eb52ffe64c3dbbb9158b8f389bcca6443c",
+      "novice": "knowledge",
+      "rule": "Left driveway exception to crossing ban",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-043": {
+      "mistakes": {
+        "1": "腕が伸び切る位置が適切と思う"
+      },
+      "defence": "背もたれ角度の調整で用いる関節と姿勢を問う。",
+      "revision": "84d46bdbc3efec37cc9d1f58dc4e428db0a632f1804644a715493ddae9ec6e9c",
+      "novice": "knowledge",
+      "rule": "Elbow bend in seat adjustment",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-079": {
+      "mistakes": {
+        "0": "左方優先を路面電車に対しても適用する"
+      },
+      "defence": "車同士と軌道車相手の優先関係の差を判断する。",
+      "revision": "93bac44dd3dbf2114e03de99202780c452fec5ec57f9f78bcd7a6fa860e265b3",
+      "novice": "knowledge",
+      "rule": "Tram priority versus left priority",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-023": {
+      "mistakes": {
+        "1": "指定なしなら一般道路はすべて30と考える"
+      },
+      "defence": "中央線の標示が法定速度に及ぼす影響を問う。",
+      "revision": "4ffabd2547f9e22997f31faab5ef0148431c5169c3657c66198392b6b08ceca7",
+      "novice": "knowledge",
+      "rule": "Default speed on centre-marked roads",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-011": {
+      "mistakes": {
+        "0": "免許情報の画像をカードそのものと同視する"
+      },
+      "defence": "携帯義務の対象となる証明書の種類が判断材料。",
+      "revision": "45f1772db66a5a78e59beb59f1e218b83165af316b0b974b85d8884ef7752858",
+      "novice": "knowledge",
+      "rule": "Licence photo versus valid credential",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-075": {
+      "mistakes": {
+        "1": "緊急車両を見たら全区間で停止が義務と思う"
+      },
+      "defence": "交差点からの距離で待避方法が変わる点を問う。",
+      "revision": "24beecd7141fa5b8b2786ffac8f0bf41c1d934f2341761375801acd5b2b3f1b1",
+      "novice": "knowledge",
+      "rule": "Emergency yielding away from junctions",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-011": {
+      "mistakes": {
+        "1": "合図があれば急制動をしてでも譲ると思う"
+      },
+      "defence": "進路変更への協力義務が及ぶ限界を知る必要がある。",
+      "revision": "0459edfbdaac8c165977570da73d73cf0d9c60a0f23831bfba8e7b9dc13ddb02",
+      "novice": "knowledge",
+      "rule": "Sudden braking exception for driveway entry",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-027": {
+      "mistakes": {
+        "1": "左端指定が右折時に限られると考える"
+      },
+      "defence": "一般原付に対する進行方向別通行区分の特則を問う。",
+      "revision": "1ac4ce45fe474fc67e77f7663b4a6a124e6cc6e70619ae735ecb92d7976e7822",
+      "novice": "knowledge",
+      "rule": "Moped left turns at two-stage junctions",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-131": {
+      "mistakes": {
+        "1": "側方の鏡で相手が見えればすぐ戻れると思う"
+      },
+      "defence": "左へ戻り始める距離の具体的目安を問う。",
+      "revision": "a56aec636448b642c3df906fdc92b8fab316533c19811a784b1fca761fa3109d",
+      "novice": "knowledge",
+      "rule": "Rear mirror cue for returning after passing",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-HAZARD-003": {
+      "mistakes": {
+        "0": "早く抜けるには踏切内での変速が有効と思う"
+      },
+      "defence": "エンスト回避に適した踏切でのギア操作を問う。",
+      "revision": "43d63d1d5d46f6d3eeead045e7c8a9313a0f158e84a7abc6898657a381cf03d8",
+      "novice": "knowledge",
+      "rule": "Gear changes on railway tracks",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-107": {
+      "mistakes": {
+        "0": "練習標識と初心者標識の保護要件を混同する"
+      },
+      "defence": "幅寄せ規制の対象ごとに必要な標識を判断する。",
+      "revision": "516a446089bc74316c87009d24520057d5abd8ad933ad6276530b4a14b0d87d9",
+      "novice": "knowledge",
+      "rule": "Protection of learner vehicles without novice mark",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-015": {
+      "mistakes": {
+        "1": "駐車ブレーキの解除後にＤを確認すると思う"
+      },
+      "defence": "発進時の二つのブレーキとレンジ確認の順序を問う。",
+      "revision": "92e0cfbf61756c56027cdd72267051a476e7e40f0b086c1b87d1661d29771df5",
+      "novice": "knowledge",
+      "rule": "Drive selection before releasing parking brake",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-103": {
+      "mistakes": {
+        "0": "見通しのよい直線なら下りの禁止が解除されると思う"
+      },
+      "defence": "勾配と視界のどちらが禁止条件かを問う。",
+      "revision": "f6fb00d056bc778665560aafaccbc33aaf777719cb6622b792e831f56f79c700",
+      "novice": "knowledge",
+      "rule": "Steep downhill overtaking regardless of view",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-035": {
+      "mistakes": {
+        "0": "対向車がいないので左右同等と考える"
+      },
+      "defence": "右へ避けることが必要になる具体的条件を問う。",
+      "revision": "5591eb785a356f4dcc62cd491300f037f42e586abea46c6e02cde4c66502f84b",
+      "novice": "knowledge",
+      "rule": "One-way emergency yielding side exception",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-127": {
+      "mistakes": {
+        "0": "歩行者一般の側方間隔の規定を安全地帯にも使う"
+      },
+      "defence": "安全地帯の利用者に対する特別な徐行義務を問う。",
+      "revision": "0aaa123402150bc0dbcdc7856b1050e48bdbeff5d107a0b698928afd91cfaae9",
+      "novice": "knowledge",
+      "rule": "Occupied refuge island and lateral clearance",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-067": {
+      "mistakes": {
+        "0": "横断者がいる可能性だけで必ず停止と考える"
+      },
+      "defence": "減速と一時停止の要件を分けて判断する。",
+      "revision": "4a2f7f2f084221904649498edca6fc21e70a93efe577347e506fbf179ee512f9",
+      "novice": "knowledge",
+      "rule": "Uncertain pedestrian presence versus confirmed crossing",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-095": {
+      "mistakes": {
+        "1": "自車が直接抜くのは一台なので許されると思う"
+      },
+      "defence": "前車が何を追い越そうとしているかが判断材料。",
+      "revision": "b7dd97afbdc4d90c1459b9118ec7f4fd4e82e06b07ea52ce911b612b6f7e93f8",
+      "novice": "knowledge",
+      "rule": "Double overtaking vehicle categories",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-007": {
+      "mistakes": {
+        "1": "横断中なら必ず最後まで渡ると思う"
+      },
+      "defence": "横断開始前と開始後で選べる行動が違う点を問う。",
+      "revision": "86acd12698bc8097e8f4f3ede485e84e335d7d2521c87824cd947736dc3f6bf6",
+      "novice": "knowledge",
+      "rule": "Pedestrian already crossing at flashing green",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-019": {
+      "mistakes": {
+        "0": "踏み込みへの急な反応をクリープと呼ぶと思う"
+      },
+      "defence": "クリープの発生条件と動きの速さが判定に必要。",
+      "revision": "a332de5ea95b8230d796122991fd442962db176b6e658fd5a0340baa4e8d54ef",
+      "novice": "knowledge",
+      "rule": "Automatic creep versus acceleration",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-119": {
+      "mistakes": {
+        "0": "小学生でも一般の歩行者と同じ間隔で足りると思う"
+      },
+      "defence": "付き添いの有無による子供の保護方法を問う。",
+      "revision": "6d420cff7ed14fda782adb1331ef8349d5e05ebe652b83f57d09d40bf77e5e4d",
+      "novice": "knowledge",
+      "rule": "Protection for unaccompanied schoolchildren",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-035": {
+      "mistakes": {
+        "1": "青点滅の開始禁止には自転車も例外なしと思う"
+      },
+      "defence": "専用表示のある場合の停止不能例外の適用を問う。",
+      "revision": "39141f070d0af91b0fad58c444df6a48ccd94856c426cbd968346c3955c3d12f",
+      "novice": "knowledge",
+      "rule": "Bicycle exception at flashing green",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-099": {
+      "mistakes": {
+        "1": "曲がり角では標示があっても中央を越せないと思う"
+      },
+      "defence": "左側通行の例外となる地形と標示の組合せを問う。",
+      "revision": "e7578b6e67b1c3bab96866141b7a67fefc1d2d3a0e1087f2cd53af3dda22d042",
+      "novice": "knowledge",
+      "rule": "Right-side designation at steep bends",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-083": {
+      "mistakes": {
+        "1": "左折も進路変更と同じ３秒前と思う"
+      },
+      "defence": "合図の時期を決める距離と起点の知識が必要。",
+      "revision": "ee5acfba35dc38ddc2c84a8dc5ce8c3fc26f3f174e0539f50460137b23c4f692",
+      "novice": "knowledge",
+      "rule": "Left turn signal distance",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-088": {
+      "mistakes": {
+        "0": "隣の車線なら停止車の横を徐行で抜けると思う"
+      },
+      "defence": "停止車の位置と自車に課される停止の時点を問う。",
+      "revision": "2ac75cc078fca8a0008140ded55fe5838ffe77815810512996b0845d5e3191ee",
+      "novice": "knowledge",
+      "rule": "Passing a stopped truck at a crossing",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-008": {
+      "mistakes": {
+        "0": "自家用車なら業務内容に関係なく第一種と考える"
+      },
+      "defence": "車の所有と代行運転の用途を区別する知識が必要。",
+      "revision": "8181d56b7f779f75952f90002779a12d7ad2d85de47ce5148d8f5bf5336bf97f",
+      "novice": "knowledge",
+      "rule": "Licence class for designated drivers",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-016": {
+      "mistakes": {
+        "1": "三角形の表示板だけが停止表示器材と思う"
+      },
+      "defence": "停止表示器材の定義に含まれる用具の種類を問う。",
+      "revision": "1b7be6d1b9523cadcba9c15104780de54a46155a87d86019ce7f2469cb14bd5f",
+      "novice": "knowledge",
+      "rule": "Light versus board as stop marker",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-016": {
+      "mistakes": {
+        "0": "貨物という名称から大型特殊を対象外とする"
+      },
+      "defence": "標識名の「等」が具体的に指す車種を問う。",
+      "revision": "6181bfc4aacfdf1d0dfc840d7a205b682b6a463cbb9fef3001e3a48fd458fd38",
+      "novice": "knowledge",
+      "rule": "Heavy special vehicles under freight ban",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-028": {
+      "mistakes": {
+        "1": "灯火を上げたら全方向が赤になると思う"
+      },
+      "defence": "直前の振り方向を基準に新しい信号を判断する。",
+      "revision": "2f1b1fd198bc578c429f5137ce9fa507aacf00250351991c7148f8fb44cfa610",
+      "novice": "knowledge",
+      "rule": "Raised police lamp after green",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-024": {
+      "mistakes": {
+        "1": "入庫のしやすさから前進入庫が推奨と思う"
+      },
+      "defence": "発進時の視界を考慮した入庫方法を問う。",
+      "revision": "55bc313a62a9d44886c5150535083c3fc220f5413f01fe830aa86467e5a89f93",
+      "novice": "knowledge",
+      "rule": "Garage orientation for forward departure",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-020": {
+      "mistakes": {
+        "1": "交差点の中心の外側を回ると考える"
+      },
+      "defence": "交差点のどの部分を右折時に通るかが判断材料。",
+      "revision": "5d496dad5e811a7c80e2e4ea01667f7dc91b18054f39306d9197412127060995",
+      "novice": "knowledge",
+      "rule": "Two-way right turn centre path",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-048": {
+      "mistakes": {
+        "1": "制限速度内なら追越し中も増速できると思う"
+      },
+      "defence": "速度上限とは独立した追い越される側の義務を問う。",
+      "revision": "654b98a446921cd6b9a318dbdfc8c9fb4a3f04b2e5be85411b9eacc602775d87",
+      "novice": "knowledge",
+      "rule": "Acceleration restriction while overtaken",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-020": {
+      "mistakes": {
+        "1": "既に左折中の自転車と同じく続行できると思う"
+      },
+      "defence": "専用信号での右折と左折の違いを知る必要がある。",
+      "revision": "0cfa3f658e2ee5c2d10ae673c797d50408ea8eb7fdb43a47adb7486f1f07dac4",
+      "novice": "knowledge",
+      "rule": "Bike turn second-stage signal",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-048": {
+      "mistakes": {
+        "0": "横に振る灯火を横切ってよい合図と理解する"
+      },
+      "defence": "灯火の動く方向と青の交通流との関係を問う。",
+      "revision": "a954148c359adf8cabb60ebbd2f2700103b28b572cd527d70ca10603a767ecad",
+      "novice": "knowledge",
+      "rule": "Police lamp perpendicular traffic",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-064": {
+      "mistakes": {
+        "0": "優先道路でも交差点の距離規制は不変と思う"
+      },
+      "defence": "交差点に固有の追越し禁止の適用除外を問う。",
+      "revision": "8861f017f1896e6b16fffd350beb8323303e8b5019232d9f273cac26e6b2ff40",
+      "novice": "knowledge",
+      "rule": "Priority road exception near intersection",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-008": {
+      "mistakes": {
+        "1": "停止線自体が停止を命じる規制標示と思う"
+      },
+      "defence": "停止義務を生むものと位置を示すものを区別する。",
+      "revision": "41e6d863dba2d7d6111fe7befcb8eedaa333aad5113fd738197683888380f24a",
+      "novice": "knowledge",
+      "rule": "Stop line marking classification",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-076": {
+      "mistakes": {
+        "0": "先に進むことをすべて追越しと呼ぶ"
+      },
+      "defence": "追抜きと追越しの定義上の違いを問う。",
+      "revision": "ce211d0f83313b2131a634b64504a7f70f69fe61403394ab9df7fe58abfce7ef",
+      "novice": "knowledge",
+      "rule": "Passing definition requires path change",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-004": {
+      "mistakes": {
+        "0": "大型区分より小さい乗用車は通れると考える"
+      },
+      "defence": "特定中型乗用の扱いは規制対象の知識で決まる。",
+      "revision": "597142ebe40cd1ddbebcc1f7409f59d7e2e9110a8626dd520a03808a400eb381",
+      "novice": "knowledge",
+      "rule": "Specified medium passenger vehicle ban",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-HAZARD-004": {
+      "mistakes": {
+        "1": "信号の有無を問わず踏切では必ず止まると思う"
+      },
+      "defence": "踏切信号がある場合の停止義務の扱いを問う。",
+      "revision": "d0e0c0c5338e33aa4dfa8b4e67a04eaf3591712d9d798603c2e5ff16e834c458",
+      "novice": "knowledge",
+      "rule": "Signal-controlled rail crossing exception",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-028": {
+      "mistakes": {
+        "0": "運転支援装置と自動運行装置の機能を混同する"
+      },
+      "defence": "装置が担う能力の範囲と使用条件の知識が必要。",
+      "revision": "ad50fbbd8770b7622694e817c338cdd6bbb7acfd75599b0a4464ed80bcee5b93",
+      "novice": "knowledge",
+      "rule": "Decision making under automation",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-104": {
+      "mistakes": {
+        "1": "停止のように斜め下で静止させると思う"
+      },
+      "defence": "後退を示す掌の向きと動作の組合せを問う。",
+      "revision": "7fd87eccabe4759e25472d4f6c45d15fc8209f71b4153309824c7ddcf39a655c",
+      "novice": "knowledge",
+      "rule": "Palm and motion for reversing gesture",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-032": {
+      "mistakes": {
+        "0": "間隔が基準を超えれば乗降中でも徐行で足りると思う"
+      },
+      "defence": "距離以外に乗降者の有無が条件となることを問う。",
+      "revision": "4081770e7e74d83d334103923ba5ddee0ad47aa9e017f81683fabcf4508c5c0d",
+      "novice": "knowledge",
+      "rule": "Passing a tram during passenger discharge",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-036": {
+      "mistakes": {
+        "1": "乗車中は常に自動車の信号に従うと思う"
+      },
+      "defence": "横断する場所と普通自転車に適用される信号を問う。",
+      "revision": "be93993eef296abb9d7959b0be417cc1d4ed470ffca2d74d3b79b44d22f490ca",
+      "novice": "knowledge",
+      "rule": "Signal governing cycles on crosswalk",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-012": {
+      "mistakes": {
+        "1": "黄では急制動が必要でも止まると思う"
+      },
+      "defence": "黄信号の原則と安全停止不能時の例外を判別する。",
+      "revision": "cb1dded5af25686397cb0877d1c9b7efbe85cf48eddfd280f74267525300c535",
+      "novice": "knowledge",
+      "rule": "Yellow signal stopping exception",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-052": {
+      "mistakes": {
+        "1": "1.5メートルを超えなければならないと読む"
+      },
+      "defence": "乗降者不在時に必要な間隔の境界を判断する。",
+      "revision": "ce547edaa6dfbf34963b3cfe4a50a678c6fe553c40cdf8db88b3f6e8302a9079",
+      "novice": "knowledge",
+      "rule": "Inclusive tram clearance threshold",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-080": {
+      "mistakes": {
+        "1": "腰ベルトは腹部の中央で締めるものと思う"
+      },
+      "defence": "拘束する位置を身体の部位から判断する必要がある。",
+      "revision": "93dd9118e0e54359070f4acab2a6c492e9c3be90c22310a2b70d86c63dca4d47",
+      "novice": "knowledge",
+      "rule": "Pelvic lap belt positioning",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-016": {
+      "mistakes": {
+        "1": "人がいないときは安全地帯を走れると思う"
+      },
+      "defence": "安全地帯内部の規制と側方通過の規制を区別する。",
+      "revision": "e5184f86c046c2f86aaa8e657c820b0a60bf8eb6903108c4825de6de0e6c75f1",
+      "novice": "knowledge",
+      "rule": "Entry into an empty refuge island",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-032": {
+      "mistakes": {
+        "1": "腕を下ろし始めた瞬間に青になると思う"
+      },
+      "defence": "手信号の移行中に適用される色を方向別に問う。",
+      "revision": "8110708127c3a1a2d15542406576456966ff27f85f691bab0432d4facced0960",
+      "novice": "knowledge",
+      "rule": "Signal while arm returns from vertical",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-036": {
+      "mistakes": {
+        "0": "通常交差点の左折合図の時期を当てはめる"
+      },
+      "defence": "環状交差点で直後の出口を使う特則の知識が必要。",
+      "revision": "43632163f8732d8c3bce3bcce33653c35d884507702b046924045d0d34dc121c",
+      "novice": "knowledge",
+      "rule": "First exit signalling on a roundabout",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-004": {
+      "mistakes": {
+        "1": "盲導犬がいれば通常の歩行者と同じでよいと思う"
+      },
+      "defence": "盲導犬の利用者に対する具体的な保護措置を問う。",
+      "revision": "e5c6770337a91825f0e19469202f3c74ed087bb457ce284333dfa41229520ceb",
+      "novice": "knowledge",
+      "rule": "Guide dog pedestrian protection",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-100": {
+      "mistakes": {
+        "0": "少し緩めると急停止時の衝撃が減ると思う"
+      },
+      "defence": "肩ベルトの正しい張り具合を知る必要がある。",
+      "revision": "0b533b0f02489c18eadd2c511e7f83466d345d649fef09cb688daf467c9c7dfc",
+      "novice": "knowledge",
+      "rule": "Shoulder belt tension on sudden stops",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-132": {
+      "mistakes": {
+        "1": "変更後も数秒間は合図を続けると思う"
+      },
+      "defence": "合図の開始時期とは別に終了の基準を問う。",
+      "revision": "c7325bc88ae1822a0c80e3dde359efd157b2d601c7079e2812f9e0e206e08a6f",
+      "novice": "knowledge",
+      "rule": "Cancellation timing after lane change",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-120": {
+      "mistakes": {
+        "0": "実際に詰まりがちな車間と知覚する距離を混同する"
+      },
+      "defence": "視点の高さによる距離感の偏りの方向を問う。",
+      "revision": "3fa1be3ad82e4d21079067177d6c22295d6aa0eae6321c58f4818028e252da1f",
+      "novice": "knowledge",
+      "rule": "Distance perception from high cab",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-060": {
+      "mistakes": {
+        "0": "警笛鳴らせの地点指定を区間全体に広げて読む"
+      },
+      "defence": "区間内で警音器が必要な交差点の条件を問う。",
+      "revision": "d57da92eaf93b4d9e107d3036cb972eb3f84efffb44a36e6ecc961602d67ead9",
+      "novice": "knowledge",
+      "rule": "Visibility condition in horn zones",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-040": {
+      "mistakes": {
+        "0": "一般交差点の右折準備を環状交差点でも行う"
+      },
+      "defence": "交差点の形態ごとに進入前の位置を判断する。",
+      "revision": "88202e518cd774f5ff1e389b5fdae1d87244b210e48d5a4593dcb0ca6f3d810e",
+      "novice": "knowledge",
+      "rule": "Approach position for roundabout right turn",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-044": {
+      "mistakes": {
+        "1": "交差点内を空ければその先の横断歩道に進めると思う"
+      },
+      "defence": "渋滞時に空けておくべき場所の範囲を問う。",
+      "revision": "65ba107afcdc5b7916ef89612556080fb2389b1dfa0c4843e0b562d8617e7c8a",
+      "novice": "knowledge",
+      "rule": "Blocked crosswalk beyond clear junction",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-SIGNS-040": {
+      "mistakes": {
+        "1": "補助標識では時間帯しか指定できないと思う"
+      },
+      "defence": "補助標識で限定できる規制条件の知識が必要。",
+      "revision": "d46d28d4d51b9257ddaea74b5bedda9b36ec87c0fe8e026773a8aba1cc7823c0",
+      "novice": "knowledge",
+      "rule": "Day restrictions on supplementary plates",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-112": {
+      "mistakes": {
+        "0": "どちらのペダルを足で確認するか取り違える"
+      },
+      "defence": "始動前に各ペダルを確認する方法を問う。",
+      "revision": "bbdb5f35261e938f903d5076371efb1d47cf08be32bf677788c38b5643580e9b",
+      "novice": "knowledge",
+      "rule": "Pedal identification before starting",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-124": {
+      "mistakes": {
+        "0": "路面電車が来ると通行許可が直ちに失われると思う"
+      },
+      "defence": "軌道敷内で電車を妨げないための選択可能な行動を問う。",
+      "revision": "5ce8ce9d5c79a44473b293685c77f4854942fcca529db448d9d5f5f59ab8cebd",
+      "novice": "knowledge",
+      "rule": "Tram approaching with adequate separation",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-DRIVER-012": {
+      "mistakes": {
+        "1": "二輪の一般原付には必ず別免許が必要と思う"
+      },
+      "defence": "準中型免許に付随する運転資格を問う。",
+      "revision": "e24026c7c3d1a4ce28884a33a011e62dc824fccae8e9a054538bd39b67cc5100",
+      "novice": "knowledge",
+      "rule": "Semi-medium licence moped entitlement",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-044": {
+      "mistakes": {
+        "0": "最終目的が右折なら右矢印で発進できると思う"
+      },
+      "defence": "矢印が許す方向と二段階右折の初動を区別する。",
+      "revision": "b9ec65a278ecb947a8ac3986f4689121cc5fb3e919a88a280e7898b579f3dbc5",
+      "novice": "knowledge",
+      "rule": "Two-stage moped under right arrow",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-SIGNS-024": {
+      "mistakes": {
+        "0": "引継ぎを要する自動運転と特定自動運行を混同する"
+      },
+      "defence": "特定自動運行で運転者が必要かという制度上の違いを問う。",
+      "revision": "b5994c40aa818aeac1cf41a53db2e693dd09041a1a98e738d4c472e97ce26555",
+      "novice": "knowledge",
+      "rule": "Onboard driver in specified automation",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-068": {
+      "mistakes": {
+        "1": "右腕を出す合図は右折だけに使うと思う"
+      },
+      "defence": "腕の左右と肘の向きによる方向の対応を問う。",
+      "revision": "f4256f879222a538c496beef36eacd6661801a2ef732ec787ea95e0d30dffc60",
+      "novice": "knowledge",
+      "rule": "Right arm gesture for left turn",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-128": {
+      "mistakes": {
+        "0": "横断中の保護範囲を交差点の境界内に限る"
+      },
+      "defence": "横断歩道のない場合の保護の地理的範囲を問う。",
+      "revision": "8f6f7b413461087dedd22344f26b558dc36bed91fcc2941c131837c6afe6d12c",
+      "novice": "knowledge",
+      "rule": "Pedestrian protection immediately beside junction",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-096": {
+      "mistakes": {
+        "1": "警笛区間の対象は交差点やカーブのみと思う"
+      },
+      "defence": "区間内で対象となる道路形状と視界条件を問う。",
+      "revision": "757c6761d529bfa1a9c80b724b40b2fdf6f0e6156a9ff49cd70e128176e5be55",
+      "novice": "knowledge",
+      "rule": "Horn requirement at obscured crest",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-008": {
+      "mistakes": {
+        "0": "方向別の指定が緊急車への待避より優先すると思う"
+      },
+      "defence": "緊急時にどの車線規制に例外があるかを判断する。",
+      "revision": "a45aba1b02cdf34717bdb5b1b30ac29c002d81e86a7e223e0cf5a79a57bfe63c",
+      "novice": "knowledge",
+      "rule": "Emergency yielding and assigned lanes",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-DRIVER-004": {
+      "mistakes": {
+        "0": "車検証が有効なら加入証明書も兼ねると思う"
+      },
+      "defence": "車検と損害賠償に関する備付書類の関係を問う。",
+      "revision": "be086556fe7eafa434661a6dc0959ed8518090765f36306ba38dda624301ba71",
+      "novice": "knowledge",
+      "rule": "Insurance certificate carriage duty",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-108": {
+      "mistakes": {
+        "0": "特別な通行許可で徐行規制も外れると思う"
+      },
+      "defence": "通行できる資格と通行する際の義務を区別する。",
+      "revision": "994259c076bed0184879db9f781570f212fcea6755947f0404d3519d2e77a83d",
+      "novice": "knowledge",
+      "rule": "Permitted vehicle speed on empty pedestrian road",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-092": {
+      "mistakes": {
+        "1": "降車は後方確認さえすれば推奨される側はないと思う"
+      },
+      "defence": "交通量に応じた降車側の推奨を知る必要がある。",
+      "revision": "2669e2ed2368e29c5199b15a3ce19e505d069abbb7cc459450d30cf2c44b335f",
+      "novice": "knowledge",
+      "rule": "Kerbside passenger exit in left traffic",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-116": {
+      "mistakes": {
+        "0": "交差点への進入順が進行方向より優先と思う"
+      },
+      "defence": "対向車同士の優先関係が先着で変わるかを問う。",
+      "revision": "24c59d2a14d787d522ff987be14dc8b38b39d9f6d50e7e93b96955df6c488925",
+      "novice": "knowledge",
+      "rule": "Oncoming left turn versus earlier right turn",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-084": {
+      "mistakes": {
+        "1": "機器が正常なら手を併用しない方がよいと思う"
+      },
+      "defence": "視認性が落ちた際の合図の補い方を問う。",
+      "revision": "41b27cb2abe033bbd31697e21336cbdf8e6ceb9f4c6df338a387317073f9312a",
+      "novice": "knowledge",
+      "rule": "Supplementing glare-obscured turn signals",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-012": {
+      "mistakes": {
+        "0": "三通行帯以上の速度別の原則を二通行帯にも使う"
+      },
+      "defence": "同方向の通行帯数が選択規則をどう変えるかを問う。",
+      "revision": "b3eef3dbcb8d1c68330b57d02871eb2d66c251db0529ef850f0d3ae92fafdbfc",
+      "novice": "knowledge",
+      "rule": "Cruising lane on two-lane approach",
+      "pick": 1,
+      "why": "G"
+    },
+    "KARI-ROAD-056": {
+      "mistakes": {
+        "0": "方向転換の水平な手信号を停止にも用いる"
+      },
+      "defence": "停止を示す手信号に必要な腕の角度を問う。",
+      "revision": "2e2b0300f3b8edac7d358988d6f73c37a8c41cbb840009880c4c8925458765ac",
+      "novice": "knowledge",
+      "rule": "Manual stop gesture angle",
+      "pick": 0,
+      "why": "G"
+    },
+    "KARI-ROAD-072": {
+      "mistakes": {
+        "1": "装置からの要請だけを監視すれば足りると思う"
+      },
+      "defence": "運転者が即応すべき事象と引継ぎ義務の範囲を問う。",
+      "revision": "0cfebc6014971cf188631321a5d2c89efeee72c27cb48ffaf179c1a6e67dd54a",
+      "novice": "knowledge",
+      "rule": "Readiness for automated handover",
+      "pick": 1,
+      "why": "G"
+    }
+  }
+}

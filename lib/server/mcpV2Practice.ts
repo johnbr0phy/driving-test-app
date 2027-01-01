@@ -117,6 +117,7 @@ import '@/lib/v2/banks/itil';
 import '@/lib/v2/banks/istqb';
 import '@/lib/v2/banks/cobit';
 import '@/lib/v2/banks/prince2';
+import '@/lib/v2/banks/jpkarimen';
 import '@/lib/v2/banks/psm';
 import '@/lib/v2/banks/pspo';
 import '@/lib/v2/banks/capm';

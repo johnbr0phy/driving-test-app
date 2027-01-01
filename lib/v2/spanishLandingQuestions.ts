@@ -15,8 +15,8 @@ export async function spanishLandingQuestions(original: ExamV2Config) {
 export async function translatedLandingQuestions(original: ExamV2Config, language: "es" | "fr" | "zh" | "ko" | "ja" | "de" | "ar") {
   const bank = await getV2BankForAccess(original, false, language);
   const copy = language === "es" ? bank.spanishCopy : bank.localizedCopy?.language === language ? bank.localizedCopy.copy : undefined;
-  if (!copy) throw new Error("Missing landing data for " + original.id + "." + language);
-  const exam = localizeV2(original, copy, language);
+  if (!copy && original.language !== language) throw new Error("Missing landing data for " + original.id + "." + language);
+  const exam = copy ? localizeV2(original, copy, language) : original;
   const held = heldOutTests(exam);
   const ids = new Set<string>();
   const questions = bank.questions.map(q => {

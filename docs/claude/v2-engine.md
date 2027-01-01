@@ -43,3 +43,8 @@ Moved verbatim from CLAUDE.md on 2026-11-20. Keep it current when the code chang
 ### Arabic practice
 
 Arabic is a test-only language. The V2 request, saved attempt and UI registry use `TestLanguage` to keep it independent of site preferences. The selected bank loads `lib/v2/ui/ar.ts` on demand. `V2Language` sets RTL on the active Arabic practice content. The noindex routes in `lib/v2/arabicLandings.ts` use `translatedLandingQuestions` to select only playable guest questions.
+
+The native Japanese provisional driving bank uses the Japanese hero and quiz
+template with its original Japanese copy and canonical landing path. Its fixed
+○/× questions qualify for printable samples even though they have two options.
+The guest bank and drill locks still determine which item can be answered first.

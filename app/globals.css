@@ -2440,6 +2440,18 @@
   }
 
   /* London black-cab SERU */
+  [data-theme="jpkarimen"] {
+    --brand: 164 80% 25%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 164 80% 96%;
+    --brand-hover: 164 80% 14%;
+    --brand-dark: 164 80% 18%;
+    --brand-darker: 164 80% 9%;
+    --brand-muted: 164 80% 70%;
+    --brand-border: 164 80% 80%;
+    --brand-border-light: 164 80% 89%;
+    --brand-gradient-to: 164 80% 98%;
+  }
   [data-theme="ukcabseru"] {
     --brand: 214 9% 17%;
     --brand-foreground: 0 0% 100%;
@@ -18965,6 +18977,17 @@
     --brand-darker: 222 80% 78%;
   }
 
+  .dark [data-theme="jpkarimen"] {
+    --brand: 164 80% 25%;
+    --brand-hover: 164 80% 21%;
+    --brand-light: 164 80% 13%;
+    --brand-gradient-to: 164 80% 11%;
+    --brand-border-light: 164 80% 24%;
+    --brand-border: 164 80% 34%;
+    --brand-muted: 164 80% 45%;
+    --brand-dark: 164 80% 65%;
+    --brand-darker: 164 80% 78%;
+  }
   .dark [data-theme="ukcabseru"] {
     --brand: 214 9% 46.8%;
     --brand-hover: 214 9% 38.8%;

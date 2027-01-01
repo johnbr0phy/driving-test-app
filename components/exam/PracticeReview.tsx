@@ -1,4 +1,6 @@
+import Link from "next/link";
 import type { TestLanguage } from "@/i18n";
+import { REVIEW_PILL, REVIEWS_PATH } from "@/lib/reviewPill";
 
 const copy: Record<TestLanguage, [string, string]> = {
   en: ["Reviewed for 2027", "Updated for 2027"],
@@ -31,8 +33,10 @@ export function PracticeReview({ examId, lang = "en" }: { examId?: string; lang?
   const status = labels[examId + ":" + lang];
   if (status !== "reviewed" && status !== "updated") return null;
   return (
-    <p lang={lang} className="col-span-full mb-3 text-sm font-medium text-emerald-800 dark:text-emerald-300">
-      <span aria-hidden="true">✓ </span>{copy[lang][status === "updated" ? 1 : 0]}
+    <p lang={lang} className="col-span-full mb-3">
+      <Link href={REVIEWS_PATH} prefetch={false} className={REVIEW_PILL}>
+        <span aria-hidden="true">✓ </span>{copy[lang][status === "updated" ? 1 : 0]}<span aria-hidden="true"> ›</span>
+      </Link>
     </p>
   );
 }

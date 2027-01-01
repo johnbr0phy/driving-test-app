@@ -24,3 +24,27 @@ export function practiceReviews(rows: Review[] = reviews) {
   }
   return JSON.stringify(labels);
 }
+
+/** The rows of audits/exam-changes/2027-review.csv, one per exam. Build-time only, like the labels. */
+export function reviewAudit(file = "audits/exam-changes/2027-review.csv"): Record<string, string>[] {
+  const cells: string[][] = [[]];
+  for (const m of readFileSync(file, "utf8").matchAll(/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r?\n|$)/g)) {
+    if (!m[0]) break;
+    cells[cells.length - 1].push(m[1] !== undefined ? m[1].replace(/""/g, '"') : m[2]);
+    if (m[3] !== ",") cells.push([]);
+  }
+  const [head, ...rows] = cells.filter((row) => row.length > 1);
+  return rows.map((row) => Object.fromEntries(head.map((key, i) => [key, row[i] ?? ""])));
+}
+
+/**
+ * The homepages say "All tests reviewed for 2027" only when that is true: every
+ * exam has been checked, and nothing found to have changed is still waiting to be fixed.
+ * An exam whose owner publishes too little to confirm ("source blocked") has been
+ * reviewed; it gets no label of its own and /reviewed-for-2027 says so.
+ */
+export function allTestsReviewed(audit = reviewAudit(), rows: { exam: string }[] = reviews): boolean {
+  const settled = new Set(rows.map((row) => row.exam));
+  return audit.length > 0 && audit.every(({ exam, review }) =>
+    review === "verified unchanged" || review === "source blocked" || (review === "confirmed changed" && settled.has(exam)));
+}

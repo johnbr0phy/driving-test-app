@@ -8,3 +8,7 @@ State versions use three mixed practice tests followed by the original full-leng
 - [Maine 12-ME-03](../insurance-state-sources/pc-me.md) has 100 general questions and 40 state questions in 210 minutes. Pearson VUE reports a scaled passing score of 70. The 70% practice target does not convert a raw score to a scaled result.
 
 Both forms omit unscored items. Edit the state source files under `tools/pnc/states/` and rebuild with `python3 -I tools/statefamily/build.py pnc`.
+
+## Homeowners form editions
+
+Homeowners limits changed with the 2022 ISO forms. Shared questions whose answer depends on the edition (PC-HO-011 to 014 and 030 to 032) name HO-3 (05 11) in the stem. New York's outline names the 2011 policy. Ohio's names the 2022 policy, so `tools/pnc/states/oh.json` overrides HO-012 and HO-013 with the 2022 limits. The other outlines read on 2027-01-01 name no edition. The 2022 figures were read in [North Carolina Rate Bureau circular P-25-5](https://www.ncrb.org/Portals/0/ncrb/circular%20letters/property/2025/P-25-5%20Advisory%20Notice%20to%20Poicyholders%20-%20NC%20Homeowners%202027.pdf), which reprints them for North Carolina.

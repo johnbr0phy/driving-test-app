@@ -129,3 +129,7 @@ Checked and kept: PAP UM definitions (PC-AUTO-015, PC-AUTO-016 insolvent or deny
 ## Official recheck for 2027
 
 - - PSI, Ohio insurance bulletin https://test-takers.psiexams.com/api/content/bulletin/5493 (updated 3/24/2026), fetched 2027-01-01: 150 questions, 2.5 hours, 70 percent, weights unchanged, but the outline names the Homeowners '22 policy. NCRB circular P-25-5 lists money $200 to $300 and jewelry theft $1,500 to $2,000, so PCOH-HO-003, 012 and 013 need updating.
+
+## Official recheck for 2027
+
+- Repaired 2027-01-01: PCOH-HO-012 keys $300 and PCOH-HO-013 keys $2,000, the 2022 homeowners limits. PCOH-HO-003 no longer quotes a homeowners dollar limit.

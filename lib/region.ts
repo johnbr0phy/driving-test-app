@@ -140,6 +140,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  krhist: "KR",
   iepplops: "IE",
   innismva: "IN",
   iepplhum: "IE",
@@ -542,6 +543,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "krhist",
   "iepplops",
   "innismva",
   "iepplhum",
@@ -1158,12 +1160,12 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
   KR: {
-    title: "한국어로 푸는 IT 자격증 모의고사 | Tigertest",
-    description: "AWS, Microsoft Azure, PMP 등 국제 자격증 시험을 한국어로 준비하세요. 회원 가입 없이 무료로 문제를 풀고 해설을 확인할 수 있습니다.",
-    lead: "준비하는 자격증을 검색하고 한국어로 문제를 풀어 보세요.",
-    cta: { label: "Azure 기초 문제 풀기", href: "/ko/moui-gosa/az-900" },
-    testsTitle: "국제 자격증 연습 문제",
-    testsSub: "AWS, Microsoft Azure, PMP 등의 시험을 한국어로 연습할 수 있습니다. 시험마다 지원하는 언어가 다르니 국기를 확인하세요.",
+    title: "한능검 기본 모의고사와 자격증 연습 문제 | Tigertest",
+    description: "한국사능력검정시험 기본 모의고사 4회와 시대별 연습 문제를 풀어 보세요. 국제 자격증 시험도 한국어로 연습할 수 있습니다.",
+    lead: "한국사능력검정시험 기본 200문항을 시대별로 연습하거나 50문항씩 모의고사로 풀어 보세요.",
+    cta: { label: "한능검 기본 연습하기", href: "/kr/hanneunggeom-gibon" },
+    testsTitle: "한국사와 국제 자격증",
+    testsSub: "한능검 기본과 AWS, Microsoft Azure, PMP 등의 시험을 한국어로 준비하세요.",
   },
   JP: {
     title: "ITパスポート試験の練習問題 | Tigertest",

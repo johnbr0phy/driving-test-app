@@ -14,7 +14,7 @@ export async function japaneseExamLanding({ id, code, topics, source, owner, cou
 }) {
   const { exam, first, sample } = await translatedLandingQuestions(getExamV2(id), "ja");
   const dashboardHref = v2Routes(exam).dashboard + "?lang=ja";
-  const native = exam.language === "ja";
+  const native = getExamV2(id).language === "ja";
   const url = SITE_URL + (native ? exam.landingPath : japaneseV2Path(id));
   const quiz = {
     "@context": "https://schema.org",

@@ -1,0 +1,47 @@
+{
+  "id": "mxgto",
+  "stateCode": "MXGTO",
+  "idBase": 2866000,
+  "questionIdPrefix": "MXGTO-",
+  "bankFile": "data/mxgto-questions.json",
+  "sourcesDir": "docs/research/mxgto",
+  "region": "MX",
+  "language": "es",
+  "locale": "es-MX",
+  "testCount": 6,
+  "questionsPerTest": 30,
+  "passPct": 80,
+  "nonDriving": false,
+  "slug": "/licencia-guanajuato",
+  "landingPath": "/mx/examen-licencia-guanajuato",
+  "categories": [
+    {
+      "segment": "MOV",
+      "label": "Preferencia de paso",
+      "perTest": 7,
+      "key": "mxgtoMov",
+      "pool": 47
+    },
+    {
+      "segment": "VIA",
+      "label": "Circulación y estacionamiento",
+      "perTest": 7,
+      "key": "mxgtoVia",
+      "pool": 48
+    },
+    {
+      "segment": "SEN",
+      "label": "Señales de tránsito",
+      "perTest": 9,
+      "key": "mxgtoSen",
+      "pool": 60
+    },
+    {
+      "segment": "SEG",
+      "label": "Seguridad y vehículo",
+      "perTest": 7,
+      "key": "mxgtoSeg",
+      "pool": 45
+    }
+  ]
+}

@@ -183,6 +183,11 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ieHumPhysiology: "Oxygen, pressure and circulation",
+    ieHumSenses: "Vision, hearing and balance",
+    ieHumFitness: "Fitness, medication and fatigue",
+    ieHumJudgement: "Perception, memory and stress",
+    ieHumDecisions: "Errors and cockpit decisions",
     ieAgkAirframe: "Airframe and controls",
     ieAgkElectrics: "Electrics and radio",
     ieAgkPiston: "Piston engines and fuel",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  ai103: {
+    answer:
+      "AI-103 is the exam for Microsoft Certified Azure AI Apps and Agents Developer Associate. It tests how you build and manage AI applications on Azure using Python and Microsoft Foundry.",
+    rows: [
+      { label: "Time", value: "100 minutes for the Microsoft assessment" },
+      { label: "Format", value: "Proctored, with possible interactive tasks" },
+      { label: "Passing score", value: "700 or higher on Microsoft's 1 to 1,000 scale" },
+      { label: "Tigertest practice", value: "Four tests of 50 questions with raw scores" },
+    ],
+    basedOn: "Microsoft's AI-103 study guide, credential page and scoring guidance, checked January 1, 2027",
+    source: { name: "Microsoft AI-103 study guide", url: "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103" },
+  },
   az802: {
     answer:
       "Microsoft AZ-802 covers Windows Server administration on local networks and in Azure. It leads to the Windows Server Administrator Associate certification. Microsoft allows 120 minutes for the assessment and may include interactive tasks.",

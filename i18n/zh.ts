@@ -185,6 +185,11 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    ai103Planning: "Planning and Managing Azure AI",
+    ai103Agents: "Generative Apps and Agents",
+    ai103Vision: "Computer Vision",
+    ai103Language: "Text Analysis and Speech",
+    ai103Extraction: "Information Extraction",
     az802Directory: "Active Directory Domain Services",
     az802Hybrid: "Hybrid server management",
     az802HyperV: "Hyper-V guests and hosts",

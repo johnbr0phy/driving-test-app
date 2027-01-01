@@ -1,0 +1,114 @@
+{
+  "id": "ai103",
+  "stateCode": "AI103",
+  "idBase": 3602300,
+  "slug": "/ai-103",
+  "landingPath": "/ai-103-practice-test",
+  "bankFile": "data/ai103-questions.json",
+  "sourcesDir": "tools/next100/ai103",
+  "name": "Microsoft AI-103 Practice Test",
+  "shortName": "Microsoft AI-103",
+  "examLabel": "Microsoft AI-103 exam",
+  "fullName": "Microsoft AI-103 Developing AI Apps and Agents on Azure",
+  "questionIdPrefix": "AI103-",
+  "icon": "cloud",
+  "passPct": null,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "Microsoft AI-103 English guide effective April 16, 2026, checked January 1, 2027. Planning gets 14 of 50 (28%, near the midpoint of 25-30%). Generative apps and agents get 15 (30%, the lower end of 30-35%, keeping this set at 60). Vision, language and extraction share the remaining 21 equally at 7 each (14%, within 10-15% for each). These are practice counts. Microsoft uses a scaled score of 700 on a 1 to 1,000 scale. Practice has no conversion.",
+  "categories": [
+    {"key": "ai103Planning", "label": "Planning and Managing Azure AI", "perTest": 14, "segment": "PLN"},
+    {"key": "ai103Agents", "label": "Generative Apps and Agents", "perTest": 15, "segment": "GEN"},
+    {"key": "ai103Vision", "label": "Computer Vision", "perTest": 7, "segment": "VIS"},
+    {"key": "ai103Language", "label": "Text Analysis and Speech", "perTest": 7, "segment": "TXT"},
+    {"key": "ai103Extraction", "label": "Information Extraction", "perTest": 7, "segment": "EXT"}
+  ],
+  "trainingSets": [
+    {"name": "Planning and Managing Azure AI", "categories": ["ai103Planning"]},
+    {"name": "Generative Apps and Agents", "categories": ["ai103Agents"]},
+    {"name": "Computer Vision", "categories": ["ai103Vision"]},
+    {"name": "Text Analysis and Speech", "categories": ["ai103Language"]},
+    {"name": "Information Extraction", "categories": ["ai103Extraction"]}
+  ],
+  "copy": {
+    "guestPrompt": "Save your AI-103 scores and return to the Azure questions you missed.",
+    "trainingSub": "Work through five Azure AI topics and revisit the decisions you missed.",
+    "testsHeading": "AI-103 practice tests",
+    "heroSubs": [
+      "Start with Planning and Managing Azure AI.",
+      "Review how a project connects to a deployed model.",
+      "Trace a request from a user to a tool and back.",
+      "Use your results to pick a topic to revisit.",
+      "Review your missed questions across all five topics."
+    ],
+    "sourceLine": "Based on Microsoft's AI-103 skills guide and Azure SDK documentation, checked January 2027."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {"hue": 348, "saturation": 75, "lightness": 6, "comment": "Microsoft AI-103 burgundy"},
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Microsoft AI-103 Developing AI Apps and Agents on Azure. Work through Python cases on Foundry deployments, agents, vision, language and search.",
+    "org": "Microsoft",
+    "group": "IT certifications",
+    "aliases": "ai-103 ai103 ai 103 microsoft ai-103 azure ai apps and agents developer associate developing ai apps and agents on azure",
+    "searchCases": [["AI-103", "US"], ["Microsoft AI-103", "GB"], ["AI103", "IN"]],
+    "related": ["ai901", "ai200", "gcpml"]
+  },
+  "shareCard": {"title": "Microsoft AI-103 Practice Test", "description": "Practice Azure AI development with 200 original questions on Microsoft Foundry, agents, vision, language and retrieval."},
+  "facts": {
+    "answer": "AI-103 is the exam for Microsoft Certified Azure AI Apps and Agents Developer Associate. It tests how you build and manage AI applications on Azure using Python and Microsoft Foundry.",
+    "rows": [
+      {"label": "Time", "value": "100 minutes for the Microsoft assessment"},
+      {"label": "Format", "value": "Proctored, with possible interactive tasks"},
+      {"label": "Passing score", "value": "700 or higher on Microsoft's 1 to 1,000 scale"},
+      {"label": "Tigertest practice", "value": "Four tests of 50 questions with raw scores"}
+    ],
+    "basedOn": "Microsoft's AI-103 study guide, credential page and scoring guidance, checked January 1, 2027",
+    "source": {"name": "Microsoft AI-103 study guide", "url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103"}
+  },
+  "landing": {
+    "title": "Free Microsoft AI-103 Practice Test 2027 - Azure AI Apps and Agents",
+    "metaDescription": "Practice Microsoft AI-103 with 200 original questions. Test Foundry, agent tools, image analysis, speech and search decisions in four sets of 50.",
+    "description": "Prepare for Developing AI Apps and Agents on Azure with 200 original single-answer questions. Choose an Azure service, interpret Python SDK results and troubleshoot retrieval or tool calls. See an explanation after each question in training and review your results by topic.",
+    "keywords": "AI-103 practice test, Microsoft AI103 exam, Azure AI Apps and Agents Developer Associate, AI-103 questions 2027, Microsoft Foundry practice",
+    "currency": "USD",
+    "subtitle": "Practice the decisions behind Azure AI apps and agents with 200 original questions across five topics. Free to start, no account needed.",
+    "featureList": [
+      "200 original AI-103 questions",
+      "Five topic sets for targeted practice",
+      "Four 50-question tests within Microsoft's topic ranges",
+      "Short Azure development scenarios",
+      "Explanations and review of missed questions"
+    ],
+    "howTrain": "Start with a topic such as Computer Vision or Generative Apps and Agents. Read the reason for each answer and retry the questions you missed.",
+    "howTest": "Take a 50-question test across all five areas. Check how many you got right and use the topic breakdown to choose what to review next.",
+    "blueprintHeading": "What AI-103 covers",
+    "blueprintIntro": "Microsoft publishes a percentage range for each skill area. Each practice test uses 14 planning questions, 15 on generative apps and agents, and 7 each on vision, language and information extraction.",
+    "contentAreas": [
+      {"name": "Planning and managing Azure AI solutions", "weight": "25-30%"},
+      {"name": "Generative AI applications and agents", "weight": "30-35%"},
+      {"name": "Computer vision", "weight": "10-15%"},
+      {"name": "Text analysis and speech", "weight": "10-15%"},
+      {"name": "Information extraction", "weight": "10-15%"}
+    ],
+    "studyHeading": "How to study for AI-103",
+    "studyTips": [
+      {"title": "Sketch the deployment", "body": "Label the Foundry project, model deployment and app identity. Mark where each request goes and which service checks access."},
+      {"title": "Follow a tool call", "body": "Trace a function request through the app and back to the agent. Find the identifier that ties a result to the request."},
+      {"title": "Check the evidence", "body": "Try a search where the right document ranks too low. Compare the retrieved passages with the generated answer to see where the error began."},
+      {"title": "Read the returned data", "body": "Compare a video segment, a speech transcript and a scanned table. Find the timestamps, page locations or fields your app would need to show the source."}
+    ],
+    "faqHeading": "Microsoft AI-103 questions",
+    "faqs": [
+      {"q": "Who takes AI-103?", "a": "Microsoft targets developers and AI engineers who use Python and Microsoft Foundry to build, deploy and manage Azure AI solutions."},
+      {"q": "How long is the Microsoft exam?", "a": "Microsoft allows 100 minutes for the assessment. The exam is proctored and can include interactive work."},
+      {"q": "Does a practice score of 70% equal 700?", "a": "No. Microsoft scales exam scores from 1 to 1,000 and requires at least 700. Tigertest shows your correct answers out of 50 and the corresponding percentage. There is no direct conversion."},
+      {"q": "How closely does practice follow the exam?", "a": "Each test covers the five areas within Microsoft's ranges. The 50-question length and single-answer format are practice choices. Tigertest does not reproduce Microsoft's interactive tasks or exam questions."},
+      {"q": "How should I practice agent development?", "a": "Work through the agent set, then review the steps in a tool call. For a missed question, identify whether the app needed a different input, a different tool or a different way to handle its result."},
+      {"q": "Can I start without an account?", "a": "Yes. You can begin training and take Test 1 for free. Premium unlocks the remaining locked steps."}
+    ],
+    "ctaHeading": "Practice Microsoft AI-103",
+    "ctaText": "Start with planning an Azure AI solution, then test yourself across all five areas."
+  }
+}

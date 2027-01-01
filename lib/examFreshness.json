@@ -2348,6 +2348,70 @@
       "what": "Microsoft announced a Connected Machine agent certificate change for February 2027.",
       "action": "Recheck Arc release notes and Windows Admin Center extension compatibility. The current practice excludes certificate serial numbers.",
       "source": "https://learn.microsoft.com/en-us/azure/azure-arc/servers/agent-release-notes"
+    },
+    {
+      "exam": "ai103",
+      "date": "2027-01-14",
+      "kind": "notice",
+      "what": "Microsoft schedules a retirement for an older base model in Azure public cloud.",
+      "action": "Recheck the English skills guide and current model support. Keep version-specific assumptions out of inference and evaluation cases.",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    },
+    {
+      "exam": "ai103",
+      "date": "2027-03-01",
+      "kind": "notice",
+      "what": "Several older image deployments have announced retirement dates.",
+      "action": "Verify the shared image generation and editing options against current Azure support, including transparency and output formats.",
+      "source": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule"
+    },
+    {
+      "exam": "ai103",
+      "date": "2027-03-20",
+      "kind": "notice",
+      "what": "Azure Language Studio is scheduled to retire.",
+      "action": "Confirm service endpoint support and recheck the AI-103 language objectives. Keep retired portal instructions out.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/whats-new"
+    },
+    {
+      "exam": "ai103",
+      "date": "2027-04-30",
+      "kind": "notice",
+      "what": "Microsoft schedules the retirement of several Content Safety preview features.",
+      "action": "Recheck stable text and image analysis, defensive document screening and evaluation product distinctions.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/whats-new"
+    },
+    {
+      "exam": "ai103",
+      "date": "2027-09-15",
+      "kind": "notice",
+      "what": "Azure Document Intelligence REST v2.1 reaches end of support.",
+      "action": "Confirm the v4 service remains applicable and check for changes to the extraction objectives.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/whats-new?view=doc-intel-4.0.0"
+    },
+    {
+      "exam": "ai103",
+      "date": "2029-03-31",
+      "kind": "notice",
+      "what": "Azure Language key phrase extraction retires.",
+      "action": "Keep the service out of scope and recheck the current language tasks.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/key-phrase-extraction/overview"
+    },
+    {
+      "exam": "ai103",
+      "date": "2029-03-31",
+      "kind": "notice",
+      "what": "Azure Language sentiment analysis and opinion mining retire.",
+      "action": "Recheck the service and outline before changing language coverage.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/sentiment-opinion-mining/overview"
+    },
+    {
+      "exam": "ai103",
+      "date": "2029-03-31",
+      "kind": "notice",
+      "what": "Azure Language summarization retires.",
+      "action": "Keep general summary methods separate from service features.",
+      "source": "https://learn.microsoft.com/en-us/azure/ai-services/language-service/summarization/overview"
     }
   ]
 }

@@ -1,4 +1,5 @@
 export const EXAM_SHARE_COPY: Record<string, { title?: string; description: string }> = {
+  ai103: { title: "Microsoft AI-103 Practice Test", description: "Practice Azure AI development with 200 original questions on Microsoft Foundry, agents, vision, language and retrieval." },
   krhist: { title: "Korean History Proficiency Test Basic", description: "Practise Korean history in Korean with four sets of 50 original questions and explanations." },
   mxgto: { title: "Examen de manejo de Guanajuato para licencia tipo A", description: "Practica con cuatro simulacros de 30 preguntas y repasa las respuestas." },
   gh500: { title: "GitHub Advanced Security GH-500", description: "Review GitHub security settings, prioritize alerts and choose how to fix them in four 50-question tests." },

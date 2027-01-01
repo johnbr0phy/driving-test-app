@@ -131,3 +131,5 @@ banks) and within this bank (40 km/h and expressway repeats).
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): Updated to the KRESZ in force on January 1 2027, with two questions on powered scooters. Source: https://njt.jog.gov.hu/jogszabaly/2026-682-20-22
+
+- KRESZ, 1/1975. (II. 5.) KPM-BM decree, consolidated text, https://njt.jog.gov.hu/jogszabaly/1975-1-20-24 , fetched 2027-01-01: now carries the powered scooter rules (54/A to 54/C) and the no overtaking exceptions (14 (1) f)). The amending decree 682/2026 emptied its sections once in force, so questions cite this text.

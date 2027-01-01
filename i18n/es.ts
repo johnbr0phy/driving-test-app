@@ -183,6 +183,18 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    innismvaInvesting: "Goals and Investment Risk",
+    innismvaFunds: "How Mutual Funds Work",
+    innismvaStructure: "Fund Structure and Roles",
+    innismvaRules: "Investor Protection and Conduct",
+    innismvaDocuments: "Scheme Documents and Reports",
+    innismvaDistribution: "Distribution and Commissions",
+    innismvaPricing: "Valuation, NAV and Charges",
+    innismvaTax: "Tax on Fund Investments",
+    innismvaServices: "Transactions and Folios",
+    innismvaRisk: "Fund Risk and Returns",
+    innismvaPerformance: "Benchmarks and Performance",
+    innismvaSelection: "Choosing a Scheme",
     ieHumPhysiology: "Oxygen, pressure and circulation",
     ieHumSenses: "Vision, hearing and balance",
     ieHumFitness: "Fitness, medication and fatigue",

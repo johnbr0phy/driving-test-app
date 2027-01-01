@@ -1,0 +1,321 @@
+{
+  "id": "innismva",
+  "stateCode": "INNISMVA",
+  "idBase": 3844600,
+  "slug": "/nism-series-v-a",
+  "landingPath": "/nism-series-v-a-practice-test",
+  "bankFile": "data/innismva-questions.json",
+  "sourcesDir": "tools/next100/innismva",
+  "name": "NISM Series V-A Mutual Fund Distributors Practice Test",
+  "shortName": "NISM Series V-A",
+  "examLabel": "NISM Series V-A exam",
+  "fullName": "NISM Series V-A Mutual Fund Distributors Certification Examination (English)",
+  "questionIdPrefix": "INNISMVA-",
+  "icon": "calculator",
+  "passPct": 50,
+  "testCount": 2,
+  "questionsPerTest": 100,
+  "blueprintComment": "English Series V-A, NISM circular of 4 August 2021, Annexure I p. 2, effective 20 September 2021. The current objectives retain 12 units. Each full mock uses the published percentages as counts out of 100, in unit order, 8/6/4/10/10/6/8/4/15/7/7/15. Checked 1 January 2027.",
+  "categories": [
+    {
+      "key": "innismvaInvesting",
+      "label": "Goals and Investment Risk",
+      "perTest": 8,
+      "segment": "INV"
+    },
+    {
+      "key": "innismvaFunds",
+      "label": "How Mutual Funds Work",
+      "perTest": 6,
+      "segment": "FUN"
+    },
+    {
+      "key": "innismvaStructure",
+      "label": "Fund Structure and Roles",
+      "perTest": 4,
+      "segment": "ORG"
+    },
+    {
+      "key": "innismvaRules",
+      "label": "Investor Protection and Conduct",
+      "perTest": 10,
+      "segment": "LAW"
+    },
+    {
+      "key": "innismvaDocuments",
+      "label": "Scheme Documents and Reports",
+      "perTest": 10,
+      "segment": "DOC"
+    },
+    {
+      "key": "innismvaDistribution",
+      "label": "Distribution and Commissions",
+      "perTest": 6,
+      "segment": "MFD"
+    },
+    {
+      "key": "innismvaPricing",
+      "label": "Valuation, NAV and Charges",
+      "perTest": 8,
+      "segment": "NAV"
+    },
+    {
+      "key": "innismvaTax",
+      "label": "Tax on Fund Investments",
+      "perTest": 4,
+      "segment": "TAX"
+    },
+    {
+      "key": "innismvaServices",
+      "label": "Transactions and Folios",
+      "perTest": 15,
+      "segment": "SRV"
+    },
+    {
+      "key": "innismvaRisk",
+      "label": "Fund Risk and Returns",
+      "perTest": 7,
+      "segment": "RSK"
+    },
+    {
+      "key": "innismvaPerformance",
+      "label": "Benchmarks and Performance",
+      "perTest": 7,
+      "segment": "BEN"
+    },
+    {
+      "key": "innismvaSelection",
+      "label": "Choosing a Scheme",
+      "perTest": 15,
+      "segment": "SEL"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Investing and Fund Structure",
+      "categories": [
+        "innismvaInvesting",
+        "innismvaFunds",
+        "innismvaStructure"
+      ]
+    },
+    {
+      "name": "Rules and Disclosures",
+      "categories": [
+        "innismvaRules",
+        "innismvaDocuments"
+      ]
+    },
+    {
+      "name": "Distribution, Pricing and Tax",
+      "categories": [
+        "innismvaDistribution",
+        "innismvaPricing",
+        "innismvaTax"
+      ]
+    },
+    {
+      "name": "Investor Services",
+      "categories": [
+        "innismvaServices"
+      ]
+    },
+    {
+      "name": "Risk and Performance",
+      "categories": [
+        "innismvaRisk",
+        "innismvaPerformance"
+      ]
+    },
+    {
+      "name": "Scheme Selection",
+      "categories": [
+        "innismvaSelection"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Series V-A progress and revisit missed questions",
+    "trainingSub": "Practise six topics, from choosing investments to handling a redemption. Questions you miss come back for another try.",
+    "testsHeading": "Full-length mocks · 100 questions each · 50% to pass",
+    "heroSubs": [
+      "Start with Investing and Fund Structure, then try the first full mock.",
+      "Practise one topic at a time.",
+      "Review missed questions before the next test.",
+      "Check your results for topics to revisit.",
+      "Return to any topic for another round."
+    ],
+    "sourceLine": "Independent practice on Indian mutual fund distribution using SEBI rules, AMFI guidance and Indian tax law. Tigertest has no affiliation with NISM."
+  },
+  "region": "IN",
+  "nonDriving": true,
+  "theme": {
+    "hue": 317,
+    "saturation": 100,
+    "lightness": 6,
+    "comment": "NISM Series V-A (India), dark plum"
+  },
+  "catalog": {
+    "blurb": "Practise for the NISM Series V-A Mutual Fund Distributors exam with two full-length mocks covering Indian fund rules, investor requests, NAV, tax and scheme selection.",
+    "org": "National Institute of Securities Markets (NISM), India",
+    "group": "Accounting, CPA and finance exams",
+    "aliases": "nism series v a va 5a 5 a v-a mutual fund distributors certification examination mfd amfi arn nism mutual funds distributor test india sebi mutual fund distribution english",
+    "searchCases": [
+      [
+        "nism series v a",
+        "IN"
+      ],
+      [
+        "mutual fund distributors",
+        "IN"
+      ],
+      [
+        "nism 5a",
+        "IN"
+      ]
+    ]
+  },
+  "facts": {
+    "answer": "The English NISM Series V-A exam tests the knowledge needed to distribute mutual funds in India. It has 100 multiple-choice questions in two hours. Each correct answer earns one mark. You need 50 marks to pass, with no deduction for a wrong answer.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "100 multiple choice"
+      },
+      {
+        "label": "Time",
+        "value": "2 hours"
+      },
+      {
+        "label": "Pass mark",
+        "value": "50 out of 100"
+      },
+      {
+        "label": "Negative marking",
+        "value": "None"
+      }
+    ],
+    "basedOn": "the NISM Series V-A English exam page and published unit weights, checked January 2027",
+    "source": {
+      "name": "NISM Series V-A exam information",
+      "url": "https://www.nism.ac.in/mutual-fund-distributors"
+    }
+  },
+  "landing": {
+    "title": "Free NISM Series V-A Practice Test 2027 - Mutual Fund Distributors",
+    "metaDescription": "Try NISM Series V-A in English. Practise NAV, investor services and scheme selection with 200 original questions, two full mocks and explanations. Start free.",
+    "description": "Prepare for the NISM Series V-A Mutual Fund Distributors exam in English. Work through requests from investors, compare scheme documents and calculate the cash due on redemption. Six topic sets and two 100-question mocks cover all 12 units. Each answer comes with an explanation.",
+    "keywords": "NISM Series V-A practice test, NISM 5A mock test, NISM VA mutual fund distributors exam India, AMFI MFD exam practice, mutual fund distribution English",
+    "currency": "INR",
+    "subtitle": "200 original questions for mutual fund distributors in India, with two full-length mocks in English. Free to start, no account needed.",
+    "featureList": [
+      "200 original questions in English",
+      "Two full-length mocks of 100 questions",
+      "Six shorter topic sets",
+      "All 12 units in the published proportions",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a topic such as investor services or scheme selection. Read the explanation after each answer and try missed questions again.",
+    "howTest": "Each of the two untimed mocks has 100 questions. Set aside two hours to practise at exam pace. A score of 50 meets the practice pass mark.",
+    "blueprintHeading": "How the 100 Questions Are Split",
+    "blueprintIntro": "Investor services and scheme selection together account for 30 marks. Each mock follows the unit weights published by NISM, so you also get practice with smaller topics such as tax and fund structure.",
+    "contentAreas": [
+      {
+        "name": "Goals and Investment Risk",
+        "weight": "8%"
+      },
+      {
+        "name": "How Mutual Funds Work",
+        "weight": "6%"
+      },
+      {
+        "name": "Fund Structure and Roles",
+        "weight": "4%"
+      },
+      {
+        "name": "Investor Protection and Conduct",
+        "weight": "10%"
+      },
+      {
+        "name": "Scheme Documents and Reports",
+        "weight": "10%"
+      },
+      {
+        "name": "Distribution and Commissions",
+        "weight": "6%"
+      },
+      {
+        "name": "Valuation, NAV and Charges",
+        "weight": "8%"
+      },
+      {
+        "name": "Tax on Fund Investments",
+        "weight": "4%"
+      },
+      {
+        "name": "Transactions and Folios",
+        "weight": "15%"
+      },
+      {
+        "name": "Fund Risk and Returns",
+        "weight": "7%"
+      },
+      {
+        "name": "Benchmarks and Performance",
+        "weight": "7%"
+      },
+      {
+        "name": "Choosing a Scheme",
+        "weight": "15%"
+      }
+    ],
+    "studyHeading": "How to Prepare for Series V-A",
+    "studyTips": [
+      {
+        "title": "Trace a purchase",
+        "body": "Write down when the order arrived and when the money became available. Check the fund type before choosing the applicable NAV."
+      },
+      {
+        "title": "Read the scheme mandate",
+        "body": "Pick out the asset class, minimum allocation and investment horizon. Compare those details with the risk the investor can accept."
+      },
+      {
+        "title": "Separate value from proceeds",
+        "body": "Calculate the value per unit first. On redemption, check whether an exit load changes how much the investor receives."
+      },
+      {
+        "title": "Compare like with like",
+        "body": "Use the same dates for both returns. Check whether the benchmark includes dividends before judging the gap between the scheme and the index."
+      }
+    ],
+    "faqHeading": "Questions About the NISM Series V-A Exam",
+    "faqs": [
+      {
+        "q": "Who takes the Series V-A exam?",
+        "a": "NISM offers it to people who sell or distribute mutual funds in India, including individual distributors and sales staff. Interested students and other individuals can also sit the exam."
+      },
+      {
+        "q": "How many marks do I need to pass?",
+        "a": "You need 50 of the 100 marks. Each right answer earns one mark, and a wrong answer costs no marks."
+      },
+      {
+        "q": "How much time do I have?",
+        "a": "NISM allows two hours for 100 multiple-choice questions. That works out to 72 seconds per question on average. Both practice mocks are untimed."
+      },
+      {
+        "q": "Which topics carry the most marks?",
+        "a": "Investor services and scheme selection each carry 15%. Practise handling transactions and matching schemes to client needs as well as calculating returns."
+      },
+      {
+        "q": "Are these official NISM questions?",
+        "a": "No. Tigertest writes independent questions using Indian financial rules and investor guidance. NISM does not endorse or provide these practice tests."
+      },
+      {
+        "q": "Can I start for free?",
+        "a": "Yes. You can start without an account, and the first full mock is free. Premium opens the remaining locked steps, including the second mock."
+      }
+    ],
+    "ctaHeading": "Try a Series V-A Question",
+    "ctaText": "Start for free with a topic set or the first full-length mock. No account needed."
+  }
+}

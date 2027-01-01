@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  innismva: {
+    answer:
+      "The English NISM Series V-A exam tests the knowledge needed to distribute mutual funds in India. It has 100 multiple-choice questions in two hours. Each correct answer earns one mark. You need 50 marks to pass, with no deduction for a wrong answer.",
+    rows: [
+      { label: "Questions", value: "100 multiple choice" },
+      { label: "Time", value: "2 hours" },
+      { label: "Pass mark", value: "50 out of 100" },
+      { label: "Negative marking", value: "None" },
+    ],
+    basedOn: "the NISM Series V-A English exam page and published unit weights, checked January 2027",
+    source: { name: "NISM Series V-A exam information", url: "https://www.nism.ac.in/mutual-fund-distributors" },
+  },
   iepplhum: {
     answer:
       "The Irish Aviation Authority gives you 30 minutes for 20 questions on Human Performance and Limitations. You need at least 75% of the marks. On a Tigertest paper that means 15 correct answers.",

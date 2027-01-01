@@ -12966,6 +12966,20 @@
     --brand-gradient-to: 347 40% 96%;
   }
 
+  /* Goryeo celadon */
+  [data-theme="krhist"] {
+    --brand: 166 67% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 166 40% 96%;
+    --brand-hover: 166 67% 5%;
+    --brand-dark: 166 67% 5%;
+    --brand-darker: 166 62% 4%;
+    --brand-muted: 166 30% 68%;
+    --brand-border: 166 30% 80%;
+    --brand-border-light: 166 25% 90%;
+    --brand-gradient-to: 156 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -13012,6 +13026,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="krhist"] {
+    --brand: 166 67% 31%;
+    --brand-hover: 166 67% 23%;
+    --brand-light: 166 40% 13%;
+    --brand-gradient-to: 156 40% 11%;
+    --brand-border-light: 166 25% 24%;
+    --brand-border: 166 30% 34%;
+    --brand-muted: 166 30% 45%;
+    --brand-dark: 166 67% 65%;
+    --brand-darker: 166 62% 78%;
   }
 
   .dark [data-theme="iepplops"] {

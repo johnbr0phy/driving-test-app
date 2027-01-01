@@ -183,6 +183,13 @@ export const en = {
 
   // Question categories (human-friendly display names)
   categories: {
+    krhAnc: "Prehistory and ancient states",
+    krhGor: "Goryeo",
+    krhEar: "Early Joseon",
+    krhLat: "Late Joseon",
+    krhOpn: "Opening of ports and defence of sovereignty",
+    krhInd: "Colonial period and independence movement",
+    krhRep: "After liberation",
     iePopOps: "Operating rules and noise",
     iePopRunway: "Runway safety and surface conditions",
     iePopFire: "Fire, smoke and evacuation",

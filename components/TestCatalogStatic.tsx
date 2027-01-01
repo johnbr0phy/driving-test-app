@@ -2,6 +2,7 @@ import Link from "next/link";
 import { groupAnchor, landingIn, searchTestGroups } from "@/lib/testCatalog";
 import { catalogName } from "@/components/home/catalogLabels";
 import { groupTitlesHU } from "@/components/home/copy/hu";
+import { groupTitlesKO } from "@/components/home/copy/ko";
 import { groupTitlesBR } from "@/components/home/copy/ptBR";
 import { CountryPills } from "@/components/CountryPills";
 import { Region, orderGroupsForRegion, regionOfTest } from "@/lib/region";
@@ -30,7 +31,7 @@ export function TestCatalogStatic({
   popularity?: Record<string, number>;
 }) {
   const brazilian = region === "BR" && lang === "pt";
-  const headings = lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
+  const headings = lang === "ko" ? groupTitlesKO : lang === "hu" ? groupTitlesHU : brazilian ? groupTitlesBR : undefined;
   const local = (t: { id: string }) => regionOfTest(t.id) === region || regionOfTest(t.id) === "GLOBAL";
   const groups = orderGroupsForRegion(
     searchTestGroups("")

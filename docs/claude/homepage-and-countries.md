@@ -14,3 +14,9 @@ Search and its analytics group "TOEFL Reading Prc" with "TOEFL Reading practice"
 - **School names find the HSPT** (Dec 2026, after "bishop gorman" showed up in Build these): `schoolHits()` in `lib/testSearch.ts` matches a typed high school name against `HSPT_SCHOOLS` (`lib/hsptSchools.ts`, built by `python3 -I tools/hspt-schools/build.py` from `tools/hspt-schools/schools.json`, where every school has an official school, diocese or STS page saying it uses the HSPT). Every distinctive word of the name must be typed (the last may be half typed; `high`, `school`, `catholic`, `prep`, `academy`, and titles like `bishop` or `archbishop`, are optional) and every other word must be in the name, city or state. Up to three rows, "HSPT for <school>" with city and state, all opening the HSPT dashboard. They lead when the name has two distinctive words or the query says it means a school ("high", "catholic", a city); a one-word name ("central") goes after the tests. No per-school landing pages: the test is the same everywhere, and hundreds of name-swapped pages would be doorway pages. Schools that use TACHS, the ISEE, the SSAT or their own test are not listed. Tests: `tests/test-search-schools.test.cjs`.
 
 The catalog flags use the interactive languages, including exam-only languages on the NYC Food Protection dashboard. The landing page stays at its existing address.
+
+South Korea uses `/kr` (KR, ko-KR) and the existing Korean language choice.
+The homepage points to international qualifications available in Korean.
+The `/ko/` language prefix also includes US state tests. Those retain their
+original jurisdictions and must not be listed as Korean driving exams.
+Japan's `/jp` homepage covers both domestic qualifications, IT Passport and G検定.

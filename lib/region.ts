@@ -9,7 +9,7 @@
 
 import type { Language } from "@/i18n";
 
-export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "JP" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "MX" | "BR";
+export type Region = "US" | "CA" | "UK" | "IE" | "AU" | "NZ" | "IN" | "PH" | "MY" | "SG" | "HK" | "AE" | "ZA" | "NG" | "KE" | "PK" | "SA" | "ES" | "PT" | "RO" | "SE" | "GR" | "DK" | "KR" | "JP" | "NO" | "HU" | "BE" | "FI" | "MT" | "DE" | "IT" | "FR" | "CH" | "PL" | "NL" | "AT" | "MX" | "BR";
 
 /**
  * Every country with its own homepage. `lang` is the language its homepage is
@@ -42,6 +42,7 @@ export const REGIONS: { code: Region; name: string; short: string; inName: strin
   { code: "RO", name: "Romania", short: "RO", inName: "Romania", lang: "ro", locale: "ro-RO" },
   { code: "SE", name: "Sweden", short: "SE", inName: "Sweden", lang: "sv", locale: "sv-SE" },
   { code: "GR", name: "Greece", short: "GR", inName: "Greece", lang: "el", locale: "el-GR" },
+  { code: "KR", name: "South Korea", short: "KR", inName: "South Korea", lang: "ko", locale: "ko-KR" },
   { code: "JP", name: "Japan", short: "JP", inName: "Japan", lang: "ja", locale: "ja-JP" },
   { code: "NO", name: "Norway", short: "NO", inName: "Norway", lang: "nb", locale: "nb-NO" },
   { code: "DK", name: "Denmark", short: "DK", inName: "Denmark", lang: "da", locale: "da-DK" },
@@ -95,6 +96,7 @@ export function regionFromCountry(cc: string | null | undefined): Region | null 
     case "RO": return "RO";
     case "SE": return "SE";
     case "GR": return "GR";
+    case "KR": return "KR";
     case "JP": return "JP";
     case "NO": return "NO";
     case "DK": return "DK";
@@ -138,6 +140,7 @@ export function regionInfo(r: Region) {
 export type TestRegion = Region | "GLOBAL";
 
 const TEST_REGIONS: Record<string, TestRegion> = {
+  krhist: "KR",
   iepplops: "IE",
   innismva: "IN",
   iepplhum: "IE",
@@ -540,6 +543,7 @@ const TEST_REGIONS: Record<string, TestRegion> = {
 
 /** A country's tests that are not driving tests: shown beside the worldwide ones, not in the driving grid. */
 export const NON_DRIVING_TESTS = new Set([
+  "krhist",
   "iepplops",
   "innismva",
   "iepplhum",
@@ -1155,6 +1159,14 @@ export const REGION_HOME: Record<Exclude<Region, "US">, {
     testsSub: "Τεστ ΚΟΚ για δίπλωμα κατηγορίας Β: 200 ερωτήσεις με βάση τον Κώδικα Οδικής Κυκλοφορίας, σε km/h, για κυκλοφορία στα δεξιά, έξι τεστ των 30 ερωτήσεων, επιτυχία με 29, στα ελληνικά ή στα αγγλικά. Επίσης, η θεωρητική εξέταση για δίπλωμα μηχανής (Α1, Α2 και Α), στα αγγλικά, και οι εξετάσεις ΠΕΓΠ για την πολιτογράφηση και η πιστοποίηση προσωπικού ιδιωτικής ασφάλειας, στα ελληνικά.",
   },
   // In Danish (REGIONS[].lang), machine-written, pending native review.
+  KR: {
+    title: "한능검 기본 모의고사와 자격증 연습 문제 | Tigertest",
+    description: "한국사능력검정시험 기본 모의고사 4회와 시대별 연습 문제를 풀어 보세요. 국제 자격증 시험도 한국어로 연습할 수 있습니다.",
+    lead: "한국사능력검정시험 기본 200문항을 시대별로 연습하거나 50문항씩 모의고사로 풀어 보세요.",
+    cta: { label: "한능검 기본 연습하기", href: "/kr/hanneunggeom-gibon" },
+    testsTitle: "한국사와 국제 자격증",
+    testsSub: "한능검 기본과 AWS, Microsoft Azure, PMP 등의 시험을 한국어로 준비하세요.",
+  },
   JP: {
     title: "ITパスポート試験の練習問題 | Tigertest",
     description: "ITパスポート試験に向けて、ストラテジ系、マネジメント系、テクノロジ系の問題を日本語で練習できます。全問に解説があり、アカウントなしで無料で始められます。",

@@ -133,7 +133,7 @@ export const el: HomeCopy = {
 
 /** Every country's name in Greek, for the country pills and "Practice tests for <country>". */
 export const countryNames: Record<string, string> = {
-  JP: "Ιαπωνία",
+  KR: "Νότια Κορέα", JP: "Ιαπωνία",
   NO: "Νορβηγία",
   US: "Ηνωμένες Πολιτείες", CA: "Καναδάς", UK: "Ηνωμένο Βασίλειο", IE: "Ιρλανδία", AU: "Αυστραλία", NZ: "Νέα Ζηλανδία", IN: "Ινδία",
   PH: "Φιλιππίνες", MY: "Μαλαισία", SG: "Σιγκαπούρη", HK: "Χονγκ Κονγκ", AE: "Ηνωμένα Αραβικά Εμιράτα", ZA: "Νότια Αφρική",

@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  krhist: {
+    answer:
+      "The Basic Korean History Proficiency Test has 50 four-choice questions in 70 minutes. Questions carry 1 to 3 points. Levels 4, 5 and 6 start at 80, 70 and 60 points respectively out of 100.",
+    rows: [
+      { label: "Exam body", value: "National Institute of Korean History" },
+      { label: "Format", value: "50 questions with four options each" },
+      { label: "Time", value: "70 minutes" },
+      { label: "Practice result", value: "Raw accuracy only, without official point weights" },
+    ],
+    basedOn: "NIKH Basic examination and candidate guides, checked January 2027",
+    source: { name: "National Institute of Korean History", url: "https://www.historyexam.go.kr/" },
+  },
   iepplops: {
     answer:
       "The Irish Aviation Authority allows 30 minutes for 20 PPL(A) Operational Procedures questions. The pass mark is 75%. Aim for 15 correct answers on each Tigertest paper.",

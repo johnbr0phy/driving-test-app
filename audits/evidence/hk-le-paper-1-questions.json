@@ -5084,11 +5084,18 @@
       "author": "evidence-collector-hklesfi1-rework",
       "citations": [
         {
-          "claim": "Debentures are debt securities, whether or not secured.",
+          "claim": "Debentures are debt securities of the company.",
           "url": "https://www.legco.gov.hk/yr11-12/english/ord/ord028-12-e.pdf",
           "edition": "Companies Ordinance, Ord. No. 28 of 2012, as enacted",
           "locator": "Section 2(1), definition of debenture",
-          "quote": "includes debenture stock, bonds and any other debt securities of the company, whether or not constituting a charge on the assets of the company"
+          "quote": "bonds and any other debt securities of the company"
+        },
+        {
+          "claim": "They may or may not be secured by a charge.",
+          "url": "https://www.legco.gov.hk/yr11-12/english/ord/ord028-12-e.pdf",
+          "edition": "Companies Ordinance, Ord. No. 28 of 2012, as enacted",
+          "locator": "Section 2(1), definition of debenture",
+          "quote": "whether or not constituting a charge on the assets of the"
         },
         {
           "claim": "A person becomes a member by agreeing to it and being entered in the register of members.",
@@ -5101,14 +5108,14 @@
       "calculations": [],
       "review": {
         "reviewer": "second-reader-hklesfi1-a",
-        "reason": "Section 2(1) defines debentures to include bonds and other debt securities of the company, whether or not secured, so the holder is owed money and is a creditor. Section 112 makes a person a member by agreement and entry in the register of members, which buying debt does not do. The holder guarantees nothing and holds nothing on trust for the company.",
+        "reason": "The section 2(1) definition includes bonds and any other debt securities of the company, so a debenture holder is owed money by the company and is its creditor. The second quote continues the same sentence and supports the explanation's point that a charge on the assets may or may not exist. Section 112(3) makes a person a member by agreement and entry in the register of members, which buying debt does not do. The holder guarantees nothing and holds nothing on trust for the company. The 2018 and 2025 amending ordinances I checked do not amend this definition.",
         "math": "none",
         "official": true,
         "question": true,
         "answer": true,
         "alternatives": true,
         "explanation": true,
-        "revision": "eaa5b69aa94b629fe841914d69f3548c68fb0e3970814d686d053f958179ed0e"
+        "revision": "e55fd0ce03b08ad7bf0a65257942382298be89343cf65e6092b1eb55cf921209"
       },
       "verified_on": "2027-01-01",
       "documents": {

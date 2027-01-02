@@ -6,11 +6,11 @@ Q = [
      'The traffic controller checks the proposed location on site before establishing the station. The designer’s choice of '
      'location on the traffic guidance scheme still needs this check.',
      'F964 TCASAP 5.8 and 5.8.3, pp. 18–19'),
-    ('Where is the primary PREPARE TO STOP setback measured from on a Queensland through road?',
-     'Predicted queue tail',
-     ['First stationary vehicle', 'Traffic control station', 'Start of the lane taper'],
-     'Use the predicted end of the queue for the primary sign. The controller’s position is the reference point for a '
-     'separate additional sign where required.',
+    ('On a Queensland through road, which point determines the minimum distance for the primary PREPARE TO STOP sign?',
+     'The predicted back of the queue',
+     ['The first vehicle stopped by the controller', 'The traffic controller’s position', 'The start of the lane taper'],
+     'The primary warning must allow for the predicted back of the queue. Measure from that point even before any vehicles '
+     'have stopped. The controller and the taper are different reference points.',
      'F211 TCASAP 5.8.4 and Q3 4.8 step 5'),
     ('A permanent sign conflicts with a Queensland lane closure that continues through breaks. When should you remove its '
      'authorised cover?',
@@ -56,18 +56,20 @@ Q = [
      'Keep the areas in front of and behind the station clear. Also keep the entire escape route clear, whichever way it '
      'runs.',
      'F821 TCASAP 5.8.3 p. 19'),
-    ('Queensland crews remove rumble strips and signs as the higher limit returns. Which roadwork limit did the strips '
-     'require?',
+    ('What roadwork speed limit must Queensland crews maintain when using temporary rumble strips for queue protection?',
      '60 km/h',
      ['40 km/h', '50 km/h', '80 km/h'],
-     'Rumble strips for queue protection require a 60 km/h roadwork limit. When the higher limit returns, the strips and all '
-     'associated signs must come off site. After relief, collect your assigned warnings ahead of and beside the strips.',
+     'Temporary rumble strips for queue protection require a 60 km/h roadwork limit. When the higher limit returns, crews '
+     'must remove the strips and all associated signs. After relief, collect your assigned signs ahead of and beside the '
+     'strips.',
      'F1022 TMR5 ch. 1, 1.4.4–1.4.5 and 2.1, TCASAP 5.8 and 5.11'),
-    ('At a new Queensland station, when must you verify sign setup and portable signal operation at shift start?',
-     'Once the station position is established',
-     ['Once the pre-start briefing ends', 'Once a possible location is identified', 'Once the radio check is complete'],
-     'Once the position is established, check that the required signs and devices are visible and correctly set up. Confirm '
-     'that the portable signal works properly even if it was tested earlier.',
+    ('At shift start, which setup step triggers Queensland’s required check of sign placement and portable signal operation?',
+     'Establishing the traffic control station’s position',
+     ['Completing the crew’s pre-start briefing',
+      'Identifying a possible station location',
+      'Completing the initial radio check'],
+     'Once the station position is established, check that the required signs are visible and correctly placed and the '
+     'portable signal works properly. Scouting a possible location is too early for this check.',
      'F969 TCASAP 5.8.3 pp. 19–20 and QGTTM7 2.7.3 p. 7'),
     ('Which sign may replace a temporary hazard marker at the start of a Queensland station’s centreline cone row?',
      'KEEP LEFT',

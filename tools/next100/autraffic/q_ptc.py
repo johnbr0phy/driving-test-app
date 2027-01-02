@@ -45,12 +45,11 @@ Q = [
      'The Type 2 manual operation rule names the configured minimum green and all-red times. The operator controls the '
      'sequence and green duration within those limits. Separate rules govern yellow time.',
      'F851 TMR5 ch. 5, 2.5.3.3, p. 74'),
-    ('Both lanes briefly reopen at Queensland works. Combined signals, raised booms and signs stay visible. Which display '
-     'does Guide Part 7 require?',
+    ('Both lanes reopen briefly. With booms raised and signs still visible, what must the portable signals display?',
      'Steady green',
-     ['Flashing yellow', 'Steady yellow', 'Unlit lanterns'],
-     'During this short pause with both lanes open, Part 7 allows the signs and devices to stay in view with signals green '
-     'and booms raised. This exception does not cover shutdown or active single-lane shuttle control.',
+     ['Flashing yellow', 'Steady yellow', 'No lights'],
+     'Queensland Guide Part 7 allows the equipment and signs to stay in place during a short break in traffic control. The '
+     'booms must be raised and the signals must show green.',
      'F309 QGTTM7 2.7.3, pp. 7-8'),
     ('What symbol arrangement does Queensland specify to warn drivers of a combined portable signal and boom barrier?',
      'Signals Ahead symbol alone',
@@ -64,18 +63,17 @@ Q = [
      'TMR recommends a position where you can identify the last vehicle being let through before you select STOP. Checking '
      'later that it has cleared the works is a separate step.',
      'F311 TCASAP 5.4, p. 15'),
-    ('How close must a supervisor stay when a Queensland trainee operates a portable device in live traffic?',
-     'Close enough to intervene',
-     ['Within three metres of the trainee', 'Within sight of the signal face', 'Within radio range of the trainee'],
+    ('A Queensland trainee operates a portable device in live traffic. Where must the supervisor be?',
+     'Nearby and able to intervene',
+     ['Nearby and within three metres', 'At the device facing approaching traffic', 'At the station monitoring radio calls'],
      'The supervisor must be nearby and able to intervene. The three-metre limit applies to training with a STOP/SLOW bat. '
      'The portable device rule gives no fixed distance.',
      'F312 TCASAP 2.10, p. 9'),
-    ('A raised boom sits behind a Queensland portable signal. Which point determines the STOP HERE ON RED SIGNAL sign’s '
-     'position?',
+    ('A boom stands downstream of a portable signal. Which point sets the position of STOP HERE ON RED SIGNAL?',
      'The portable signal',
-     ['The raised boom', 'The midpoint between them', 'The start of the taper'],
-     'Measure upstream from the portable signal. In this combined layout the boom sits slightly farther along the road, so '
-     'measuring from it would put the sign too close to the signal.',
+     ['The raised boom', 'The midpoint between the devices', 'The start of the taper'],
+     'Place the STOP HERE ON RED SIGNAL sign 6 m upstream of the portable signal. The signal is the primary device. '
+     'Measuring from the boom would put the sign too close to the signal.',
      'F302 Q3 4.8 step 2, p. 20 and 5.10.4, p. 74'),
     ('Limited range means two Queensland Type 1 signals operate unpaired. Which controllers need radios when they can see '
      'each other?',

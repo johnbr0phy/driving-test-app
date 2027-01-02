@@ -163,7 +163,7 @@ Q = [
      'Controllers release one approach at a time. Even apparently compatible left turns from separate approaches belong to '
      'different releases under this manual method.',
      'F517 TCASAP 5.17, p. 32'),
-    ('Manual portable signals cover every approach at a Queensland junction. Which staffing arrangement does TMR describe '
+    ('A junction uses independent manual signals on every approach. What staffing and remote arrangement does TMR describe '
      'per approach?',
      'One controller with one remote',
      ['One controller with two remotes', 'Two controllers sharing one remote', 'Two controllers with two remotes'],

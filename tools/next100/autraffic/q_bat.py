@@ -44,11 +44,11 @@ Q = [
      'Move the free arm up and down to ask for a further reduction in speed. Shoulder level is the upper limit, so a lift to '
      'eye height goes too far.',
      'F414 TCASAP 5.13 and 5.15, pp. 27 and 30'),
-    ('On a two-lane, two-way road, what comes immediately before your second work area check during a bat release?',
-     'Return to the roadside clear of traffic',
-     ['Check the last opposing vehicle has passed', 'Confirm the other controller shows STOP', 'Turn the bat to SLOW'],
-     'After checking the opposing STOP, last vehicle and work area, move clear at the roadside. Recheck behind you from '
-     'there before turning side-on and displaying SLOW.',
+    ('On a two-lane, two-way road, where should you stand for the final work area check before releasing traffic?',
+     'Back at the roadside',
+     ['Ahead of the first car', 'Beside the first car', 'Beside the centreline'],
+     'After confirming the opposing STOP, last vehicle and clear work area, move clear at the roadside. Recheck behind you '
+     'and check with the other controller before turning side-on, showing SLOW and signalling TO GO.',
      'F412 TCASAP 5.11 and 5.13, pp. 24 and 27'),
     ('On a Queensland two-lane, two-way road, how do you release a stopped queue from the roadside with SLOW?',
      'Stand side-on and signal TO GO',
@@ -80,11 +80,14 @@ Q = [
      'Normally use the hand nearest the traffic lane. A site-specific risk assessment can specify a different hand. A '
      'briefing can relay that decision.',
      'F402 TCASAP 5.5 and 5.12, pp. 16 and 26'),
-    ('Shuttle signals fail. A bat holds opposing traffic. How may you introduce bat control on the safe, flowing approach?',
-     'Allow flow and take over promptly',
-     ['Allow flow and await a lull', 'Require a halt and take over promptly', 'Require a halt and await a lull'],
-     'With opposing traffic stopped, vehicles may continue along the open lane if safe. Establish bat control on this '
-     'approach as soon as possible after securing the other end.',
+    ('Shuttle signals fail. Westbound traffic is held by bat. Must eastbound traffic stop solely for the change to bat '
+     'control?',
+     'No, it may continue if safe',
+     ['Yes, until both controllers display STOP',
+      'Yes, until both signal units are covered',
+      'No, but only behind a pilot vehicle'],
+     'TMR allows eastbound traffic to continue if safe while westbound traffic is held. The eastbound controller should take '
+     'over promptly. Normal bat directions then apply.',
      'F837 TMR5 ch. 5, 1.2 step 4, p. 68'),
     ('At Queensland static works, where on the left shoulder should you stand relative to the start of a cone taper?',
      '6 m before the start',

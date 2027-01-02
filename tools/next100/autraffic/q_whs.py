@@ -29,11 +29,11 @@ Q = [
      'Fatigue planning includes travel to and from the worksite. The time travelling to work counts even though someone else '
      'drives.',
      'F025 TCASAP 2.8'),
-    ('After handover you rest for 20 minutes. Which requirement does that meet under TMR’s procedure alone?',
-     'Traffic control relief only',
+    ('You rest for 20 minutes after handover. Which break does TMR’s two-hour rule cover?',
+     'Relief from traffic control only',
      ['A meal break only', 'Both relief and a meal break', 'Neither relief nor a meal break'],
-     'Twenty minutes of rest after handing over meets the minimum relief requirement. Longer rest and meal breaks depend on '
-     'the applicable industrial and work health and safety arrangements.',
+     'The 20-minute rest meets the 15-minute minimum for relief from traffic control. Meal breaks are governed separately by '
+     'applicable awards, industrial agreements and workplace safety laws.',
      'F801 TCASAP 2.9 pp. 8–9'),
     ('After handing over traffic control, which stocktake duty does Queensland exclude from a relief break?',
      'Counting stock standing at one rack',
@@ -114,9 +114,9 @@ Q = [
      'For live bat practice, the supervising controller must stand within three metres. Standing closer is permitted, but '
      'two metres is not the maximum.',
      'F011 TCASAP 2.10 and QGTTM7 2.2.4'),
-    ('Which supervisory duty does TMR specifically list under its clothing rules for Queensland roadworks?',
-     'Supervising a controller in training',
-     ['Supervising a crew installing signs', 'Supervising a crew checking radios', 'Supervising a team marking lanes'],
+    ('Which duty does TMR specifically name under its clothing rule for supervisors at Queensland roadworks?',
+     'While supervising a trainee controller',
+     ['While supervising a sign installer', 'While supervising a radio technician', 'While supervising a line marker'],
      'TMR specifically names supervision of a traffic controller in training. The supervisor must wear the specified '
      'garments even when the trainee handles the bat. Other named duties include bat work and PTCD operation.',
      'F014 TCASAP 4.1 and QGTTM7 2.5.1'),
@@ -196,12 +196,12 @@ Q = [
      'The worker can ask the regulator directly for an inspector to help resolve a stoppage dispute. The business and the '
      'health and safety representative may also ask independently. The regulator decides whether to appoint an inspector.',
      'F1025 Queensland WHS Act 2011 ss83–84 and 89, TCASAP 2.7'),
-    ('You present your Queensland accreditation card for inspection. Whom may an authorised officer require to certify the '
-     'officer’s copy?',
+    ('An authorised officer copies your Queensland accreditation card. Who can the officer require to certify it as a true '
+     'copy?',
      'The cardholder',
-     ['The issuing clerk', 'The employer’s delegate', 'A justice of the peace'],
-     'The authorised officer can require the person responsible for keeping the card to certify the copy as true. As the '
-     'cardholder, you must comply unless you have a reasonable excuse.',
+     ['The issuing clerk', 'The employer’s representative', 'A justice of the peace'],
+     'The officer can require the person responsible for keeping the card to certify the copy. As the cardholder, you must '
+     'comply unless you have a reasonable excuse.',
      'F1026 Queensland Transport Operations (Road Use Management) Act 1995 s49(1)–(5), accreditation regulation s11 note and '
      'TCASAP 2.2'),
     ('After handover, Alex radios stop orders and Jo files yesterday’s release logs. Both sit. Whose task can count towards '

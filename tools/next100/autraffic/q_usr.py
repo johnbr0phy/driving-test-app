@@ -11,12 +11,11 @@ Q = [
      'For pedestrian access, direct communication or hand signals can be sufficient. A boom can be useful without being '
      'required. Directing vehicles is a separate task.',
      'F702 QGTTM7 2.4.2, pp. 2-3'),
-    ('A worksite detour sends pedestrians across a road without crossing facilities. Whom may the assigned controller direct '
-     'there?',
-     'Pedestrians and drivers',
+    ('You control traffic where a pedestrian detour crosses a road without crossing facilities. Who may you direct?',
+     'Both pedestrians and drivers',
      ['Pedestrians only', 'Drivers only', 'Neither group'],
-     'The controller may stop vehicles and guide pedestrians across at the assigned point. Keep the bat facing drivers at '
-     'STOP and use hand signals to direct pedestrians when it is safe to cross.',
+     'You may stop vehicles and direct pedestrians across at this assigned point. Keep the bat showing STOP to drivers and '
+     'use hand signals to guide pedestrians when it is safe to cross.',
      'F703 QGTTM7 2.4.2, p. 3'),
     ('Which festival traffic restriction fits the event example in Queensland’s approved procedure for accredited traffic '
      'controllers?',
@@ -25,12 +24,11 @@ Q = [
      'The event example covers a full or partial road closure. A restriction on turns, speed or vehicle types alone does not '
      'establish that the road must close.',
      'F717 TCASAP 1, p. 1'),
-    ('Usual path widths are impracticable at Queensland static works. When may an assigned escort replace a pedestrian path?',
+    ('At static works, which finding meets Queensland’s threshold for replacing a pedestrian path with a safe escort?',
      'No safe temporary path is available',
-     ['No safe same-side path is available', 'No safe off-road path is available', 'No safe direct path is available'],
-     'An escort can replace a path only when no safe temporary path is available and a controller can guide pedestrians '
-     'safely. A footpath across the road may still work if there are suitable crossing facilities. Other pedestrian control '
-     'duties remain separate.',
+     ['No safe direct crossing is available', 'A safe detour requires two crossings', 'A safe path requires extra barriers'],
+     'If the usual path widths are impracticable, consider alternative routes first. A controller may guide pedestrians '
+     'around the works only if no safe temporary path is available and the escort can be done safely.',
      'F881 Q3 4.10.1, p. 35 and TCASAP 5.19, p. 33'),
     ('Vehicle queues clear at Queensland manual portable signals. Which pedestrian measure does TMR list for each approach?',
      'Time spent waiting',
@@ -131,12 +129,11 @@ Q = [
      'A vehicle parked behind the signal can put flashing lights in the background. This can make the signal hard for '
      'approaching drivers to distinguish. Check the view from the approach.',
      'F725 TCASAP 5.3, pp. 14-15'),
-    ('During routine checks at Queensland static works, which factor does the guide specify for aligning manual portable '
-     'signal displays?',
+    ('What does Queensland Guide Part 3 tell you to check portable signal alignment against at static works?',
      'The speed zone',
-     ['The road category', 'The approach width', 'The number of lanes'],
-     'Part 3 requires regular checks that the signal displays face the right way for the speed zone. The controller '
-     'monitoring the signals with a two-way radio checks this both day and night.',
+     ['The road category', 'The traffic volume', 'The signal cycle'],
+     'Part 3 requires regular checks that the signal displays are aimed correctly for the speed zone. Check the signal '
+     'timing separately.',
      'F998 Q3 5.10.1 items 8(e), 17(b), pp. 69-70'),
     ('At night the portable signals are lit. Which separate location does Queensland require you to illuminate as well?',
      'The remote operator’s position',

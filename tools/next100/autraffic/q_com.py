@@ -11,12 +11,11 @@ Q = [
      "Use the standard phrases agreed at the pre-start meeting. Previous training or a familiar crew's wording may differ "
      'from what the site has agreed.',
      'F602 TCASAP 5.7 and 5.8.1'),
-    ('In Queensland’s bat shuttle release sequence, which action immediately precedes any required follow-up contact with '
-     'the other controller?',
-     'Show SLOW and signal TO GO',
-     ['Confirm the far end shows STOP', 'Recheck the lane behind you', 'Step clear of approaching traffic'],
-     'Check the opposing STOP, last vehicle and work area. Move clear, recheck behind and confirm with the other controller '
-     'before releasing traffic. Show SLOW and signal TO GO, then make further contact if needed.',
+    ('When does TMR list any further call to the opposite controller in its bat release sequence?',
+     'Just after signalling TO GO',
+     ['Just before signalling TO GO', 'Just before moving to the roadside', 'Just after moving to the roadside'],
+     'Check the opposing STOP, the last vehicle and the work area. Move clear, recheck behind you and confirm with the other '
+     'controller. Show SLOW and signal TO GO, then make any necessary follow-up call.',
      'F984 TCASAP 5.7, 5.11 and 5.13'),
     ("Whose standards does Queensland's traffic controller procedure specifically cite for two-way radio use?",
      'ACMA',
@@ -143,18 +142,17 @@ Q = [
      'TMR specifically lists abuse, insults or threats directed at a traffic controller. An incident can occur without any '
      'collision or injury.',
      'F612 TCASAP 6.1'),
-    ('A truck nearly hits a worker. Which detail does TMR particularly emphasise for a near-miss report?',
-     'Injuries the truck could have caused',
-     ['Time the worker had to react', 'Distance the truck took to stop', 'Speed the truck reached before braking'],
-     'Describe what harm could have resulted from the near miss. Speed and stopping distance can help explain events but do '
-     'not describe the potential injuries.',
+    ('Which detail does Queensland TMR particularly emphasise in a near-miss report?',
+     'Potential harm from the incident',
+     ['Likelihood of a similar incident', 'Safeguards in place during the incident', 'Injuries from similar past incidents'],
+     'Describe the potential damage from this incident. For example, a truck passing too close could have injured a worker. '
+     'Prior injuries, safeguards and recurrence estimates answer different questions.',
      'F613 TCASAP 6.1 and QGTTM6 7.11'),
-    ('An inspector interviews one controller about a workplace incident. Whose consent lets the controller’s safety '
-     'representative attend?',
-     'The interviewed worker’s',
-     ['The site supervisor’s', 'The employer’s delegate’s', 'The investigating officer’s'],
-     'For an individual safety interview, the worker can consent to attendance by the health and safety representative for '
-     'their work group. Other interview arrangements may have separate rules.',
+    ('Who can consent to a worker’s safety representative attending an individual incident interview with an inspector?',
+     'The worker being interviewed',
+     ['The site supervisor', 'The employer’s delegate', 'The investigating inspector'],
+     'The worker decides whether their work group’s health and safety representative may attend this individual interview. A '
+     'supervisor, employer or inspector cannot give that consent for them.',
      'F987 Queensland WHS Act 2011 ss68(2)(c), 69(1), 70(1)(d)'),
     ('No police attention is needed after a near miss. By when should a Queensland controller report the details?',
      'Before the shift ends',

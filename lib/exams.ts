@@ -35025,7 +35025,7 @@ const autraffic: ExamConfig = {
   shortName: "Traffic Controller (QLD)",
   examLabel: "Queensland traffic controller written assessment",
   fullName: "Queensland Traffic Controller Training Program for new entrants",
-  questionIdPrefix: "AUTC-",
+  questionIdPrefix: "QLDTC-",
   icon: "hardhat",
   testCount: 4,
   questionsPerTest: 50,

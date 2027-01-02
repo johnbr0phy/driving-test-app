@@ -20,7 +20,7 @@ const title = "Free PL-900 Practice Test 2027: Power Platform Fundamentals";
 const metaDescription =
   "Free PL-900 practice tests: 198 original questions on Dataverse, environments and governance, Power Apps, Power Automate and Copilot Studio agents, all explained.";
 const description =
-  "Free Microsoft Power Platform Fundamentals (PL-900) practice tests with 198 original questions weighted to the Microsoft Learn study guide (skills measured as of July 24, 2026): the business value of Power Platform; Microsoft Dataverse, environments, security, data policies, monitoring and pipelines; canvas, model-driven and code apps, Plans, building apps with Copilot and the vibe experience; cloud and desktop flows, approvals and building flows with Copilot; and building and managing agents in Microsoft Copilot Studio.";
+  "Free Microsoft Power Platform Fundamentals (PL-900) practice tests with 198 original questions weighted to the Microsoft Learn study guide (skills measured as of December 18, 2026): the business value of Power Platform; Microsoft Dataverse, environments, security, data policies, monitoring and pipelines; canvas, model-driven and code apps, Plans, building apps with Copilot and the vibe experience; cloud and desktop flows, approvals and building flows with Copilot; and building and managing agents in Microsoft Copilot Studio.";
 
 export const metadata: Metadata = {
   title,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What changed on the PL-900 exam in 2026?",
-    a: "Microsoft updated the skills measured on July 24, 2026. Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. On December 18, 2026, Microsoft revised some skills for the English exam, including how to build apps and manage agents. The percentages for all five areas stayed the same.",
+    a: "Microsoft updated the skills measured on July 24, 2026. Power BI and the separate Power Pages area were removed, the Power Apps and Power Automate areas now ask how to build with AI (Plans, Copilot, the vibe experience, code apps), and a new area on agents in Microsoft Copilot Studio is worth 20 to 25 percent. On December 18, 2026, Microsoft revised some skills for the English exam, including how to build apps and manage agents. Microsoft Agent 365 is no longer listed, and managing agents now means monitoring and evaluating them. The percentages for all five areas stayed the same, and exams in other languages are updated about eight weeks after English.",
   },
   {
     q: "How many questions are on the PL-900 exam?",
@@ -178,7 +178,7 @@ export default function Pl900LandingPage() {
                 Built on the PL-900 Study Guide
               </h2>
               <p className="text-lg text-gray-600 dark:text-gray-300 mb-6">
-                These practice tests use the topic weights from the July 24, 2026 study guide. Microsoft kept those weights when it updated the English exam on December 18, 2026. For example, building and managing agents in Copilot Studio still accounts for 20 to 25 percent of the exam.
+                These practice tests follow the study guide Microsoft put in force for the English exam on December 18, 2026, and use its topic weights. For example, building and managing agents in Copilot Studio accounts for 20 to 25 percent of the exam.
               </p>
               <div className="space-y-3">
                 {contentAreas.map((area) => (

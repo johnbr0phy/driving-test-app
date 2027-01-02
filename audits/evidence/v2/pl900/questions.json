@@ -1,0 +1,322 @@
+{
+  "bank": "data/v2/pl900/questions.json",
+  "sources": "tools/next100/pl900/sources.md",
+  "items": {
+    "PL900-T1-008": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "Exceeding a maker's threshold is a system unintended escalation and usually means the user is stuck.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "An escalation occurs automatically as a result of a session exceeding one or more thresholds set by a maker. Usually, this outcome indicates that the user is stuck in the conversation and needs assistance. Example: A session is escalated after three failures to do a particular task."
+        },
+        {
+          "claim": "System intended is for an expected escalation under a business rule, such as a large transfer.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "A session is escalated automatically as a result of an automatic business rule set by a maker. The escalation is an expected outcome of the conversation and isn't something needing investigation or change. Example: A user would like to transfer more than $25,000 to a third party."
+        },
+        {
+          "claim": "User requested needs an explicit request by the user.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "A session is escalated because there was an explicit user request during the conversation."
+        },
+        {
+          "claim": "Abandoned needs an engaged session that timed out without being resolved or escalated.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "A session ends and is considered Abandoned when an engaged session times out after 30 minutes and didn't reach a resolved or escalated state."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7f0a4126b532d21250bcac8e9916e62df53de68b03dffce8f63e43aa53e9a1a6",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "The Conversation outcomes table defines System unintended as automatic escalation from a session exceeding thresholds set by a maker, with three failures at a task as its example; that is the stem's retry limit. System intended is an expected business-rule outcome, and repeated failure to match an address is not one. The user made no request, which User requested needs, and the session was escalated, which rules out Abandoned. Both explanation sentences follow the table. Fits monitoring agent usage.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness": "2425b718e18341fa5d835903f969c70efe72efcc8d87c1e2c071520cc54df263"
+      }
+    },
+    "PL900-T2-008": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "Makers can run each other's test sets and see any run's status and metrics, but only the maker who started a run sees its agent responses and explanations.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-results",
+          "edition": "Run evaluations and view results, Microsoft Learn, updated 2026-10-07, read 2026-12-23",
+          "locator": "See and rate a detailed analysis for a test case",
+          "quote": "Makers can run evaluations using test sets created by other makers. Makers can see the run status and result metrics of any test run, but only the maker who initiated the test run can view the agent responses and result explanations."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e7ba5e67ee5d007ac1fee11dd5b467004aee650c2e23e44c201304cf5b53829",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "The results page says makers can run test sets made by others and see status and metrics of any run, but only the maker who initiated the run can view agent responses and result explanations. Priya initiated it, so Omar's authorship of the test set gives him no view, ruling out Omar only and Both. Responses are kept in the result details, so Neither is false. The agent viewer section on the same page states no exception. Fits agent evaluation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-results": "edbb8a04022343aa370f5f0ee97dd588a48b2a7ac616cf47ded4d70ed4f6d1db"
+      }
+    },
+    "PL900-D-008": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "With generative orchestration a timed-out session with no remaining active plan is Resolved implied.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "Generative AI orchestration: A session is considered Resolved implied when a session times out and there are no remaining active plans. An active plan is a plan that's waiting for a user's input."
+        },
+        {
+          "claim": "Using a knowledge source makes a generative orchestration session engaged, so it is not Unengaged.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged state",
+          "quote": "Generative AI orchestration: A session becomes engaged when a user directly triggers a plan and includes one of the following elements: Nonsystem topic Escalate topic Fallback topic A Knowledge Source A tool"
+        },
+        {
+          "claim": "Resolved confirmed needs the user to confirm success.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "A session is considered Resolved confirmed when the End of Conversation topic is triggered and the user confirms that the interaction was a success."
+        },
+        {
+          "claim": "Abandoned needs an engaged session that timed out without being resolved or escalated.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Conversation outcomes, engaged session outcomes",
+          "quote": "A session ends and is considered Abandoned when an engaged session times out after 30 minutes and didn't reach a resolved or escalated state."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "60677840f4e6e3d4964cd0b74af1cd7f8586daec2cb6108614e768a23784172b",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "For generative orchestration the table gives Resolved implied when a session times out with no remaining active plan, which the stem states. Using a knowledge source makes the session engaged, so Unengaged fails; the user left without confirming success, so Resolved confirmed fails; Abandoned requires that no resolved or escalated state was reached, and this session was resolved. The explanation's definition of an active plan matches the page.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness": "2425b718e18341fa5d835903f969c70efe72efcc8d87c1e2c071520cc54df263"
+      }
+    },
+    "PL900-D-016": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "The satisfaction score is averaged from sessions whose users answered the end-of-session survey.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Customer satisfaction",
+          "quote": "Satisfaction score: A score out of 5 calculated from the average customer satisfaction (CSAT) scores for sessions in which users responded to end-of-session requests to take a survey."
+        },
+        {
+          "claim": "Thumbs up and down are counted in the separate Reactions section.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness",
+          "edition": "Monitor conversational agent effectiveness, Microsoft Learn, updated 2026-11-04, read 2026-12-23",
+          "locator": "Effectiveness, Reactions",
+          "quote": "The Reactions section shows user feedback gathered from reactions to agent responses. The chart counts the number of times users selected either the thumbs up (positive) or thumbs down (negative) buttons available on each response they received from your agent."
+        },
+        {
+          "claim": "The authentication requirement applies to active user metrics.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview",
+          "edition": "Monitor agent performance in Copilot Studio, Microsoft Learn, updated 2026-11-17, read 2026-12-23",
+          "locator": "Overview, Active users",
+          "quote": "Active user metrics feature is only supported if you set your agent to require authentication under Settings > Security > Authentication."
+        },
+        {
+          "claim": "The 28-day limit is for session details and transcripts, while Monitor data lasts up to 360 days.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview",
+          "edition": "Monitor agent performance in Copilot Studio, Microsoft Learn, updated 2026-11-17, read 2026-12-23",
+          "locator": "Introduction",
+          "quote": "Monitor data is available for up to 360 days. Session details and transcript information are available for the last 28 days."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "87865824d3782592ce70ed53c66a53240b78fb18bbe37219f55e4585e64f56c2",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "Satisfaction score is the average CSAT of sessions whose users answered the end-of-session survey, so with no responses there is nothing to average. Reactions are a separate section, so the number of rated replies cannot produce the score, and the stem says most replies were rated. Authentication is stated as a condition only for active user metrics. The 28-day limit covers session details and transcripts, while Monitor data lasts 360 days. Explanation checked against both pages.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-improve-agent-effectiveness": "2425b718e18341fa5d835903f969c70efe72efcc8d87c1e2c071520cc54df263",
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-overview": "ffd209c3cbfa0350c228f6e4549020214e1b3ea89de7808ee0e5fdd52d2a087d"
+      }
+    },
+    "PL900-D-024": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "Meaning match is for single-response test sets only.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Meaning match How well the meaning of the test case's answer matches the expected answer Single response Scored out of 100% Pass score, expected answer"
+        },
+        {
+          "claim": "Keyword match works with single responses and conversations.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Keyword match Whether the test case used all or any of the expected keywords or phrases Single response or conversation Pass/fail"
+        },
+        {
+          "claim": "Answer quality works with single responses and conversations.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Answer quality How good is a test case's response(s) based on specific qualities Single response or conversation Scored out of 100%"
+        },
+        {
+          "claim": "Custom works with single responses and conversations.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Custom Whether the test case's response meets your defined criteria or expectations. Single response or conversation Pass/fail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0e55b39b491fa42b386b420db579d10e772bd188cc1cea775da209d2d8f95937",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "The method table lists Meaning match as single response only, and Keyword match, Answer quality and Custom as single response or conversation. I checked the same table on the Choose evaluation methods and Create a conversational test set pages; the latter's prose also names Answer quality, Keyword match and Custom for conversations and omits Meaning match. Microsoft's pages disagree on Tool use for conversations, but it is not an option here.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create": "7bd26c3a442f58553becaad8a2989c14b40574c3d8dc32b19efc1ab0f29e632e"
+      }
+    },
+    "PL900-D-032": {
+      "author": "pl900-change-editor",
+      "citations": [
+        {
+          "claim": "Text match is scored out of 100% with a pass score.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Text match How well the text of the test case's answer matches the expected answer Single response Scored out of 100% Pass score, expected answer"
+        },
+        {
+          "claim": "Exact match is pass or fail.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Exact match Whether the test case's answer matches the expected answer exactly Single response Pass/fail Expected answer"
+        },
+        {
+          "claim": "Keyword match is pass or fail.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Keyword match Whether the test case used all or any of the expected keywords or phrases Single response or conversation Pass/fail Expected keywords or phrases"
+        },
+        {
+          "claim": "Tool use is pass or fail.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Tool use Whether the test case used all or any of the expected resources Single response Pass/fail Expected tools or topics"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "378d0663096f82c83cae4fef429af0bfbaafe16673492784f94cb647aed0403b",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "The table scores Text match out of 100% with a pass score to configure, and lists Exact match, Keyword match and Tool use as Pass/fail with no pass score. The Choose evaluation methods page confirms this: each of those three simply passes or fails, while Text match has a pass score the maker sets. That page describes the underlying cosine similarity as 0 to 1, a different scale for the same score, and it makes no other option scored. Meaning match and Answer quality, also scored, are not offered.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create": "7bd26c3a442f58553becaad8a2989c14b40574c3d8dc32b19efc1ab0f29e632e"
+      }
+    },
+    "PL900-D-073": {
+      "author": "pl900-change-author",
+      "citations": [
+        {
+          "claim": "Exact match and meaning match need expected responses.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a test set file to import",
+          "quote": "However, you need expected responses to run Exact match, Text match, and Meaning match test cases."
+        },
+        {
+          "claim": "Keyword match uses listed keywords or phrases rather than an expected response.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, test method table",
+          "quote": "Keyword match Whether the test case used all or any of the expected keywords or phrases Single response or conversation Pass/fail Expected keywords or phrases"
+        },
+        {
+          "claim": "Answer quality needs neither expected responses nor keywords.",
+          "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create",
+          "edition": "Create a single response test set, Microsoft Learn, updated 2026-12-01, read 2026-12-23",
+          "locator": "Create a new test set, step on test case details",
+          "quote": "All test methods, except Answer quality, require expected responses or keywords."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eaf06d51030cbda7057fdcd20de2bafdc467789f21ae73345e8234a9527c0adb",
+        "reviewer": "pl900-jan2027-source-reader",
+        "reason": "The import section says expected responses are needed for Exact match, Text match and Meaning match; the table configures an expected answer for Meaning match and Exact match, and the methods page says a case without one is Invalid. Keyword match is configured with expected keywords or phrases, not a full response. Answer quality has no configuration and is the stated exception needing neither. Text match is not offered, so exactly two options qualify.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://learn.microsoft.com/en-us/microsoft-copilot-studio/analytics-agent-evaluation-create": "7bd26c3a442f58553becaad8a2989c14b40574c3d8dc32b19efc1ab0f29e632e"
+      }
+    }
+  }
+}

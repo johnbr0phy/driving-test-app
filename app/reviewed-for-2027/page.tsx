@@ -35,20 +35,31 @@ export default function ReviewedFor2027Page() {
   return (
     <div className="flex-1 bg-white dark:bg-gray-900 py-12 px-6">
       <div className="mx-auto max-w-3xl">
-        <h1 className="mb-6 text-3xl font-bold sm:text-4xl">{title}</h1>
+        <h1 className="mb-6 text-3xl font-bold sm:text-4xl">Happy New Year! 🎉</h1>
         <div className="space-y-4">
           <p className={p}>
-            Exam rules change, so we check our tests against what each exam&apos;s owner publishes: the handbook, outline, law or
-            notice. We compare the number of questions, the time, the pass mark and the topics, and fix what differs.
+            Exam rules often change in January, and nobody wants to study last year&apos;s version. So we spent the holidays going
+            back through our tests.
           </p>
           <p className={p}>
-            The {marked.length.toLocaleString("en-US")} test pages below match their official source and carry the 2027 mark. &quot;Updated&quot; means we
-            changed questions or details to match it. A mark comes off when a test is edited, until we check it again.
+            For each one, we looked up what the people who run the exam say today: how many questions, how long you get, what you
+            need to pass and what&apos;s covered. Where something had changed, we fixed it.
           </p>
           <p className={p}>
-            A test that is not listed has no mark. We checked {unconfirmed} more tests, but their owners do not publish every detail
-            or their pages could not be read, and we would rather leave the mark off than guess. Always check dates, fees and rules with the exam&apos;s owner before you book.
+            <strong className="font-semibold text-gray-900 dark:text-gray-50">
+              The {marked.length.toLocaleString("en-US")} test pages below match their official source for 2027.
+            </strong>{" "}
+            If one says &quot;Updated&quot;, we found something to fix, and fixed it.
           </p>
+          <p className={p}>
+            Another {unconfirmed} tests don&apos;t have a mark yet. Some official websites wouldn&apos;t open, and some don&apos;t
+            publish all the details. We&apos;d rather tell you that than guess.
+          </p>
+          <p className={p}>
+            One favor: before you book, check the date, fee and rules with the exam&apos;s owner. They always have the final say.
+          </p>
+          <p className={p}>Good luck this year. You&apos;ve got this!</p>
+          <p className="font-semibold text-gray-900 dark:text-gray-50">John @ Tigertest</p>
         </div>
         <ul className="mt-8 divide-y divide-gray-200 dark:divide-gray-800">
           {marked.map((row) => (

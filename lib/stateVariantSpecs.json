@@ -14587,6 +14587,142 @@
         "taSCPolicy": "Title and General Insurance Principles",
         "taSCClearing": "Title Exceptions and Clearing Title"
       }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 11865300,
+      "examLabel": "Ohio Title Insurance Agent",
+      "fullName": "Ohio title insurance agent exam",
+      "total": 100,
+      "general": 29,
+      "passPct": 70,
+      "blueprint": {
+        "ohTitleLaw": 10,
+        "ohTitleGeneral": 10,
+        "ohTitleProperty": 18,
+        "ohTitleTransfer": 17,
+        "ohTitlePolicy": 20,
+        "ohTitleLiens": 17,
+        "ohTitleClosing": 8
+      },
+      "bank": {
+        "ohTitleLaw": 20,
+        "ohTitleGeneral": 20,
+        "ohTitleProperty": 36,
+        "ohTitleTransfer": 34,
+        "ohTitlePolicy": 40,
+        "ohTitleLiens": 34,
+        "ohTitleClosing": 16
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio title insurance agent outline (Series 11-37, bulletin of August 2026) and current Ohio law. Not affiliated with the Ohio Department of Insurance or PSI; confirm rules in official Department materials.",
+      "passLine": "The real exam needs 70% to pass.",
+      "setNames": {
+        "1": "Ohio Insurance Law & Insurance Basics",
+        "2": "Real Property, Transfers & Recording",
+        "3": "Title Policies & Searching",
+        "4": "Liens, Clearing Title & Closing"
+      },
+      "partNames": {
+        "2": [
+          "Ownership, Descriptions & Recording",
+          "Deeds, Estates & Other Transfers"
+        ]
+      },
+      "trainingCovers": "Ohio insurance law, real property, title policies and clearing title",
+      "setCategories": {
+        "1": [
+          "ohTitleLaw",
+          "ohTitleGeneral"
+        ],
+        "2": [
+          "ohTitleProperty",
+          "ohTitleTransfer"
+        ],
+        "3": [
+          "ohTitlePolicy"
+        ],
+        "4": [
+          "ohTitleLiens",
+          "ohTitleClosing"
+        ]
+      },
+      "heroLead": "Ohio title law, real property, policies and closing.",
+      "testsHeading": "Full-length practice exam · 100 questions at the PSI outline weights",
+      "note": "PSI Series 11-37 (bulletin PDF created 8/20/2026, checked 1/2/2027): 100 questions, 2 hours, 70% to pass. The full-length exam has the outline percentages as item counts: regulation 10, general insurance 10, real property 35 (split 18 and 17), title insurance 20, exceptions and clearing title 25 (split 17 and 8). The bank holds 200 questions, all in its own file and twice those counts: 15 adapted national items and 185 written for Ohio. 4 sets, 3 short tests and the full exam, plus one more step for each set that splits into parts.",
+      "categoryLabels": {
+        "ohTitleLaw": "Ohio Insurance Regulation",
+        "ohTitleGeneral": "General Insurance",
+        "ohTitleProperty": "Ownership, Descriptions & Recording",
+        "ohTitleTransfer": "Acquisition & Transfer of Property",
+        "ohTitlePolicy": "Title Insurance Policies & Searching",
+        "ohTitleLiens": "Exceptions, Liens & Clearing Title",
+        "ohTitleClosing": "Settlement & Closing"
+      }
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "idBase": 17105900,
+      "examLabel": "Louisiana Title Producer",
+      "fullName": "Louisiana title insurance producer exam",
+      "total": 50,
+      "general": 9,
+      "passPct": 70,
+      "blueprint": {
+        "laTitleReg": 6,
+        "laTitleLaw": 5,
+        "laTitleGeneral": 6,
+        "laTitlePolicy": 7,
+        "laTitleProperty": 12,
+        "laTitleClear": 14
+      },
+      "bank": {
+        "laTitleReg": 24,
+        "laTitleLaw": 20,
+        "laTitleGeneral": 24,
+        "laTitlePolicy": 28,
+        "laTitleProperty": 48,
+        "laTitleClear": 56
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Louisiana title insurance content outline (Series 111), current Louisiana law and the 2021 ALTA forms. Independent practice, not affiliated with PSI, ALTA or the Louisiana Department of Insurance.",
+      "passLine": "The real exam needs 70% correct.",
+      "setNames": {
+        "1": "Louisiana Insurance & Title Law",
+        "2": "Insurance Concepts, Policies & Search",
+        "3": "Louisiana Real Property & Escrow",
+        "4": "Title Exceptions & Clearing Title"
+      },
+      "trainingCovers": "Louisiana insurance law, title policies, real property and clearing title",
+      "setCategories": {
+        "1": [
+          "laTitleReg",
+          "laTitleLaw"
+        ],
+        "2": [
+          "laTitleGeneral",
+          "laTitlePolicy"
+        ],
+        "3": [
+          "laTitleProperty"
+        ],
+        "4": [
+          "laTitleClear"
+        ]
+      },
+      "heroLead": "Louisiana title law, policies, real property and clearing title.",
+      "testsHeading": "Full-length practice exam · 50 questions weighted to the PSI outline",
+      "note": "PSI Louisiana Series 111 (outline effective 3/1/2015, still linked by the bulletin whose PDF was created 2/20/2026, checked 1/2/2027): 50 questions, 60 minutes, 70% to pass, plus 5 to 10 unscored items the practice leaves out. Areas: regulation 12%, general concepts 12%, real property 25%, title insurance 24% (split 5 and 7), exceptions and clearing title 27%. Real property 12.5 and clearing title 13.5 round to 12 and 14. The bank holds 200 questions, all in its own file and four times those counts: 9 adapted national items and 191 written for Louisiana. 4 sets, 3 short tests and the full exam make 8 dashboard steps.",
+      "categoryLabels": {
+        "laTitleReg": "Louisiana: Insurance Regulation",
+        "laTitleLaw": "Louisiana: Title Insurance Laws",
+        "laTitleGeneral": "General Insurance Concepts",
+        "laTitlePolicy": "Title Policies & Searching",
+        "laTitleProperty": "Louisiana: Real Property & Escrow",
+        "laTitleClear": "Louisiana: Exceptions & Clearing Title"
+      }
     }
   ],
   "pesticide": [

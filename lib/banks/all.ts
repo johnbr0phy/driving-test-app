@@ -791,3 +791,4 @@ import "./prompca";
 import "./aucada";
 import "./ab900";
 import "./generalappraiser";
+import "./cansair";

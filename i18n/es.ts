@@ -183,6 +183,15 @@ export const es: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cansairBraking: "Braking principles",
+    cansairComponents: "Air brake components",
+    cansairBasic: "Basic air brake systems",
+    cansairParking: "Spring parking brakes",
+    cansairTrailers: "Trailer brakes",
+    cansairCircuits: "Dual circuits",
+    cansairAbs: "ABS and traction control",
+    cansairAdjustment: "Brake adjustment and in-service checks",
+    cansairPreTrip: "Pre-trip inspection",
     cgaMarket: "Real Estate Market",
     cgaProperty: "Property Description",
     cgaLand: "Land or Site Valuation",

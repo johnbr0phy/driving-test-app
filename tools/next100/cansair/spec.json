@@ -1,0 +1,284 @@
+{
+  "id": "cansair",
+  "stateCode": "CANSAIR",
+  "idBase": 7507800,
+  "slug": "/nova-scotia-air-brake",
+  "landingPath": "/nova-scotia-air-brake-practice-test",
+  "bankFile": "data/cansair-questions.json",
+  "sourcesDir": "tools/next100/cansair",
+  "name": "Nova Scotia Air Brake Endorsement Practice Test",
+  "shortName": "Nova Scotia Air Brake",
+  "examLabel": "Nova Scotia Air Brake Knowledge Test",
+  "fullName": "Nova Scotia Registry of Motor Vehicles Air Brake Endorsement Knowledge Test",
+  "questionIdPrefix": "CANSAIR-",
+  "icon": "truck",
+  "passPct": 80,
+  "testCount": 10,
+  "questionsPerTest": 20,
+  "blueprintComment": "Nova Scotia Registry of Motor Vehicles, Take a driver knowledge test, air brake endorsement and Air Brake Manual pp 7 and 8. Each practice form has 20 questions with 16 required. Counts of 1, 4, 2, 1, 4, 1, 1, 2 and 4 in chapter order are editorial. No official chapter weights published.",
+  "categories": [
+    {
+      "key": "cansairBraking",
+      "label": "Braking principles",
+      "perTest": 1,
+      "segment": "BRA"
+    },
+    {
+      "key": "cansairComponents",
+      "label": "Air brake components",
+      "perTest": 4,
+      "segment": "COM"
+    },
+    {
+      "key": "cansairBasic",
+      "label": "Basic air brake systems",
+      "perTest": 2,
+      "segment": "BAS"
+    },
+    {
+      "key": "cansairParking",
+      "label": "Spring parking brakes",
+      "perTest": 1,
+      "segment": "SPR"
+    },
+    {
+      "key": "cansairTrailers",
+      "label": "Trailer brakes",
+      "perTest": 4,
+      "segment": "TRL"
+    },
+    {
+      "key": "cansairCircuits",
+      "label": "Dual circuits",
+      "perTest": 1,
+      "segment": "DUA"
+    },
+    {
+      "key": "cansairAbs",
+      "label": "ABS and traction control",
+      "perTest": 1,
+      "segment": "ABS"
+    },
+    {
+      "key": "cansairAdjustment",
+      "label": "Brake adjustment and in-service checks",
+      "perTest": 2,
+      "segment": "ADJ"
+    },
+    {
+      "key": "cansairPreTrip",
+      "label": "Pre-trip inspection",
+      "perTest": 4,
+      "segment": "PRE"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Braking principles and components",
+      "categories": [
+        "cansairBraking",
+        "cansairComponents"
+      ]
+    },
+    {
+      "name": "Service and parking brakes",
+      "categories": [
+        "cansairBasic",
+        "cansairParking"
+      ]
+    },
+    {
+      "name": "Trailers and brake controls",
+      "categories": [
+        "cansairTrailers",
+        "cansairCircuits",
+        "cansairAbs"
+      ]
+    },
+    {
+      "name": "Adjustment and inspection",
+      "categories": [
+        "cansairAdjustment",
+        "cansairPreTrip"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to track your Nova Scotia air brake practice",
+    "trainingSub": "Review the components, follow the air through each circuit and practise interpreting pre-trip readings.",
+    "testsHeading": "Nova Scotia Air Brake · 20 questions per test",
+    "heroSubs": [
+      "Start with braking principles and components.",
+      "Keep practising how each part affects braking.",
+      "Try a mixed test on the first nine chapters.",
+      "Check your missed questions before the next test.",
+      "You have finished all four sets and ten tests."
+    ],
+    "sourceLine": "Original practice based on the Nova Scotia Air Brake Manual and current Registry of Motor Vehicles test instructions."
+  },
+  "region": "CA",
+  "nonDriving": false,
+  "theme": {
+    "hue": 348.5,
+    "saturation": 70,
+    "lightness": 52,
+    "comment": "Nova Scotia air brake cranberry red"
+  },
+  "mascot": "cdl",
+  "catalog": {
+    "blurb": "Practise for the Nova Scotia air brake endorsement knowledge test with ten 20-question tests on braking systems, trailer controls and pre-trip checks.",
+    "org": "Registry of Motor Vehicles, Nova Scotia",
+    "group": "Canada driving tests",
+    "aliases": "nova scotia air brake endorsement ns air brake test nova scotia air brakes rmv air brake knowledge",
+    "searchCases": [
+      [
+        "nova scotia air brake endorsement",
+        "CA"
+      ],
+      [
+        "ns air brake test",
+        "CA"
+      ],
+      [
+        "nova scotia air brakes",
+        "CA"
+      ]
+    ],
+    "related": [
+      "cans",
+      "caairbrake",
+      "caskair"
+    ]
+  },
+  "facts": {
+    "answer": "The Nova Scotia air brake endorsement knowledge test has 20 multiple-choice questions. You have 30 minutes to answer at least 16 correctly.",
+    "rows": [
+      {
+        "label": "Province",
+        "value": "Nova Scotia"
+      },
+      {
+        "label": "Format",
+        "value": "20 multiple-choice questions"
+      },
+      {
+        "label": "Official time limit",
+        "value": "30 minutes"
+      },
+      {
+        "label": "Pass mark",
+        "value": "16 out of 20 (80%)"
+      }
+    ],
+    "basedOn": "Nova Scotia Registry of Motor Vehicles test instructions and Air Brake Manual, checked January 2027",
+    "source": {
+      "name": "Nova Scotia air brake endorsement knowledge test",
+      "url": "https://novascotia.ca/air-brake-endorsement-knowledge-test/"
+    }
+  },
+  "landing": {
+    "title": "Free Nova Scotia Air Brake Practice Test 2027",
+    "metaDescription": "Practise for the Nova Scotia air brake endorsement with ten 20-question tests. Review trailer brakes, pressure readings and pre-trip inspections.",
+    "description": "What does a pressure gauge tell you during a leak check? How do the tractor and trailer respond when an air line fails? Work through the Nova Scotia procedures and read the reasoning behind each answer.",
+    "keywords": "Nova Scotia air brake practice test, NS air brakes, air brake endorsement knowledge test, Access Nova Scotia, RMV",
+    "currency": "CAD",
+    "subtitle": "Practise with 200 original questions on Nova Scotia air brake systems and inspections. Free to start, no account needed.",
+    "featureList": [
+      "Ten 20-question practice tests",
+      "Four topic sets",
+      "Nova Scotia pre-trip checks",
+      "Explanations for all 200 answers",
+      "Pass mark of 16 out of 20"
+    ],
+    "howTrain": "Start with the parts of an air brake system, then work through each vehicle type and its checks.",
+    "howTest": "Answer 20 mixed questions and compare your score with the official pass mark of 16. The practice tests let you work at your own pace.",
+    "blueprintHeading": "What does the Nova Scotia air brake test cover?",
+    "blueprintIntro": "The Registry tests air brake systems, including pre-trip inspections. We use the first nine chapters of the Air Brake Manual to divide each practice test as shown below. The Registry does not publish counts by chapter.",
+    "contentAreas": [
+      {
+        "name": "Braking principles",
+        "weight": "1 question"
+      },
+      {
+        "name": "Air brake components",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Basic air brake systems",
+        "weight": "2 questions"
+      },
+      {
+        "name": "Spring parking brakes",
+        "weight": "1 question"
+      },
+      {
+        "name": "Trailer brakes",
+        "weight": "4 questions"
+      },
+      {
+        "name": "Dual circuits",
+        "weight": "1 question"
+      },
+      {
+        "name": "ABS and traction control",
+        "weight": "1 question"
+      },
+      {
+        "name": "Brake adjustment and in-service checks",
+        "weight": "2 questions"
+      },
+      {
+        "name": "Pre-trip inspection",
+        "weight": "4 questions"
+      }
+    ],
+    "studyHeading": "How to work through an air brake question",
+    "studyTips": [
+      {
+        "title": "Identify the vehicle",
+        "body": "Check whether the question describes a single unit, a tractor and trailer or an air-over-hydraulic system. The inspection steps can differ."
+      },
+      {
+        "title": "Follow the air",
+        "body": "Decide whether the line carries a supply of air or a control signal. Then trace what the valve does with that air."
+      },
+      {
+        "title": "Check the starting conditions",
+        "body": "A gauge reading makes sense only in context. Note whether the engine is running, the brakes are applied and the trailer is charged."
+      },
+      {
+        "title": "Read the units",
+        "body": "Check whether the pressure drop is given per minute or over the whole test. Compare the rate for your vehicle with the limit in the manual."
+      }
+    ],
+    "faqHeading": "Nova Scotia air brake questions",
+    "faqs": [
+      {
+        "q": "How many questions are on the official test?",
+        "a": "The Registry lists 20 multiple-choice questions with 30 minutes to finish."
+      },
+      {
+        "q": "How many can I miss?",
+        "a": "You can miss four. A score of 16 out of 20 meets the 80% pass mark."
+      },
+      {
+        "q": "How should I prepare?",
+        "a": "Read the Nova Scotia Air Brake Manual, including the inspection procedure for the vehicle you use. Review your missed questions and check the explanation for each."
+      },
+      {
+        "q": "Does the test include the pre-trip inspection?",
+        "a": "Yes. The knowledge test includes questions about pre-trip air brake inspections. These practice questions cover the written material. They cannot assess your hands-on skills."
+      },
+      {
+        "q": "Can I drive a vehicle with air brakes after passing the knowledge test?",
+        "a": "Passing alone does not add the endorsement to your licence. Complete the remaining steps with Access Nova Scotia or the Registry of Motor Vehicles."
+      },
+      {
+        "q": "Is this the official test?",
+        "a": "No. These independent practice questions were written from the provincial manual. Take the official test through the Registry of Motor Vehicles."
+      }
+    ],
+    "ctaHeading": "Practise for your Nova Scotia air brake endorsement",
+    "ctaText": "Choose a topic set or try a 20-question practice test."
+  }
+}

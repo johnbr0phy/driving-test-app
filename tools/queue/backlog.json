@@ -2,6 +2,26 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "cansair",
+      "name": "Nova Scotia Air Brake Endorsement Knowledge Test",
+      "owner": "Registry of Motor Vehicles, Nova Scotia",
+      "region": "CA",
+      "engine": "v1",
+      "siblings": [
+        "cans",
+        "caskair",
+        "caairbrake"
+      ],
+      "sells": 1.0,
+      "search": [
+        "nova scotia air brake endorsement",
+        "ns air brake test",
+        "nova scotia air brakes"
+      ],
+      "notDuplicate": "Nova Scotia lists this written endorsement separately from its Class 7 learner test. Ontario Z and Saskatchewan A are different provincial endorsements with their own tests and instructions.",
+      "note": "Verified the separate endorsement and manual on 2027-01-02. Registry of Motor Vehicles, 20 multiple-choice questions, 30 minutes, 16 to pass. https://novascotia.ca/air-brake-endorsement-knowledge-test/"
+    },
+    {
       "id": "generalappraiser",
       "name": "Certified General Real Property Appraiser exam",
       "owner": "The Appraisal Foundation (Appraiser Qualifications Board)",

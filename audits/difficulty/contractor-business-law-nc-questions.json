@@ -523,6 +523,2086 @@
       "rule": "Requires knowing North Carolina voids pay-if-paid clauses; enforcing the signed wording is just as believable to a beginner.",
       "pick": 3,
       "why": "S"
+    },
+    "CBLNC-LIC-041": {
+      "mistakes": {
+        "1": "The candidate believes the law sets a minimum of two or more years of construction experience, as some other states do.",
+        "2": "The candidate believes an applicant must be 21, and that any experience at all is enough.",
+        "3": "The candidate believes an applicant must be 21 and have several years of experience."
+      },
+      "defence": "Most beginners assume a contractor license needs years of experience. The stem gives an age and a short work history without saying which limit, if any, applies, so the reader must know both parts of the rule.",
+      "revision": "d12bc682f1ca46ce05c6f6828a406c7ee4c78f2c8fecc2166d81635e0ec0fc4d",
+      "novice": "knowledge",
+      "rule": "Need to know the minimum age and whether any experience minimum exists at all.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-LIC-042": {
+      "mistakes": {
+        "0": "The candidate counts only the qualifier and forgets that the president is checked too.",
+        "2": "The candidate counts the qualifier and every officer, as if the vice presidents were covered.",
+        "3": "The candidate counts the qualifier, every officer and every director."
+      },
+      "defence": "Each wrong count comes from a real belief about which corporate roles are screened. The stem lists the roles but does not say which ones the rule covers.",
+      "revision": "bf027572291025167ec8f9e3bc6afde9b8dd1e45648d7463d2a3707fe7142437",
+      "novice": "knowledge",
+      "rule": "Must know which roles (officers, outside directors, employee qualifier) are background checked.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-043": {
+      "mistakes": {
+        "0": "The candidate believes only the person who runs the company is checked.",
+        "1": "The candidate believes only owners are checked, so a hired manager is left out.",
+        "3": "The candidate believes the qualifier's check covers the whole company."
+      },
+      "defence": "The four options are the four possible combinations. The stem points toward leaving out the investors, which is the common wrong belief.",
+      "revision": "43c2ed3156344eed35fa3e7466179ede2d69ca0b02c009436e80f0da3feb3e60",
+      "novice": "knowledge",
+      "rule": "Must know whether passive members and a hired manager are all within the background check for a first license.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-044": {
+      "mistakes": {
+        "0": "The candidate confuses this with the 10-day notice when a qualifier leaves.",
+        "1": "The candidate confuses this with the time to send records for an education audit.",
+        "2": "The candidate confuses this with the time to report a conviction."
+      },
+      "defence": "The three wrong periods are all real deadlines a licensee has under the same law and rules. Nothing in the stem shows which one applies to a bankruptcy petition.",
+      "revision": "15e74330ef3cc543eb751118eaef1e2ea41f764aa8bbe1825ad2877bd9efc2db",
+      "novice": "knowledge",
+      "rule": "Needs the Board rule's deadline for filing a copy of the bankruptcy petition. Four bare time periods give no cue.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-045": {
+      "mistakes": {
+        "1": "The candidate knows the four-year period but counts it from the date of the course.",
+        "2": "The candidate believes records are kept for five years from the date of the course.",
+        "3": "The candidate counts from the renewal but believes the period is five years."
+      },
+      "defence": "The options pair two starting dates with two periods. The reader must know both the length of the period and the event that starts it.",
+      "revision": "26e0732db512697390cdc9dba950f3bccfb30ac9193f00dd32a509bfd5a9d599",
+      "novice": "knowledge",
+      "rule": "Need the retention period and whether it runs from the course date or the renewal date.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-046": {
+      "mistakes": {
+        "0": "The candidate knows the two-year limit but counts it from the denial.",
+        "2": "The candidate counts from the application but believes the limit is five years.",
+        "3": "The candidate believes the limit is five years from the denial."
+      },
+      "defence": "The options pair two starting dates with two periods. The denial is the natural starting point, so the reader must know that the law counts from the application.",
+      "revision": "ccba070232ce7b758fec6ff3d40b88a3c46e01d492efe6608cd62504db34874d",
+      "novice": "knowledge",
+      "rule": "Need the maximum bar length and whether it runs from the application date or the denial date.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-047": {
+      "mistakes": {
+        "0": "The candidate believes a new trade name does not concern the Board if the legal entity is unchanged.",
+        "1": "The candidate confuses this with the 10-day notice when a qualifier leaves.",
+        "3": "The candidate believes name changes are reported only on the annual renewal form."
+      },
+      "defence": "The stem suggests that nothing important has changed, and 10 days is a real deadline in the same law. The reader must know the trigger and the period.",
+      "revision": "54d83aa11b28158fb423d8f315fe4fe38a76c238b80926ebde6d248f8f01e1d4",
+      "novice": "knowledge",
+      "rule": "Need to know that adopting a new trade name must be reported to the Board even with the legal name unchanged, and the deadline (10 vs 30 days vs renewal). A beginner can doubt 'Nothing' but still has to choose the period.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-048": {
+      "mistakes": {
+        "0": "The candidate believes the certificate must be filed in every county where it works.",
+        "1": "The candidate confuses the filing office with the one that takes claims of lien.",
+        "2": "The candidate mixes up both the office and the number of filings."
+      },
+      "defence": "The options pair two real county offices with two filing counts. Filing in every county looks like the careful choice and is wrong.",
+      "revision": "f25ba9299c4972d166969ba080f9f6dd9adfda0561766d6c83d9c2dc2855bebf",
+      "novice": "knowledge",
+      "rule": "Must know the filing office for assumed business names and that one county filing can cover all.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-049": {
+      "mistakes": {
+        "1": "The candidate believes the state has a separate commercial classification, as some states do.",
+        "2": "The candidate believes classifications follow the part of the building being erected.",
+        "3": "The candidate believes nonresidential buildings fall under an industrial classification."
+      },
+      "defence": "Commercial contractor is the natural guess for offices and stores. The reader must know which classification names the state really uses.",
+      "revision": "af6b7f1f55bf96b80a32893068ea6151f79d71c19cb8bed6230edc613eaba4d0",
+      "novice": "knowledge",
+      "rule": "Must know that offices and stores fall under North Carolina's Building contractor classification; the everyday word 'commercial' pulls a novice to a wrong choice.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-050": {
+      "mistakes": {
+        "0": "The candidate believes marine work is outside the building classification.",
+        "2": "The candidate believes wind turbines belong to a power or utility classification.",
+        "3": "The candidate believes asbestos work always needs its own specialty classification."
+      },
+      "defence": "None of the four jobs is an ordinary building, and a beginner would expect all of them to be outside the classification. Only the specialty list in the rule separates them.",
+      "revision": "a0325623774600b277f186e512ca6def7770a68ca989f4b8ca2478626daf6187",
+      "novice": "knowledge",
+      "rule": "Must know what the building classification covers. 'Building' narrows it to the tunnel or the dredging, and dredging looks least like building work, but choosing between the two civil jobs needs the classification rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-051": {
+      "mistakes": {
+        "0": "The candidate believes brick and block work is left to building contractors.",
+        "1": "The candidate believes a pool is a separate project that a residential license leaves out.",
+        "3": "The candidate believes hazardous material work is beyond a residential license."
+      },
+      "defence": "Asbestos and pools look like work a house builder could not do, and concrete looks like normal house work. The reader must know the list.",
+      "revision": "ba47a7e26a7d29243a3e68beb40e4634ebdaedd5769850d062752b71986d2643",
+      "novice": "knowledge",
+      "rule": "Need the two specialty lists; asbestos looks odd for a house but that alone does not show which list omits it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-052": {
+      "mistakes": {
+        "0": "The candidate believes a lining that holds back heat is insulating material.",
+        "1": "The candidate believes work on a steel furnace follows the metal shell around it.",
+        "2": "The candidate believes linings fitted inside a structure count as interior finish work."
+      },
+      "defence": "Heat resistance points to insulation, the furnace to metal and an inside lining to interior work. The word masonry brings brick and stone walls to mind, so the reader must know that its description also names refractory work.",
+      "revision": "626959eaacb421b2f139167647f60c58587bfbfa6cfaf6841fe22f68a8dafda1",
+      "novice": "knowledge",
+      "rule": "One has to know which North Carolina specialty classification lists refractory work. Firebrick points toward masonry, but a 'heat-resistant lining' points just as well toward insulation, and metal erection is arguable for furnaces.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-053": {
+      "mistakes": {
+        "1": "The candidate believes marine and freshwater work is included because it involves water.",
+        "2": "The candidate believes public works for a county count as public utilities.",
+        "3": "The candidate believes setting poles and signs is the same as pole line work."
+      },
+      "defence": "No option looks like utility work, so the name of the license does not help. The bridge and the dock are the natural guesses.",
+      "revision": "7f78ad1189a001fa0c20435d6fa91cfbd9cd8d38d439f7435f711fd312611998",
+      "novice": "knowledge",
+      "rule": "Must know that North Carolina's public utilities classification has subclassifications reaching particular work (possibly pools), since a beginner just picks the public-sounding bridge.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-054": {
+      "mistakes": {
+        "0": "The candidate believes only the owner of the project can bring charges.",
+        "2": "The candidate believes a charge needs supporting witnesses before the Board will take it.",
+        "3": "The candidate believes the Board handles only disputes proved by a contract."
+      },
+      "defence": "Each option is a formality that agencies and courts commonly ask for. The stem does not hint at which one the law requires.",
+      "revision": "5a8b0d1223f6943ad62c0bf9dc590cc5021653fe205aa319070cfb77157af0ad",
+      "novice": "knowledge",
+      "rule": "Must know that a charge has to be sworn (verified), not merely signed.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-055": {
+      "mistakes": {
+        "0": "The candidate believes email only backs up a formal certified letter.",
+        "1": "The candidate believes a certified letter is always needed, with a copy posted online.",
+        "3": "The candidate believes the Board writes to the mailing address it has on record."
+      },
+      "defence": "Certified mail, regular mail, email and the portal are all believable, and they appear in overlapping pairs. The reader must know the current rule.",
+      "revision": "12ffd2c4834a47330577ec783a392f6c0c1ffd93e1d028a676fb29bb2ee87443",
+      "novice": "knowledge",
+      "rule": "Must know the delivery methods the Board uses for complaint notices.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-056": {
+      "mistakes": {
+        "0": "The candidate believes any fee above the $40,000 project threshold makes the manager a general contractor.",
+        "1": "The candidate believes pay that grows with the size of the building is pay based on the project's cost.",
+        "2": "The candidate believes any percentage pay connected with the project triggers licensing."
+      },
+      "defence": "All four are ordinary ways to pay a manager, and three of them vary with something. The stem does not say which measure of pay matters, so the reader must know the two the rule names.",
+      "revision": "42370433d30d11d9fb1573c3e68572d47235161f95d27044db085097642f17f7",
+      "novice": "knowledge",
+      "rule": "Needs the NC rule on which compensation forms make a project manager a general contractor (cost- or value-based or otherwise disqualifying pay versus fixed or hourly-type fees). A percent of rent, per-square-foot, monthly retainer and lump sum all look plausible; a beginner might guess D, since a fixed price sounds like contracting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-057": {
+      "mistakes": {
+        "1": "The candidate believes an architect's license covers every way of running a job.",
+        "2": "The candidate applies the pay test for construction managers to an architect, who is excluded from it.",
+        "3": "The candidate believes anyone supervising a project above the licensing threshold needs a license."
+      },
+      "defence": "Two options say yes and two say no. Pay tied to project cost and the $40,000 figure are real triggers elsewhere in the law, so the reader must know which rule governs an architect.",
+      "revision": "bb0a8540eb1f3e064fb16b5c03fe6e7c47f9cc90b93a8f903474761acc5cd709",
+      "novice": "knowledge",
+      "rule": "Need that supervising for a cost-based fee counts as general contracting and how the architect and owner-contract facts bear on it.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLNC-LIC-058": {
+      "mistakes": {
+        "0": "The candidate believes development advisers must hold a broker's license to be excluded.",
+        "2": "The candidate believes advice to an owner can never require a contractor license.",
+        "3": "The candidate believes any licensed design professional in charge is enough."
+      },
+      "defence": "Two options mention the architect and contradict each other, which hints that the key is one of them but not which. The learner must know that a consultant is excluded only where the owner has hired a licensed general contractor; without that, a licensed architect in charge looks like an adequate substitute.",
+      "revision": "bd1323d2a502559253404c037a67daa196e863725282b070805bb0a159c9b297",
+      "novice": "knowledge",
+      "rule": "Must know whether the consultant exclusion applies when an architect, not a licensed general contractor, runs the job. The stressed 'no general contractor' leans to B, but the architect and advice-only choices stay plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-059": {
+      "mistakes": {
+        "0": "The candidate believes the person who gives an unconfirmed order pays for it.",
+        "1": "The candidate believes the consultant can confirm his own order because he acts for the owner.",
+        "3": "The candidate believes any written confirmation from the owner's side is enough."
+      },
+      "defence": "Most readers expect the confirmation to bind the owner or the contractor, or to shift the cost of the change. A licensing consequence for the consultant is a specific and surprising part of the rule.",
+      "revision": "e5a0e4b4f9362f4891bcd2ed08bb6a751fd73569dd820ae91a36c2902e236d5c",
+      "novice": "knowledge",
+      "rule": "Need the licensing law's consequence when the consultant, not the owner, sends the written confirmation on a job of this size; all four outcomes sound possible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-060": {
+      "mistakes": {
+        "0": "The candidate believes the grace period is 30 days.",
+        "1": "The candidate believes the grace period is 60 days, like the time an unrenewed license has.",
+        "2": "The candidate believes the education may be finished up to the end of the calendar year."
+      },
+      "defence": "The dates match grace periods of 30, 60 and 90 days and the end of the calendar year. The stem does not say that there is a grace period or how long it is.",
+      "revision": "36d916605e225eb5acb9a1c8ff3677be7e8c0d3e79491f893678ef18c9eaeecb",
+      "novice": "knowledge",
+      "rule": "Must know whether the hard stop is the license year end, or a grace period after January 1 or after the November 30 deadline.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-061": {
+      "mistakes": {
+        "1": "The candidate believes one credit hour is 45 minutes.",
+        "2": "The candidate believes one credit hour is 55 minutes.",
+        "3": "The candidate believes one credit hour is a full 60 minutes."
+      },
+      "defence": "The obvious calculation gives 480, which is offered and wrong. The reader must know the length of a credit hour.",
+      "revision": "403e06c9c0180c1176c42ac46c1bb39c7aea4acf791d03bd5ca49ca92d0ef2ba",
+      "novice": "knowledge",
+      "rule": "One has to know how many minutes North Carolina counts as one continuing education hour (50 or 60). Plain arithmetic gives 480, a 50-minute hour gives 400, and common sense does not settle which applies.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-062": {
+      "mistakes": {
+        "0": "The candidate assumes the 30-day period the Board uses for most other notices.",
+        "2": "The candidate confuses this with the time the Board has to answer a criminal history petition.",
+        "3": "The candidate confuses this with the time to report a conviction."
+      },
+      "defence": "All four are believable notice periods, and the three wrong ones are used elsewhere in the same law and rules.",
+      "revision": "6fffc3a76a697f1a70dc0d65c2c22011cc7f493c9e3c0b0109701e8a0229ee21",
+      "novice": "knowledge",
+      "rule": "Must know the number of days to answer a continuing education audit.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-063": {
+      "mistakes": {
+        "0": "The candidate believes the December closing applies only to classroom courses.",
+        "1": "The candidate believes approved courses run all year.",
+        "3": "The candidate believes no course counts until the grace period has ended."
+      },
+      "defence": "Taking a course at once, especially online, is what most people would expect. The stem does not mention that courses stop.",
+      "revision": "c06dc8a12f5206b5c861405ce7eb717f194662dcc488747ee798f96b4395fef0",
+      "novice": "knowledge",
+      "rule": "Must know whether North Carolina closes approved courses late in the year and when they reopen. The word 'next' hints at a delay and discounts both 'At once' choices, but January 1 against March 1 still needs the course calendar.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-064": {
+      "mistakes": {
+        "0": "The candidate confuses an extension with the yearly grace period.",
+        "1": "The candidate knows the limit on one extension but not that a second may follow.",
+        "2": "The candidate believes extensions continue for as long as the illness does."
+      },
+      "defence": "One year is a true limit for a single extension, and an open-ended extension sounds fair for a long illness. The reader must combine the two limits in the rule.",
+      "revision": "622388457a949ee5ca7e275ffc3e1734f80279f32ab3fdbc75f8dab3440d4125",
+      "novice": "knowledge",
+      "rule": "Must know the maximum continuous extension of education time allowed for illness.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-065": {
+      "mistakes": {
+        "1": "The candidate believes any deployment of a quarter of the year excuses the credits.",
+        "2": "The candidate believes a third of the year is enough.",
+        "3": "The candidate believes half of the year is enough."
+      },
+      "defence": "Half the year is the natural guess, and a quarter or a third sounds fair for someone on active duty. Nothing in the stem points to eight months.",
+      "revision": "ba2f69dcbc6b29d5e85cf6c7854d6a119dcd0d9da63b5a861256b02f364bb2a1",
+      "novice": "knowledge",
+      "rule": "Need the minimum deployment length that waives continuing education.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-066": {
+      "mistakes": {
+        "0": "The candidate believes the qualifiers may add their hours together.",
+        "2": "The candidate believes a majority of the qualifiers must finish.",
+        "3": "The candidate believes each qualifier must finish to keep the license valid."
+      },
+      "defence": "One qualifier is the smallest headcount, and the stem asks for the least that works. That pull is shared by the pooled option, which also totals eight hours and is lighter on each person, so the learner has to know that one individual must finish all eight.",
+      "revision": "837aecc129990819b33b58eef7b4168570c72daaf12fc9ef1daf39d337b62cd9",
+      "novice": "knowledge",
+      "rule": "Must know whether the 8 yearly hours attach to the license (one qualifier) or to each qualifier, or can be split among them.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-067": {
+      "mistakes": {
+        "0": "The candidate uses the contractor's estimate made before the work.",
+        "1": "The candidate uses the county's tax value of the finished garage.",
+        "3": "The candidate uses the garage's market value instead of what it cost."
+      },
+      "defence": "All four figures come from believable records. The stem does not say which kind of record the rule accepts.",
+      "revision": "2907cb8bcdcc48a24d950c8da10e73a6f8ce725f4ed2f8ef95d988eaaba4d72e",
+      "novice": "knowledge",
+      "rule": "Must know which measure fixes 'cost' without a contract; paid invoices sounds like cost but an estimate or tax value could be the rule.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-068": {
+      "mistakes": {
+        "0": "The candidate believes convictions stop counting after ten years.",
+        "1": "The candidate believes dishonesty alone bars an applicant.",
+        "2": "The candidate believes a felony always supports a denial."
+      },
+      "defence": "The key is the only option that names no age, felony or dishonesty test, so it stands apart. In the stem, a 15-year-old tax fraud makes both the ten-year cutoff and the dishonesty ground attractive, and only knowing that moral turpitude findings are barred as a basis for denial rules them out.",
+      "revision": "ad442283a261d757dde3b32e02d0fe5c91be2bd0ccb03b797389425f75a2b043",
+      "novice": "knowledge",
+      "rule": "Must know whether North Carolina still lets the Board deny for moral turpitude, and whether age, felony grade or dishonesty limits it. A ten-year lookback is the beginner's natural guess.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-069": {
+      "mistakes": {
+        "1": "The candidate believes the name is released so that the contractor can answer the complaint.",
+        "2": "The candidate believes the name stays private until the case is closed.",
+        "3": "The candidate believes a complainant can demand lasting anonymity."
+      },
+      "defence": "Each option is a natural stage of a complaint at which a name could be released. The stem does not suggest which stage the law picks.",
+      "revision": "21c9e7fa4abbb3f2d53a500235307e99ee5c990666c8ba26ee72c37bc8882aff",
+      "novice": "knowledge",
+      "rule": "Need the rule on when a complainant's identity stops being confidential; a hearing stage and a final decision are both plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-070": {
+      "mistakes": {
+        "0": "The candidate remembers that recovery is capped but not the right amount.",
+        "2": "The candidate believes the cost is split equally between the Board and the licensee.",
+        "3": "The candidate believes the losing licensee pays every reasonable cost."
+      },
+      "defence": "Recovering everything or half are common ways to treat costs, and $10,000 is a believable cap. Nothing in the stem suggests that a cap exists.",
+      "revision": "0770576fbf1974e28c353183523598dc7d7584e0737a177c9dcd50ed986cf5c1",
+      "novice": "knowledge",
+      "rule": "Must know whether there is a dollar cap on the investigation costs the Board may recover.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-071": {
+      "mistakes": {
+        "0": "The candidate confuses dissolution with the voluntary inactive status a licensee can request.",
+        "1": "The candidate believes nothing happens until the next renewal is missed.",
+        "3": "The candidate believes a license is company property that passes to the owners."
+      },
+      "defence": "Inactive status is the natural guess for a company that has stopped work. The reader must know which status the rule names.",
+      "revision": "6a855dd6f444149915071f874dd224619961525983b7c34ae33a15cdf5e75273",
+      "novice": "knowledge",
+      "rule": "Must know the status the Board gives a dissolved corporation's license.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-072": {
+      "mistakes": {
+        "0": "The candidate believes landscape and site walls are too minor to need a license.",
+        "1": "The candidate believes signs are regulated only by sign permits.",
+        "2": "The candidate believes pool builders are outside the general contractor law."
+      },
+      "defence": "All four are structures other than buildings, so none looks like ordinary general contracting. Only the short list in the statute separates them.",
+      "revision": "ae6b677c0fbd781e828f870717ce1f648c11757860ce7893fa758db24fe6c245",
+      "novice": "knowledge",
+      "rule": "Must know which structure type the licensing statute or rules leave out. A beginner can favor the billboard or monument as least like a building, but cannot choose between them on logic.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-073": {
+      "mistakes": {
+        "1": "The candidate believes the only exemption is for an owner building a home.",
+        "2": "The candidate knows the own-use condition but not the ownership condition.",
+        "3": "The candidate believes every farm building is outside the licensing law."
+      },
+      "defence": "The key reads like a narrow legal condition, but each rival also picks up a fact from the stem: his own use, the farm building, the non-home structure. Choosing it over the own-use option takes knowing that the farm exemption requires ownership of the land as well as personal use.",
+      "revision": "99b44153a0840cfe763f8c27695286a6fe375a2b140b560eb18b0082373ba59f",
+      "novice": "knowledge",
+      "rule": "Must know whether the exemption turns on farm use, own use or ownership of the land. 'Leased' draws attention to D while the familiar idea of farm exemptions draws to B.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-074": {
+      "mistakes": {
+        "0": "The candidate confuses the exemption for sidewalk maintenance with new construction.",
+        "2": "The candidate confuses the exemption for rest area maintenance with new construction.",
+        "3": "The candidate believes paving for the Department is exempt because the Department oversees it."
+      },
+      "defence": "Every option is roadside work, and sidewalks and rest areas appear in the same statute. The reader must know which work is exempt when new.",
+      "revision": "2953fc6e154a4de6cc1b3d28fe4565dbe68a0cada44a03aef540d2af943fe3ef",
+      "novice": "knowledge",
+      "rule": "Must know which kinds of Department of Transportation highway work are exempt.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-075": {
+      "mistakes": {
+        "0": "The candidate believes completion is the day the last work is done.",
+        "1": "The candidate believes completion is the day the house passes its final inspection.",
+        "3": "The candidate believes the period starts when the family moves in."
+      },
+      "defence": "Each date marks an event that could fairly be called completion. The move-in date is especially tempting, because the period is about occupancy.",
+      "revision": "fed7ccb0de65872bea2b5d8d9c669dd41294891c4e68be38b67e12839ca90740",
+      "novice": "knowledge",
+      "rule": "Must know which event starts the owner-builder occupancy period. Move-in is the intuitive pick and the certificate of occupancy the official-sounding one; last work and inspection are also dated milestones.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-076": {
+      "mistakes": {
+        "0": "The candidate believes people who work for the company count as the company occupying the building.",
+        "1": "The candidate believes ordinary business use of the building satisfies the exemption.",
+        "2": "The candidate knows that owners count but believes renting out part of the building is allowed."
+      },
+      "defence": "Employees are the natural occupants of a company's building, and two options include them. The reader must know the two groups the rule names.",
+      "revision": "a20caad8e4757abd89797a4749bacbd4de28cf87a097fec24c124373071a8419",
+      "novice": "knowledge",
+      "rule": "Needs the exact list of permitted occupants in the Board's corporate owner-builder rule (officers and employees versus officers and shareholders). C may feel natural, but A is an equally plausible pick for a corporation.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-077": {
+      "mistakes": {
+        "1": "The candidate gives the fee for an intermediate license.",
+        "2": "The candidate believes the fee rises by $50 from the intermediate level.",
+        "3": "The candidate assumes each step up costs more than the last."
+      },
+      "defence": "All four amounts fit a graded fee scale, and $100 is the fee for the next level down. Nothing in the stem gives the scale.",
+      "revision": "af9f173cd83f969a14fba4c4f979f0201954af39d0043e71565dd14cb136d6f8",
+      "novice": "knowledge",
+      "rule": "Must know the application fee for the unlimited limitation; 'highest limit, highest fee' is the only guess available.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-078": {
+      "mistakes": {
+        "0": "The candidate subtracts $80,000, the net worth figure for a limited license.",
+        "2": "The candidate subtracts $75,000, the working capital for an intermediate license.",
+        "3": "The candidate subtracts $17,000, the working capital for a limited license."
+      },
+      "defence": "Each wrong answer uses a real amount from the same rule. The stem does not give the working capital figure, so the sum cannot be done without knowing it.",
+      "revision": "e5f9f95157a877328fa60e487b91a336ead3a0de3ccb1152953efefd0a52581a",
+      "novice": "knowledge",
+      "rule": "Must know the working capital minimum for an unlimited license ($410,000 less that figure).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-079": {
+      "mistakes": {
+        "0": "The candidate believes too little working capital rules out every level.",
+        "1": "The candidate believes net worth also counts at the intermediate level.",
+        "3": "The candidate believes a large net worth can replace working capital at any level."
+      },
+      "defence": "A $900,000 net worth suggests the top level and $10,000 in working capital suggests none. The reader must know where net worth counts.",
+      "revision": "559e7512c4a7ac4fcbae351cc20010996b5b8edd1a36fd62281c243e43050403",
+      "novice": "knowledge",
+      "rule": "Must know the working capital floor for each limitation and whether a large net worth can stand in for it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-080": {
+      "mistakes": {
+        "0": "The candidate believes only a very recent bankruptcy matters.",
+        "1": "The candidate borrows the seven-year period that credit reports use for many debts.",
+        "2": "The candidate borrows the ten-year period a bankruptcy can stay on a credit report."
+      },
+      "defence": "All four periods are common look-back periods, and seven and ten years are familiar from credit reports. Nothing in the stem points to five.",
+      "revision": "43167fe06c542fdcaa97e45bef90b72a2089e97656eeca9fb9dddeb574369a30",
+      "novice": "knowledge",
+      "rule": "Need the bankruptcy look-back period for a limited license application.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-081": {
+      "mistakes": {
+        "1": "The candidate believes any two members can sit for the Board.",
+        "2": "The candidate confuses the hearing panel with the three-person review committee.",
+        "3": "The candidate believes close to half of the Board is enough."
+      },
+      "defence": "Three-member panels are common elsewhere, and the complaint review committee has three people. The stem gives the size of the Board but not the share that must sit.",
+      "revision": "1d5f6c4b127c6592caa8f15e5a6712ab0862b224b07719bdf20e129e2763791f",
+      "novice": "knowledge",
+      "rule": "Must know the statutory minimum number of Board members on a contested-case panel.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-082": {
+      "mistakes": {
+        "0": "The candidate believes an assessment is enough, even while the taxpayer can contest it.",
+        "2": "The candidate knows the debt must be final but believes the rule covers in-state firms.",
+        "3": "The candidate believes any unpaid assessment blocks renewal for an in-state firm."
+      },
+      "defence": "The options pair two kinds of firm with two stages of the debt. Most readers expect the state to act against its own corporations, so the reader must know that the rule is only for nonresidents.",
+      "revision": "c20128cddac834a2c16a3489ab0941f520ca844aeb287787e62bffbe5fad4c69",
+      "novice": "knowledge",
+      "rule": "Must know which corporations, by state of formation, the Revenue nonrenewal notice reaches. The other half is free: no penalty while still appealing is common sense, so a beginner is at even odds between A and B and leans to North Carolina.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-083": {
+      "mistakes": {
+        "1": "The candidate believes a state agency can be taken to court only where its office is.",
+        "2": "The candidate believes the case belongs where the disputed work took place.",
+        "3": "The candidate ties the place to service, which only starts the time limit."
+      },
+      "defence": "Each county has a real link to the case. The Board seat and the job site look like the natural places for it, so only the venue rule settles it.",
+      "revision": "e7f053a10c76a067b5f34f7fe3c517b63f29233621ab49c539e0c834fd93b840",
+      "novice": "knowledge",
+      "rule": "Need the venue rule for judicial review of a Board decision; residence, service, job site and Board seat are each used somewhere as venue.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-084": {
+      "mistakes": {
+        "0": "The candidate takes the $250,000 fund balance at which payments stop as a cap on each claim.",
+        "2": "The candidate believes an approved loss is paid in full if the fund has enough money.",
+        "3": "The candidate applies 25 percent of the fund, borrowing the 25 percent cap from the electrical contractor rule."
+      },
+      "defence": "Nothing in the stem signals a percentage cap. Paying the loss in full looks natural, and $250,000 is a real figure in the fund rules.",
+      "revision": "f4312d14ac6fa1231a0a94575183f348214e226bdb685787f85067f6650d85f4",
+      "novice": "knowledge",
+      "rule": "Need the Recovery Fund per-claim cap and any limit tied to the fund balance (for example a share of $1,800,000).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-085": {
+      "mistakes": {
+        "0": "The candidate believes any blood relative is excluded.",
+        "1": "The candidate believes the exclusion reaches aunts and uncles.",
+        "3": "The candidate believes relatives by marriage are excluded along with blood relatives."
+      },
+      "defence": "All four are relatives outside the immediate household, and nothing but the list in the rule shows where the line falls.",
+      "revision": "96ac9743378ca2fbf8ba126e12483125e57250bdca5c31d48dc20edf738e5771",
+      "novice": "knowledge",
+      "rule": "Need to know which relatives the Recovery Fund's exclusion reaches (grandparent versus in-law, uncle or cousin). Cousin looks remote, but closeness alone does not separate the other three.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-086": {
+      "mistakes": {
+        "0": "The candidate believes a stay only delays the judgment requirement.",
+        "1": "The candidate believes a sworn statement takes the place of a judgment.",
+        "2": "The candidate believes the trustee must pursue the judgment for her."
+      },
+      "defence": "A stay normally pauses matters, so waiting for it to lift is the natural guess. Waiver is a specific statutory exception.",
+      "revision": "a755d23b95c9a122a95ccc398008f1f454dcde49287f79379cba3ea73ed20e74",
+      "novice": "knowledge",
+      "rule": "Must know that the Fund statute waives the judgment requirement when a bankruptcy stay blocks the suit, rather than delaying it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-087": {
+      "mistakes": {
+        "1": "The candidate believes the settlement has no effect on the claim as filed.",
+        "2": "The candidate believes the Fund covers the balance the contractor did not pay.",
+        "3": "The candidate believes the Fund shares the unpaid balance equally with the homeowner."
+      },
+      "defence": "Paying the balance is the intuitive answer. That a partial payment ends the whole claim is counterintuitive and has to be learned.",
+      "revision": "8a332182093e0ff15280f8c6d2ce2d5890bb6f8dd5d3f9a056ac8fd7b5ac7d1b",
+      "novice": "knowledge",
+      "rule": "Must know how a settlement of a pending claim affects the Fund's liability; plain subtraction suggests $35,000 but $0 is a live rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-088": {
+      "mistakes": {
+        "0": "The candidate uses the $17,000 working capital figure for a limited license.",
+        "2": "The candidate uses the $80,000 net worth figure for a limited license.",
+        "3": "The candidate uses the working capital figure for an unlimited license."
+      },
+      "defence": "The subtraction alone gives $70,000, which is not an option. The learner has to supply the level for an intermediate license, and each wrong result uses a real figure from another level.",
+      "revision": "4f50da3300c43f8ca0c4271795848fea9fdffe505d312fb9b8d6c4e95e899816",
+      "novice": "knowledge",
+      "rule": "Must know the intermediate working capital minimum to compare with $70,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-089": {
+      "mistakes": {
+        "0": "The candidate believes a criminal conviction opens the fund to the victim.",
+        "1": "The candidate believes needing a license is the same as being covered by the fund.",
+        "3": "The candidate believes any false claim of a license is enough, even with no permit fraud."
+      },
+      "defence": "Using another firm's certificate is the most detailed and most fraudulent-sounding act listed. Lying to the homeowner about a license is fraud too and feels closer to the victim's loss, so the learner needs the rule that the deception must have been used to get the building permit.",
+      "revision": "ffcbec0ba28952fabeb44a1e4916682149541e20d19bb252b885cbf68b187a2c",
+      "novice": "knowledge",
+      "rule": "Must know that the Fund can reach an unlicensed builder only through a tie to a real license, such as the permit certificate, and not through a lie, conviction or contract size.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-090": {
+      "mistakes": {
+        "0": "The candidate believes no fee is due while the license cannot be used.",
+        "1": "The candidate believes inactive status earns a reduced fee, as it does for some other licenses.",
+        "2": "The candidate confuses inactive status with the $10 monthly late payment."
+      },
+      "defence": "Common sense points to a lower fee or none, because the license cannot be used that year.",
+      "revision": "9f625b4c14f6a588d4d578c89e6f4a6ea55351ef7f0d72413a1a65a20ba6c0e0",
+      "novice": "knowledge",
+      "rule": "Must know the inactive renewal fee relative to the active fee.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-091": {
+      "mistakes": {
+        "1": "The candidate believes the classification exam must be repeated at each level.",
+        "2": "The candidate believes each limitation has its own exam.",
+        "3": "The candidate believes a larger project limit calls for a fresh business and law exam."
+      },
+      "defence": "The stem assumes an exam may be due, and each wrong option names a believable one. Moving up with no exam goes against the usual expectation.",
+      "revision": "9f725df2de4a169ded9445bbb8113eb7f288e9b124ffafa381f3e9a34abc0403",
+      "novice": "knowledge",
+      "rule": "Must know that North Carolina written exams go with the classification, not the license limitation, so whether raising limited to intermediate needs any exam is a specific fact; 'Intermediate-level exam' echoes the stem and tempts the novice.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-092": {
+      "mistakes": {
+        "0": "The candidate counts everyone who supervises work, including the superintendents.",
+        "2": "The candidate believes the LLC's own license is enough.",
+        "3": "The candidate counts the owners and leaves out a manager who is not an owner."
+      },
+      "defence": "The key is neither the most nor the fewest people, so a strict or lenient guess misses. Needing no personal license is a natural belief when a company is the venturer.",
+      "revision": "0ac73cc402e39d1a90b532831064419c42a8c51189999ac064ab113f7351b774",
+      "novice": "knowledge",
+      "rule": "Need the joint venture rule: whether one licensed venturer covers the unlicensed LLC and its people.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-093": {
+      "mistakes": {
+        "0": "The candidate borrows the 30 days used for many notices to the Board.",
+        "1": "The candidate borrows the 60 days for reporting a conviction.",
+        "3": "The candidate borrows the 90 days a license stays in force after its only qualifier leaves."
+      },
+      "defence": "This is a plain figure with nothing in the stem to suggest it, and each wrong option is a real period in the licensing rules.",
+      "revision": "5ea7196871f0275e3f085f428ecffca1868f13168d28b825f837e8ea4f2bde98",
+      "novice": "knowledge",
+      "rule": "Need the Board's deadline for answering a criminal history predetermination petition.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-094": {
+      "mistakes": {
+        "0": "The candidate believes owners who live outside the state make the corporation foreign.",
+        "1": "The candidate believes every applicant from another state needs the certificate, even one who is not a company.",
+        "2": "The candidate believes the location of the office decides whether a company is from outside the state."
+      },
+      "defence": "The Charlotte office makes the Delaware company look local, while each of the other three has an obvious link to another state that draws the learner.",
+      "revision": "24865fbe6e58d74e61d82c2ca6d0e8ceb1491f01ea364cfdc2dcec5f1fa2cc33",
+      "novice": "knowledge",
+      "rule": "Need that a certificate of authority is required of entities formed outside North Carolina that must register (LLCs, corporations), not sole proprietors, regardless of office location or owners' residence.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-095": {
+      "mistakes": {
+        "1": "The candidate counts court costs because the homeowner had to sue first.",
+        "2": "The candidate counts interest because the court awarded it.",
+        "3": "The candidate believes the fund measures the loss by the whole judgment."
+      },
+      "defence": "A homeowner must win a judgment to apply, so counting the whole judgment or the cost of suing is the natural error.",
+      "revision": "1817f2cbc9b7e70538f86cf2f57e041c8ecb8279a6c55531ef04f81a0b2b9722",
+      "novice": "knowledge",
+      "rule": "Must know which parts of a judgment (damages, interest, court costs) the Recovery Fund counts.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNC-LIC-096": {
+      "mistakes": {
+        "0": "The candidate believes the local inspector can waive her attendance.",
+        "2": "The candidate believes a licensed contractor can attend in her place.",
+        "3": "The candidate believes any design professional who seals the plans is enough."
+      },
+      "defence": "Every option is a reasonable substitute for the owner being there, and the engineer is a near miss that only the statute rules out.",
+      "revision": "95d18fdc67526fd6265b8707fabd09a9e6787b3e517d44f0d821d6c74bb63da8",
+      "novice": "knowledge",
+      "rule": "Must know that a particular design professional's seal on the plans excuses the owner-builder from inspections.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-097": {
+      "mistakes": {
+        "0": "The candidate believes the license is invalid only from the day the problem is settled.",
+        "1": "The candidate goes back to the date the old license expired.",
+        "3": "The candidate starts the invalid period when the bank returned the check."
+      },
+      "defence": "The day the check bounced is the natural starting point. Going back to the issue date is a specific rule.",
+      "revision": "03c6eed50670df416292c42f08cdb2ecee4c28094dd5f0c3c9300f1b996b0d8a",
+      "novice": "knowledge",
+      "rule": "Need to know whether a license whose renewal check bounces is invalid from the bounce, the issue date, January 1 or the repayment.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-098": {
+      "mistakes": {
+        "0": "The candidate believes the Board can order a halt without going to court.",
+        "1": "The candidate believes a court order has to wait for a criminal case.",
+        "2": "The candidate believes the Board must try its own penalty before going to court."
+      },
+      "defence": "An injunction is a recognizable legal word and the only mention of a particular court. A beginner can still easily suppose that a licensing agency issues its own stop-work order, and what separates the two is knowing that the Board must apply to superior court for that order.",
+      "revision": "eb99518e996b0766ca6b1b57ab5469ea399022c607f529cb0a2dc4d2a8f16033",
+      "novice": "knowledge",
+      "rule": "Must know that the Board goes to superior court for an injunction and has no stop order or fine power of its own.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-099": {
+      "mistakes": {
+        "1": "The candidate measures each unit alone against the license cap.",
+        "2": "The candidate combines the units but rounds up past the limit, or misremembers the cap.",
+        "3": "The candidate combines the units but uses the cap for an intermediate license."
+      },
+      "defence": "The learner must know both that the units are added together and where the limited license stops. The stem gives neither.",
+      "revision": "156e4446a84d9dd3a57c7841c86b883fb829adb168fa3a11699bf1da63e45d3a",
+      "novice": "knowledge",
+      "rule": "Need the limited license dollar limit and that units on one parcel are added together.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-100": {
+      "mistakes": {
+        "0": "The candidate combines the houses but misremembers the limited license cap as lower than $700,000.",
+        "2": "The candidate adds houses under one contract even when they stand on different parcels.",
+        "3": "The candidate judges by the total price of the contract."
+      },
+      "defence": "The key stands out as the only five-house job and the one with the cheapest houses, and the parcel wording hints that location matters. The stem's 'too large' pulls a beginner the other way, to the $1.8 million three-house contract; rejecting it takes knowing that Residential Code houses are added together only on the same parcel, so five at $160,000 pass the $750,000 cap while each $600,000 house is measured alone.",
+      "revision": "ea7a7a7da403ffcb445262c78a2edb04055279aaf3e7de75d81c9f0558f7e8d3",
+      "novice": "knowledge",
+      "rule": "One has to know the limited license's per-project dollar ceiling and that houses on one parcel are added together as one project while separate parcels are not. A beginner goes for the biggest total ($1.8 million), which is the trap.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-101": {
+      "mistakes": {
+        "0": "The candidate leaves out the land price but counts the land improvements.",
+        "1": "The candidate counts the full price, land included.",
+        "3": "The candidate leaves out the contractor's profit."
+      },
+      "defence": "Leaving out only the land price gives $790,000, the common error. The learner must sort each item, and the key is neither the largest nor the smallest value.",
+      "revision": "3ae0319fe895b6393f09c35e57554a8e0bd9cf5a86a6bc05df0ba43512998771",
+      "novice": "knowledge",
+      "rule": "Need that profit and ancillary improvements count toward the limitation and land does not. Excluding only land is a natural guess, but 640,000 and 700,000 are also defensible to a beginner.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-LIC-102": {
+      "mistakes": {
+        "0": "The candidate uses the rule for a water service line.",
+        "1": "The candidate believes utility work always stops short of the building.",
+        "2": "The candidate uses the rule for a sewer cleanout."
+      },
+      "defence": "A utility contractor is expected to stop outside the building. Two wrong options are the endings this same law sets for other lines.",
+      "revision": "010afbcaf2c15b37be1cc8c1895a305cff600e94fe199caeefcdcf490cd49b81",
+      "novice": "knowledge",
+      "rule": "Need the statutory end point of a public utilities contractor's fire service main (inside above floor, five feet out, property line or meter).",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-103": {
+      "mistakes": {
+        "1": "The candidate believes a token part-time role is enough.",
+        "2": "The candidate believes the person must be there whenever the company is open.",
+        "3": "The candidate remembers the 20 hours and misses the lower figure for a company with short hours."
+      },
+      "defence": "A learner who knows only the 20-hour figure picks the wrong option. The key takes the \"whichever is less\" part.",
+      "revision": "c3cde43a5f76397cdd178ba4094e5f75c06ddc144f6f5689dd2f50628c36bdbd",
+      "novice": "knowledge",
+      "rule": "Need the minimum-hours formula for a responsible managing employee at a company open under 40 hours.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLNC-LIC-104": {
+      "mistakes": {
+        "0": "The candidate believes being an employee of a related company is enough.",
+        "2": "The candidate believes a written contract ties an independent contractor closely enough to the firm.",
+        "3": "The candidate believes working at the company is enough, whoever employs the person."
+      },
+      "defence": "Each person has an apparent flaw in how he or she is paid, and no one listed is a W-2 employee of the contractor, so the learner must know that owners are outside that rule.",
+      "revision": "ce48508d50f4bd86b502fb09fa7ec4d1153868264e7163108f108b5d0f4ac4d7",
+      "novice": "knowledge",
+      "rule": "Must know that an owner may qualify without W-2 wages while staffing-firm, 1099 and parent-company workers may not.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-105": {
+      "mistakes": {
+        "0": "The candidate uses the two-year point in the inactive license rule.",
+        "1": "The candidate borrows the three-year period for some Recovery Fund claims.",
+        "3": "The candidate borrows the six-year outer limit for some Recovery Fund claims."
+      },
+      "defence": "This is a plain number with nothing in the stem to suggest it. All four values are believable lengths for a credential.",
+      "revision": "1643054cabeff5fc889076eb86f660aa64fff767db38ff4a3ff46385252d65e1",
+      "novice": "knowledge",
+      "rule": "Need the number of inactive years before qualifier exam credentials are archived.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-LIC-106": {
+      "mistakes": {
+        "0": "The candidate believes field work needs a qualifier present but bidding does not.",
+        "1": "The candidate believes losing the only qualifier stops all contracting at once.",
+        "2": "The candidate believes the 90 days the license stays in effect allow business as usual."
+      },
+      "defence": "The key looks like the moderate compromise in a full set of four continue-or-bid combinations. Stopping everything is just as sensible when the only qualifier has gone; it is wrong because the license runs on for 90 days for current work while new bids are barred from the day of departure.",
+      "revision": "d216f0777d0c35a76526a369546e4b01bd5ba4522c0106883b1439797620cd31",
+      "novice": "knowledge",
+      "rule": "Must know what a licensee may still do during the grace period after losing its only qualifier.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-107": {
+      "mistakes": {
+        "1": "The candidate uses a majority of the members present.",
+        "2": "The candidate uses a two-thirds or three-quarters vote of the members present.",
+        "3": "The candidate believes five members are too few to act on a license."
+      },
+      "defence": "A majority of those present is the usual voting rule and gives three. The learner must know that the law counts votes and not shares of the room.",
+      "revision": "f10153fb4c351484653613ef78bd158b6a29962c15a8778a827bfc13d1225a95",
+      "novice": "knowledge",
+      "rule": "Need the special vote count for reissuing a revoked license; an ordinary majority of five would be three, but a higher fixed number may apply.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-108": {
+      "mistakes": {
+        "0": "The candidate believes the Board supplies notice of its own law.",
+        "2": "The candidate confuses this with the license check made before a permit.",
+        "3": "The candidate believes the party asking for bids must give the notice."
+      },
+      "defence": "The owner invites the bids and the Board enforces the law, so both look more likely than the designer.",
+      "revision": "c9b2f4d18ef6aeab0fc958ac6234aafc367d9b2eec7d7a2bdd9425d51db94edb",
+      "novice": "knowledge",
+      "rule": "One has to know that the licensing law puts this duty on the architects and engineers who prepare the plans and invitations. Common sense points as readily to the project owner, who solicits the bids.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-LIC-109": {
+      "mistakes": {
+        "0": "The candidate believes long experience takes the place of an exam.",
+        "1": "The candidate believes the exam of any licensing state will do.",
+        "3": "The candidate confuses a national code exam with the contractor exam the rule names."
+      },
+      "defence": "Each option is a believable stand-in for the Alabama exam, and nothing in the stem favors one national or state exam over another.",
+      "revision": "e81a154255f2e41c5c0200511d17e73253a7951126aaf95814f3b88447f8dfa2",
+      "novice": "knowledge",
+      "rule": "Need which examination the reciprocity rule accepts in place of the other state's own exam.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-110": {
+      "mistakes": {
+        "0": "The candidate believes the top license level needs an audit every year.",
+        "1": "The candidate carries the report used for a first application over to every renewal.",
+        "2": "The candidate believes the Board wants proof from a bank."
+      },
+      "defence": "A company simply vouching for itself looks too weak for an unlimited license, so the formal documents draw the learner away.",
+      "revision": "65715b2541f56eec5f741a05dedf34c784c0cd1150018aa316265fe53bc4eb98",
+      "novice": "knowledge",
+      "rule": "Must know that renewal of an unbonded, untroubled license needs only an attestation rather than a financial statement.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-111": {
+      "mistakes": {
+        "1": "The candidate believes civil money judgments are on the reporting form.",
+        "2": "The candidate believes any ruling about bad construction work must be reported.",
+        "3": "The candidate believes a complaint must be reported before it is decided."
+      },
+      "defence": "The construction award looks most relevant to a contractors board. The learner must know that the duty reaches unrelated licenses and not private disputes.",
+      "revision": "cf96135caf58f3b94208a3f5c4df6346633755b27cd7da7ec02d01ab93d345df",
+      "novice": "knowledge",
+      "rule": "Must know which outside events a licensee has to report to the contractors Board.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-112": {
+      "mistakes": {
+        "0": "The candidate believes any concrete paving is concrete construction.",
+        "2": "The candidate believes small concrete flatwork is included.",
+        "3": "The candidate believes structural concrete work includes bridges."
+      },
+      "defence": "Driveways and parking lots are the concrete jobs most people think of first, and the name of the specialty does not hint that they are out.",
+      "revision": "6a35e6d5cefebfcdbafdcdf629077bb55200f3953bc3a3d72f0452e75b37bd32",
+      "novice": "knowledge",
+      "rule": "Must know what the concrete construction specialty includes (silos against slabs, driveways and bridge decks).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-113": {
+      "mistakes": {
+        "0": "The candidate believes a statement goes stale after half a year, as many lenders treat it.",
+        "1": "The candidate believes the last two yearly statements are both acceptable.",
+        "3": "The candidate believes the Board wants figures from the latest quarter."
+      },
+      "defence": "This is a plain figure, and the common lender limits of three and six months point the learner elsewhere.",
+      "revision": "dc18d7228449e1b6d158e7b97d0cfdde08a615bdcab7c404be52b4e472d58c61",
+      "novice": "knowledge",
+      "rule": "Need the maximum age the Board accepts for a financial statement; 3, 6, 12 and 24 months are all ordinary windows.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-114": {
+      "mistakes": {
+        "0": "The candidate believes the specialty covers only new pools.",
+        "1": "The candidate believes earthwork always needs the grading and excavating specialty.",
+        "2": "The candidate believes a deck is separate flatwork for a concrete contractor."
+      },
+      "defence": "Handrail bonding is the one small metalwork item among three larger site jobs. Nothing in the wording says it is electrical work, and a beginner would more naturally exclude demolition or excavation, so the learner must recognize bonding as electrical and know the pool specialty leaves it out.",
+      "revision": "fa51515d768b9e46b841951727c67e6019ae1a183a472ed437943a59c0f9eff4",
+      "novice": "knowledge",
+      "rule": "Needs the scope of the NC swimming pool specialty classification (which excludes or includes decks, bonding, demolition, grading). A beginner would more likely pick C (electrical work) or A than the deck.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-115": {
+      "mistakes": {
+        "1": "The candidate tests the $40,000 against the whole project.",
+        "2": "The candidate believes hazardous work always needs the specialty.",
+        "3": "The candidate believes the specialty applies only to full demolition."
+      },
+      "defence": "The strict answers are both wrong: a cautious learner says yes because asbestos is dangerous, and a hurried one because the project is over $40,000.",
+      "revision": "3a3cb29fb815568eb6d0a5e4d308f1f60ac62ddfb3a1647262730bd248319fd2",
+      "novice": "knowledge",
+      "rule": "Need to know whether the asbestos specialty depends on the cost of the asbestos work, the total project or no threshold at all. The safety instinct pulls to 'any cost', but the $40,000 distractors stay credible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-LIC-116": {
+      "mistakes": {
+        "0": "The candidate believes pipe laid in an excavated trench is part of excavating.",
+        "2": "The candidate believes all digging is excavating, but tunnels have their own specialty.",
+        "3": "The candidate believes paving goes with the grading below it."
+      },
+      "defence": "Blasting and dams sound like specialist work, so learners tend to rule them out in favor of ordinary digging and paving jobs.",
+      "revision": "f8a08b1450e0f8279a145b7987fa1b635730d4070c42338879772880339c80b0",
+      "novice": "knowledge",
+      "rule": "Must know the limits of the grading and excavating specialty (earthen dams and rock blasting against paving, tunnels and storm drains).",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-117": {
+      "mistakes": {
+        "0": "The candidate treats the tanks as part of a commercial building.",
+        "1": "The candidate treats digging up tanks at a roadside station as highway work.",
+        "3": "The candidate believes small site work falls under the residential classification."
+      },
+      "defence": "A private gas station does not sound like a public utility, so the building classification is the natural pick.",
+      "revision": "30913d6c8634d231e53e9d461a0ba7660c87e321ca145ecd70348def8da013a0",
+      "novice": "knowledge",
+      "rule": "Must know which North Carolina classification takes in removal and replacement of underground fuel tanks; Public Utilities is only a guess from the word 'buried'.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-118": {
+      "mistakes": {
+        "0": "The candidate believes the next group below Excellent is accepted too.",
+        "1": "The candidate believes any rating in the good range is accepted.",
+        "2": "The candidate believes only the Superior group is accepted."
+      },
+      "defence": "The four ratings form a scale, and nothing in the stem shows where the Board draws the line.",
+      "revision": "14daaa6ca03cad4f4fecc57dfec8f0e6526a062bb1cfd47c9824cdd0ad90cac0",
+      "novice": "knowledge",
+      "rule": "Must know the minimum A.M. Best rating in the bond rule.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-119": {
+      "mistakes": {
+        "1": "The candidate believes the agency that receives the bond is the obligee.",
+        "2": "The candidate uses the rule for a performance bond.",
+        "3": "The candidate believes the bond backs up the fund that pays homeowners."
+      },
+      "defence": "The State is the broadest name on the list and the only one that is not a project or licensing party. The Board receives the bond and runs licensing, so it is the natural guess; the learner has to know that the bond form itself names the State as obligee.",
+      "revision": "37ca497d089c4a8eb344bcb46f28de90e744d85560bcf9ce779ddc215c4954b2",
+      "novice": "knowledge",
+      "rule": "Must know who is named as obligee (the State rather than the Board, Fund or owners).",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-LIC-120": {
+      "mistakes": {
+        "0": "The candidate borrows the 10 days for reporting that a qualifier has left.",
+        "2": "The candidate believes bond changes are reported only at renewal.",
+        "3": "The candidate believes one notice of the same event is enough."
+      },
+      "defence": "Two options repeat the same written-notice wording, so a guesser can narrow the field to 10 or 30 days and no further. Ten days is a genuine Board deadline, for a departed qualifier, and telling the two deadlines apart is the knowledge being tested.",
+      "revision": "3af7e632c2fca8e8660b3cad50620b5690e523a9bdb951947f36a75125326a89",
+      "novice": "knowledge",
+      "rule": "Must know whether the contractor has its own duty to notify after the surety does, and the number of days.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-LIC-121": {
+      "mistakes": {
+        "0": "The candidate borrows the 90 days a license stays in force after its only qualifier leaves.",
+        "1": "The candidate borrows the 10 days the review committee has to give notice of its recommendation on the claim.",
+        "3": "The candidate borrows the 21 days for sending records after notice of a continuing education audit."
+      },
+      "defence": "All four figures are real limits under the licensing law or rules, and the 10-day one belongs to the same claim process. The stem gives no hint of length, so the learner must match the limit to the contractor.",
+      "revision": "9e7ffccb869e339f10f4c1b1db535aa4481585be3b46ad7ec643207a96d43188",
+      "novice": "knowledge",
+      "rule": "Need to know the Fund's response period. 30 days is the habitual guess for legal responses, but 10, 21 and 90 days are not unreasonable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-LIC-122": {
+      "mistakes": {
+        "0": "The candidate believes any sign of financial strength can take the place of the bond.",
+        "1": "The candidate believes a clean record releases the bond.",
+        "2": "The candidate treats the licensing bond like a bond on a single job."
+      },
+      "defence": "The stem does not say what the bond replaced. Net worth, a clean record and finished jobs are all believable grounds for releasing it.",
+      "revision": "be54dd6ff21725a95e1afb013a2d8a2581cc2b2fec2eb44299e61e7a8708c9fe",
+      "novice": "knowledge",
+      "rule": "One has to know that the bond is a substitute for the working capital showing, so it may be dropped once the capital is shown. Finished projects or a claim-free period sound just as protective to a beginner.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-LIC-123": {
+      "mistakes": {
+        "1": "The candidate believes the number is needed only once there is a contract.",
+        "2": "The candidate believes the rule protects only residential customers.",
+        "3": "The candidate applies the $40,000 licensing threshold to the license number rule."
+      },
+      "defence": "The $9,000 price draws learners who know the $40,000 threshold to \"no\", and both answers come with a believable reason.",
+      "revision": "74e0ca0b85af4ac2cf8c7e0a3f5f826e443ae1e28c05da7a7f829dc7f2bb047a",
+      "novice": "knowledge",
+      "rule": "Must know whether the license number is required on every bid or contract regardless of the $40,000 licensing threshold.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-LIC-124": {
+      "mistakes": {
+        "0": "The candidate measures the $30,000 fee against the $40,000 licensing threshold, or believes managing without building never needs a license.",
+        "2": "The candidate works out the project cost but believes a limited license reaches $1,000,000.",
+        "3": "The candidate works out the project cost but believes a $1,000,000 project is over the intermediate cap."
+      },
+      "defence": "The $30,000 fee is below the $40,000 threshold and the manager builds nothing himself, so none looks right. The stem never states the project cost, and the learner must still know both license caps.",
+      "revision": "ba5d270da5dfbf10614ff2b06680c57599cbb81cf9d3024248f087e115c52030",
+      "novice": "knowledge",
+      "rule": "Needs that the license limitation is set by total project cost, not the manager's $30,000 fee, and the Limited tier ceiling. The project cost must be derived ($30,000 / 0.03 = $1,000,000) and matched to the tier thresholds. A beginner might pick B by matching the small fee, but only as a guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-041": {
+      "mistakes": {
+        "0": "The candidate assumes the clock for the lawsuit starts when the claim reaches the clerk.",
+        "1": "The candidate treats service as the event that starts every later deadline.",
+        "3": "The candidate thinks the limit runs from the missed payment, as in an ordinary debt suit."
+      },
+      "defence": "All four are dates that could start a clock, and filing is the natural first choice for a suit on a filed claim. Only the statute ties it to last furnishing.",
+      "revision": "abcfed9d2cece1478fc3d9db15c12dda77bb852790dde2fddf1caf519628dbd2",
+      "novice": "knowledge",
+      "rule": "Must know that the 180 days run from last furnishing, not from filing; 'filed lien claim' in the stem pulls a beginner to filing.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-BON-042": {
+      "mistakes": {
+        "1": "The candidate borrows the notice period for getting a certified copy from the public body.",
+        "2": "The candidate borrows the period for notifying a lien agent.",
+        "3": "The candidate assumes the usual business term for answering a request."
+      },
+      "defence": "The four are ordinary response times that differ only in number, and two belong to nearby rules, so only the statute picks one.",
+      "revision": "e62c04cb1f6eddc1351e53c2919b5eeb0f7585ce890ab89b62e06970856cd856",
+      "novice": "knowledge",
+      "rule": "Must know the number of calendar days a prime has to send a payment bond copy; 7, 10, 15 and 30 are all reasonable.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-043": {
+      "mistakes": {
+        "0": "The candidate thinks the notice always has to beat the mortgage to the record.",
+        "1": "The candidate thinks the claimant has 30 days from starting work.",
+        "2": "The candidate uses the 120 days allowed for filing a lien claim."
+      },
+      "defence": "The recording date looks like the cutoff and the other dates come from longer real or assumed periods. Only a reader who knows that either test is enough picks a day after the mortgage.",
+      "revision": "e071d13690679c639c078385a6718e82273a4e44ff4d87c3f7148ae86be9dbfa",
+      "novice": "knowledge",
+      "rule": "Must know the 15 day window after first furnishing; the beginner's instinct to beat the June 10 recording leads to June 9.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-044": {
+      "mistakes": {
+        "0": "The candidate thinks any house meant for the owner is exempt, although the exemption covers only an existing one.",
+        "2": "The candidate thinks all work on existing single-family houses is exempt.",
+        "3": "The candidate thinks a house kept in the family counts as owner-occupied."
+      },
+      "defence": "The garage is the only outbuilding and the only job tied to a home the owner already lives in. The new home the owner will move into also sounds owner-occupied, so the learner must know that the exemption reaches existing residences and their accessory buildings, not new construction.",
+      "revision": "990f89783106d54c659a9f0e9c67d0d27fbebf5eb5f38ce425f10c5f50afbf56",
+      "novice": "knowledge",
+      "rule": "Must know the exemption covers work at an existing home the owner lives in, including an added structure, and not a new home, a rental or a relative's house.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-BON-045": {
+      "mistakes": {
+        "1": "The candidate thinks the details have to be in the subcontract itself.",
+        "2": "The candidate thinks the duty starts only when the subcontractor asks.",
+        "3": "The candidate borrows the period for a claimant to notify the lien agent."
+      },
+      "defence": "The 15-day period is real in the same section, putting the details in the subcontract is a permitted method, and waiting for a request feels natural, so each wrong choice has a believable basis.",
+      "revision": "8c50fb7cbd16083428e91f2299d41b09255d93d9db2598395ebc4d5012617321",
+      "novice": "knowledge",
+      "rule": "Must know the deadline for lien agent details to a subcontractor with no site presence: three business days from contracting, against signing day, on request or after work starts.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-BON-046": {
+      "mistakes": {
+        "0": "The candidate thinks the duty belongs to commercial work.",
+        "1": "The candidate thinks every residential project is covered.",
+        "2": "The candidate thinks the duty reaches every small residential building."
+      },
+      "defence": "Three options are housing and two are small buildings, so the reader must know that the duty stops at two-family dwellings.",
+      "revision": "374fb338619f1c2ad5358bff8a56f7f65ce248de97fee44c555969eb8eaa0299",
+      "novice": "knowledge",
+      "rule": "Must know which project type carries the duty to cancel the notice after final payment.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-BON-047": {
+      "mistakes": {
+        "0": "The candidate thinks the notice belongs with the lawsuit it announces.",
+        "2": "The candidate thinks every county with liened land needs the notice.",
+        "3": "The candidate thinks one filing at the main site covers the rest."
+      },
+      "defence": "Filing everywhere and filing with the suit are both natural choices, so the reader must know that the county of the suit is the exception.",
+      "revision": "f33235e2d4d5db39c9481291716e6d47538786b52b373f9ccc3169dc91185975",
+      "novice": "knowledge",
+      "rule": "Need that the lis pendens goes in every county holding the land except the one where the suit is filed; the safe common-sense pick of all three counties differs from that.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-BON-048": {
+      "mistakes": {
+        "0": "The candidate thinks the owner stands in when the lien agent is unknown.",
+        "1": "The candidate thinks the clerk receives the notice when no agent can be found.",
+        "3": "The candidate thinks the duty is only paused until the details turn up."
+      },
+      "defence": "Three options keep some duty alive, which feels safer, and each names a plausible substitute. The reader must know that the law gives a full excuse.",
+      "revision": "1035fe67e8b240251f23169bfe7efb0e16a08f51d51d626baadad6e4781b65d5",
+      "novice": "knowledge",
+      "rule": "Needs the statute excusing notice to the lien agent when none is designated on the permit or posted and the owner fails to answer the written request. A beginner would lean to A or D; the stem does not point to C.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-BON-049": {
+      "mistakes": {
+        "0": "The candidate assumes a lien claim can be amended like most court papers.",
+        "1": "The candidate thinks a notice to the owner changes the filed claim.",
+        "2": "The candidate thinks the amount can be fixed in the enforcement lawsuit."
+      },
+      "defence": "Filing an amendment is how most filed papers are corrected, so common sense points the wrong way.",
+      "revision": "0163a9eb8693ee6016a2f902ba6d619838ef2f923828321a3e7b8bbee9882dbf",
+      "novice": "knowledge",
+      "rule": "Must know a filed lien claim cannot be amended and must be cancelled and refiled in time.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLNC-BON-050": {
+      "mistakes": {
+        "0": "The candidate gives it the class for a false statement of sums due on a job.",
+        "1": "The candidate remembers that it is a felony but not which class.",
+        "3": "The candidate gives it the class for falsely claiming a digging emergency."
+      },
+      "defence": "The options are two felonies and two misdemeanors, and both misdemeanors are true answers for other contracting offenses, so a sense that the act is serious does not settle it.",
+      "revision": "8bb25cb044bccf34f26e12d958d51ce03a833add11637dde80b75bd29ada7e5e",
+      "novice": "knowledge",
+      "rule": "Must know the offense class assigned to knowingly filing an unauthorized lien claim.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-BON-051": {
+      "mistakes": {
+        "1": "The candidate thinks only the court can perfect a lien.",
+        "2": "The candidate thinks filing with the clerk is enough by itself.",
+        "3": "The candidate thinks a lien is not perfected until the enforcement suit is started."
+      },
+      "defence": "Each date matches a real step, and May 1 tempts anyone who equates filing with perfecting.",
+      "revision": "8ef6b570f61c2b7311b49849c77a0b36136adba66d6d370628b26d5ea19b7efb",
+      "novice": "knowledge",
+      "rule": "Must know perfection happens at filing rather than at service or suit.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-BON-052": {
+      "mistakes": {
+        "0": "The candidate thinks filing with the clerk also counts as service on the owner.",
+        "2": "The candidate thinks service needs delivery, as a Notice to Lien Agent does.",
+        "3": "The candidate thinks the owner must actually see the claim."
+      },
+      "defence": "All four dates are events in the same story, and delivery is the commonsense answer.",
+      "revision": "4ed101d9a62ec0c331e3121f8bda51ef8a68ca445f3afb957254956e5c5c4f6d",
+      "novice": "knowledge",
+      "rule": "Must know when mailed service of a lien claim is complete (deposit, delivery or opening).",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-BON-053": {
+      "mistakes": {
+        "0": "The candidate confuses the offense with contracting without a license.",
+        "2": "The candidate confuses it with knowingly filing an unauthorized lien claim.",
+        "3": "The candidate thinks a false statement is criminal only if somebody is harmed."
+      },
+      "defence": "The stem says that nobody lost money, which draws readers to the no-crime option, and the other classes belong to nearby offenses.",
+      "revision": "c3067cfea4fb7c8db621b9a06733eb44248cded3e80e8732a395d0f711380379",
+      "novice": "knowledge",
+      "rule": "Need the offense class for knowingly furnishing a false written statement of unpaid bills and then being paid, and that no loss is required; three crime grades stay plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNC-BON-054": {
+      "mistakes": {
+        "0": "The candidate thinks the contract itself creates the lien.",
+        "1": "The candidate thinks there is no lien until a payment is missed.",
+        "3": "The candidate uses the date that starts the lien deadlines."
+      },
+      "defence": "Signing, default and last furnishing all start real rights or deadlines in construction work, so the reader must know which one this lien uses.",
+      "revision": "89528954598f48dca2e0b733801958e6e8e3ba12ada5c8ee08cb0ec67864fce6",
+      "novice": "knowledge",
+      "rule": "Need to know that a North Carolina lien upon funds arises automatically when the sub first furnishes labor or materials; contract signing, last furnishing and overdue invoice are each believable start points.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-BON-055": {
+      "mistakes": {
+        "0": "The candidate borrows the time a contractor has to inform certain lower-tier subcontractors.",
+        "1": "The candidate assumes a working week is allowed for the reply.",
+        "2": "The candidate borrows the period for notifying the lien agent."
+      },
+      "defence": "All four are short reply times and two are true periods in the same section, so the figure has to be matched to the owner.",
+      "revision": "0825171814c6a2b9cbacede7e9af144dc2d7004994d1d3c5aff9929d7b581bfc",
+      "novice": "knowledge",
+      "rule": "Need the statutory response time for a written request for lien agent information; days and business days of several lengths all look reasonable.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-056": {
+      "mistakes": {
+        "1": "The candidate thinks a lower tier can step into rights higher up the chain.",
+        "2": "The candidate applies the rule for first, second and third tier subcontractors.",
+        "3": "The candidate thinks the third tier is the cutoff for every lien right."
+      },
+      "defence": "The third tier is a real cutoff, but only for stepping into the rights of others, so a half-remembered rule leads to one of the wrong options.",
+      "revision": "2828ad577ef887732bd714014dd3cf3b47a8c2ea6a46a0bb52a1a0dc5cb6265e",
+      "novice": "knowledge",
+      "rule": "Must know how far down the tiers the lien upon funds and subrogation rights run.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-BON-057": {
+      "mistakes": {
+        "1": "The candidate thinks the first notice received is paid in full before the next.",
+        "2": "The candidate splits the money equally between the two claimants.",
+        "3": "The candidate thinks the smaller claim is paid in full first."
+      },
+      "defence": "First come first served, equal shares and smallest first are all familiar ways to split money, and each gives one of the other figures.",
+      "revision": "d62667e896a8c5f14a9b970c785043915cba0440c768e98e9900ad0435217b3b",
+      "novice": "knowledge",
+      "rule": "Must know whether North Carolina liens on funds held share pro rata or rank by order of receipt; $10,000, $0 and an even $15,000 split are each plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-BON-058": {
+      "mistakes": {
+        "0": "The candidate applies the filing deadline for a claim of lien on real property.",
+        "2": "The candidate thinks filing is the next step when the notice is ignored.",
+        "3": "The candidate thinks the lien agent rules control this notice."
+      },
+      "defence": "The 120-day answer is a true deadline for a different paper, and a refusal to pay is a natural trigger, so the reader must know this notice is not ordinarily filed.",
+      "revision": "459b91dfb9b96b36ad7288e0c01642386c45561d29c47a07c54121b5ed380783",
+      "novice": "knowledge",
+      "rule": "Must know when the clerk filing is allowed (only together with the real property claim).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-059": {
+      "mistakes": {
+        "0": "The candidate counts the 30 days from the earlier event, the award.",
+        "1": "The candidate counts 15 days from the permit, the period for a notice to the lien agent.",
+        "3": "The candidate counts 120 days from the award, the period for filing a lien claim."
+      },
+      "defence": "Each date results from a real lien law period or from the wrong starting event, so the reader needs both the length and the later-of rule.",
+      "revision": "94860cc63c826b471c7721ddbcd1d64f8675990d8ee039798622a7c2f0157677",
+      "novice": "knowledge",
+      "rule": "Must know the notice of contract period runs from the later of permit and award, and that it is 30 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-060": {
+      "mistakes": {
+        "0": "The candidate reverses the rule and thinks the waiver gives up money claims.",
+        "1": "The candidate thinks a waiver by the contractor binds everyone below it.",
+        "2": "The candidate thinks one firm can never sign away rights another firm relies on."
+      },
+      "defence": "The options run through each possible outcome, so only the statute separates them.",
+      "revision": "905f04c95fc14566b449955fd9cb52494e092e5a4f7da4fe65dcd75a214d4618",
+      "novice": "knowledge",
+      "rule": "Must know that before perfection the contractor's waiver defeats the sub's claim through the contractor but not necessarily the lien upon funds; instinct says no right is lost.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-BON-061": {
+      "mistakes": {
+        "0": "The candidate thinks a claim with the wrong amount is invalid.",
+        "1": "The candidate thinks the lien follows whatever amount is proved.",
+        "3": "The candidate applies the one and one-fourth multiplier for a bond that discharges a lien."
+      },
+      "defence": "The amount proved at trial is the natural answer, and the larger figure comes from a real multiplier in the same law.",
+      "revision": "52d9d791157f50112d21a5db7112aca06528eefe7697f50e6f66a70d46c36843",
+      "novice": "knowledge",
+      "rule": "Must know recovery is capped at the sum stated in the filed claim even if more is owed.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-BON-062": {
+      "mistakes": {
+        "0": "The candidate borrows the time for paying a prime contractor its final balance.",
+        "1": "The candidate borrows the wait before a suit on the payment bond.",
+        "2": "The candidate borrows the period for giving the notice of claim."
+      },
+      "defence": "All four are real periods in North Carolina payment law, so the number has to be matched to this notice.",
+      "revision": "b5588528bba444783a388a51f9243b488ef7d4f079c57cb0173bcdb233b8422c",
+      "novice": "knowledge",
+      "rule": "Must know the look-back period for a notice of public subcontract.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-063": {
+      "mistakes": {
+        "0": "The candidate confuses it with the three business days for passing on lien agent details.",
+        "2": "The candidate assumes the usual notice period in a subcontract.",
+        "3": "The candidate borrows the time for posting and filing the notice of contract."
+      },
+      "defence": "All four are ordinary notice periods and two come from nearby lien rules, so the figure has to be matched to this notice.",
+      "revision": "37ed07ee111ea3251186a676e2008bc141a7c7100cd9043d32676362ee2c84d2",
+      "novice": "knowledge",
+      "rule": "Must know the specific number of days North Carolina gives a contractor to serve notice of payment to a second tier sub that filed a notice of subcontract; all four periods are plausible. Minor wording: 'tell it' could be momentarily read as the first tier sub.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-064": {
+      "mistakes": {
+        "1": "The candidate borrows the period for suing on a payment bond.",
+        "2": "The candidate assumes the limit for an ordinary contract suit.",
+        "3": "The candidate thinks the notice lasts as long as a court judgment."
+      },
+      "defence": "Each option is a familiar legal period, and nothing in the stem points to a long or a short one.",
+      "revision": "222191c9d8b92fe298482a23912e5eb66551755d69884e5267a570859a0b5bc3",
+      "novice": "knowledge",
+      "rule": "Must know the life of a Notice to Lien Agent.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-BON-065": {
+      "mistakes": {
+        "0": "The candidate thinks the common commercial guarantee is on the list.",
+        "1": "The candidate thinks a strong affiliate can stand in for a surety.",
+        "2": "The candidate thinks people of means may replace a surety company."
+      },
+      "defence": "All four are real forms of construction security, and the letter of credit is the best known, so the reader must know the list in the bidding law.",
+      "revision": "f422a483333158bebd4b0005a4d01adbe7e142f3d6a719a8700edc10973c8c25",
+      "novice": "knowledge",
+      "rule": "Must know which deposit the statute allows instead of bonds; a letter of credit is the instinctive guess.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-066": {
+      "mistakes": {
+        "1": "The candidate borrows the time for paying the prime contractor its final balance.",
+        "2": "The candidate borrows the period for giving a written notice of claim.",
+        "3": "The candidate borrows the period for suing on a private lien."
+      },
+      "defence": "Every figure is a real period in North Carolina payment law, so the reader must match the period to the remedy.",
+      "revision": "31edac43e72488230fded56a38aca7787b4119042edc9ffa59c646e4647f788b",
+      "novice": "knowledge",
+      "rule": "Must know the 90-day waiting period before suing on a public payment bond.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-BON-067": {
+      "mistakes": {
+        "0": "The candidate thinks the claim starts with the company that will pay it.",
+        "1": "The candidate thinks the contracting body handles claims on its project.",
+        "3": "The candidate confuses the notice with a private lien filing."
+      },
+      "defence": "The surety looks like the natural addressee for a bond claim, so the short options give no hint toward the contractor.",
+      "revision": "4c8ff0a8740c379be2565538382a16259300db0a805950273e0451587f4764b0",
+      "novice": "knowledge",
+      "rule": "Must know which party (prime, surety, owner or clerk) receives a remote claimant's bond notice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-068": {
+      "mistakes": {
+        "0": "The candidate thinks the $20,000 exemption frees the whole claim.",
+        "2": "The candidate puts the exempt amount at risk in place of the excess.",
+        "3": "The candidate thinks missing the notice defeats the whole claim."
+      },
+      "defence": "The exempt figure is not given in the stem, and the whole claim is what most people expect to lose, so the reader must know both the exemption and how it applies.",
+      "revision": "20ef9f09cb99409754bea03e393cc7a2a2b5271339d197aa95eba1a415267a59",
+      "novice": "knowledge",
+      "rule": "Must know the 20,000 limit that applies when no notice of public subcontract was given.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-BON-069": {
+      "mistakes": {
+        "0": "The candidate counts 180 days from the last delivery, the limit for a private lien suit.",
+        "2": "The candidate counts one year from the last delivery and stops there.",
+        "3": "The candidate thinks the three-year limit for an ordinary contract suit applies."
+      },
+      "defence": "Three options rest on real limits, and both one-year dates are on offer, so the reader must know that the longer period wins.",
+      "revision": "af87b0c3c936c0af79dff1e9192bfd8dbf39795e82ef1c3a3ce7c65fbb04137e",
+      "novice": "knowledge",
+      "rule": "Must know suit is due one year from the later of last furnishing and final settlement.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-BON-070": {
+      "mistakes": {
+        "0": "The candidate thinks the bond itself must be handed down with each subcontract.",
+        "1": "The candidate confuses a private-work lien notice with the public job requirement.",
+        "3": "The candidate applies the private-work notice for off-site subcontractors."
+      },
+      "defence": "All four are real North Carolina construction papers that pass between contractor and sub, so the name alone settles nothing.",
+      "revision": "886a04067de5819b064c9abfe30fbe6134f4c6d4f527af27d7a701cced34434a",
+      "novice": "knowledge",
+      "rule": "Must know that the contractor's project statement controls enforceability on bonded public jobs; the payment bond copy is the natural but untutored pick.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLNC-BON-071": {
+      "mistakes": {
+        "1": "The candidate thinks any award at all makes the claimant the prevailing party.",
+        "2": "The candidate thinks winning more than half of the claim is the test.",
+        "3": "The candidate thinks beating the offer is the test."
+      },
+      "defence": "Winning something, winning most of the claim and beating the offer are all familiar tests of who won, and each gives one of the other figures.",
+      "revision": "ba88b541373f588c4d09d305ac36fa763a347a898db9ec56676e13a6f53ea010",
+      "novice": "knowledge",
+      "rule": "Must know the fee statute's prevailing-party test using the midpoint between claim and offer.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-BON-072": {
+      "mistakes": {
+        "0": "The candidate counts the plumber as the contractor and starts the tiers one step too low.",
+        "1": "The candidate counts the general contractor as the first tier.",
+        "2": "The candidate thinks only firms that do site labor count as subcontractors."
+      },
+      "defence": "Three numbered tiers put the key in the middle, but the number still has to be worked out from the contract chain. Someone who counts the general contractor as first tier lands on third; the learner must know that tiers start with the plumber, whose contract is with the general contractor.",
+      "revision": "41ba3e1038e7e5d8b70eba4956176f8e1bce0005e4974cbd4c47435ef4196eb4",
+      "novice": "knowledge",
+      "rule": "Need to know that North Carolina counts a material supplier within the tiers by whom it sells to: selling to a first tier sub (the plumber) makes it second tier. 'Outside the tiers' is a believable trap.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-CALL-041": {
+      "mistakes": {
+        "0": "The candidate adds 12 inches of clearance to half the diameter, in place of 24.",
+        "2": "The candidate uses the 24 inches alone and leaves out the pipe.",
+        "3": "The candidate adds the whole diameter to 24 inches."
+      },
+      "defence": "Each figure comes from a small slip with the same two numbers, and the 24-inch part is not in the stem.",
+      "revision": "ce3e374a081203de70da5c5964bc2742830a8902a1407ce5fef7dc8977f66241",
+      "novice": "knowledge",
+      "rule": "Must know the zone is 24 inches plus half the pipe diameter measured from the center line.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-CALL-042": {
+      "mistakes": {
+        "0": "The candidate thinks every address needs its own notice.",
+        "1": "The candidate remembers the five-parcel limit and forgets the length limit.",
+        "2": "The candidate uses a half-mile length limit."
+      },
+      "defence": "The lot length makes the two limits give different answers, so remembering only one of them leads to a wrong option.",
+      "revision": "afb194656be77fe972de3662a10ac83b0cc9c00cf3112f64e061749f71538048",
+      "novice": "knowledge",
+      "rule": "Must know the quarter-mile length limit per notice and convert it to 1,320 feet.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-CALL-043": {
+      "mistakes": {
+        "1": "The candidate confuses the advance notice time with the time allowed for the work.",
+        "2": "The candidate thinks the limit depends on the workload of the locators.",
+        "3": "The candidate thinks the permit sets the area for the notice."
+      },
+      "defence": "The repeated phrase about expected completion points to two options, and 28 days is the less familiar figure. Three working days is the number most people connect with calling before digging, so the learner has to separate that lead time from the 28-day limit on the size of the work area.",
+      "revision": "ef898faf219a47903e5e4f9a2dfab18cfc7d9c8ad1e1550803ef5a9b5bac78b9",
+      "novice": "knowledge",
+      "rule": "Must know the notice is limited to what can be dug within the 28-day ticket period.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-CALL-044": {
+      "mistakes": {
+        "0": "The candidate thinks an unanswered notice turns the whole site into a tolerance zone.",
+        "1": "The candidate thinks silence from an operator stops the job.",
+        "3": "The candidate applies the step for a crew that sees signs of an unmarked facility."
+      },
+      "defence": "The key is the plainest permission, with no added tool or waiting condition. Caution pulls a beginner toward sending a second notice after silence, and only knowing that this step is tied to visible or known signs of an unmarked line shows that it is not owed here.",
+      "revision": "05ce2e6d8a7a6704dc912870c021f3f039ecb12de88cdffa6e2fd6af90cf6060",
+      "novice": "knowledge",
+      "rule": "Must know a silent operator does not block digging after the period when nothing is observed; hand digging sounds safer.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-CALL-045": {
+      "mistakes": {
+        "0": "The candidate thinks the waiting period applies whatever the operators answer.",
+        "1": "The candidate thinks the Center must approve an early start.",
+        "3": "The candidate thinks a shorter waiting period still applies."
+      },
+      "defence": "The full waiting period is the strict answer and most crews know it, so the exception has to be learned.",
+      "revision": "0fbd90504b79c79c8e8f9a6382e570756e9b97ec78a46ba5fc40e414fc70a4e0",
+      "novice": "knowledge",
+      "rule": "Must know whether digging may start early once every operator has responded.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-CALL-046": {
+      "mistakes": {
+        "1": "The candidate thinks the excavator may restore marks when it has a record of them.",
+        "2": "The candidate thinks the request goes to the company that painted the marks.",
+        "3": "The candidate thinks lost marks end the original notice."
+      },
+      "defence": "Two options ask for a re-mark and so look like the serious pair. The stem speaks of a utility's own marks, which makes calling that utility the obvious move; the key depends on knowing that the request must go through the Notification Center.",
+      "revision": "3c600329a648df0b4fad2ddb704a3f2ccaa954063b93b8b6e94066b022e8e56d",
+      "novice": "knowledge",
+      "rule": "Must know whether lost marks are renewed through the Notification Center, directly with the utility, or by a fresh three-day notice.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-CALL-047": {
+      "mistakes": {
+        "0": "The candidate thinks a spotter makes machine digging acceptable.",
+        "2": "The candidate thinks only the last foot has to be dug by hand.",
+        "3": "The candidate thinks machines are banned in the zone without exception."
+      },
+      "defence": "The spotter and the last-foot rule are common site habits, and a total ban is the strict answer, so the pavement exception must be known.",
+      "revision": "feffab4153f67f35cb0bb39c4649269345a65b393e0fcc5ac70b137adcccc4b0",
+      "novice": "knowledge",
+      "rule": "Needs the NC Underground Damage Prevention Act exception letting mechanized equipment remove pavement over a line in the tolerance zone before it is exposed. Safety instinct pushes toward C or D, so common sense does not lead to A.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLNC-CALL-048": {
+      "mistakes": {
+        "0": "The candidate thinks every gas line is covered, although the rule names transmission lines.",
+        "1": "The candidate thinks any large transmission line is covered.",
+        "2": "The candidate thinks the rule protects the most costly lines."
+      },
+      "defence": "Every option is a line worth protecting, and the gas main sounds the most dangerous, so the reader must know which lines the rule names.",
+      "revision": "e5e8d45c90796cdb6d040877f6442afa3b72dc39231c7ed4d6dff6f038c45b81",
+      "novice": "knowledge",
+      "rule": "Must know which line types need written consent; danger points to gas or electric, but one must know distribution from transmission.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-CALL-049": {
+      "mistakes": {
+        "1": "The candidate thinks a water jet can damage a line and so counts as mechanical digging.",
+        "2": "The candidate thinks compressed air is mechanical power while water is not.",
+        "3": "The candidate remembers the law before October 2025, when only hand tools were named."
+      },
+      "defence": "The options cover every combination, and the last one was the law until recently, so the reader must know the current definition.",
+      "revision": "a461084eec8b5f36a8b3a86557b6ee8eac2cfe83f1d45597ed3fb7be48c291bd",
+      "novice": "knowledge",
+      "rule": "Must know which vacuum method the definition of nonmechanized equipment names. A guess that air is gentler than water leans to one choice but does not rule out both.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-CALL-050": {
+      "mistakes": {
+        "0": "The candidate takes the filing fee for an appeal as the penalty.",
+        "1": "The candidate borrows the maximum for an erosion control violation.",
+        "2": "The candidate borrows the total cap for a first-time erosion violator."
+      },
+      "defence": "Every amount appears in a North Carolina digging or grading law, so the reader must attach the right one to this law.",
+      "revision": "7ad3384d4b8f73db5f608e13d838c52e8ad3b4e13091ac0b551796e38d2cb6c3",
+      "novice": "knowledge",
+      "rule": "Must know the civil penalty ceiling of the one call law.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-CALL-051": {
+      "mistakes": {
+        "0": "The candidate skips a step, as the court hears the case only after the Commission.",
+        "1": "The candidate thinks every state agency decision is appealed there.",
+        "3": "The candidate thinks digging safety cases all belong to the labor agency."
+      },
+      "defence": "All four handle disputes or safety cases in the state, and a court or the hearings office is the usual place for an appeal, so the reader must know this law sends it to the Commission.",
+      "revision": "5f737b4fa62f2610feba043bcf8b1eeecaf7e2c54f6b9e222322e23fb3b1d6f8",
+      "novice": "knowledge",
+      "rule": "Need to know which body hears the first appeal of a one call (underground damage) violation finding; an administrative office, a court, Labor and Utilities are all believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-CALL-052": {
+      "mistakes": {
+        "0": "The candidate thinks close work near a line needs near constant exposure.",
+        "2": "The candidate thinks a line can leave its marks within a short distance.",
+        "3": "The candidate borrows the spacing of the marks that identify the operator."
+      },
+      "defence": "The options are plausible spacings with no cue among them, and the longest is a true figure from the marking rules.",
+      "revision": "73643ef5f4376a3c41c92b7f10c822837f0ea9600e3565e680c3e8ae26cd8b5f",
+      "novice": "knowledge",
+      "rule": "Must know the required spacing for visual identification.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-CALL-053": {
+      "mistakes": {
+        "0": "The candidate thinks hand digging removes liability.",
+        "2": "The candidate thinks an unmarked line is always the problem of its operator.",
+        "3": "The candidate thinks emergency work is judged by a looser standard of care."
+      },
+      "defence": "The even-though phrasing mirrors the option that treats the missing marks as a defense, so the pair stands out while leaving the direction open. An emergency plus an unmarked line looks like a strong excuse, and the learner must know that emergency status gives no relief from damage liability.",
+      "revision": "963676eba407a7142629c650044820dba8cd5ef3a24527752bd8678bcf6b1304",
+      "novice": "knowledge",
+      "rule": "Must know whether North Carolina's emergency excavation exception only waives advance notice or also removes liability for damage; a gross negligence standard is an equally plausible guess.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-CALL-054": {
+      "mistakes": {
+        "1": "The candidate gives it the class used for a false statement of sums due on a job.",
+        "2": "The candidate gives it the class used for contracting without a license.",
+        "3": "The candidate thinks the one call law carries only civil penalties."
+      },
+      "defence": "The other classes belong to offenses contractors also study, and civil penalties are the normal result under this law.",
+      "revision": "1edfcfbf82857dc33fcf1bef31fedc4462a6c28ea423fdf87e9de80c4460ca3f",
+      "novice": "knowledge",
+      "rule": "Must know the offense class the excavation damage law assigns to a false emergency claim; nothing in the stem separates the classes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-CALL-055": {
+      "mistakes": {
+        "0": "The candidate borrows the depth limit for tilling soil.",
+        "1": "The candidate thinks the homeowner exemption covers any equipment in an easement.",
+        "3": "The candidate thinks an unmarked easement holds no lines."
+      },
+      "defence": "The depth limit and the ownership test are both true parts of neighboring exemptions.",
+      "revision": "0170dc6a906befcb292406efbb5ecf3a72dbc56ae3b645034586102b195f1eee",
+      "novice": "knowledge",
+      "rule": "Must know which condition of the homeowner exemption applies inside an easement (tools, depth or ownership); owning the land is already stated.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-CALL-056": {
+      "mistakes": {
+        "0": "The candidate thinks the exemption rewards licensed firms.",
+        "1": "The candidate thinks the exemption follows the work, whoever does it.",
+        "2": "The candidate thinks ditch work is always excavation that needs notice."
+      },
+      "defence": "The options cover every combination, and treating the same work the same way for both crews is the natural guess.",
+      "revision": "d68ed8a97afb34bc9618d0a67d8e56fd156e742572875e8d431bd180dd63a991",
+      "novice": "knowledge",
+      "rule": "Must know whether the ditch maintenance exemption reaches contractors as well as the local government's own staff.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-CALL-057": {
+      "mistakes": {
+        "0": "The candidate uses the distance that applies on land.",
+        "1": "The candidate borrows the buffer width beside trout waters.",
+        "2": "The candidate borrows the spacing for exposing a line in parallel digging."
+      },
+      "defence": "The land distance is the best known and the others are true figures from nearby rules, so the underwater rule must be known.",
+      "revision": "28d0973fc1ec9b97e9cf00576462d1b30e53c03106d737c1d440ae7aa9e27fe3",
+      "novice": "knowledge",
+      "rule": "Must know the underwater tolerance distance, which differs from the ordinary land one.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-CALL-058": {
+      "mistakes": {
+        "0": "The candidate gives the design notice the life of an excavation notice.",
+        "2": "The candidate thinks marks on the ground are what authorize digging.",
+        "3": "The candidate thinks the notice is good for the project it was made for."
+      },
+      "defence": "The question asks for a length of time and 28 days is the true life of an excavation notice, so the key runs against the expected kind of answer.",
+      "revision": "af06255794d6335dc9de98df785c29fe73712aba24841a768b1d1f6a3d11d45b",
+      "novice": "knowledge",
+      "rule": "Must know a design notice gives no right to excavate at all; the 28-day figure is tempting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-CALL-059": {
+      "mistakes": {
+        "0": "The candidate knows care is presumed but picks the ordinary civil standard.",
+        "1": "The candidate puts the burden on the party that did the damage.",
+        "3": "The candidate thinks the excavator has an ordinary burden of proof."
+      },
+      "defence": "The options combine two parties with two standards, so wording gives no help.",
+      "revision": "05846473bda0bfe7879c83d2d98fcdcd92bb8c0d7fc99c75c3a9fd4895b98077",
+      "novice": "knowledge",
+      "rule": "Must know which party carries the burden, and at what standard, when a notified operator stayed silent and a compliant excavator hit its line.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-CALL-060": {
+      "mistakes": {
+        "1": "The candidate knows gravity sewers are exempt but not that only older ones are.",
+        "2": "The candidate thinks every line older than the law is exempt.",
+        "3": "The candidate thinks lines to single homes are left to the homeowner."
+      },
+      "defence": "The sewer and the water main both look exempt to someone who remembers that the law treats older lines differently.",
+      "revision": "baa8fa6fc4b6b2679d35cc0fd1726ff7ccd4f646691f7a65d516e8b8f72887ff",
+      "novice": "knowledge",
+      "rule": "Must know the locating exemption depends on facility type and installation date (gravity sewer or storm drain versus pressure lines).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-ERO-041": {
+      "mistakes": {
+        "0": "The candidate borrows the time for the State to act on a revised plan.",
+        "1": "The candidate borrows the time for covering exposed slopes after a grading phase.",
+        "2": "The candidate borrows the time for stopping damage after a notice of violation."
+      },
+      "defence": "All four are real periods in the erosion law, so the reader must attach the right one to the finished job.",
+      "revision": "7de3b781ad1af038aede42e0a8bfdaa9dd29bbf3da85c858080b209ee660764d",
+      "novice": "knowledge",
+      "rule": "Must know the calendar-day deadline for permanent ground cover after construction ends.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-ERO-042": {
+      "mistakes": {
+        "0": "The candidate uses 10% of the buffer, a figure from the trout water rule.",
+        "2": "The candidate thinks silt may reach the middle of the buffer.",
+        "3": "The candidate thinks the whole buffer is there to catch silt."
+      },
+      "defence": "The stem gives no percentage, and using the whole buffer to catch silt is the common view of what a buffer is for.",
+      "revision": "ae213f807eaa645305b0d295bf89a67197322a2d43d561be89690d3d28acb042",
+      "novice": "knowledge",
+      "rule": "Must know visible siltation is limited to the quarter of the buffer nearest the disturbance.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-ERO-043": {
+      "mistakes": {
+        "1": "The candidate thinks silence from an agency means no.",
+        "2": "The candidate thinks only a written decision can settle the plan.",
+        "3": "The candidate thinks the local program takes over when the State does not act."
+      },
+      "defence": "Most permits stay pending when an agency is silent, so ordinary experience leads away from the key.",
+      "revision": "4faa5bb6c851b75d0c6b0cca666867d71d982c245a9b67394a22078a96077dc8",
+      "novice": "knowledge",
+      "rule": "Must know that a complete draft erosion plan is deemed approved, or otherwise, when the review period lapses; all outcomes sound possible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNC-ERO-044": {
+      "mistakes": {
+        "0": "The candidate thinks the public must be able to read the plan itself.",
+        "1": "The candidate thinks everything approved must be on display.",
+        "3": "The candidate thinks having both on site is enough."
+      },
+      "defence": "The options cover every combination of the two documents, and having both on site looks like full compliance.",
+      "revision": "05814f7c22df1128e2bb431244e4af397749557542f4ef608656afb84e187b2b",
+      "novice": "knowledge",
+      "rule": "Must know only the approval certificate has to be displayed, not the plan.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNC-ERO-045": {
+      "mistakes": {
+        "0": "The candidate takes the maximum for one violation as the limit for the whole site.",
+        "2": "The candidate thinks the cap is higher because the repair took months.",
+        "3": "The candidate counts a new violation each day and knows of no cap."
+      },
+      "defence": "The single-violation figure is well known, and daily penalties suggest there is no cap, so the reader must know the cap and its 180-day test.",
+      "revision": "ff828eea007d29f1cbf2b6c5b39c58ba7c8ff6647c1eaa56b2dbbf84ccdb9f4d",
+      "novice": "knowledge",
+      "rule": "Must know the 25,000 cap for a first offender who abates within 180 days.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-ERO-046": {
+      "mistakes": {
+        "0": "The candidate thinks any activity needs special permission from the State.",
+        "1": "The candidate thinks only items that fix the problem may enter.",
+        "3": "The candidate thinks the order closes the whole site."
+      },
+      "defence": "The stricter answers sound right for a stop-work order, and limiting deliveries to erosion materials looks sensible.",
+      "revision": "c4f7a1d83894a760d9600e5a29a24e592bebb7f3a72f48a0a72d8d1410675b32",
+      "novice": "knowledge",
+      "rule": "Need to know what a sedimentation stop-work order allows regarding deliveries. The cautious choice is 'No until lifted', while the conditional 'Yes' options are also plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-ERO-047": {
+      "mistakes": {
+        "1": "The candidate thinks the order lasts only until an inspector can return.",
+        "2": "The candidate borrows the time for the State to act on a revised plan.",
+        "3": "The candidate borrows the time for the State to act on a new plan."
+      },
+      "defence": "The longer periods are true figures in the same law, and many would expect an order to last until the problem is fixed.",
+      "revision": "c545d07a6166eac1e600f28348059cd7c97610e7cea93a4604f463e0fa89532c",
+      "novice": "knowledge",
+      "rule": "One has to know the statutory maximum length of a single stop-work order under the Sedimentation Pollution Control Act. All four day counts are believable and their order gives no clue.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-ERO-048": {
+      "mistakes": {
+        "0": "The candidate confuses the width with the 10% limit on disturbing the buffer.",
+        "1": "The candidate borrows the side distance around a line under water.",
+        "2": "The candidate takes the limit on disturbed length as the width."
+      },
+      "defence": "The options are four round widths, three of them built from figures in nearby rules, and the stem gives no hint.",
+      "revision": "70edea8c1270f7b7a99af6ddad18d7a2af2928857386cced35687f702f158974",
+      "novice": "knowledge",
+      "rule": "Need the minimum trout-water buffer width under sediment control law.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNC-ERO-049": {
+      "mistakes": {
+        "0": "The candidate assumes the quick report used for serious accidents.",
+        "1": "The candidate borrows the time allowed to protect property from damage by the repair.",
+        "3": "The candidate borrows the 30 days for filing a plan before work starts."
+      },
+      "defence": "A next-day report feels natural after an emergency, and 15 working days is a true period in the same rule, so the reader must know which applies.",
+      "revision": "52955eaa354454d51cfd333c374cd5cbd620cdb2de40812da9b57ef3d1ca4c19",
+      "novice": "knowledge",
+      "rule": "Need the exact notice period after an emergency land disturbance ends; the four periods are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-ERO-050": {
+      "mistakes": {
+        "1": "The candidate applies the general rule for applicants who do not own the land.",
+        "2": "The candidate thinks the property right must be settled before the plan is filed.",
+        "3": "The candidate thinks the landowner must be a party to the plan."
+      },
+      "defence": "Notice is the lightest demand, while the other three all involve the owner's agreement. Against the stem that contrast works for the distractors, since building on another's land suggests consent and consent is the general rule; the learner needs the special utility-line exception.",
+      "revision": "5b4abba926a43fae25805e5f675867289c5d6a17042a944a3789003932d98c6a",
+      "novice": "knowledge",
+      "rule": "Must know that written consent is enough, as against a full easement, which a beginner could reasonably expect for a water line.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNC-ERO-051": {
+      "mistakes": {
+        "0": "The candidate assumes the life of a typical building permit.",
+        "1": "The candidate thinks the plan must be updated every second year.",
+        "2": "The candidate borrows the life of a Notice to Lien Agent."
+      },
+      "defence": "Three sits inside a run of year figures, which attracts people who avoid the extremes, but two years has the same position. Nothing in the stem suggests a length, so picking three over two rests on remembering the plan's expiry period for undisturbed land.",
+      "revision": "406ed476593470a29a13200a19d55ac82effa52169ad46316b9ccba5b2537990",
+      "novice": "knowledge",
+      "rule": "Must know the lapse period of an approved erosion plan with no disturbance.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-ERO-052": {
+      "mistakes": {
+        "0": "The candidate thinks any steady shower can carry soil off a bare site.",
+        "2": "The candidate thinks half an inch is enough to start runoff from bare soil.",
+        "3": "The candidate thinks only a severe storm calls for another inspection."
+      },
+      "defence": "All four are plausible rainfall triggers with no cue among them, so the North Carolina figure must be known.",
+      "revision": "197036d893bf612101ae6b676c083bcf68e63264fc01e5d4a52fc674bce6f6bc",
+      "novice": "knowledge",
+      "rule": "Must know the NCG01 rainfall trigger. One inch is a natural round guess, but 0.5 inch is just as plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-PAY-041": {
+      "mistakes": {
+        "1": "The candidate uses the total retainage figure that applies after 50% completion.",
+        "2": "The candidate adds the 5% and 2.5% figures together.",
+        "3": "The candidate uses the traditional construction retainage rate."
+      },
+      "defence": "Ten percent is the customary rate in the trade, and 2.5% is a true figure from a later stage of the same job.",
+      "revision": "be6a08bd67923189dd109fdc0d803bcf93032f62f4020fb5694506afa089666d",
+      "novice": "knowledge",
+      "rule": "Needs the 5% retainage cap for NC public contracts. 5% and 10% are both common figures and the order of the values does not settle it.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNC-PAY-042": {
+      "mistakes": {
+        "0": "The candidate thinks the cap drops whenever the owner lowers its own rate.",
+        "1": "The candidate applies the ceiling for public contracts.",
+        "3": "The candidate takes the customary trade rate for the law."
+      },
+      "defence": "Two options refer to the owner's percentage and two to fixed rates, and the word first makes the key look more exact. A fixed 5% is a real public-contract ceiling and the current rate sounds fairer, so the learner must know that private work is tied to the owner's initial percentage.",
+      "revision": "75e7f6d6a7bd1c203622e2df077d9ee1a23c2f7f0085b5814ecef932bdc80775",
+      "novice": "knowledge",
+      "rule": "Needs the rule that a contractor's retainage percentage from a sub may not exceed the percentage the owner is retaining from the contractor. The flow-down idea makes B or C guessable over the fixed numbers, but choosing current versus first retained takes the rule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNC-PAY-043": {
+      "mistakes": {
+        "0": "The candidate remembers the older figure that the law has since raised.",
+        "1": "The candidate borrows the project figure that triggers public bonds.",
+        "2": "The candidate borrows the bond figure for State agency projects."
+      },
+      "defence": "The outdated figure is still printed in study guides and the larger figures are true bond thresholds.",
+      "revision": "17b75057f713a5801fa37a55aa2441847e9b0b91a904ad7d5b0ad6421616e22d",
+      "novice": "knowledge",
+      "rule": "Must know the project cost threshold below which public retainage is barred.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLNC-PAY-044": {
+      "mistakes": {
+        "0": "The candidate thinks the cap is twice the 5% retainage ceiling.",
+        "2": "The candidate borrows the share of a job that licensed contractors may do for a trade bidder.",
+        "3": "The candidate takes the completion share itself as the cap on materials."
+      },
+      "defence": "Each option is a round share and two come from figures in the same or a nearby rule, so the number must be known.",
+      "revision": "77d29d9bb8ed0c328fccbb8b6056c48f16fd901fd9b1b7e8ba3ccad503fa6831",
+      "novice": "knowledge",
+      "rule": "Need the specific percentage cap on stored materials within gross invoices; no shortcut among the four figures.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-PAY-045": {
+      "mistakes": {
+        "0": "The candidate thinks the subcontract may set any percentage.",
+        "1": "The candidate uses a rate of 1.5% a month on the excess.",
+        "2": "The candidate charges the interest on everything the prime retained."
+      },
+      "defence": "Each amount follows from one missed step, and the rule that only the excess bears interest is not in the stem.",
+      "revision": "0f14bbd6c31a8971adf1c807f6285c808ba765533f4743c81a0a88d59f7b2e43",
+      "novice": "knowledge",
+      "rule": "Must know that the sub earns interest only on retainage held above the owner's rate, and at 1% a month: 3% of $100,000 is $3,000, giving $30. $45 and $70 are the other rate and base.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-PAY-046": {
+      "mistakes": {
+        "0": "The candidate borrows the time for a prime to pay its subs.",
+        "2": "The candidate assumes the usual commercial payment term.",
+        "3": "The candidate borrows the waiting time before a suit on a payment bond."
+      },
+      "defence": "Seven and 90 days are true periods in the same area of law and 30 days is the usual business term.",
+      "revision": "e1a6a2a3a51814bfd52c1eab879874f8e96553f9ee5d3c15e8f4f342ca899b65",
+      "novice": "knowledge",
+      "rule": "Must know the statutory number of days for releasing public retainage after those three items.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-PAY-047": {
+      "mistakes": {
+        "0": "The candidate thinks the owner may hold only the cost of the work.",
+        "1": "The candidate applies the one and one-fourth multiplier from lien bonds.",
+        "3": "The candidate thinks the owner may hold three times the cost."
+      },
+      "defence": "The stem gives no multiplier, and holding the exact cost or the lien bond multiple are natural assumptions.",
+      "revision": "13404f58a0d39c2aeba407a1b667e8292b912c666731b77f6a015fc47b18dc98",
+      "novice": "knowledge",
+      "rule": "Must know the owner may hold two and a half times the value of uncorrected work.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNC-PAY-048": {
+      "mistakes": {
+        "1": "The candidate thinks the consent of the surety is only a formality.",
+        "2": "The candidate thinks substantial completion ends the right to hold money.",
+        "3": "The candidate thinks faulty work is left to the warranty."
+      },
+      "defence": "An unpaid supplier looks like the strongest reason to hold money, so common sense points away from the key.",
+      "revision": "633d80116fac0f7f7a1f7dc13f75f9e0c56050d6a54f89500fbba39bb63d0e3d",
+      "novice": "knowledge",
+      "rule": "One has to know which grounds North Carolina's public retainage statute allows after substantial completion. Unfinished landscaping and relaid tile look like fair grounds, but choosing between a supplier's claim and missing surety consent needs the statute.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNC-PAY-049": {
+      "mistakes": {
+        "0": "The candidate thinks approval of the work starts its warranty.",
+        "1": "The candidate thinks full payment for the trade starts its warranty.",
+        "3": "The candidate thinks warranties wait for the final settlement of the job."
+      },
+      "defence": "Each choice marks a real event on the job, and full payment of a finished trade is the natural starting point.",
+      "revision": "e5d71c9b8a54ab30237fa3e90975eb72328d056da58f1516dff4722992cdd2ed",
+      "novice": "knowledge",
+      "rule": "Must know which event (approval, payment or completion) the statute lets a warranty start from.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-PAY-050": {
+      "mistakes": {
+        "0": "The candidate counts 30 days from the certificate.",
+        "1": "The candidate counts 45 days from acceptance, the later event.",
+        "2": "The candidate counts 60 days from acceptance, the retainage period."
+      },
+      "defence": "Both the number of days and the starting event vary among the options, so a partly learned rule gives a wrong date.",
+      "revision": "a10e8d4f0095df4cacfaa3344f3529bd417cbaea03912eab1d5c675f7350f83d",
+      "novice": "knowledge",
+      "rule": "Must know final payment runs 45 days from the earliest completion event (certification here), not from acceptance.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNC-PAY-051": {
+      "mistakes": {
+        "0": "The candidate borrows the one- and two-family line from the lien agent rules.",
+        "2": "The candidate thinks the line falls where small apartment buildings begin.",
+        "3": "The candidate thinks a mid-size building is already commercial."
+      },
+      "defence": "Each number is a plausible line between small housing and commercial work, and the two-family line is a true one in lien law.",
+      "revision": "4871cce60f40121286f27f2a6864457154897eb662491c6409469668f436f3ee",
+      "novice": "knowledge",
+      "rule": "Must know the unit threshold in the private subcontractor payment law. A beginner's familiar cut-off of four units is only a guess.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLNC-PAY-052": {
+      "mistakes": {
+        "1": "The candidate thinks the first trade on every site must be on the list.",
+        "2": "The candidate thinks all foundation work is on the list.",
+        "3": "The candidate thinks buried work that is soon covered must be on the list."
+      },
+      "defence": "All four trades finish early on a normal job, and grading or footings come to mind first, so the reader must know the list.",
+      "revision": "bc39930cb8d3bfec5197cc93d7d7834fa677eb2bcf0771b89945395e457906f7",
+      "novice": "knowledge",
+      "rule": "Need the statute's own examples of early finishing trades for public-project retainage; common sense points to site grading, and all four are early-stage work.",
+      "pick": 3,
+      "why": "G"
     }
   }
 }

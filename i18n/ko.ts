@@ -185,6 +185,10 @@ export const ko: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    nes519Literacy: "Literacy",
+    nes519LanguageArts: "Language arts",
+    nes519Numeracy: "Numeracy",
+    nes519Support: "Instructional support",
     autrafficFitness: "Accreditation, Fitness & Breaks",
     autrafficRisk: "Risk Management & Hierarchy of Control",
     autrafficStation: "Station Set-Up, Signs & Cones",

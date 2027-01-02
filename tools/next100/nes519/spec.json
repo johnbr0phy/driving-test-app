@@ -1,0 +1,234 @@
+{
+  "id": "nes519",
+  "stateCode": "NES519",
+  "idBase": 9186200,
+  "slug": "/nes-519",
+  "landingPath": "/nystce-519-practice-test",
+  "bankFile": "data/nes519-questions.json",
+  "sourcesDir": "tools/next100/nes519",
+  "name": "NYSTCE 519 Teaching Assistant Practice Test",
+  "shortName": "NES 519",
+  "examLabel": "NYSTCE 519",
+  "fullName": "Foundations of Classroom Support and Instruction (519)",
+  "questionIdPrefix": "NES519-",
+  "icon": "book",
+  "passPct": 68.3,
+  "testCount": 4,
+  "questionsPerTest": 50,
+  "blueprintComment": "New York NES field 519. Each of the four domains accounts for about 25%. The first two win the tie at 12.5 items for each shorter practice form. Use 205 / 300 rounded to 68.3% as a study target only. No raw pass percentage is published.",
+  "categories": [
+    {
+      "key": "nes519Literacy",
+      "label": "Literacy",
+      "perTest": 13,
+      "segment": "LIT"
+    },
+    {
+      "key": "nes519LanguageArts",
+      "label": "Language arts",
+      "perTest": 13,
+      "segment": "LAN"
+    },
+    {
+      "key": "nes519Numeracy",
+      "label": "Numeracy",
+      "perTest": 12,
+      "segment": "NUM"
+    },
+    {
+      "key": "nes519Support",
+      "label": "Instructional support",
+      "perTest": 12,
+      "segment": "SUP"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Literacy",
+      "categories": [
+        "nes519Literacy"
+      ]
+    },
+    {
+      "name": "Language arts",
+      "categories": [
+        "nes519LanguageArts"
+      ]
+    },
+    {
+      "name": "Numeracy",
+      "categories": [
+        "nes519Numeracy"
+      ]
+    },
+    {
+      "name": "Instructional support",
+      "categories": [
+        "nes519Support"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to track your NES 519 practice",
+    "trainingSub": "Read short passages, revise sentences, solve math problems and choose ways to support students.",
+    "testsHeading": "NES 519 · 50 questions per practice test",
+    "heroSubs": [
+      "Start with Literacy.",
+      "Try a few language arts or numeracy questions.",
+      "Take a mixed NES 519 practice test.",
+      "Review the reasoning behind the questions you missed.",
+      "You have completed all four sets and four practice tests."
+    ],
+    "sourceLine": "Original practice based on the NYSTCE 519 framework. Aim for 35 of 50 in practice. New York reports a scaled score."
+  },
+  "region": "US",
+  "nonDriving": true,
+  "theme": {
+    "hue": 191.5,
+    "saturation": 10,
+    "lightness": 22,
+    "comment": "New York NES 519 slate"
+  },
+  "mascot": "ged",
+  "catalog": {
+    "blurb": "Practice for New York’s teaching assistant exam, Foundations of Classroom Support and Instruction (519), with short reading passages, writing revisions, math and classroom decisions.",
+    "org": "New York State Education Department",
+    "group": "US teacher certification exams",
+    "aliases": "nes519 nes 519 nystce 519 nystce519",
+    "searchCases": [
+      [
+        "nystce 519 practice test",
+        "US"
+      ],
+      [
+        "nes 519 exam",
+        "US"
+      ],
+      [
+        "nystce 519 teaching assistant",
+        "US"
+      ],
+      [
+        "foundations of classroom support and instruction",
+        "US"
+      ]
+    ],
+    "related": [
+      "parapro",
+      "praxis5205",
+      "praxis5001"
+    ]
+  },
+  "facts": {
+    "answer": "New York uses Foundations of Classroom Support and Instruction (519) for the teaching assistant content knowledge requirement. The exam has 80 selected-response questions and two hours of testing time. The passing score is 205 on a scale of 100 to 300.",
+    "rows": [
+      {
+        "label": "Test",
+        "value": "Foundations of Classroom Support and Instruction (519)"
+      },
+      {
+        "label": "Official exam",
+        "value": "80 questions, which may include unscored items"
+      },
+      {
+        "label": "Time",
+        "value": "120 minutes of testing plus 15 minutes for the tutorial and agreement"
+      },
+      {
+        "label": "New York passing score",
+        "value": "205 on a scale of 100 to 300"
+      },
+      {
+        "label": "Tigertest practice",
+        "value": "Four untimed tests of 50 questions each"
+      }
+    ],
+    "basedOn": "NYSTCE field 519 test page, NES framework and January 2026 alignment, checked January 2027",
+    "source": {
+      "name": "NYSTCE test profile for field 519",
+      "url": "https://www.nystce.nesinc.com/TestView.aspx?f=HTML_FRAG/NT519_TestPage.html"
+    }
+  },
+  "landing": {
+    "title": "Free NYSTCE 519 Teaching Assistant Practice Test 2027",
+    "metaDescription": "Prepare for New York’s NES 519 with four 50-question practice tests. Study literacy, language arts, numeracy and instructional support with explanations.",
+    "description": "A student can read every word of a paragraph but misses its main idea. What would help the student next? Practice the classroom decisions and academic skills covered by New York’s teaching assistant exam.",
+    "keywords": "NES 519, NYSTCE 519, New York teaching assistant, Foundations of Classroom Support and Instruction",
+    "currency": "USD",
+    "subtitle": "Work through 200 original questions in four domains. Free to start, no account needed.",
+    "featureList": [
+      "Four 50-question practice tests",
+      "Four study sets by domain",
+      "Original passages and sentence revisions",
+      "Classroom math and teaching scenarios",
+      "Explanations for every answer"
+    ],
+    "howTrain": "Choose a domain. After each question, compare your reasoning with the explanation before moving on.",
+    "howTest": "Try 50 questions across all four domains. Aim for 35 correct answers. The official test uses a separate scoring scale.",
+    "blueprintHeading": "What does New York test on NES 519?",
+    "blueprintIntro": "The official framework gives each domain about a quarter of the exam. Each shorter practice test includes 13 literacy, 13 language arts, 12 numeracy and 12 instructional support questions.",
+    "contentAreas": [
+      {
+        "name": "Literacy",
+        "weight": "25%"
+      },
+      {
+        "name": "Language arts",
+        "weight": "25%"
+      },
+      {
+        "name": "Numeracy",
+        "weight": "25%"
+      },
+      {
+        "name": "Instructional support",
+        "weight": "25%"
+      }
+    ],
+    "studyHeading": "How to work through a question",
+    "studyTips": [
+      {
+        "title": "Find the evidence",
+        "body": "For a reading question, find the words that support your answer. A statement can be true in general and still have no support in the passage."
+      },
+      {
+        "title": "Check what needs to change",
+        "body": "Before revising a sentence, decide whether the writer needs to fix grammar, clarify meaning or connect ideas. Read the whole sentence with your change."
+      },
+      {
+        "title": "Name the unit",
+        "body": "Write down what the answer will measure. For example, a question about filling boxes might ask for the number of boxes or for the number of items in each one."
+      },
+      {
+        "title": "Look for the learning goal",
+        "body": "In a classroom scenario, compare the student’s current work with the skill the teacher wants the student to practice."
+      }
+    ],
+    "faqHeading": "Questions about NES 519",
+    "faqs": [
+      {
+        "q": "Which teaching assistant exam does this cover?",
+        "a": "These questions cover New York’s Foundations of Classroom Support and Instruction, NES field 519. The earlier Assessment of Teaching Assistant Skills (095) has been retired."
+      },
+      {
+        "q": "How long is the test?",
+        "a": "The official appointment is two hours and 15 minutes. It includes 15 minutes for the tutorial and agreement and two hours to answer 80 questions. Each Tigertest practice test is untimed and has 50 questions."
+      },
+      {
+        "q": "What score does New York require?",
+        "a": "New York lists a passing score of 205 on the NES scale of 100 to 300. Some questions may be unscored. The practice target of 35 out of 50 does not convert to an official score."
+      },
+      {
+        "q": "Can I focus on just the math questions?",
+        "a": "Yes. Choose the Numeracy study set to practice calculations, data interpretation and measurement before trying a mixed test."
+      },
+      {
+        "q": "Are these questions from NYSTCE?",
+        "a": "No. Tigertest wrote original questions using the public exam framework. The official test may present passages or graphics differently."
+      }
+    ],
+    "ctaHeading": "Practice for NES 519",
+    "ctaText": "Start with a study set or take a mixed practice test."
+  },
+  "passIsTarget": true
+}

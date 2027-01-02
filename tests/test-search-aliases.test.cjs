@@ -7,6 +7,10 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["nystce 519 practice test", "US", "nes519"],
+  ["nes 519 exam", "US", "nes519"],
+  ["nystce 519 teaching assistant", "US", "nes519"],
+  ["foundations of classroom support and instruction", "US", "nes519"],
   ["Queensland Traffic Controller", "AU", "autraffic"],
   ["Queensland TMR Traffic Controller", "AU", "autraffic"],
   ["nova scotia air brake endorsement", "CA", "cansair"],

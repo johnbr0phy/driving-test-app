@@ -73,7 +73,7 @@ const jsonLd = {
           name: "What is the journeyman electrician exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It is the written licensing exam most states and many cities require before an electrician can work as a journeyman without direct supervision, usually after about 8,000 hours of supervised work or a completed apprenticeship. It tests the National Electrical Code, electrical theory and calculations, and in many places some state or local law. The exact exam, hours and eligibility rules vary by state.",
+            text: "It is the written licensing exam most states and many cities require before an electrician can work as a journeyman without direct supervision, usually after a set number of hours of supervised work or a completed apprenticeship. It tests the National Electrical Code, electrical theory and calculations, and in many places some state or local law. The exact exam, hours and eligibility rules vary by state.",
           },
         },
         {
@@ -81,7 +81,7 @@ const jsonLd = {
           name: "How many questions are on the exam and what is the passing score?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on where you test. Many states and the ICC national journeyman exam use about 80 multiple-choice questions in roughly four hours, and 70 percent is the most common passing score, though some states set 75 percent. Each mock test here has 50 questions and uses a 70 percent pass line.",
+            text: "It depends on where you test. The ICC national journeyman exam has 80 multiple-choice questions in four hours, open book. Since December 1, 2026 ICC offers it with a 70 percent or a 75 percent pass mark, and your state or city says which one counts. Each mock test here has 50 questions and uses a 70 percent pass line.",
           },
         },
         {
@@ -89,7 +89,7 @@ const jsonLd = {
           name: "Which edition of the NEC is on the exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The edition your state or city has adopted. Many states now test on the 2023 NEC, but some areas still use the 2020 or 2017 edition and others have moved to the 2026 edition. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.",
+            text: "The edition your state or city has adopted. Editions differ from place to place: the ICC national exams listed in its October 2026 bulletin still use the 2020 NEC. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.",
           },
         },
         {
@@ -280,19 +280,19 @@ export default function JourneymanElectricianLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What is the journeyman electrician exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It is the written licensing exam most states and many cities require before an electrician can work as a journeyman without direct supervision, usually after about 8,000 hours of supervised work or a completed apprenticeship. It tests the National Electrical Code, electrical theory and calculations, and in many places some state or local law. The exact exam, hours and eligibility rules vary by state.
+              It is the written licensing exam most states and many cities require before an electrician can work as a journeyman without direct supervision, usually after a set number of hours of supervised work or a completed apprenticeship. It tests the National Electrical Code, electrical theory and calculations, and in many places some state or local law. The exact exam, hours and eligibility rules vary by state.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the exam and what is the passing score?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It depends on where you test. Many states and the ICC national journeyman exam use about 80 multiple-choice questions in roughly four hours, and 70 percent is the most common passing score, though some states set 75 percent. Each mock test here has 50 questions and uses a 70 percent pass line.
+              It depends on where you test. The ICC national journeyman exam has 80 multiple-choice questions in four hours, open book. Since December 1, 2026 ICC offers it with a 70 percent or a 75 percent pass mark, and your state or city says which one counts. Each mock test here has 50 questions and uses a 70 percent pass line.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Which edition of the NEC is on the exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The edition your state or city has adopted. Many states now test on the 2023 NEC, but some areas still use the 2020 or 2017 edition and others have moved to the 2026 edition. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.
+              The edition your state or city has adopted. Editions differ from place to place: the ICC national exams listed in its October 2026 bulletin still use the 2020 NEC. These questions follow the 2023 NEC, so check your exam bulletin for the edition you will be tested on.
             </p>
           </div>
           <div>

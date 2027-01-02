@@ -71,7 +71,7 @@ const jsonLd = {
           name: "How many questions are on the SA learner's theory test and what is the pass mark?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "The test at Service SA has 50 questions in two parts. Part 1 is 8 give-way questions based on intersection diagrams, and you must get all 8 right before you can go on. Part 2 is 42 multiple-choice questions on the road rules and safe driving, and you need at least 32 of them. The online myLs test is 30 questions and you need 27 correct. The practice tests here use an 80 percent pass line, which is 40 of 50.",
+            text: "The test at Service SA has 50 questions in two parts. Part 1 is 8 give-way questions based on intersection diagrams, and you must get all 8 right before you can go on. Part 2 is 42 multiple-choice questions on the road rules and safe driving, and you need at least 32 of them. You can take the online myLs course and its test instead. The practice tests here use an 80 percent pass line, which is 40 of 50.",
           },
         },
         {
@@ -274,7 +274,7 @@ export default function SaLearnersLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the SA learner&apos;s theory test and what is the pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              The test at Service SA has 50 questions in two parts. Part 1 is 8 give-way questions based on intersection diagrams, and you must get all 8 right before you can go on. Part 2 is 42 multiple-choice questions on the road rules and safe driving, and you need at least 32 of them. The online myLs test is 30 questions and you need 27 correct. The practice tests here use an 80 percent pass line, which is 40 of 50.
+              The test at Service SA has 50 questions in two parts. Part 1 is 8 give-way questions based on intersection diagrams, and you must get all 8 right before you can go on. Part 2 is 42 multiple-choice questions on the road rules and safe driving, and you need at least 32 of them. You can take the online myLs course and its test instead. The practice tests here use an 80 percent pass line, which is 40 of 50.
             </p>
           </div>
           <div>

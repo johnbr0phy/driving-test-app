@@ -82,7 +82,7 @@ const jsonLd = {
           name: "How many questions are on the public adjuster exam and what is the pass mark?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on the state. Tennessee's exam has 50 scored questions in 1 hour and reports a scaled score with 70 to pass. Indiana's outline lists 60 questions in one hour, Massachusetts has 100 scored questions in 2 hours, and California has 100 questions in 2 hours 30 minutes. Check the candidate handbook for your state.",
+            text: "It depends on the state. Tennessee's exam has 50 scored questions in 1 hour and reports a scaled score with 70 to pass. Indiana's outline lists 60 questions in one hour, Massachusetts has 100 scored questions, and California has 100 questions in 2 hours 30 minutes. Check the candidate handbook for your state.",
           },
         },
         {
@@ -289,7 +289,7 @@ export default function PublicadjusterLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the public adjuster exam and what is the pass mark?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It depends on the state. Tennessee&apos;s exam has 50 scored questions in 1 hour and reports a scaled score with 70 to pass. Indiana&apos;s outline lists 60 questions in one hour, Massachusetts has 100 scored questions in 2 hours, and California has 100 questions in 2 hours 30 minutes. Check the candidate handbook for your state.
+              It depends on the state. Tennessee&apos;s exam has 50 scored questions in 1 hour and reports a scaled score with 70 to pass. Indiana&apos;s outline lists 60 questions in one hour, Massachusetts has 100 scored questions, and California has 100 questions in 2 hours 30 minutes. Check the candidate handbook for your state.
             </p>
           </div>
           <div>

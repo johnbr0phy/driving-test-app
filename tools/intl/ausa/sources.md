@@ -101,3 +101,7 @@ zone 10 km/h): https://www.legislation.sa.gov.au/_legislation-documents/lz/c/r/a
 ## Official recheck for 2027
 
 - SA Department for Infrastructure and Transport, theory test page, https://dit.sa.gov.au/ontherighttrack/your_licence/getting_a_licence/licence_tests/theory_test , and My Licence SA handbook, learner's permit and myLs pages, read 2027-01-01: 8 give-way questions all correct, then 32 of 42, about 30 minutes; February 2026 handbook still current; myLs from 15 years 9 months, 12 months to finish, unlimited attempts. Unchanged. The myLs figure of 27 of 30 is not on the pages read.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://dit.sa.gov.au/ontherighttrack/your_licence/getting_a_licence/licence_tests/theory_test . The department gives 8 give-way questions, all to be right, then 42 multiple-choice questions with 32 to pass. No myLs page read gives a question count or pass mark for the online test.

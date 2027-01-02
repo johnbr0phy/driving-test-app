@@ -3581,35 +3581,50 @@
       }
     },
     "IN-010": {
-      "author": "evidence-collector-2027-drive",
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/indiana/sources.md",
+      "calculations": [],
       "citations": [
         {
-          "claim": "No passengers in the first 180 days unless a listed person sits in the front passenger seat, so friends and any licensed driver are not allowed.",
-          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
-          "edition": "Indiana Driver's Manual, file read 2027-01-01",
-          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
-          "quote": "You may not drive with any passengers for the first 180 days after obtaining your probationary driver’s license unless one of the following individuals is seated in your vehicle’s front passenger seat:"
+          "claim": "The first 180 days.",
+          "url": "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf",
+          "edition": "Indiana Code 2026",
+          "locator": "IC 9-24-11-3.5",
+          "quote": "during the one hundred eighty (180) day period after the individual is issued a driver's license under this article"
         },
         {
-          "claim": "The listed people are a licensed driver 25 or older, a licensed spouse 21 or older, or a driving instructor.",
-          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
-          "edition": "Indiana Driver's Manual, file read 2027-01-01",
-          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
-          "quote": "A licensed individual with valid (not expired, suspended, or revoked) driving privileges who is 25 years of age or older, • Your spouse with valid driving privileges who is 21 years of age or older, or • An individual who holds a driver training school instructor license"
+          "claim": "Siblings, step and half included.",
+          "url": "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf",
+          "edition": "Indiana Code 2026",
+          "locator": "IC 9-24-11-3.5",
+          "quote": "a sibling of the individual, including step or half siblings"
         },
         {
-          "claim": "Children, stepchildren, siblings and a spouse may ride without the accompanying person, so a total ban is wrong too.",
-          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
-          "edition": "Indiana Driver's Manual, file read 2027-01-01",
-          "locator": "Chapter 1, Probationary Driver's License Passenger Restrictions",
-          "quote": "However, you may drive with your child, stepchild, sibling, step or half-sibling, or spouse without another accompanying individual during the first 180 da"
+          "claim": "Parents and legal guardians.",
+          "url": "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf",
+          "edition": "Indiana Code 2026",
+          "locator": "IC 9-24-11-3.5",
+          "quote": "a parent or legal guardian of the individual"
+        },
+        {
+          "claim": "Grandparents.",
+          "url": "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf",
+          "edition": "Indiana Code 2026",
+          "locator": "IC 9-24-11-3.5",
+          "quote": "a grandparent of the individual"
+        },
+        {
+          "claim": "Others need a qualifying licensed driver in front.",
+          "url": "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf",
+          "edition": "Indiana Code 2026",
+          "locator": "IC 9-24-11-3.5",
+          "quote": "the individual is accompanied in the front seat of the motor vehicle by a licensed driver with valid driving privileges who is"
         }
       ],
-      "calculations": [],
       "review": {
-        "revision": "1f4a15f1061f63702af1f5f558489505714e3490e5c9509c159512d1ec2f6cf1",
-        "reviewer": "source-reader-2027-e2",
-        "reason": "The manual bars passengers for 180 days without a listed front-seat companion, then lets the driver carry a child, stepchild, sibling or spouse alone, so B. Any licensed person (A) and friends (D) are not on that list, and the family exception defeats a total ban (C). The companion ages 25 and 21 and the instructor match.",
+        "revision": "7fbfc69d9a184eee7f69e819b477d7c87f351ac2ff0194c069e952c960812b09",
+        "reviewer": "probationary-reader-1",
+        "reason": "IC 9-24-11-3.5(b)(2), Indiana Code 2026, bars passengers in the first 180 days unless each is a child, stepchild, sibling, spouse, parent, legal guardian or grandparent, or a licensed driver 25 or older or spouse 21 or older is in front. B names three allowed groups; any license holder (A) and friends (D) are not allowed alone, and C is too strict. The explanation now gives the full statutory list and both front-seat companions. The English says only for the complete list, which is now correct.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3619,7 +3634,7 @@
       },
       "verified_on": "2027-01-01",
       "documents": {
-        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+        "https://iga.in.gov/ic/2026/Title_9/Article_24/Chapter_11.pdf": "8cf99957f626c50ba28b38853819af4d2e42faf57bf4278fca3cb9668e3cb9cc"
       }
     },
     "MO-033": {
@@ -4147,6 +4162,640 @@
       "verified_on": "2027-01-01",
       "documents": {
         "https://tcss.legis.texas.gov/resources/TN/htm/TN.545.htm": "a9e4982e27c540102758293e31365c9bfb838d04cf718f680cccf28ce914303d"
+      }
+    },
+    "IN-007": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "After 180 days the hour limits apply to drivers under 18.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "After you have held a probationary driver’s license for 180 days and are less than 18 years of age, you may not drive during the following hours:"
+        },
+        {
+          "claim": "The Sunday to Thursday limit starts at 11 p.m.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "Sunday through Thursday after 11 p.m."
+        },
+        {
+          "claim": "It lasts until 5 a.m. the next morning.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "Monday through Friday before 5 a.m."
+        },
+        {
+          "claim": "10 p.m. applies for the first 180 days.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "license, you may not drive between 10 p.m. and 5 a.m."
+        },
+        {
+          "claim": "Work, school and religious exceptions.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Time Restrictions",
+          "quote": "You may drive during the periods described above if you are participating in, going to, or returning from:"
+        },
+        {
+          "claim": "The accompanied exception.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Time Restrictions",
+          "quote": "If you are accompanied by an individual with valid (not expired, suspended, or revoked) driving privileges who is at least 25 years of age, or your spouse with valid driving privileges who is at least 21 years of age"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c222f8681c1d64adc67cb26a2aaf179a8b4deac1bf16986e3654ef1fe783c79b",
+        "reviewer": "probationary-reader-1",
+        "reason": "The manual's time restrictions and IC 9-24-11-3.6(c) bar drivers under 18 after 11 p.m. Sunday to Thursday and before 5 a.m. Monday to Friday, so C is the full window; A starts an hour late, B is the first-180-day window and D matches no rule. The added exceptions for work, school activities, religious events and a licensed driver 25 or older or licensed spouse 21 or older in the front seat match IC 9-24-11-3.6(d). The English is clear and the exceptions read as applying to the hour limits.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "IN-008": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "After 180 days the hour limits apply to drivers under 18.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "After you have held a probationary driver’s license for 180 days and are less than 18 years of age, you may not drive during the following hours:"
+        },
+        {
+          "claim": "The license stays probationary until 21.",
+          "url": "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf",
+          "edition": "Indiana Driver's Manual, file read 2027-01-01",
+          "locator": "Chapter 1, Probationary Driver's License",
+          "quote": "license is considered probationary until you turn 21 years of age."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd3d26d773e7572cf37e7e066d5874718685b9f44ebbdf6081cc00a11c32b7a8",
+        "reviewer": "probationary-reader-1",
+        "reason": "The manual limits the after-180-day hours to drivers less than 18, and IC 9-24-11-3.6(a) applies only under 18, so the limits end at 18 (D). 21 is when the license stops being probationary, not when these hours end; 17 and 19 appear in no rule. Probationary status until 21 is stated in the validity section. The stem's after-180-days condition removes the separate first-180-day limit that runs to 21.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://www.in.gov/bmv/licenses-permits-ids/files/drivers-manual.pdf": "6e60b06a2e4837b01ab27aec8f4053da23bc2d5f50582cb8229e0432717ebfdd"
+      }
+    },
+    "NJ-003": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "Six months under 21, three months at 21 or older.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13, examination permits",
+          "quote": "until at least six months, for an applicant under 21 years of age, or three months, for an applicant 21 years of age or older, have elapsed following the validation of the examination permit"
+        },
+        {
+          "claim": "The special learner's permit route also needs six months.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the completion of six months' driving experience with a validated special learner's permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "932238e1e4a0d5a924a56538e493dac5fd94a606675515a5e6bfa8541e118252",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13(o) as amended by P.L.2023 c.216 (in force since 2025) allows no road test until six months after permit validation under 21, or three months at 21 or older, and C.39:3-13.4(a) requires six months on the special learner's permit too. So C; 3 months is the 21-or-older period, and 9 months and 1 year are not permit periods (one year is the later probationary period). The under-21 condition is in the stem, so 3 months cannot be defended.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-004": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The curfew and who it covers.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the holder of the probationary license who is under 21 years of age shall not drive during the hours between 11:01 p.m. and 5:00 a.m."
+        },
+        {
+          "claim": "Emergency waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "this condition may be waived for an emergency which, in the judgment of local police, is of sufficient severity"
+        },
+        {
+          "claim": "Work and religious waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "for any bona fide employment or religion-related activity if the employer or appropriate religious authority provides written verification"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b91fc1e92b2c0b088e756567ceb2e9251c42616c341b1a2cfaa2bf3a40fd650c",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13.4(b) bars holders under 21 from driving between 11:01 p.m. and 5:00 a.m., which D gives to the nearest hour and the explanation gives exactly. A and C start an hour late, and B starts an hour early. The emergency, employment and religious waivers are in the same subsection. Can be waived correctly signals that the waiver is conditional.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-005": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "A $100 fine for breaking the conditions.",
+          "url": "https://pub.njleg.gov/bills/2008/PL09/38_.PDF",
+          "edition": "P.L.2009, c.38, section 10",
+          "locator": "C.39:3-13.8",
+          "quote": "A fine of $100 shall be imposed for violating the following conditions"
+        },
+        {
+          "claim": "The MVC states the same fine today.",
+          "url": "https://www.nj.gov/mvc/about/gdlsafety.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Graduated Driver License restrictions",
+          "quote": "who is subject to the GDL requirements, is a violation subject to a $100 fine."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f45501bf2887a16e08f32155a9457ba2ab5efcd5b30495300410213c316609be",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13.8 (P.L.2009 c.38 s.10) imposes a $100 fine for breaking passenger, hours, phone and other permit or probationary conditions, and the MVC page read today states the same fine, so A. That section provides no permanent revocation, return to a permit or criminal record. The three examples are items b, c and e of the section. English is clear and claims only the fine.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/bills/2008/PL09/38_.PDF": "48162d59038780702d795f29171726eab001527dcbf3ded618cce3022558d530",
+        "https://www.nj.gov/mvc/about/gdlsafety.htm": "f2477922b969e3c7898e8d9c4986ecee53c0387fa1a52b6f4a89f6e676f80429"
+      }
+    },
+    "NJ-006": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "One passenger besides dependents, with the under 21 and parent or guardian exceptions.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "with only one additional passenger in the vehicle besides any dependent of the probationary license holder, except that this passenger restriction shall not apply when the holder of the probationary license is at least 21 years of age or the probationary license holder is accompanied by a parent or guardian."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e212c6283e4118a6d8c3850b73ffec4d31244adb560aeaf27120c431f217e2d1",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13.4(b) allows only one additional passenger besides dependents, with exceptions at 21 or older or with a parent or guardian, and the stem excludes both. So B; two, three and none contradict the statute. MVC's First Driver License page says a dependent can be the driver's child, supporting the example. The stem carries every condition needed.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "NJ-010": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The curfew and who it covers.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "the holder of the probationary license who is under 21 years of age shall not drive during the hours between 11:01 p.m. and 5:00 a.m."
+        },
+        {
+          "claim": "Emergency waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "this condition may be waived for an emergency which, in the judgment of local police, is of sufficient severity"
+        },
+        {
+          "claim": "Work and religious waiver.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "for any bona fide employment or religion-related activity if the employer or appropriate religious authority provides written verification"
+        },
+        {
+          "claim": "The letter is on official letterhead.",
+          "url": "https://www.nj.gov/mvc/license/youngadult.htm",
+          "edition": "NJ MVC web page, read 2027-01-01",
+          "locator": "Unsupervised driving",
+          "quote": "motorist must carry a legible certification to indicate this need from his/her employer or religious official on official letterhead"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "84296d078a1fbce63fb18a236ec48450f4ca10af4a105a8310ac8852b4f12ed2",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13.4(b) waives the curfew for bona fide employment or religion-related activity with written verification, and the MVC page and manual require a certification on official letterhead, so B. Social events and carrying passengers are not exceptions, and no exceptions is contradicted by the statute. The emergency waiver in the judgment of local police is stated accurately. The letter condition is in both the option and the explanation.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d",
+        "https://www.nj.gov/mvc/license/youngadult.htm": "d9afaac838bb6e4778b25f5cb64bec67a7aba2d7c4f8052c465b2b799b05b802"
+      }
+    },
+    "NJ-015": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "No hand-held or hands-free use except in an emergency.",
+          "url": "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF",
+          "edition": "P.L.2023, c.216",
+          "locator": "C.39:3-13.4",
+          "quote": "The holder of the probationary license shall not use any hand-held or hands-free interactive wireless communication device, except in an emergency, while operating a moving passenger automobile"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7caa5a4b26445dd5d7caba8e20e3e5d1966c69e7f03c0c10496e2138945e80a7",
+        "reviewer": "probationary-reader-1",
+        "reason": "C.39:3-13.4(c) bars a probationary holder of any age from using a hand-held or hands-free wireless device in a moving car except in an emergency, and use includes operating its controls. So C; hands-free calls, voice texting and phone navigation are all use of the phone. The stem removes the emergency exception. English is clear; no age limit is wrongly added.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://pub.njleg.gov/Bills/2022/PL23/216_.PDF": "556b05d364f7920001e403052f2b461849f93c840ee0094493327aa17450da9d"
+      }
+    },
+    "OH-005": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "Midnight to 6 a.m. in the first twelve months unless with a parent or guardian.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.071(B)",
+          "quote": "who has held the license for less than twelve months shall operate a motor vehicle upon a highway or any public or private property used by the public for purposes of vehicular travel or parking between the hours of midnight and six a.m. unless the holder is accompanied by the holder's parent or guardian"
+        },
+        {
+          "claim": "Work, with documentation.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.071(B)",
+          "quote": "Traveling to or from work between the hours of midnight and six a.m., provided that the holder has in the holder's immediate possession written documentation"
+        },
+        {
+          "claim": "Official school functions.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.071(B)",
+          "quote": "Traveling to or from an official function sponsored by the school the holder attends between the hours of midnight and six a.m."
+        },
+        {
+          "claim": "Official religious events.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.071(B)",
+          "quote": "Traveling to or from an official religious event between the hours of midnight and six a.m."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8d191bae1a41fa78917081abc79bd0cceaaa4c5d28ce1b4cad18e7f4ba6b8643",
+        "reviewer": "probationary-reader-1",
+        "reason": "R.C. 4507.071(B)(1)(a), current text effective July 1, 2015, bars driving from midnight to 6 a.m. in the first twelve months unless with a parent or guardian, and (B)(2)(a) excepts documented travel to or from work, an official school function or an official religious event. So A; B and D give the wrong hours and C denies the rule. The explanation states those conditions correctly; an emergency is an affirmative defense under (C), not a permission. The option is compressed but readable.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.071": "f1432af5d7e1660ad3cbfaaad5e3d651cb38995fa0f246296d64cac8f268f8cb"
+      }
+    },
+    "OH-006": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "One non-family passenger for the first twelve months, unless with a parent, guardian or custodian.",
+          "url": "https://codes.ohio.gov/ohio-revised-code/section-4507.071",
+          "edition": "Ohio Revised Code, current when read 2027-01-01",
+          "locator": "R.C. 4507.071(B)",
+          "quote": "with more than one person who is not a family member occupying the vehicle unless the probationary license holder is accompanied by the probationary license holder's parent, guardian, or custodian"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a801cb9dcce8b24ecfdc72d485ce82ce3537eaa0e83cc3b394f6404aa544e02a",
+        "reviewer": "probationary-reader-1",
+        "reason": "R.C. 4507.071(B)(4) allows no more than one person who is not a family member in the first twelve months unless a parent, guardian or custodian is along, so B. Two and three exceed the limit and none is stricter than the law. The explanation follows the subsection. The stem states the period and the accompanying-adult condition.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://codes.ohio.gov/ohio-revised-code/section-4507.071": "f1432af5d7e1660ad3cbfaaad5e3d651cb38995fa0f246296d64cac8f268f8cb"
+      }
+    },
+    "WI-004": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The limits cover licensees under 18 for nine months after issue.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "during the 9-month period after issuance of a probationary license under this section, no licensee under 18 years of age may operate"
+        },
+        {
+          "claim": "Midnight to 5 a.m., unless a parent, guardian or qualified person sits beside the driver.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Between the hours of 12 midnight and 5 a.m., unless the licensee’s parent or guardian, or a person who meets the requirements under"
+        },
+        {
+          "claim": "Travel between home, school and work is excepted.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "unless the licensee is traveling between his or her place of residence, school, and place of employment"
+        },
+        {
+          "claim": "Emergencies are exempt.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)(am) and (ar)",
+          "quote": "does not apply to any licensee operating a motor vehicle for emergency purposes"
+        },
+        {
+          "claim": "Documented teen ride programs are exempt.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)(am) and (ar)",
+          "quote": "operating the motor vehicle in the service of an organized program that, without compensation, transports teenagers to their homes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "30f4e073cfea6bd4e92f6c20ca45dda8686182061f3f313985e50e15ff2cdcb4",
+        "reviewer": "probationary-reader-1",
+        "reason": "Wis. Stat. 343.085(2m)(a)2 bars licensees under 18 from driving between 12 midnight and 5 a.m. for nine months after issue, so D; A ends too late, and B and C match no Wisconsin window. The explanation now has the home-school-work and accompanied exceptions of (a)2 plus the ride-program and emergency exemptions of (am) and (ar). The English adds the exemptions in one plain sentence.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/343.085": "d9bdafcb8d1109ce40f44df712c37c062ff02e81657cdcb59e3a3e80cd450dd5"
+      }
+    },
+    "WI-005": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The limits cover licensees under 18 for nine months after issue.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "during the 9-month period after issuance of a probationary license under this section, no licensee under 18 years of age may operate"
+        },
+        {
+          "claim": "Midnight to 5 a.m., unless a parent, guardian or qualified person sits beside the driver.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Between the hours of 12 midnight and 5 a.m., unless the licensee’s parent or guardian, or a person who meets the requirements under"
+        },
+        {
+          "claim": "Travel between home, school and work is excepted.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "unless the licensee is traveling between his or her place of residence, school, and place of employment"
+        },
+        {
+          "claim": "Emergencies are exempt.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "does not apply to any licensee operating a motor vehicle for emergency purposes"
+        },
+        {
+          "claim": "Documented teen ride programs are exempt.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)(am) and (ar)",
+          "quote": "operating the motor vehicle in the service of an organized program that, without compensation, transports teenagers to their homes"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ca56112690cbdd4f07b26eabf3d6e4108ad88b41ebea409620c565aa7f92a02d",
+        "reviewer": "probationary-reader-1",
+        "reason": "Wis. Stat. 343.085(2m)(a)2 excepts travel between home, school and work, so A; religious, family and sports trips are not exceptions. The explanation no longer says only, and it names the emergency exemption in (ar) and the documented ride-program exemption in (am). The English may still drive wording fits a driver who is alone.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/343.085": "d9bdafcb8d1109ce40f44df712c37c062ff02e81657cdcb59e3a3e80cd450dd5"
+      }
+    },
+    "WI-006": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The limits cover licensees under 18 for nine months after issue.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "during the 9-month period after issuance of a probationary license under this section, no licensee under 18 years of age may operate"
+        },
+        {
+          "claim": "Immediate family in any number.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Any number of members of the licensee’s immediate family"
+        },
+        {
+          "claim": "One other person.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "Not more than one other person not described in subd."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "003bddf71ed6a03a260ecbf7d315b5a2981a9b5826351b747b33756a44581055",
+        "reviewer": "probationary-reader-1",
+        "reason": "Wis. Stat. 343.085(2m)(a)1 allows any number of immediate family, one person qualified under 343.07(1g)(a), and not more than one other person, with no age limit on that person, so B once family and the qualified adult are set aside. Two, three and no limit exceed it. A qualified instructor is the first person listed in 343.07(1g)(a). The stem excludes the two separate groups, leaving one count.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/343.085": "d9bdafcb8d1109ce40f44df712c37c062ff02e81657cdcb59e3a3e80cd450dd5"
+      }
+    },
+    "WI-010": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "The restrictions are extended, not the license.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "shall extend the restrictions under par. (a) for an additional 6-month period or until the licensee’s 18th birthday, whichever occurs earlier"
+        },
+        {
+          "claim": "A moving violation conviction triggers it.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/343.085",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 343.085(2m)",
+          "quote": "commits a moving violation specified by the department by rule, resulting in a conviction of the licensee"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "03ab7e64d7349b5f8bb0023a3d2bbd2b4927a726f6a58b2d5f1c92e0ec3268b9",
+        "reviewer": "probationary-reader-1",
+        "reason": "Wis. Stat. 343.085(2m)(b)1 extends the restrictions for six months or until the 18th birthday, whichever is earlier, when a specified moving violation results in conviction, so B. The subsection sets no automatic 30-day suspension, road retest or restart of the nine months, and the handbook repeats the six-month extension. Restrictions, not the license, are said to last longer, which is right.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/343.085": "d9bdafcb8d1109ce40f44df712c37c062ff02e81657cdcb59e3a3e80cd450dd5"
+      }
+    },
+    "WI-015": {
+      "author": "probationary-rule-collector",
+      "sources": "tools/dmv/2027-probationary/sources.md",
+      "citations": [
+        {
+          "claim": "Wireless phone use is banned except to report an emergency.",
+          "url": "https://docs.legis.wisconsin.gov/document/statutes/346.89",
+          "edition": "Wisconsin Statutes, current when read 2027-01-01",
+          "locator": "s. 346.89(4)(a)",
+          "quote": "any motor vehicle while using a cellular or other wireless telephone, except to report an emergency"
+        },
+        {
+          "claim": "Hands-free is included.",
+          "url": "https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx",
+          "edition": "WisDOT web page, read 2027-01-01",
+          "locator": "Driving and the law",
+          "quote": "The law applies to handheld and hands-free operation of a cell phone."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9433033f046ec4f39efb3fdaa306cf0d25c997d0799c5d0072bde8efa1a0cc09",
+        "reviewer": "probationary-reader-1",
+        "reason": "Wis. Stat. 346.89(4)(a) bars probationary holders from driving while using a cellular or other wireless telephone except to report an emergency, and WisDOT says the law covers hand-held and hands-free operation at any age. So C; A and B are too narrow and D denies the rule. English states the one exception correctly.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-01",
+      "documents": {
+        "https://docs.legis.wisconsin.gov/document/statutes/346.89": "9e2316cfd75a0d1ed97352a56bf8928fcced8149a6b8e6ea8d804e883315066a",
+        "https://wisconsindot.gov/Pages/dmv/teen-driver/teen-sfty/cell.aspx": "da93b040f3c62310f0236ac84546c994f91f554f485d60cd6b4d2c5f51f79c9f"
       }
     }
   }

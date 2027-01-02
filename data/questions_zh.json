@@ -4512,28 +4512,28 @@
   "state": "NJ",
   "questionId": "NJ-003",
   "category": "gdlLicensing",
-  "question": "在新泽西州，必须持有学习驾照多长时间才能申请试用驾照？",
+  "question": "在新泽西州，未满21岁的驾驶人必须持有学习驾照多长时间才能取得试用驾照？",
   "optionA": "至少3个月",
   "optionB": "至少1年",
   "optionC": "至少6个月",
   "optionD": "至少9个月",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "学习驾照必须持有至少6个月，才能申请试用驾照。"
+  "explanation": "未满21岁的驾驶人必须凭学习驾照练习驾驶至少6个月，才能取得试用驾照。年满21岁的驾驶人则为3个月。"
  },
  {
   "type": "State-Specific",
   "state": "NJ",
   "questionId": "NJ-004",
   "category": "gdlLicensing",
-  "question": "在新泽西州，试用驾照持有人的宵禁时间是什么？",
+  "question": "在新泽西州，未满21岁的试用驾照持有人的宵禁时间是什么？",
   "optionA": "午夜至早上6点",
   "optionB": "晚上10点至早上5点",
   "optionC": "午夜至早上5点",
   "optionD": "晚上11点至早上5点",
   "correctAnswer": "D",
   "correctIndex": 3,
-  "explanation": "试用驾照持有人禁止在晚上11点至早上5点之间驾驶。"
+  "explanation": "未满21岁的试用驾照持有人不得在晚上11:01至早上5点之间驾驶。遇到紧急情况，或因工作、宗教活动，可以例外。"
  },
  {
   "type": "State-Specific",
@@ -4547,21 +4547,21 @@
   "optionD": "会留下犯罪记录",
   "correctAnswer": "A",
   "correctIndex": 0,
-  "explanation": "在新泽西州，学习驾照或试用驾照持有人违反任何GDL限制，会被罚款100美元。这不会让试用期重新开始，也不会留下犯罪记录。"
+  "explanation": "新泽西州法律规定，违反学习驾照或试用驾照的条件，例如乘客人数限制、驾驶时间或手机规定，罚款100美元。"
  },
  {
   "type": "State-Specific",
   "state": "NJ",
   "questionId": "NJ-006",
   "category": "gdlLicensing",
-  "question": "在新泽西州，试用驾照驾驶人可以搭载多少名非家庭成员乘客？",
+  "question": "在新泽西州，没有父母或监护人同车时，未满21岁的试用驾照驾驶人除受抚养人外可以搭载多少名乘客？",
   "optionA": "最多两名乘客",
-  "optionB": "一名非家庭成员乘客",
+  "optionB": "另外一名乘客",
   "optionC": "最多三名乘客",
   "optionD": "不允许搭载乘客",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "试用驾照驾驶人只能搭载一名非家庭成员乘客。"
+  "explanation": "未满21岁的试用驾照驾驶人，除受抚养人（例如自己的孩子）外，只能搭载一名乘客。有父母或监护人同车时，不受此限制。"
  },
  {
   "type": "State-Specific",
@@ -4610,14 +4610,14 @@
   "state": "NJ",
   "questionId": "NJ-010",
   "category": "gdlLicensing",
-  "question": "在新泽西州，什么例外情况允许试用驾照驾驶人在宵禁时间驾驶？",
+  "question": "在新泽西州，什么例外情况允许未满21岁的试用驾照驾驶人在宵禁时间驾驶？",
   "optionA": "只允许参加社交活动",
   "optionB": "工作或宗教原因，并持有信函",
   "optionC": "有乘客时任何时间都可以",
   "optionD": "没有任何例外",
   "correctAnswer": "B",
   "correctIndex": 1,
-  "explanation": "新泽西州试用驾照驾驶人只有因工作或宗教原因，并携带印有正式抬头的信函，才可以在晚上11:01至早上5点的宵禁时间驾驶。社交活动不属于例外。"
+  "explanation": "未满21岁的试用驾照驾驶人因工作或宗教活动，并携带印有正式抬头的信函，可以在晚上11:01至早上5点的宵禁时间驾驶。遇到严重紧急情况，警方也可以认可例外。社交活动不属于例外。"
  },
  {
   "type": "State-Specific",
@@ -4680,14 +4680,14 @@
   "state": "NJ",
   "questionId": "NJ-015",
   "category": "cellPhone",
-  "question": "在新泽西州，试用驾照持有人可以怎样使用手机？",
+  "question": "在新泽西州，除紧急情况外，试用驾照持有人驾驶时可以怎样使用手机？",
   "optionA": "只能用免提打电话",
   "optionB": "可以用语音发短信",
   "optionC": "完全不可以，禁止任何使用",
   "optionD": "只允许使用GPS导航",
   "correctAnswer": "C",
   "correctIndex": 2,
-  "explanation": "试用驾照持有人驾驶时禁止使用任何手机功能，包括免提通话。"
+  "explanation": "除紧急情况外，试用驾照持有人驾驶时不得使用手机，无论是手持还是免提。"
  },
  {
   "type": "State-Specific",

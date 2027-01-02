@@ -13091,7 +13091,7 @@
   }
 
   /* Certified General Appraiser theme (US): deep plum */
-  [data-theme="certgenappraiser"] {
+  [data-theme="generalappraiser"] {
     --brand: 302.5 70% 14%;
     --brand-foreground: 0 0% 100%;
     --brand-light: 302.5 40% 96%;
@@ -13152,7 +13152,7 @@
     --chart-5: 340 75% 55%;
   }
 
-  .dark [data-theme="certgenappraiser"] {
+  .dark [data-theme="generalappraiser"] {
     --brand: 302.5 70% 46.6%;
     --brand-hover: 302.5 70% 38.6%;
     --brand-light: 302.5 40% 13%;

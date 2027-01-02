@@ -47,7 +47,7 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
-  certgenappraiser: {
+  generalappraiser: {
     answer:
       "The Certified General Real Property Appraiser exam is the AQB national exam for the Certified General appraiser credential. It has 125 questions, 110 scored and 15 unscored, with six hours allowed. Scores are scaled from 0 to 110, and 75 passes.",
     rows: [

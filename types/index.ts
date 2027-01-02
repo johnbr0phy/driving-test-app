@@ -21,7 +21,7 @@ export type CDLQuestionCategory =
   | "vehicleSystems";
 
 export type QuestionCategory =
-  // Certified General Appraiser (certgenappraiser)
+  // Certified General Appraiser (generalappraiser)
   | "cgaMarket"
   | "cgaProperty"
   | "cgaLand"

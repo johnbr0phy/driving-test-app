@@ -7,9 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
-  ["certified general appraiser", "US", "certgenappraiser"],
-  ["certified general real property appraiser", "US", "certgenappraiser"],
-  ["aqb certified general", "US", "certgenappraiser"],
+  ["certified general appraiser", "US", "generalappraiser"],
+  ["certified general real property appraiser", "US", "generalappraiser"],
+  ["aqb certified general", "US", "generalappraiser"],
   ["2종 보통", "KR", "krdrive"],
   ["운전면허", "KR", "krdrive"],
   ["Korean driving theory", "KR", "krdrive"],

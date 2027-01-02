@@ -1,0 +1,23 @@
+CAT = "cgaEmerging"; SEG = "EMG"
+Q = [
+("A bank validates an AVM against recent local closings. Which benchmark limits bias under interagency guidance?",
+     "Sales withheld from training",
+     ["Sales fed into calibration", "Listing prices at closing", "Prior tax assessments"],
+     "Compare the predictions with actual local sales before those prices become available to the model. Feeding the same prices into calibration can exaggerate accuracy.",
+     "F205 Interagency Appraisal and Evaluation Guidelines 2010, Appendix B, Validating AVM Results, p. 34"),
+("Lee views the roof on site with drone assistance. Kim directs a live video inspection remotely. Who personally inspected under USPAP?",
+     "Lee alone",
+     ["Kim alone", "Both signers", "Neither signer"],
+     "Lee observed the property in person with a tool. Directing the camera remotely does not count as personal observation. Both signers disclose their own inspection status.",
+     "F209 USPAP 2024, Advisory Opinion 2, The Issue and What Is a Personal Inspection"),
+("Two AVMs report confidence of 85 for the same property. What should be checked before treating the figures as equivalent?",
+     "Vendor reliability scales",
+     ["Model update dates", "Sales sample sizes", "Local coverage boundaries"],
+     "Vendors can define confidence differently. Matching scores may indicate different reliability even when the models use similar sales and cover the same area.",
+     "F204 Interagency Appraisal and Evaluation Guidelines 2010, Appendix B, Determining AVM Use, p. 33, note 48"),
+("A bank submits two AVM estimates alone, one unsigned and one countersigned by an appraiser. Which satisfies federal appraisal requirements?",
+     "Neither submission",
+     ["Signed output only", "Unsigned output only", "Both submissions"],
+     "An AVM estimate alone is insufficient. A signature does not meet the requirement to develop an independent opinion of value.",
+     "F203 Interagency Appraisal and Evaluation Guidelines 2010, VIII, Minimum Appraisal Standards, p. 7"),
+]

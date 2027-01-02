@@ -183,6 +183,16 @@ export const vi: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    cgaMarket: "Real Estate Market",
+    cgaProperty: "Property Description",
+    cgaLand: "Land or Site Valuation",
+    cgaSales: "Sales Comparison Approach",
+    cgaCost: "Cost Approach",
+    cgaIncome: "Income Approach",
+    cgaReconcile: "Reconciliation of Value",
+    cgaUspap: "USPAP & Fair Housing",
+    cgaEmerging: "Emerging Appraisal Methods",
+    cgaStats: "Appraisal Statistics",
     krdRdw: "Road use and priority",
     krdSaf: "Safe driving and pedestrians",
     krdPrk: "Parking, motorways and collisions",

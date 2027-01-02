@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  certgenappraiser: {
+    answer:
+      "The Certified General Real Property Appraiser exam is the AQB national exam for the Certified General appraiser credential. It has 125 questions, 110 scored and 15 unscored, with six hours allowed. Scores are scaled from 0 to 110, and 75 passes.",
+    rows: [
+      { label: "Questions", value: "125: 110 scored and 15 unscored" },
+      { label: "Time", value: "6 hours" },
+      { label: "Passing score", value: "Scaled 75 on a 0 to 110 scale, not a percentage" },
+      { label: "Largest areas", value: "Income approach 19.1%, real estate market 18.2%, USPAP 17.3%" },
+    ],
+    basedOn: "the AQB content outlines effective April 1, 2026, the AQB exam overview and the Pearson VUE candidate handbook, checked December 2026",
+    source: { name: "The Appraisal Foundation: National Uniform Licensing and Certification Examination", url: "https://appraisalfoundation.org/pages/national-uniform-licensing-and-certification-examination" },
+  },
   krdrive: {
     answer:
       "제2종 보통 학과시험은 100점 만점에 60점 이상이면 합격합니다. 이 연습에서는 맞힌 문항 수와 정답률만 확인할 수 있습니다.",

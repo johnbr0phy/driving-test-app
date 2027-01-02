@@ -2,6 +2,23 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "certgenappraiser",
+      "name": "Certified General Real Property Appraiser exam",
+      "owner": "The Appraisal Foundation (Appraiser Qualifications Board)",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "appraiser"
+      ],
+      "sells": 1.0,
+      "search": [
+        "certified general appraiser",
+        "certified general appraiser exam"
+      ],
+      "notDuplicate": "The live appraiser test is the Licensed Residential exam. The Certified General exam is a separate National Uniform Examination with its own AQB outline, covering commercial and income property at a higher level.",
+      "note": "Build to the current AQB Certified General content outline (110 scored of 125, six hours), not the residential one: weight income capitalization, yield and discounted cash flow, highest and best use, statistics and commercial property as the outline does. Do not reuse or paraphrase questions of data/appraiser-questions.json. USPAP is copyrighted: test its rules from public official sources only, in our own words. Never copy a released or sample appraiser question."
+    },
+    {
       "id": "krdrive",
       "name": "제2종 보통 운전면허 학과시험 연습",
       "owner": "한국도로교통공단",

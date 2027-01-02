@@ -84,6 +84,30 @@ class MinimumTest(unittest.TestCase):
             else:
                 self.check()
 
+    def test_new_state_counts_its_own_file_and_its_list_together(self):
+        self.put(self.path, self.rows)
+        self.git("commit", "-qm", "national bank")
+        own = [dict(row, questionId=f"CA{i}", question=f"What does California ask in case {i}?")
+               for i, row in enumerate(self.rows[:130])]
+        ids = [row["questionId"] for row in self.rows]
+
+        def listing(count):
+            self.put("data/universal/demo-ca.json",
+                     dict(exam="demo-ca", bank=self.path, categories={"rules": ids[:count]}))
+
+        self.put("data/example-ca-questions.json", own)
+        for count, short in ((69, "199"), (70, None)):
+            listing(count)
+            if short:
+                with self.assertRaisesRegex(ValueError, f"example-ca-questions.json: {short}"):
+                    self.check()
+            else:
+                self.check()
+        # A listed question the state already asks is one question, not two.
+        self.put("data/example-ca-questions.json", own[:-1] + [dict(self.rows[0], questionId="CA129")])
+        with self.assertRaisesRegex(ValueError, "199"):
+            self.check()
+
     def test_fast_build_rejects_short_plan_before_writing(self):
         spec = dict(bankFile=self.path, categories=[dict(perTest=50, pool=199)])
         verify.write(self.root / "spec.json", spec)

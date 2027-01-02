@@ -13034,6 +13034,20 @@
     --brand-gradient-to: 338 40% 96%;
   }
 
+  /* Night road blue */
+  [data-theme="krdrive"] {
+    --brand: 215 55% 6%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 215 40% 96%;
+    --brand-hover: 215 55% 5%;
+    --brand-dark: 215 55% 5%;
+    --brand-darker: 215 50% 4%;
+    --brand-muted: 215 30% 68%;
+    --brand-border: 215 30% 80%;
+    --brand-border-light: 215 25% 90%;
+    --brand-gradient-to: 205 40% 96%;
+  }
+
   /* Deep berry for Prometheus PCA */
   [data-theme="prompca"] {
     --brand: 339 75% 6%;
@@ -13122,6 +13136,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="krdrive"] {
+    --brand: 215 55% 50%;
+    --brand-hover: 215 55% 42%;
+    --brand-light: 215 40% 13%;
+    --brand-gradient-to: 205 40% 11%;
+    --brand-border-light: 215 25% 24%;
+    --brand-border: 215 30% 34%;
+    --brand-muted: 215 30% 45%;
+    --brand-dark: 215 55% 65%;
+    --brand-darker: 215 50% 78%;
   }
 
   .dark [data-theme="ab900"] {

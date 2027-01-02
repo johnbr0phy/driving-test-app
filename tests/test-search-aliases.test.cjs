@@ -7,6 +7,9 @@ const { searchAllTests } = require("../lib/testSearch.ts");
 // The daily search-gaps run (.github/workflows/search-gaps.yml) adds a case here
 // for every alias it wires, so an alias never quietly stops working.
 const CASES = [
+  ["2종 보통", "KR", "krdrive"],
+  ["운전면허", "KR", "krdrive"],
+  ["Korean driving theory", "KR", "krdrive"],
   ["ab-900", "US", "ab900"],
   ["AB900", "UK", "ab900"],
   ["copilot agent administration fundamentals", "CA", "ab900"],

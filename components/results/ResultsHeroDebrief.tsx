@@ -73,7 +73,7 @@ export function ResultsHeroDebrief({
   }, [passed, testSession.id]);
 
   const progressLabel = { en: "See your progress", es: "Ver tu progreso", vi: "Xem tiến độ của bạn", ko: "내 진행 상황 보기", zh: "查看你的进步", ja: "学習記録を見る", de: "Fortschritt ansehen", fr: "Voir votre progression", it: "Vedi i tuoi progressi", pl: "Zobacz postępy", nl: "Bekijk je voortgang", pt: "Ver o progresso", sv: "Se dina framsteg", da: "Se dit fremskridt", nb: "Se framgangen din", fi: "Katso edistymisesi", hu: "Haladásod megtekintése", ro: "Vezi progresul tău", el: "Δες την πρόοδό σου" }[language];
-  const completedLabel = { en: "Practice test complete", es: "Prueba de práctica completada", vi: "Hoàn thành bài thi thử", ko: "모의시험 완료", zh: "模拟考试完成", ja: "練習テスト完了", de: "Übungstest geschafft", fr: "Test d'entraînement terminé", it: "Test di esercitazione completato", pl: "Test próbny ukończony", nl: "Oefentoets klaar", pt: "Teste de treino concluído", sv: "Övningsprovet är klart", da: "Øvelsesprøve klaret", nb: "Øvingsprøve fullført", fi: "Harjoituskoe tehty", hu: "Gyakorló teszt kész", ro: "Test de exersare terminat", el: "Το τεστ εξάσκησης ολοκληρώθηκε" }[language];
+  const completedLabel = { en: "Practice test complete", es: "Prueba de práctica completada", vi: "Hoàn thành bài thi thử", ko: routes.id === "krdrive" ? "교통법규와 차량 점검" : "모의시험 완료", zh: "模拟考试完成", ja: "練習テスト完了", de: "Übungstest geschafft", fr: "Test d'entraînement terminé", it: "Test di esercitazione completato", pl: "Test próbny ukończony", nl: "Oefentoets klaar", pt: "Teste de treino concluído", sv: "Övningsprovet är klart", da: "Øvelsesprøve klaret", nb: "Øvingsprøve fullført", fi: "Harjoituskoe tehty", hu: "Gyakorló teszt kész", ro: "Test de exersare terminat", el: "Το τεστ εξάσκησης ολοκληρώθηκε" }[language];
 
   const rawScoreOnly = passPct === null;
   const answersFromPass = passScore === null ? 0 : Math.max(passScore - score, 1);
@@ -128,7 +128,7 @@ export function ResultsHeroDebrief({
   let coachLine: string;
   let coachSub: string;
   if (rawScoreOnly) {
-    coachLine = language === "ja" ? "お疲れさまでした！" : completedLabel;
+    coachLine = routes.id === "krdrive" && language === "ko" ? "연습을 마쳤어요!" : language === "ja" ? "お疲れさまでした！" : completedLabel;
     // A raw practice percentage can coexist with a published scaled pass score.
     coachSub = examUi(language).rawPracticeScore;
   } else if (passed) {

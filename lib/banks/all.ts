@@ -786,6 +786,7 @@ import "./krhist";
 import "./iepplcom";
 import "./az802";
 import "./ai103";
+import "./krdrive";
 import "./prompca";
 import "./aucada";
 import "./ab900";

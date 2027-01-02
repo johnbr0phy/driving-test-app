@@ -1,0 +1,1594 @@
+{
+  "author": "builder2-contractorlaw-nv",
+  "novice": "novice-contractorlaw-nv-2027",
+  "choices": "choices-contractorlaw-nv-2027",
+  "reviewer": "readers-2-to-6-contractorlaw-nv",
+  "items": {
+    "CBLNV-NVLIC-001": {
+      "mistakes": {
+        "0": "Gives the notice the 30-day period that the statute allows for finding a replacement qualifier",
+        "1": "Borrows the 60-day notice a surety must give before it cancels a license bond",
+        "3": "Assumes a same-week notice because the loss of a qualifier is urgent"
+      },
+      "defence": "",
+      "revision": "f2301c59d2b27bb7afcf2209214f18452dd60f763cb80dc9d34a11e9fcc32dae",
+      "novice": "knowledge",
+      "rule": "Needs the deadline for reporting a departed qualifier.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-002": {
+      "mistakes": {
+        "1": "Thinks the experience must be nearly continuous and recent, so allows only one spare year",
+        "2": "Uses the former or more familiar 10-year look-back found in other licensing rules",
+        "3": "Reasons that any experience in a working career counts and picks the longest window"
+      },
+      "defence": "",
+      "revision": "bd458d9ec9c8be80559772d9be9c4e5993c7d6d2c0e026ca057301a14546690a",
+      "novice": "knowledge",
+      "rule": "Needs the look-back window for qualifying experience.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-003": {
+      "mistakes": {
+        "0": "Assumes a mid-size bond is enough because the remodeling jobs themselves are small",
+        "1": "Confuses this bond with the $10,000 minimum consumer bond tied to pool contractors",
+        "3": "Takes the $250,000 figure from public works bidding thresholds and applies it to the bond"
+      },
+      "defence": "",
+      "revision": "10b8d629cbd1f585d6628723a001653ed691ab4576921e5e9d04dd31eb98af30",
+      "novice": "knowledge",
+      "rule": "Requires knowing the consumer bond amount that lifts Nevada's remodeling deposit cap; the four dollar figures are all credible and no value pattern singles one out.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-NVLIC-004": {
+      "mistakes": {
+        "1": "Expects a one-quarter grace period like those used for late tax or insurance filings",
+        "2": "Assumes the 30-day limit for replacing a qualifier also governs a lapsed license",
+        "3": "Mistakes the 2-year license term for the time allowed to revive a lapsed license"
+      },
+      "defence": "",
+      "revision": "313e5c3e21bdf858a6f4794218220ed0c3b019c41f1dd7c678afb76eed8cb2a6",
+      "novice": "knowledge",
+      "rule": "Needs the reinstatement window after suspension for nonrenewal.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-005": {
+      "mistakes": {
+        "0": "Uses the 10 percent holding that commonly marks a reportable owner on license forms",
+        "2": "Assumes the common owner must hold majority control of both firms",
+        "3": "Thinks a one-third blocking share is needed before two firms count as related"
+      },
+      "defence": "The four percentages are all familiar ownership cut-offs, and majority control at 51 percent is the natural guess, so choosing 25 still needs the Nevada rule on shared qualifiers.",
+      "revision": "5e9ec4e7efd907d021c83f7ba685da0e084b661eaac49c0cd7c9f90ba284716d",
+      "novice": "knowledge",
+      "rule": "Needs the common ownership percentage for dual qualification.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-006": {
+      "mistakes": {
+        "0": "Assumes the Board can go below $1,000 for a first-time offender as a token penalty",
+        "1": "Picks the minimum that applies only to a second offense",
+        "3": "Picks the minimum for a third offense, or the general $10,000 maximum for other violations"
+      },
+      "defence": "Three of the amounts are real Board figures for this or other offenses, so a reader must know which minimum goes with the first offense rather than spot an odd number.",
+      "revision": "90111041925f9732e5531273e311e07e7f8aaf20dadf02b8b5e407bca4d3237d",
+      "novice": "knowledge",
+      "rule": "Needs the minimum first-offense fine for knowingly hiring an unlicensed contractor.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-007": {
+      "mistakes": {
+        "1": "Confuses the 2-year wait to withdraw a cash deposit with the time needed to be excused",
+        "2": "Assumes a full decade of clean history is needed before the Board gives up security",
+        "3": "Carries over the 3-year record retention period to the bond rule"
+      },
+      "defence": "",
+      "revision": "b93e74c70a3477b7cdd1de61e4d567cee2f2519e5109ad8dca129aa83f8e0f50",
+      "novice": "knowledge",
+      "rule": "Needs the number of consecutive licensed years before the Board may relieve the bond.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-008": {
+      "mistakes": {
+        "0": "Thinks the Board ties each bid to the person who passed the exam instead of to the license number",
+        "2": "Believes customers must be told who qualified the firm and how large its bond is",
+        "3": "Knows the number is required but thinks the bond amount, not the limit, shows capacity"
+      },
+      "defence": "The pairs are balanced two by two, so seeing that a license number is sensible still leaves the choice between bond amount and monetary limit, which only the Board rule settles.",
+      "revision": "1d6b1120462de3903ef1399b52a695a57fcf4576cab3f1c0ceb62224dee9015e",
+      "novice": "knowledge",
+      "rule": "License number is guessable, but choosing monetary limit over bond amount takes knowledge of the bid disclosure rule.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-009": {
+      "mistakes": {
+        "0": "Believes extra surety coverage can stand in for a higher license limit",
+        "1": "Treats the bid as voidable, good until the owner chooses to challenge it",
+        "3": "Assumes the bid is cut back to the limit and only the extra $50,000 fails"
+      },
+      "defence": "Two options call the bid valid and two call it void, and the milder result of losing only the excess is a believable rule, so the choice needs the wording of the Board's regulation.",
+      "revision": "898aa16bfd648b634abe4cd8dd646328d2bc13d0db3cf499d0b378f0a4f176b0",
+      "novice": "knowledge",
+      "rule": "Needs the Board rule on the status of an over-limit bid; void in full and void only as to the excess are both believable.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVLIC-010": {
+      "mistakes": {
+        "0": "Confuses the fund's cap with the $100,000 consumer protection bond",
+        "2": "Assumes a small-claims sized ceiling of $10,000 for each homeowner",
+        "3": "Uses the total that may be paid on all claims against one contractor"
+      },
+      "defence": "",
+      "revision": "e11a125ea68030a7c30df9b7ec5ed832805ea76ef1035672d7ba8692ee820410",
+      "novice": "knowledge",
+      "rule": "Needs the per-claimant cap of the Residential Recovery Fund.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVEST-001": {
+      "mistakes": {
+        "0": "Uses the 1 percent test from the follow-up list filed after bids are opened",
+        "1": "Assumes only very large subcontracts of a tenth of the job must be named",
+        "3": "Applies the 3 percent test that governs only when the agency supplies a list"
+      },
+      "defence": "Three of these shares are real tests in the same subcontractor listing statute, so the reader must know which one applies when the agency supplies no list.",
+      "revision": "e9336666dca692991f0037e592c68d3d757eeb935ca66bfbe5f281b2286b18e4",
+      "novice": "knowledge",
+      "rule": "Needs the subcontractor listing percentage for the bid when no major items are listed.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVEST-002": {
+      "mistakes": {
+        "0": "Applies a 2.5 percent allowance, half of the real preference",
+        "1": "Applies 1 percent, the figure from the subcontractor listing and substitution rules",
+        "2": "Applies a 10 percent allowance in place of 5 percent"
+      },
+      "defence": "",
+      "revision": "df6b4e675567307cdfd0f4145d4c473d8ebc029e398ae065df044692c99a9feb",
+      "novice": "knowledge",
+      "rule": "Requires knowing the bidder preference is 5 percent and applying it to $4,000,000.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-NVEST-003": {
+      "mistakes": {
+        "1": "Assumes a protest must follow almost as fast as the 2-hour filings due after bid opening",
+        "2": "Assumes an ordinary 30-day appeal period applies to an award recommendation",
+        "3": "Uses the 10-day protest period familiar from federal procurement"
+      },
+      "defence": "Short protest windows of 2, 5 or 10 business days are all used by public agencies, so knowing that the time is short does not identify Nevada's figure.",
+      "revision": "c0832c0af24278f148ace4a46445731227cd106b4ee4d3fcc7e83c183ee35dc0",
+      "novice": "knowledge",
+      "rule": "Needs the protest filing window after an award recommendation.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVEST-004": {
+      "mistakes": {
+        "0": "Expects a three-week review because a financial check is involved",
+        "2": "Assumes the request follows the schedule of a regular application heard at a monthly meeting",
+        "3": "Thinks a one-job increase is a simple form that can be cleared the day before bidding"
+      },
+      "defence": "",
+      "revision": "9cfe9aa8070d29cd0c74f47d9dd67226e55491912bee3d5a7f6a75702a90d929",
+      "novice": "knowledge",
+      "rule": "Needs the Board's lead time for a one-time limit increase.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-NVEST-005": {
+      "mistakes": {
+        "0": "Applies the federal Davis-Bacon threshold to state-funded work",
+        "1": "Relies on the older state threshold that was lowered in 2019",
+        "3": "Takes the $50,000 figure from the subcontractor listing rule"
+      },
+      "defence": "",
+      "revision": "31b57f600154c627455bec9d37356de93cb4b566139ac1490e9efb6339b4cf84",
+      "novice": "knowledge",
+      "rule": "Needs the estimated cost threshold for state prevailing wage.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-NVEST-006": {
+      "mistakes": {
+        "1": "Adds $25,000 to cost, reading 25 percent as a flat dollar amount",
+        "2": "Applies a 25 percent markup to the cost and then again to the result",
+        "3": "Takes 25 percent of cost instead of 25 percent of the price"
+      },
+      "defence": "",
+      "revision": "605c6fda2b5acdfa77bfaf966474811ee55d588d2bfbcdb724bc1f67338c796e",
+      "novice": "knowledge",
+      "rule": "Requires dividing cost by one minus the margin, not marking up cost.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-EST-011": {
+      "mistakes": {
+        "0": "Adds 25 and 8 percent together and applies 33 percent once to direct cost",
+        "2": "Stops after adding overhead and leaves out the profit step",
+        "3": "Divides cost by 0.75, treating overhead as a share of the total, before adding profit"
+      },
+      "defence": "",
+      "revision": "de3229ec8b111c7f786c5c17f84085148a6e05f57e45c7accef0b06b282c8d3a",
+      "novice": "knowledge",
+      "rule": "Requires compounding overhead and then profit on cost plus overhead.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVLIEN-001": {
+      "mistakes": {
+        "0": "Uses the 60-day figure found in other states' lien laws",
+        "1": "Confuses recording with the 30 days allowed to serve the owner a copy of the recorded lien",
+        "2": "Uses the general period that applies only when no valid notice of completion was recorded"
+      },
+      "defence": "",
+      "revision": "2b6225c7a47af2004d0c337c3ccaa33a2c7099d7135fc421ed7f8869253eb663",
+      "novice": "knowledge",
+      "rule": "Needs the shortened lien recording period after a notice of completion.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVLIEN-002": {
+      "mistakes": {
+        "0": "Thinks that one late notice protects everything delivered since the first delivery",
+        "1": "Thinks a notice works only from its own date and reaches no earlier delivery",
+        "3": "Counts back 15 days, borrowing the period of the residential notice of intent to lien"
+      },
+      "defence": "",
+      "revision": "b5b85e7ea22d4be173b61ebc8f02878e7104103b72a2e30823dfa2199a3af206",
+      "novice": "knowledge",
+      "rule": "Needs the 31-day look-back of the notice of right to lien.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-NVLIEN-003": {
+      "mistakes": {
+        "0": "Assumes a lien lasts as long as a short statute of limitations on debts",
+        "2": "Confuses the life of the lien with the 90-day period for recording it",
+        "3": "Uses the outer limit for a recorded extension as the normal life of the lien"
+      },
+      "defence": "Ninety days and 1 year both appear in Nevada's lien sections, so a reader must separate the lien's basic life from the recording period and the extension limit.",
+      "revision": "9b6d7d39017bc1fca59d6b80f1f916141d773c41b7427d493861c6cf356735f3",
+      "novice": "knowledge",
+      "rule": "Needs the life of a recorded lien without suit or extension.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVFIN-001": {
+      "mistakes": {
+        "1": "Assumes that a limit in the millions always requires a full audit",
+        "2": "Ranks the three CPA services wrongly and thinks an audit is a different, unneeded product",
+        "3": "Applies the rule for limits under $1,000,000, where a compiled statement is also accepted"
+      },
+      "defence": "Each option is a believable CPA service level, and an audit-only rule at $2 million is as natural as the real one, so the choice depends on the $1,000,000 tier in the regulation.",
+      "revision": "6ca9c722cd262363bd8da6e956e10c7ecaec02303810acf704b19b845ddace6e",
+      "novice": "knowledge",
+      "rule": "The taker must know which CPA statement levels are accepted at a $2 million limit; 'reviewed or audited' and 'compiled, reviewed or audited' are both tempting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVFIN-002": {
+      "mistakes": {
+        "0": "Recalls the old fee, or the $100 late penalty, as the renewal fee",
+        "1": "Uses the general fee charged to LLCs and other businesses",
+        "2": "Confuses the fee with the minimum fine for willfully not holding the license"
+      },
+      "defence": "The general $200 fee is real and is the one most contractors pay, so a reader must know that corporations are charged a different amount.",
+      "revision": "4e9928c69169e7b2e1e76065ddfa4404eabfe0d9cb800f0456e269685c7155ca",
+      "novice": "knowledge",
+      "rule": "Needs the Nevada annual business license fee specific to corporations.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-NVFIN-003": {
+      "mistakes": {
+        "0": "Uses the 6-year limit for lawsuits on written contracts",
+        "2": "Uses the 2-year period that state wage law sets for payroll records",
+        "3": "Assumes records may go once the usual 1-year workmanship warranty ends"
+      },
+      "defence": "",
+      "revision": "465acf7e7a77898409a89d167534084c5c5b54de03289bb630e89a3c2be37899",
+      "novice": "knowledge",
+      "rule": "Needs the record retention period for Board inspection.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVFIN-004": {
+      "mistakes": {
+        "1": "Reports the turnover of about 9 times as if it were a number of days",
+        "2": "Uses double the receivables, as when opening and closing balances are added but not averaged",
+        "3": "Assumes customers pay on normal 30-day terms and does no calculation"
+      },
+      "defence": "",
+      "revision": "4f21ae8ceaae0db6f3e0b4de2eff34372d6b4fb98eb585af546364740d59ea6c",
+      "novice": "knowledge",
+      "rule": "Requires computing days sales outstanding from receivables and credit sales.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-NVFIN-005": {
+      "mistakes": {
+        "0": "Subtracts depreciation as a cost as well as the rise in receivables",
+        "1": "Reverses both signs, deducting depreciation and adding the rise in receivables",
+        "2": "Adds the rise in receivables, treating billed work as cash received"
+      },
+      "defence": "",
+      "revision": "e154670190ed6b87ac4cdde4f82d222cc3062f938cde0328abbd879b079d47f9",
+      "novice": "knowledge",
+      "rule": "Requires knowing depreciation is added back and a rise in receivables is subtracted (70 + 15 - 9).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVFIN-006": {
+      "mistakes": {
+        "0": "Uses the straight-line amount of 20 percent of cost",
+        "1": "Goes one year too far and gives the third-year charge",
+        "3": "Applies 40 percent to the original cost again instead of to the remaining book value"
+      },
+      "defence": "",
+      "revision": "db5fae92ea8add2270542466152cd05af6ef6e7f192ac7869b2fcf2d03df4883",
+      "novice": "knowledge",
+      "rule": "Requires applying double-declining balance for two years (40 percent of 18,000).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-FIN-009": {
+      "mistakes": {
+        "1": "Leaves out salvage value and depreciates the full $90,000",
+        "2": "Gives the depreciation taken so far instead of what remains on the books",
+        "3": "Deducts a single year, or gives the depreciable base as book value"
+      },
+      "defence": "",
+      "revision": "af93300d9710a797ae57527a3c1d7093b7bd8227967995761bb8d2a6e724e9b3",
+      "novice": "knowledge",
+      "rule": "Requires computing annual straight-line depreciation net of salvage and subtracting three years from cost.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-FIN-013": {
+      "mistakes": {
+        "0": "Divides by the 70 percent variable cost share instead of the contribution margin",
+        "1": "Marks fixed costs up by 30 percent instead of dividing by 0.30",
+        "2": "Rounds 30 percent to one third and multiplies fixed costs by three"
+      },
+      "defence": "",
+      "revision": "31e40b03299a107e30f4768ce676d801bb54c579665c64a6475c8840cfc38142",
+      "novice": "knowledge",
+      "rule": "Requires dividing fixed costs by the contribution margin ratio.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-FIN-014": {
+      "mistakes": {
+        "0": "Turns the ratio upside down and divides equity by liabilities",
+        "1": "Divides by total assets, which gives the debt ratio",
+        "3": "Divides total assets by equity, which gives the equity multiplier"
+      },
+      "defence": "",
+      "revision": "3785762ef2302633c28501defdbc6c7cad22c909db97974edf323d5c7f60a9ab",
+      "novice": "knowledge",
+      "rule": "Requires dividing liabilities by equity.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-FIN-015": {
+      "mistakes": {
+        "0": "Treats the cost spent so far as the revenue earned",
+        "1": "Takes 25 percent of the $100,000 profit and gives gross profit instead of revenue",
+        "2": "Multiplies cost to date by the 80 percent cost-to-price ratio instead of dividing by it"
+      },
+      "defence": "",
+      "revision": "09fdfdf5b5541bf76833bc7ffef3431b4174e8e68131ccc7d0e2780b25522d6e",
+      "novice": "knowledge",
+      "rule": "Requires applying cost-to-cost percentage of completion to the contract price.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-ORG-006": {
+      "mistakes": {
+        "0": "Confuses the S corporation election form with the C corporation one",
+        "2": "Picks the return that a multi-member LLC files when it makes no election",
+        "3": "Mixes a worker's withholding form with the tax setup papers of a new business"
+      },
+      "defence": "",
+      "revision": "baeb7941596c2818b65df81a3ffdb7c3c4a0f826a9db9871808537e0db5a41c2",
+      "novice": "knowledge",
+      "rule": "Requires telling Form 8832 (entity classification) from Form 2553 (S election).",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLNV-ORG-007": {
+      "mistakes": {
+        "0": "Assumes any company registered with the state is taxed as a corporation",
+        "1": "Assumes S treatment is automatic for a small owner-run company",
+        "2": "Applies the default rule for LLCs with two or more members"
+      },
+      "defence": "",
+      "revision": "ebd3ad24df51bf338006bdcc6228dc9a1a7a5c08279aa70a65dbd55139804705",
+      "novice": "knowledge",
+      "rule": "Requires the default classification of a single-member LLC as a disregarded entity.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVTAX-001": {
+      "mistakes": {
+        "1": "Taxes the whole remodel price as if the job were a retail sale",
+        "2": "Treats the contractor as a retailer who collects tax on the marked-up materials",
+        "3": "Subtracts the materials and taxes the labor portion of the job"
+      },
+      "defence": "",
+      "revision": "b6f9bc1f532a499a5ce8a79c3baf693f791b12caeb2aaa98c56a391347c8bc6f",
+      "novice": "knowledge",
+      "rule": "Needs the rule that a Nevada contractor is the consumer of materials, so tax is on cost and not the billed amount.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-NVTAX-002": {
+      "mistakes": {
+        "0": "Multiplies the quarterly threshold by four and treats it as a yearly figure",
+        "2": "Halves the real exemption, recalling only that small payrolls are spared",
+        "3": "Confuses the wage threshold with the $100,000 prevailing wage threshold"
+      },
+      "defence": "All four round amounts could serve as a small-payroll exemption, and the option equal to a full year's threshold tempts anyone who forgets that the tax is quarterly.",
+      "revision": "dc03f5c9473c1aef9dc48db61f8d21615d3c11d3e509fc4dc7739eedca4e5b7b",
+      "novice": "knowledge",
+      "rule": "Needs the quarterly wage exemption amount for modified business tax.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVTAX-003": {
+      "mistakes": {
+        "0": "Assumes that the tax reaches only large companies with eight-figure sales",
+        "1": "Recalls that the tax spares small firms but sets the cut-off at half the real amount",
+        "3": "Uses $1 million, the limit that triggers reviewed statements in licensing"
+      },
+      "defence": "",
+      "revision": "dbf0497ea90fe8501bb494ee463cd58882fe8be35e5f1feab67ac4a083afd3a5",
+      "novice": "knowledge",
+      "rule": "Needs the commerce tax gross revenue threshold.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVTAX-004": {
+      "mistakes": {
+        "0": "Uses the gross federal unemployment tax rate",
+        "1": "Uses the highest state rate class, or the federal credit, as the new employer's floor",
+        "2": "Uses the net federal unemployment rate after the state credit"
+      },
+      "defence": "",
+      "revision": "b859889ca4948bac61e55051a4f00129380073aa4fae7c8fae0a44670552ccd7",
+      "novice": "knowledge",
+      "rule": "Must know new employers are assigned the fixed 2.95 percent rate and cannot start at a lower experience rate.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLNV-TAX-018": {
+      "mistakes": {
+        "1": "Believes a monthly depositor keeps its normal schedule whatever the amount",
+        "2": "Applies the normal semiweekly timing of about three banking days after payday",
+        "3": "Applies the small-liability exception that lets tax be paid with the return"
+      },
+      "defence": "",
+      "revision": "d5b83cea60c6b14fd016f8b45072c51aa04117e478183d94b32b938ea57e9535",
+      "novice": "knowledge",
+      "rule": "Needs the IRS 100,000 dollar next-day deposit rule among four real deposit timings.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-NVLAB-001": {
+      "mistakes": {
+        "0": "Assumes a 3-day limit, counting from the day the worker quits",
+        "2": "Applies the immediate payment rule for discharged workers to one who quits",
+        "3": "Uses the regular payday and overlooks the 'whichever is earlier' test"
+      },
+      "defence": "The dates cover same-day, three-day, seven-day and payday rules, all of them believable, so the reader must know both the 7-day limit and that the earlier date controls.",
+      "revision": "b684307dc72bfe7e86394c9fe948080431819b515289980019912e332949894d",
+      "novice": "knowledge",
+      "rule": "Needs Nevada's quit rule: final pay is due at the earlier of the next regular payday or 7 days, which the dates alone do not reveal.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVLAB-002": {
+      "mistakes": {
+        "1": "Looks only at the 40-hour week and sees that 36 hours is below it",
+        "2": "Counts only the hours over 10 a day, as though a four-day 10-hour schedule applied",
+        "3": "Finds the 4 extra hours for one day and forgets the other two days"
+      },
+      "defence": "",
+      "revision": "97673028de68bc9e8f5eed53f06464062cc38c52d0181012dfc354ef6bb26f47",
+      "novice": "knowledge",
+      "rule": "One must know that a covered Nevada worker at this wage earns daily overtime past 8 hours, giving 12 hours although the 36-hour week makes None tempting.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVLAB-003": {
+      "mistakes": {
+        "0": "Assumes that notice must cover a full two-week pay period",
+        "1": "Thinks any notice before the next shift is enough",
+        "3": "Assumes a month's notice, as in many tenancy and contract changes"
+      },
+      "defence": "",
+      "revision": "53f57f3ee800e91eb22fe728e34f74b4ca9da954f3285b725b23ff61990fe843",
+      "novice": "knowledge",
+      "rule": "Needs the Nevada advance notice period for a pay reduction.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-LAB-014": {
+      "mistakes": {
+        "0": "Reuses the 50-employee head count as the number of miles",
+        "2": "Assumes a large federal rule uses a round 100-mile radius",
+        "3": "Thinks only nearby sites within a local commute of 25 miles are counted"
+      },
+      "defence": "",
+      "revision": "7644fd3b281dc6d8116790b8af7a1295ea6b4466fdad48326146a2947632e754",
+      "novice": "knowledge",
+      "rule": "Needs the FMLA 75-mile worksite radius.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-LAB-007": {
+      "mistakes": {
+        "0": "Mixes up the child labor limit with the 5-foot depth at which OSHA requires cave-in protection",
+        "1": "Carries over the 6-foot construction fall protection trigger to trench work by minors",
+        "2": "Borrows the 8-foot figure from trench box and sloping tables for excavation protection"
+      },
+      "defence": "",
+      "revision": "ecbde484a9d59955a6c3356b70ed2fa6811c1640042985193cc8252eaabe3244",
+      "novice": "knowledge",
+      "rule": "Needs the federal youth excavation depth limit for 17-year-olds.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLNV-NVPRJ-001": {
+      "mistakes": {
+        "0": "Believes an undisputed bill must be paid in full with no retainage",
+        "1": "Applies the traditional 10 percent retainage instead of Nevada's 5 percent",
+        "3": "Uses the 2.5 percent ceiling that applies only after half the work is performed"
+      },
+      "defence": "",
+      "revision": "8c3582b4c70174496ba41ff5408813288cce53142b22bfd991a04a34dab76eb9",
+      "novice": "knowledge",
+      "rule": "The taker must know Nevada's public works retainage percentage; $180,000, $190,000 and $195,000 are each a believable result.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-PRJ-003": {
+      "mistakes": {
+        "1": "Takes the path through the longest single task, B, and never adds up the C and D path",
+        "2": "Adds all five durations as if no tasks could overlap",
+        "3": "Follows A, C and D but forgets that E still has to be done afterward"
+      },
+      "defence": "",
+      "revision": "9a49d9f851587217158de65f1481b9a5e535fbf8ba896e163a898ab7a3e5899a",
+      "novice": "knowledge",
+      "rule": "Requires a forward pass through the task network.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-PRJ-004": {
+      "mistakes": {
+        "0": "Gives W's own duration as its float",
+        "1": "Gives the duration of the parallel task Y without subtracting W's 3 days",
+        "2": "Assumes every task that leads to Z is on the critical path"
+      },
+      "defence": "",
+      "revision": "b8ca1cb3f531b9925ce9b1181331cb96841ca352351d633ecfb0ca91dd6b91f5",
+      "novice": "knowledge",
+      "rule": "Requires computing float as the difference between the parallel paths (7 - 3).",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVCON-001": {
+      "mistakes": {
+        "1": "Treats the common trade practice of one third down as the legal limit",
+        "2": "Takes the 10 percent figure and overlooks the whichever is less wording",
+        "3": "Applies a 5 percent share, as with retainage, to the contract price"
+      },
+      "defence": "Picking the lowest figure can reach $1,000, but justifying it takes the whichever is less rule; the 10 percent product of $3,000 is right there as the natural computed answer.",
+      "revision": "21f856046107a6e81d8d22e83880df54379a494e52084c0c1918e1c4761f9c55",
+      "novice": "knowledge",
+      "rule": "Needs the down payment cap of the lesser of 10 percent or 1,000 dollars without a consumer bond.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVCON-002": {
+      "mistakes": {
+        "0": "Assumes coverage runs from government approval of the finished house",
+        "1": "Assumes the warranty clock follows the buyer's first use of the home",
+        "2": "Assumes the warranty starts when title passes, as many sale contracts provide"
+      },
+      "defence": "",
+      "revision": "397625d17771691c6a8588b7b01627df11935c928a15ddd3e84c0658008de7cc",
+      "novice": "knowledge",
+      "rule": "Requires knowing which event starts the builder's 1-year warranty; closing, move-in, final inspection and punch list completion are all credible triggers, and the word 'sells' only weakly favors escrow.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-NVCON-003": {
+      "mistakes": {
+        "0": "Uses the 30-day period for progress payments on public works",
+        "2": "Assumes ordinary commercial net 45 credit terms apply when a contract is silent",
+        "3": "Uses the 10-day period a contractor has to pay its subcontractors after being paid"
+      },
+      "defence": "",
+      "revision": "c409d4f5d58827f67664e521ab1117bfbbf0c9d8de250f13a991bd90b266687c",
+      "novice": "knowledge",
+      "rule": "Needs the Nevada default prompt-pay period for owners on private work.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-NVCON-004": {
+      "mistakes": {
+        "0": "Thinks unanswered change requests are held over and settled at closeout",
+        "1": "Believes silence can never change a contract price without a judgment",
+        "2": "Confuses the rule with a cost-only recovery for unapproved extra work"
+      },
+      "defence": "",
+      "revision": "2d32f1e7224cd15c8b2b0d8b16dbc8715f74d87c8567f884212bb63eda696a59",
+      "novice": "knowledge",
+      "rule": "Needs that an ignored change order request is deemed approved at the requested amount, which cuts against the usual belief that silence is not consent.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVCON-005": {
+      "mistakes": {
+        "0": "Uses the 4-year limit for contracts that are not in writing",
+        "2": "Uses the 3-year limit that Nevada sets for claims such as fraud or statutory liability",
+        "3": "Uses the 10-year construction defect repose period for a contract claim"
+      },
+      "defence": "",
+      "revision": "3c304ca752b34019ce9422cb4969bb9ecaca64c735ee09ae414d422892535975",
+      "novice": "knowledge",
+      "rule": "Needs Nevada's limitation period for written contracts.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-CON-022": {
+      "mistakes": {
+        "0": "Thinks transferring a contract by assignment also releases the original party",
+        "1": "Thinks releasing the old party means the contract itself is undone",
+        "3": "Takes all parties' approval of the change to be ratification"
+      },
+      "defence": "",
+      "revision": "b19e7e12243ec7b79d6ccdfde15052e58e392c33210dcf40611f75b6aaf98cb1",
+      "novice": "knowledge",
+      "rule": "Requires knowing that novation, unlike assignment, releases the original party.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-NVRSK-001": {
+      "mistakes": {
+        "1": "Assumes the insurer must hear almost at once, as with urgent safety reports",
+        "2": "Counts a two-week business period instead of the 6 working days in the statute",
+        "3": "Mixes the employer's report with the insurer's 30-day period to accept or deny a claim"
+      },
+      "defence": "",
+      "revision": "973632071672dc65e84d2c84a6f823dd90ea747eb02264c924c11962ace11be4",
+      "novice": "knowledge",
+      "rule": "Needs the employer's deadline in working days to send the claim to the insurer.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-NVRSK-002": {
+      "mistakes": {
+        "0": "Uses a 25 percent share of the contract price as the minimum",
+        "1": "Uses 10 percent, a percentage familiar from bid security",
+        "2": "Assumes the federal practice of a payment bond for the full contract price is the state minimum"
+      },
+      "defence": "",
+      "revision": "162edb954b95dc04cec9cf3cf1e6758ee1f35c2dcec821354673313c3a48daee",
+      "novice": "knowledge",
+      "rule": "Needs the minimum payment bond percentage of the contract price on Nevada public work.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-NVRSK-003": {
+      "mistakes": {
+        "0": "Doubles the lien, as some other states require for a release bond",
+        "1": "Adds a 25 percent cushion for costs instead of the 50 percent in the statute",
+        "3": "Thinks the bond only has to match the face amount of the lien"
+      },
+      "defence": "The four dollar figures form a plain ladder, and choosing among 1, 1.25, 1.5 and 2 times the lien takes knowledge of the release bond multiple.",
+      "revision": "c34ac328371b0f7970b41375aad45c9316c399bb7cf9d425b8691702d8e7f5a9",
+      "novice": "knowledge",
+      "rule": "Requires knowing a lien release surety bond is 1.5 times the lien and computing $120,000.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-RSK-002": {
+      "mistakes": {
+        "0": "Thinks the owner is the principal because it is the main party to the project",
+        "1": "Mixes up the party giving the guarantee with the party receiving it",
+        "2": "Treats a surety bond as an insurance policy that covers the owner"
+      },
+      "defence": "",
+      "revision": "66116c2bf9fe0c454819ab79c33c89fc33a7437b5839b9b67dd0a95b4c1cd8ba",
+      "novice": "knowledge",
+      "rule": "Requires the suretyship term obligee as opposed to principal, surety or the insurance word insured.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-NVSAF-001": {
+      "mistakes": {
+        "1": "Matches the 30 in OSHA-30, which is course hours, to the number of days",
+        "2": "Assumes a 90-day probation period applies before training must be complete",
+        "3": "Assumes a longer course earns supervisors a two-month allowance"
+      },
+      "defence": "",
+      "revision": "1df213ae5fcf5534ab3ae0feb72ece612db65489f433b8c06965e08b8f618468",
+      "novice": "knowledge",
+      "rule": "Needs the supervisor's OSHA-30 deadline.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-NVSAF-002": {
+      "mistakes": {
+        "0": "Uses the 10-employee threshold for the written safety program",
+        "1": "Assumes committees are only for large companies with over 100 workers",
+        "2": "Borrows the 50-employee threshold known from federal employment laws"
+      },
+      "defence": "",
+      "revision": "c78dd0c30283acdb766a7fa81b8e9a9a8af90af07133705cf4f8a3fdd2d129a5",
+      "novice": "knowledge",
+      "rule": "Needs the employee count that requires a safety committee.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-NVSAF-003": {
+      "mistakes": {
+        "0": "Assumes early notice is always welcome and that two months ahead is acceptable",
+        "2": "Thinks a locate request can be made only in the week before the dig",
+        "3": "Relies on the old 14-day limit that was replaced by 28 days"
+      },
+      "defence": "",
+      "revision": "442ac6b05e2943f6cc395091c4dd6594774822eab7236fb24ff3632a61e01aa0",
+      "novice": "knowledge",
+      "rule": "Needs the earliest advance window for a locate request.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-NVSAF-004": {
+      "mistakes": {
+        "0": "Uses the 24-hour period for hospitalizations, amputations and eye losses",
+        "1": "Believes an official police crash report satisfies the employer's own duty",
+        "3": "Applies the federal OSHA exception for crashes on public streets to Nevada"
+      },
+      "defence": "Two options say yes and two say no, and the choice between 8 and 24 hours cannot be made without knowing that the shorter period is the one for deaths.",
+      "revision": "570303f005177aadbac44fc951dbd1d74610056c72597155a7fb296cde9e4900",
+      "novice": "knowledge",
+      "rule": "Needs whether a highway crash death is exempt from the state reporting rule, as well as the reporting hours.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-SAF-018": {
+      "mistakes": {
+        "0": "Assumes a one-month notice window, as in many consumer notices",
+        "2": "Confuses the limit with the 7-day lead time for a mailed pamphlet",
+        "3": "Assumes the pamphlet stays current for a full quarter before the job"
+      },
+      "defence": "",
+      "revision": "98c91552334f967c0df7e891a82ccf2fc6151a010b137d996aa424ebb2318b74",
+      "novice": "knowledge",
+      "rule": "Needs the 60-day window for delivering the lead pamphlet.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLIC-011": {
+      "mistakes": {
+        "0": "Uses the $500 figure the statute applies to work that is part of a larger project",
+        "1": "Assumes small jobs up to several thousand dollars are left to handymen",
+        "2": "Recalls a handyman limit from another state instead of Nevada's amount"
+      },
+      "defence": "All four are round handyman limits of the kind different states use, so picking the right one depends on knowing Nevada's own cutoff.",
+      "revision": "665417bf0ae1f57201940d857276f3a71c291ae1dda57706dbabe0f2e8df558b",
+      "novice": "knowledge",
+      "rule": "Must recall the dollar ceiling of the minor-work licensing exemption.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIC-012": {
+      "mistakes": {
+        "1": "Thinks the owner must live in the house for five years, borrowing the 5-year periods found in other license rules",
+        "2": "Borrows the 2-year contractor license term as the waiting period before an owner may sell",
+        "3": "Treats half a year of living there as enough to prove the house was built for personal use"
+      },
+      "defence": "",
+      "revision": "25fd09d987b71c21aff0473dfdced9ce8ace0f1af6a546aa4b0b325829b4a047",
+      "novice": "knowledge",
+      "rule": "Must recall the period after completion in which offering the house for sale raises the presumption; all four durations are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VLIC-013": {
+      "mistakes": {
+        "0": "Assumes a three-year term like some other occupational licenses",
+        "2": "Confuses the license term with the 5 years of licensure needed before bond relief",
+        "3": "Assumes the contractor's license renews every year like the state business license"
+      },
+      "defence": "Each term is a believable licensing cycle, and only knowing that Nevada contractor licenses renew biennially separates 2 years from an annual or triennial one.",
+      "revision": "9ac8e42daade2cf62768ba8a5e02ffd6cd791f9ced83309a07e3878c13f02bdb",
+      "novice": "knowledge",
+      "rule": "Needs the license renewal term.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VLIC-014": {
+      "mistakes": {
+        "1": "Thinks a license without a qualifier simply goes dormant instead of being suspended",
+        "2": "Believes the firm has a grace period to find a replacement even without giving notice",
+        "3": "Overstates the penalty by assuming a missed notice ends the license outright"
+      },
+      "defence": "Suspension, inactive status and revocation are all real license outcomes in Nevada, and two options use the word automatically, so the reader must know which one the law attaches to a missed report.",
+      "revision": "d796c98769b9b12556635fbd78332ae35b4bb02f420ae69dead4a4cefc900632",
+      "novice": "knowledge",
+      "rule": "Needs the statutory consequence of failing to report a departed qualifier; suspension, inactive status, revocation and a grace period are all possible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLIC-015": {
+      "mistakes": {
+        "0": "Recalls the $100,000 consumer bond that lifts the residential down payment cap",
+        "1": "Uses the $400,000 ceiling of the pool and spa consumer bond",
+        "3": "Assumes the bond ceiling tracks the $1,000,000 license limit tier"
+      },
+      "defence": "Three of the amounts, $100,000, $400,000 and $500,000, are genuine Nevada bond figures, so sorting out which one caps the general bond takes specific knowledge.",
+      "revision": "dcea9e3502b2c17cb073e7a4e7804cbf5ce09a4c8aba159bc0bbcb3030f132bf",
+      "novice": "knowledge",
+      "rule": "Needs the statutory ceiling on the license bond.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VLIC-016": {
+      "mistakes": {
+        "0": "Assumes the 30-day cancellation notice common in insurance policies",
+        "1": "Assumes the Board needs a full quarter to process a bond change",
+        "2": "Uses the 10-day notice that applies when a qualifier leaves the firm"
+      },
+      "defence": "",
+      "revision": "3fa01899ca9e9eceea6efdf4523edadf7a476b56d4c13b932550f58d2238637a",
+      "novice": "knowledge",
+      "rule": "Needs the specific surety cancellation notice period; 30, 60 and 90 days are all ordinary guesses.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLIC-017": {
+      "mistakes": {
+        "0": "Guesses a mid-size bond because pool work is costly and risky",
+        "1": "Uses the $1,000 minimum of the general license bond",
+        "3": "Uses the $100,000 consumer bond that applies to other residential improvement contractors"
+      },
+      "defence": "The smallest option, $1,000, is the real floor of a different bond, so reasoning from the word smallest leads away from $10,000 unless the pool rule is known.",
+      "revision": "eb424f768014c074f4c0fe74192f3b7464bf5231782543820f342f04c83f5eea",
+      "novice": "knowledge",
+      "rule": "Needs the minimum consumer protection bond for residential pool contractors.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VLIC-018": {
+      "mistakes": {
+        "1": "Uses the 6-year limit for suing on a written contract",
+        "2": "Ties the deadline to a one-year workmanship warranty",
+        "3": "Uses the 2-year period that runs from a court judgment"
+      },
+      "defence": "The stem's no court judgment wording only helps someone who already knows there are two separate deadlines and which of them is 4 years.",
+      "revision": "3611ca4b0f687ecaaf77be5b6de471028a2c8dc376d205bcafec5a429042fec7",
+      "novice": "knowledge",
+      "rule": "Needs the Recovery Fund filing deadline without a judgment.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLIC-019": {
+      "mistakes": {
+        "0": "Applies the tier for limits of $1,000,000 or less",
+        "1": "Assumes any license above $1,000,000 falls in the top tier, which is only for unlimited licenses",
+        "3": "Halves the $500 biennial cap as if the payment were yearly"
+      },
+      "defence": "Both the $200 and $1,000 choices are actual tiers of the same table, so a middle pick must be tied to a limit that is above $1,000,000 but not unlimited.",
+      "revision": "e96f4191bc6d7ff52054b1103478271016de8e6ee7e0df0a1490e15d22cdbcdb",
+      "novice": "knowledge",
+      "rule": "Needs the Recovery Fund assessment tier for this license limit.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VLIC-020": {
+      "mistakes": {
+        "0": "Thinks a repeat offense stays at the first-offense level with only a higher fine",
+        "1": "Thinks unlicensed work is a citation matter handled only by Board fines",
+        "3": "Jumps to the felony level that starts with the third offense"
+      },
+      "defence": "",
+      "revision": "d743621708f2856151b27ef6c5cef94c8979d8b8ccc59926dfdc72e90599b817",
+      "novice": "knowledge",
+      "rule": "Needs the penalty ladder for unlicensed contracting (which class attaches to a second conviction).",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VLIC-021": {
+      "mistakes": {
+        "0": "Gives the top criminal fine for a first offense",
+        "1": "Gives the top criminal fine for a second offense",
+        "3": "Gives the top criminal fine for a third offense"
+      },
+      "defence": "",
+      "revision": "987b50a755f12a1903d42e1db15b8a75faac9d0144012f2e95da66050f746cff",
+      "novice": "knowledge",
+      "rule": "Needs the administrative fine ceiling for unlicensed contracting.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VLIC-022": {
+      "mistakes": {
+        "0": "Assumes an address change is minor enough to allow two months",
+        "1": "Thinks updating the renewal form is sufficient notice",
+        "2": "Uses the 10-day notice that applies when the qualifier leaves"
+      },
+      "defence": "The 10-day choice is a real Board notice period for a different event, so a reader must separate the address rule from the qualifier rule to settle on 30.",
+      "revision": "67e3509cb7a2f16acc391979290fc9a0a8ebe44cc52107cca2e2ae371b7e49c4",
+      "novice": "knowledge",
+      "rule": "Needs the address change reporting deadline.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIC-023": {
+      "mistakes": {
+        "0": "Assumes a round ten-year limit on dormant licenses",
+        "1": "Relies on the 5-year limit that was replaced in 2024",
+        "3": "Confuses the limit with the two-year renewal cycle"
+      },
+      "defence": "",
+      "revision": "3d04ee945253224cd080dc04144abae9c5b6d5dc8c29760f60e97f0e7fa16941",
+      "novice": "knowledge",
+      "rule": "Needs the maximum length of inactive license status.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VLIC-024": {
+      "mistakes": {
+        "1": "Assumes one application a month is allowed",
+        "2": "Assumes the increase is a rare exception limited to twice a year",
+        "3": "Confuses the cap with the three attempts allowed at the licensing exam"
+      },
+      "defence": "",
+      "revision": "ead018735c80d115c6cbbbf09858bc22eb30d9714ac28ce6938859367f3270ed",
+      "novice": "knowledge",
+      "rule": "Needs the yearly cap on one-time limit increase requests.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VLIC-025": {
+      "mistakes": {
+        "0": "Assumes the wait doubles after repeated failures",
+        "1": "Uses the 6-month period for passing the exam after the application is filed",
+        "2": "Thinks only the testing service's short retake wait applies after the last failure"
+      },
+      "defence": "Six months is a true number from the same rule and two weeks sounds like a retest wait, so the 30-day reapplication rule has to be recalled.",
+      "revision": "c23b9601354919e389f0b7093b0cd5d5836ac1bcd12b72fdb362d31a0cd6b8ac",
+      "novice": "knowledge",
+      "rule": "Needs the waiting period imposed after a third failed licensing exam.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIC-026": {
+      "mistakes": {
+        "0": "Assumes only major suppliers with large orders need to be listed",
+        "1": "Uses the $1,000 amount from the repair exemption or the down payment cap",
+        "3": "Assumes disclosure starts at a lower consumer-purchase amount"
+      },
+      "defence": "",
+      "revision": "3ef00b6383ca3fe287069a03b5a7da6d8151fea9796e09726e81ca7e3dccbfe7",
+      "novice": "knowledge",
+      "rule": "Needs the supplier value threshold for the homeowner disclosure.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VLIC-027": {
+      "mistakes": {
+        "1": "Turns more than two into at least three and then answers three",
+        "2": "Thinks any job with a second trade is general building work",
+        "3": "Assumes general building work means a large project with many trades"
+      },
+      "defence": "",
+      "revision": "62cfbad240233d9635775c8160005040fc0708d998e3b1c39d7b271c7b4c8de7",
+      "novice": "knowledge",
+      "rule": "Needs the statutory trade count in the definition of general building contracting.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VLIC-028": {
+      "mistakes": {
+        "0": "Assumes a typical short 90-day disciplinary suspension",
+        "1": "Uses the 6-month reinstatement period for a license that was not renewed",
+        "2": "Uses the 30 days allowed to prove coverage after the Board's notice"
+      },
+      "defence": "",
+      "revision": "4dc40acdaa0ec6d8a07135e8cc1795527dbe173dc8442b0d4d7dbea135cd2d6b",
+      "novice": "knowledge",
+      "rule": "The taker must recall the added suspension period for a first offense; all four durations are plausible.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VLIC-029": {
+      "mistakes": {
+        "0": "Uses a short 10-day appeal period like other Board notice rules",
+        "2": "Assumes the usual 30-day period to appeal an agency decision",
+        "3": "Assumes an order effective on receipt must be challenged within a week"
+      },
+      "defence": "",
+      "revision": "b65eec50ee5b361fa15a304ad690e543e02bf215d391c41700f4cc15d0286295",
+      "novice": "knowledge",
+      "rule": "Needs the petition deadline for lifting a cease and desist order.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLIC-030": {
+      "mistakes": {
+        "0": "Uses the five valid complaints trigger that applies to pool and solar contractors",
+        "2": "Assumes a single proven wage claim ends the bond relief",
+        "3": "Carries the 2 from the two-year period over to the number of claims"
+      },
+      "defence": "",
+      "revision": "9857b9d3e07cde71012ef3679a97f10caabdd8b11d8970a9ba0de68b663c92a5",
+      "novice": "knowledge",
+      "rule": "Must recall how many substantiated wage claims within 2 years trigger reimposing the license bond.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VLIC-031": {
+      "mistakes": {
+        "0": "Assumes the Board wants figures from the latest quarter",
+        "2": "Uses the 1-year age allowed for a reviewed or audited statement",
+        "3": "Matches the statement's age to the two-year license term"
+      },
+      "defence": "One year is correct for a reviewed or audited statement, so the choice turns on knowing that the word compiled shortens the period to 6 months.",
+      "revision": "379f2ea2a077f5391fe899f3b2d5b89cece31459b159930795e4655a276bdc3c",
+      "novice": "knowledge",
+      "rule": "Needs the maximum age of a financial statement at this license limit.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VLIC-032": {
+      "mistakes": {
+        "0": "Takes a typical 90-day agency complaint target, or the 90-day lien period, as the Board's decision limit",
+        "1": "Uses the 30-day written notice of the hearing date as the time to decide the complaint",
+        "2": "Assumes a fund claim moves like a lawsuit and that the Board gets a full year"
+      },
+      "defence": "",
+      "revision": "668de1139f4422d4c2788d03f0d66cc58694e49f3e8e81860e949aa8dba12298",
+      "novice": "knowledge",
+      "rule": "The taker must recall the Board's deadline to act on a Recovery Fund complaint; all four periods are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VLIC-033": {
+      "mistakes": {
+        "0": "Borrows the 6-month suspension the Board may impose for a first offense of knowingly contracting with an unlicensed contractor",
+        "2": "Ties the bond period to the two-year license renewal cycle",
+        "3": "Assumes a financial failure is followed for 5 years, like the lookback periods in other license and bid rules"
+      },
+      "defence": "Nothing in the wording or size marks 12 months out from the shorter and longer periods, so the limit on contract-by-contract bonding has to be recalled.",
+      "revision": "1256d8acfc9ae017f5d18f31e0fb0d82df2f79ead92beb2cb0b72dd99be08970",
+      "novice": "knowledge",
+      "rule": "Must recall the statutory cap on how long the Board can require per-contract bonds after a financial suspension; all four durations are plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VLIC-034": {
+      "mistakes": {
+        "1": "Assumes a bond claim must be made within a one-year bond term",
+        "2": "Applies the 6-year limit for suing on a written contract to the license bond",
+        "3": "Confuses the bond with the Recovery Fund, whose complaint period is 4 years after completion"
+      },
+      "defence": "",
+      "revision": "aba1108090aa2656894c54aa365e44c6dac0725622a655edab00a724067cc1ce",
+      "novice": "knowledge",
+      "rule": "Needs the limitation period for suing on a license bond.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIEN-004": {
+      "mistakes": {
+        "0": "Uses the 10-day period for delivering a notice of completion or recording a release",
+        "1": "Counts 90 days, the period for recording the lien, in place of the service period",
+        "2": "Counts the 15 days of the notice of intent to lien from the recording date"
+      },
+      "defence": "",
+      "revision": "ddeebd53ab9624917469ec54b089071b3db5a500e9013ad5b8d754d0904e6a35",
+      "novice": "knowledge",
+      "rule": "Needs the 30-day service deadline after recording a lien.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VLIEN-005": {
+      "mistakes": {
+        "1": "Knows the ordinary 90 days but misses that serving the notice of intent extends it",
+        "2": "Adds the 15 days to the 40-day period that needs a recorded notice of completion",
+        "3": "Subtracts the 15-day notice from the 90 days because the notice must come before recording"
+      },
+      "defence": "",
+      "revision": "db470cb113f582e3dfd41528e9fab5ec155c8d64e88e9efe063b2a4963ac295a",
+      "novice": "knowledge",
+      "rule": "Requires knowing the 90-day lien period is extended by 15 days when a residential notice of intent to lien is served.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VLIEN-006": {
+      "mistakes": {
+        "0": "Adds the 30 days allowed for serving the owner to the 30-day wait, as though one had to end before the other began",
+        "2": "Borrows the 10 days that Nevada allows for recording a release after a lien is paid",
+        "3": "Mixes up the wait before suing with the 90 days allowed for recording the lien in the first place"
+      },
+      "defence": "",
+      "revision": "c6056626a8bd04fc3117a1097f8ed58c35ba17ceb90372bd8daa4ecb711b9a79",
+      "novice": "knowledge",
+      "rule": "All four day counts are plausible statutory waiting periods and the stem gives no hint toward any of them, so the figure must be recalled.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VLIEN-007": {
+      "mistakes": {
+        "0": "Mistakes another short 5-day notice reply period for the release deadline",
+        "2": "Uses the 21 days an owner has to pay a prime contractor with no payment schedule",
+        "3": "Uses the 30 days allowed for serving the lien notice on the owner"
+      },
+      "defence": "",
+      "revision": "6ca0c1a256dab384079bd6d996ab0ee586b38eeb48ac994d83ac3702e351635a",
+      "novice": "knowledge",
+      "rule": "Needs the statutory deadline for recording a lien release after payment.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIEN-008": {
+      "mistakes": {
+        "0": "Believes a mortgage always outranks a mechanics' lien whatever the order of events",
+        "1": "Applies the pro rata sharing used among lien claimants to a dispute with a lender",
+        "2": "Applies the ordinary first-to-record rule to the April mortgage and July lien notice"
+      },
+      "defence": "The supplier choice is the only one of its kind, but the first-to-record choice is the intuitive property rule, so picking correctly still needs the Nevada rule that lien priority goes back to the start of visible work.",
+      "revision": "a53f54434eb315bbe1cd3c445ff656c6ad81989195b07ee8d7fcd3ad19776184",
+      "novice": "knowledge",
+      "rule": "Needs the relation-back rule that lien priority dates from commencement of work, against the tempting first-to-record rule.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLIEN-009": {
+      "mistakes": {
+        "0": "Confuses this notice with the 15-day notice of intent to lien",
+        "1": "Confuses it with the 31-day lookback of the notice of right to lien",
+        "2": "Uses the 10 days for serving the recorded notice on the tenant as the time to record it"
+      },
+      "defence": "",
+      "revision": "d6f0de80356e7ef0025239073403bb865fdf63128b2b76d24d8455f353975bad",
+      "novice": "knowledge",
+      "rule": "The taker must recall the deadline to record a notice of nonresponsibility; 3, 10 and 15 days are all plausible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VLIEN-010": {
+      "mistakes": {
+        "0": "Takes the $500 minimum value of work in the lien claimant definition as the fine",
+        "1": "Gives the top of the fine range when the question asks for the bottom",
+        "3": "Assumes the small $1,000 fine of an ordinary misdemeanor"
+      },
+      "defence": "",
+      "revision": "2065d5ed589b693220c6ca4bb860977174ab291290833adb8742065c3cf04865",
+      "novice": "knowledge",
+      "rule": "The taker must recall the statutory minimum fine; $500, $1,000, $5,000 and $10,000 are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VLIEN-011": {
+      "mistakes": {
+        "0": "Starts the short period as soon as the notice of completion is recorded and overlooks the owner's duty to mail it to this subcontractor",
+        "2": "Confuses the time to record a lien with the six months that a lien lasts once it is recorded",
+        "3": "Thinks the owner's failure to mail the notice earns the subcontractor an extra 30 days on top of the ordinary 90"
+      },
+      "defence": "",
+      "revision": "38cf1c45b068fcde2f8290a993642784e3de1c6e1487df7dfbb724e1f4c677ed",
+      "novice": "knowledge",
+      "rule": "One must know that an unmailed notice of completion does not shorten that sub's lien period, leaving the ordinary 90 days rather than 40.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VEST-007": {
+      "mistakes": {
+        "0": "Uses 50 percent of the bid, as with half-value payment bonds",
+        "2": "Uses 5 percent of the bid, like an ordinary bid bond or the bidder preference",
+        "3": "Computes 25 percent correctly but misses the lesser-of cap"
+      },
+      "defence": "Option order does not reveal that a fixed cap overrides the percentage, and $500,000 is the clean 25 percent result, so the learner must know the lesser-of rule and its $250,000 limit.",
+      "revision": "f7367df3e228d1e8bb68f3f327a3d466f7ef8616ff0e2045472cbd5fe530772c",
+      "novice": "knowledge",
+      "rule": "Needs the protest bond formula, the lesser of 25 percent of the bid or 250,000 dollars.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLNV-VEST-008": {
+      "mistakes": {
+        "0": "Slips a decimal place and takes 0.1 percent of the contract",
+        "1": "Applies the 5 percent used for the bid preference or listing threshold",
+        "2": "Applies the 2.5 percent penalty for handing off work the prime listed as its own"
+      },
+      "defence": "",
+      "revision": "bf3c671d1bfd8e2d61c33c1a93dfea48a3a88af1ba4628e32f838631b1a0907f",
+      "novice": "knowledge",
+      "rule": "Needs the forfeiture percentage for improperly replacing a listed subcontractor.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VEST-009": {
+      "mistakes": {
+        "0": "Assumes the tax history matches the two-year contractor license period",
+        "1": "Takes the 12-month measuring period or the renewal affidavit as the whole history",
+        "3": "Assumes a three-year record, as with many business experience or tax lookbacks"
+      },
+      "defence": "",
+      "revision": "6b32b9644297098386482aca775828993296ab47d05dab96363bb690cac93f82",
+      "novice": "knowledge",
+      "rule": "Needs the months of tax payment history required for the bidder preference.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VEST-010": {
+      "mistakes": {
+        "0": "Uses the $100,000 threshold for formal newspaper advertising of bids",
+        "1": "Takes the $50,000 figure from the subcontractor listing rule as the project threshold",
+        "2": "Assumes a bid preference is kept for million-dollar projects"
+      },
+      "defence": "",
+      "revision": "88fa365f57baeb05161879381d76a098a7e77758673bb275163d11eed696d4e1",
+      "novice": "knowledge",
+      "rule": "Must recall the estimated-cost floor above which the bidder preference certificate applies to public works.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VEST-011": {
+      "mistakes": {
+        "0": "Merges the affidavit with the certificate of eligibility, which does go in with the bid",
+        "1": "Assumes post-bid papers are due by the next day",
+        "2": "Confuses it with the 5-business-day window for a bid protest"
+      },
+      "defence": "",
+      "revision": "ec23119580c9020f7c0cac4a114f6649d4707649f7d2d5670d9646255bc6e2a4",
+      "novice": "knowledge",
+      "rule": "Needs the unusual 2-hour affidavit deadline for the bidder preference.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VEST-012": {
+      "mistakes": {
+        "1": "Assumes a two-week posting, as if the job were being readvertised",
+        "2": "Recalls the 2-hour or 2-day bid-time periods and thinks a very short wait is enough",
+        "3": "Assumes the standard 30-day public payment period also governs this notice"
+      },
+      "defence": "",
+      "revision": "ec0a2c506e01d0c5c7a68e22baf24eb480924b311778321719cefc291976e5c3",
+      "novice": "knowledge",
+      "rule": "Needs the waiting period after publishing that no bids were received on a public work.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VPRJ-002": {
+      "mistakes": {
+        "0": "Mixes the retainage cap with the 1 percent penalty for an improper subcontractor change",
+        "1": "Keeps applying the 5 percent rate from the first half of the job",
+        "3": "Uses the traditional 10 percent retainage that Nevada law no longer allows"
+      },
+      "defence": "",
+      "revision": "a3e99f3b58e711eaea62d5e06dd590e1689ccb755f9429f135f59d05a5946ec8",
+      "novice": "knowledge",
+      "rule": "Must know the public works retainage cap stays at 5 percent at 60 percent completion, with 2.5 percent a discretionary reduction rather than the maximum.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VPRJ-003": {
+      "mistakes": {
+        "1": "Uses the 21-day period that applies to private owners without a payment schedule",
+        "2": "Counts 45 days, a period used for subcontractor stop-work rights",
+        "3": "Uses the 10-day period for passing payment down to a subcontractor"
+      },
+      "defence": "",
+      "revision": "4a9cf46d075b2cfb3b42f03249c9efc3c6548ff20926eb9f3194abd4045d0a99",
+      "novice": "knowledge",
+      "rule": "Needs the default public-body deadline for progress payments, then date counting from April 5.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VPRJ-004": {
+      "mistakes": {
+        "0": "Uses the 10-day period for paying subcontractors or giving a stop-work notice",
+        "2": "Uses the 5 working days for answering a subcontractor's payment inquiry",
+        "3": "Uses the 45-day period tied to a private subcontractor's stop-work right"
+      },
+      "defence": "",
+      "revision": "855765c5b10911fc67072bc1cecb49d0736416c31c66d47caf18e2f48bae031f",
+      "novice": "knowledge",
+      "rule": "Needs the public body's deadline for written notice of withholding.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VCON-006": {
+      "mistakes": {
+        "0": "Assumes a 3-day notice like a pay-or-quit or wage payment deadline",
+        "2": "Uses the 30 days an owner has to answer a change-order request",
+        "3": "Gives the 15-day notice for ending the agreement, which comes after stopping work"
+      },
+      "defence": "",
+      "revision": "5356912b41aa81bfabb831498d69a7e662060ba496840bdf977caa5b6267dd71",
+      "novice": "knowledge",
+      "rule": "Must recall the written notice period a prime contractor owes before stopping work for nonpayment.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VCON-007": {
+      "mistakes": {
+        "1": "Adds the 2.5 percent late-stage public works cap to the 5 percent private cap and withholds 7.5 percent",
+        "2": "Applies the 2.5 percent cap for the second half of public works",
+        "3": "Applies the 10 percent cap that was replaced in 2015"
+      },
+      "defence": "",
+      "revision": "e63617b7f1c7de1a8a6cef83d8908f990318664f5aa82691a19c4c4342d6b93c",
+      "novice": "knowledge",
+      "rule": "Requires knowing private-job retention is capped at 5 percent and computing $4,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VCON-008": {
+      "mistakes": {
+        "0": "Counts 15 days from the owner's payment, borrowing the termination notice period",
+        "2": "Counts 30 days from the bill and ignores that the earlier date controls",
+        "3": "Thinks the sub must be paid the same day the prime is paid"
+      },
+      "defence": "",
+      "revision": "192cb01485d8bc09434a674656ecbbbbd676d5c9ab158dc4c44a9ec98bf5e7be",
+      "novice": "knowledge",
+      "rule": "Needs the number of days a prime has to pay a sub after the owner pays when there is no schedule.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VCON-009": {
+      "mistakes": {
+        "0": "Uses the 10 days for passing a payment down to subcontractors",
+        "1": "Assumes a 60-day close-out period after occupancy",
+        "3": "Uses the 21-day period for progress payments without a schedule"
+      },
+      "defence": "",
+      "revision": "a24ea0910f1a6b6ea7ec2552592c0ecdb9ac47fab576a4f585716fd4951df074",
+      "novice": "knowledge",
+      "rule": "Must know final payment falls due a set period after occupancy without claims; 30 days is a tempting default guess, but the 10, 21 and 60 day dates are also plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VCON-010": {
+      "mistakes": {
+        "0": "Gives the 10-day notice of intent to terminate as the length of the stoppage",
+        "1": "Recalls the 45-day trigger for a sub whose prime has not been paid",
+        "2": "Borrows the 30 days of stopped work used to define completion of a project"
+      },
+      "defence": "",
+      "revision": "e57ad35cf719ebcae3b80c920fb5ac8f053e722e46cf4344e4d407aed68628af",
+      "novice": "knowledge",
+      "rule": "Must recall the number of days an owner-caused stoppage has to last before the prime contractor may terminate; all four periods are plausible.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLNV-VRSK-004": {
+      "mistakes": {
+        "1": "Confuses notice to the employer with the 90-day time to file the compensation claim",
+        "2": "Assumes the 30-day injury notice used in many other states",
+        "3": "Confuses it with a short employer or insurer reporting deadline"
+      },
+      "defence": "",
+      "revision": "a2cfd893a846ed80331a6b11f326194ff4f081bd348f4ffb33b52a807153e309",
+      "novice": "knowledge",
+      "rule": "Needs the 7-day deadline for written notice of an injury.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VRSK-005": {
+      "mistakes": {
+        "0": "Uses the 6-year limit that applied before the 2019 change",
+        "1": "Assumes a longer repose period for hidden defects, as if they earned extra years",
+        "2": "Confuses repose with a 4-year limitation period or the Recovery Fund filing time"
+      },
+      "defence": "",
+      "revision": "0122fcad536099692ed32ad3beb41fdc8dda930c15556becf66e3d8feb9232d1",
+      "novice": "knowledge",
+      "rule": "Needs Nevada's statute of repose for construction defects.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VRSK-006": {
+      "mistakes": {
+        "1": "Assumes a one-year suit period as on many payment bonds",
+        "2": "Uses the 90-day time for recording a lien",
+        "3": "Keeps the 6-month foreclosure deadline even though the bond has replaced the property"
+      },
+      "defence": "",
+      "revision": "e970c382c11782b037611184e86e66f7d9ff2a7bb8a1dc53c0360336421a0acf",
+      "novice": "knowledge",
+      "rule": "Needs the limitation period on a lien release bond after notice; four similar periods are offered.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLNV-VLAB-004": {
+      "mistakes": {
+        "0": "Takes a half-month pay period as the limit on the penalty",
+        "1": "Uses the 7-day time for paying an employee who quits",
+        "3": "Assumes the penalty runs for a full calendar quarter"
+      },
+      "defence": "Thirty days is a familiar legal period, but 15 and 90 are familiar too, and the learner must know that waiting-time wages are capped by NRS 608.040 and not ended at the next payday.",
+      "revision": "215047c4076159f7e6ead15ef0c5a412672738a7283c4d407f58a4ef19f4be9c",
+      "novice": "knowledge",
+      "rule": "Needs the maximum duration of waiting-time penalty wages.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VLAB-005": {
+      "mistakes": {
+        "1": "Uses the 6-year limit for written contract claims as a record rule",
+        "2": "Uses the 1-year period for paid leave records",
+        "3": "Uses the 4-year federal employment tax record period"
+      },
+      "defence": "",
+      "revision": "3d37f18d7b224fc2c75a1384da0c9e38c073c7b867d9311715b373cea3fe6bd6",
+      "novice": "knowledge",
+      "rule": "Needs the Nevada retention period for wage records.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLNV-VLAB-006": {
+      "mistakes": {
+        "0": "Gives the half-hour meal period in place of paid rest time",
+        "2": "Assumes one customary 15-minute coffee break",
+        "3": "Counts only one 10-minute break for the whole shift"
+      },
+      "defence": "",
+      "revision": "682b642e03cc97fc42c30e2a8e5fdd4216305e6272e678b01a8e1c7411be5dd8",
+      "novice": "knowledge",
+      "rule": "Needs the rule of 10 paid rest minutes per four hours, giving 20 for an 8-hour shift.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLAB-007": {
+      "mistakes": {
+        "0": "Assumes a mid-size 25-employee threshold as used in other states' wage laws",
+        "1": "Uses the 100-employee threshold of the federal layoff notice law",
+        "2": "Uses the 15-employee threshold of federal job discrimination law"
+      },
+      "defence": "",
+      "revision": "dc2c00361a9c7a96102ab15f9b294df04ec6f1ec455a76d2f46f5e66bef1d91f",
+      "novice": "knowledge",
+      "rule": "Needs the employee threshold in Nevada's paid leave statute; 15, 25, 50 and 100 all appear in employment laws.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VLAB-008": {
+      "mistakes": {
+        "0": "Checks only the weekly total, sees 30 hours against a limit of 40 and misses the daily limit",
+        "1": "Measures the day against a 10-hour shift that was never agreed",
+        "3": "Treats every hour of the long day as overtime"
+      },
+      "defence": "",
+      "revision": "9854e55a59faa39d687979296e4075ee2319b67cfa902e1f16cf5f17fe90fa5e",
+      "novice": "knowledge",
+      "rule": "The solver must know daily overtime applies after 8 hours rather than weekly after 40 (None) or after 10 (1 hour) to get 11 minus 8 = 3, although the stem's 'none above 8' gives a mild hint toward the threshold.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VLAB-009": {
+      "mistakes": {
+        "1": "Assumes the record simply comes with the next paycheck",
+        "2": "Assumes a general 30-day reply time for document requests",
+        "3": "Uses the 3-day limit that triggers the penalty for late final wages"
+      },
+      "defence": "",
+      "revision": "48c12f4400fd3407dade99b86ce2ccc4b304a1d10ef8d3dd3a797c487c9d0ec4",
+      "novice": "knowledge",
+      "rule": "The taker must recall the statutory deadline for giving a worker a payroll record; 3, 10, 30 days and next payday are all plausible.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VTAX-005": {
+      "mistakes": {
+        "1": "Carries over the roughly 45 days allowed after year end for the commerce tax return and rounds it to mid-November",
+        "2": "Assumes a mid-month date like federal payroll deposits",
+        "3": "Assumes a 20th-of-the-month date as many sales tax returns use"
+      },
+      "defence": "All four dates are deadlines that some business filing uses, and the options never name the quarter's rule, so the reader still has to know that this tax allows the whole month after the quarter and not 15, 20 or 45 days.",
+      "revision": "9c4515816eb61fbebf79c8ec30b3023ca013e42ee5ca3d2616b21c70f41f3e6b",
+      "novice": "knowledge",
+      "rule": "One must know the Nevada modified business tax return is due on the last day of the month after the quarter (October 31), since all four dates look plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLNV-VTAX-006": {
+      "mistakes": {
+        "0": "Halves the tax for the 50 percent credit and then halves it again, as if only part of the credit could be used in one year",
+        "2": "Assumes a dollar-for-dollar credit for the whole commerce tax",
+        "3": "Takes off one quarter for the quarter being filed and credits the other 75 percent of the commerce tax"
+      },
+      "defence": "",
+      "revision": "f055ac5120ee74882b5fbcebd02a3cc82cc1d5a1f1093bde251043502b15981f",
+      "novice": "knowledge",
+      "rule": "One must know that only 50 percent of the commerce tax paid may be credited against modified business tax, giving $6,000.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VTAX-007": {
+      "mistakes": {
+        "0": "Gives the amount of tax already paid to the other state instead of what is left for Nevada",
+        "2": "Believes paying sales tax in any state settles the tax, even when that rate is lower than the Nevada rate",
+        "3": "Charges the full 8 percent Nevada tax without crediting the tax paid in the other state"
+      },
+      "defence": "",
+      "revision": "e06592ebec7300909d89aaa380fb8111c0abbb2f58f9cd9e5d896965482745c3",
+      "novice": "knowledge",
+      "rule": "Requires knowing Nevada credits tax lawfully paid to another state and computing (8% - 5%) of $10,000 = $300, although netting the two stated rates is an intuitive move.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VSAF-005": {
+      "mistakes": {
+        "0": "Assumes a 3-foot buffer, as if more distance must be the safer rule",
+        "1": "Uses the 12-inch hand-digging depth for homeowners",
+        "3": "Uses the 18-inch tolerance zone that many other states set"
+      },
+      "defence": "Both 18 and 24 inches are genuine tolerance zones in different states, so nothing in the list separates them; the learner has to know which one Nevada adopted.",
+      "revision": "69147bf109310f0630aa3a2e1ab6c59c5a5f2f292808aa1c7294ff3a5ed2fe17",
+      "novice": "knowledge",
+      "rule": "Needs Nevada's tolerance zone width around a marked line.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLNV-VSAF-006": {
+      "mistakes": {
+        "0": "Picks the gas-line color because yellow also signals caution",
+        "1": "Picks the communications-line color because orange is the usual construction warning color",
+        "3": "Picks the temporary survey-mark color, thinking a dig outline is a survey mark"
+      },
+      "defence": "",
+      "revision": "2d77dfff4ca3c551a7ab7b9da670ce02eb56ed94078fb919cabe66a2ffcfc2c1",
+      "novice": "knowledge",
+      "rule": "The taker must know that white is the premarking color for a proposed excavation, as opposed to the utility and survey colors.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLNV-VSAF-007": {
+      "mistakes": {
+        "0": "Uses the daily cap for negligent violations instead of the one for repeated violations",
+        "2": "Takes the yearly cap on a related series of negligent violations as a daily figure",
+        "3": "Takes the yearly cap on a related series of willful or repeated violations as the daily cap"
+      },
+      "defence": "",
+      "revision": "13cdb47bb49843b9853d687c5fc9e42a0e3cf2a797dd8c91bb161d24e9fd3327",
+      "novice": "knowledge",
+      "rule": "Must recall the per-day civil penalty ceiling for willful or repeated utility locating violations, as distinct from the ordinary and aggregate amounts.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLNV-VSAF-008": {
+      "mistakes": {
+        "1": "Assumes that anything deeper than a shallow 6-inch garden bed counts",
+        "2": "Uses the 24-inch width of the approximate location as a depth",
+        "3": "Uses an 18-inch burial or tolerance figure as the digging depth"
+      },
+      "defence": "",
+      "revision": "fdda5f961c5f58ea7a51347d30a7ae0c04b700b2f81ab1a8936491862be3ed77",
+      "novice": "knowledge",
+      "rule": "The taker must recall the depth threshold for a homeowner's hand digging; 6, 12, 18 and 24 inches are all plausible.",
+      "pick": 3,
+      "why": "G"
+    }
+  }
+}

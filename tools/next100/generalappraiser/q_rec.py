@@ -1,0 +1,23 @@
+CAT = "cgaReconcile"; SEG = "REC"
+Q = [
+("Buyers bid to a target first-year return on price. With equally reliable evidence, which indication deserves greatest weight?",
+     "Capitalized operating income",
+     ["Adjusted comparable prices", "Land plus depreciated cost", "Mean of indications"],
+     "These buyers relate first-year net operating income to price. Direct capitalization reflects how they bid, so its indication deserves the most weight. An average assumes equal relevance.",
+     "F164 BOE AH 502, Reconciliation Criteria and Reaching the Final Value Estimate, pp. 109-111"),
+("Which property typically merits the most weight on the cost approach under AH 502?",
+     "Neighborhood chapel",
+     ["Medical office suite", "Banquet hall", "Daycare center"],
+     "A chapel serves a specialized use. When few similar properties sell and market rents are unavailable, land value plus depreciated improvement cost usually provides the strongest indication.",
+     "F165 BOE AH 502, Appropriateness of Approaches, p. 109"),
+("An appraisal indicates $3M by DCF, $3.4M by cost, $3.8M by direct capitalization and $4M by sales. Which pair usually reconciles first?",
+     "$3M and $3.8M",
+     ["$3M and $3.4M", "$3.4M and $4M", "$3.8M and $4M"],
+     "DCF and direct capitalization both estimate value through the income approach. Reconcile their $3M and $3.8M indications before weighing income against cost and sales.",
+     "F167 BOE AH 502, Reconciliation and Final Value Estimate, p. 108"),
+("An appraiser has developed three approaches. Under Standards Rule 1-6(b), what guides the final reconciliation?",
+     "Applicability and relevance",
+     ["Quantity and quality", "Timing and sequence", "Precision and uniformity"],
+     "Rule 1-6(b) concerns how well each approach, method and technique fits the assignment. Part (a) concerns the quality and quantity of data within approaches.",
+     "F169 USPAP 2024, Standards Rule 1-6(b)"),
+]

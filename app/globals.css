@@ -13090,6 +13090,20 @@
     --brand-gradient-to: 293 40% 96%;
   }
 
+  /* Certified General Appraiser theme (US): deep plum */
+  [data-theme="generalappraiser"] {
+    --brand: 302.5 70% 14%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 302.5 40% 96%;
+    --brand-hover: 302.5 70% 10%;
+    --brand-dark: 302.5 70% 8%;
+    --brand-darker: 302.5 65% 5%;
+    --brand-muted: 302.5 30% 68%;
+    --brand-border: 302.5 30% 80%;
+    --brand-border-light: 302.5 25% 90%;
+    --brand-gradient-to: 292.5 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -13136,6 +13150,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="generalappraiser"] {
+    --brand: 302.5 70% 46.6%;
+    --brand-hover: 302.5 70% 38.6%;
+    --brand-light: 302.5 40% 13%;
+    --brand-gradient-to: 292.5 40% 11%;
+    --brand-border-light: 302.5 25% 24%;
+    --brand-border: 302.5 30% 34%;
+    --brand-muted: 302.5 30% 45%;
+    --brand-dark: 302.5 70% 65%;
+    --brand-darker: 302.5 65% 78%;
   }
 
   .dark [data-theme="krdrive"] {

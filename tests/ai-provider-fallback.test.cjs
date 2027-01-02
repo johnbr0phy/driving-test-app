@@ -312,3 +312,33 @@ test('a long conversation is held at its real token count, not its bytes, when b
   assert.deepEqual(openai.urls, ['https://api.openai.com/v1/responses/input_tokens', 'https://api.openai.com/v1/responses']);
   assert.ok(!('max_output_tokens' in openai.counted) && !('store' in openai.counted));
 }));
+
+test('a maintenance agent asks Claude again after a timeout or a busy reply, and the log names every reason', () => configured(async () => {
+  const { AGENT_PATIENCE } = require('../lib/server/ai.ts');
+  const patience = { ...AGENT_PATIENCE, retryWaitMs: 0 };
+  const picture = inToolResult({ type: 'image', source: { type: 'base64', media_type: 'image/png', data: 'AAAA' } });
+  const timeout = () => { throw new DOMException('timed out', 'TimeoutError'); };
+  for (const fail of [timeout, () => new Response('{}', { status: 529 }), () => new Response('{}', { status: 429 })]) {
+    let calls = 0;
+    const ai = new AiSession(ledger(), 'question-audit', 5, async () => ++calls === 1 ? fail() : Response.json(reply), patience);
+    assert.equal((await ai.create(picture)).content[0].text, 'Hello');
+    assert.equal(calls, 2);
+    assert.equal(ai.lastProvider, 'claude');
+  }
+  // Still down after the retries: it stops, keeps what it may owe and says why.
+  let calls = 0; const l = ledger();
+  const down = new AiSession(l, 'question-audit', 5, async () => { calls++; return timeout(); }, patience);
+  await assert.rejects(down.create(picture), /claude gave no answer in 290 s.*Only Claude can read the pictures/);
+  assert.equal(calls, 1 + AGENT_PATIENCE.retries);
+  assert.ok(l.charged.claude > 0);
+  // Out of credit is not a passing fault, so it goes straight to OpenAI.
+  const urls = [];
+  const broke = new AiSession(ledger(), 'question-audit', 5, async (url) => { urls.push(url); return url.includes('anthropic') ? new Response('{"error":{"message":"credit balance is too low"}}', { status: 400 }) : Response.json(openaiReply); }, patience);
+  await broke.create(ask);
+  assert.equal(urls.length, 2);
+  // The site itself does not wait: a page request has its own time limit.
+  calls = 0;
+  await assert.rejects(new AiSession(ledger({ claude: 5, openai: 0 }), 'daily-brief', 5, async () => { calls++; return timeout(); }).create(ask), AiUnavailable);
+  assert.equal(calls, 1);
+  assert.match(require('node:fs').readFileSync('scripts/ai-cli.ts', 'utf8'), /cap, fetch, AGENT_PATIENCE\)/);
+}));

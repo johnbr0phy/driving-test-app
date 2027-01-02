@@ -1971,9 +1971,9 @@
         }
       ],
       "review": {
-        "revision": "c66bba9491f47800f519fc229947810d78404a8e602d0c5df254e5d39050796a",
-        "reviewer": "source-reader-pesticide-final-1",
-        "reason": "NDSU says the rate per treated area stays the broadcast rate while the field total falls with the share treated. That share is 10/30, so 3 x 10/30 = 1 pint per field acre. Three pints is the rate per treated acre, 2 pints is the untreated share, and 9 pints comes from multiplying by 30/10.",
+        "revision": "4e045b3c5c4d8f9ca90ca239904ed55294ecbbddb8b34e461b946fc107b8fb32",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "AE73 says the rate on the treated band equals the broadcast rate, while the total for the field falls with the share treated. That share is 10 / 30, so 3 x 1/3 = 1 pint. 3 pints is the rate inside the band, 2 pints matches the untreated share and 9 multiplies by the ratio instead of dividing.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -1981,9 +1981,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-LBL-052": {
@@ -4527,9 +4527,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "92f9e6adeb12c28542ddd458b605230f0ebe7c96f15377a37a3328a8f05639c5",
-        "reviewer": "source-reader-pesticide-final-3",
-        "reason": "NDSU calls amine forms of 2,4-D essentially nonvolatile and says even low volatile esters may vaporize at 75 to 90 degrees F; Kansas State agrees on amines. A volatile ester is worse, and a blend still contains ester, so amine alone is the least likely to injure by vapor. Checked again 2026-12-24 against the revised source list.",
+        "revision": "d26a4e5c0e830974507814f82ded0c817b7551df956fdd3261ffd41b52b520b7",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "AE73 calls amine forms of 2,4-D essentially nonvolatile and says low volatile esters may vaporize at 75 to 90 F, which a hot day reaches. The Kansas State manual agrees on amines and says volatile esters vaporize from about 65 F. A blend still contains ester, so amine is the lowest vapor risk of the four.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4537,9 +4537,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73",
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364",
         "https://bookstore.ksre.ksu.edu/pubs/pesticide-application-training-general-manual_S12.pdf": "2f688f967deef5f58fe8582eab788b89e0ca7ff812d0dea131c4f53af9e8d3ea"
       }
     },
@@ -4885,9 +4885,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "e1f1292517ccd0d365f80484293ba24423c3402f47921eaf180aa10124c85978",
-        "reviewer": "source-reader-pesticide-final-3",
-        "reason": "NDSU, revised October 2025, says droplets smaller than 100 microns are usually considered highly prone to drift. Ten microns understates its limit, and 400 and 1,000 microns are well above it. The slow fall, poor visibility and range of nozzle droplet sizes are each stated on the page. Checked again 2026-12-24 against the revised source list.",
+        "revision": "da945e0ebae5528bf0959ed55caab5f575e19f3e5b6a3e09bba1d3498849fd30",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "The droplet drift section of AE73 says droplets smaller than 100 microns are usually considered highly prone to drift, and the stem credits that publication. It gives no such limit at 10, 400 or 1,000 microns. The slow fall, poor visibility and range of sizes in the explanation are in the same publication.",
         "math": "none",
         "official": true,
         "question": true,
@@ -4895,9 +4895,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-ENV-036": {
@@ -5531,9 +5531,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "51d830bf110cea531a768c34bead48cdaf9404821e3d2c0cb788119167a383f7",
-        "reviewer": "source-reader-pesticide-final-3",
-        "reason": "The manual says RV antifreeze is commonly used to replace water in the pump. It mentions diesel only for storing nozzle tips and never names car antifreeze or salt water for this step. NDSU, October 2025, says the propylene glycol type does not damage plastic or metal parts. Checked again 2026-12-24 against the revised source list.",
+        "revision": "a5ffda6fa535b3688035d8607fd007f0b6d33afcf002d9ed9386c5a43e618937",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "The equipment cleanup section of the core manual says to replace water in the pump with an antifreeze material and that RV antifreeze is commonly used. It names diesel only as a light oil for storing nozzles and screens, and it does not offer car antifreeze or salt water. AE73 supports the propylene glycol statement on plastic and metal parts.",
         "math": "none",
         "official": true,
         "question": true,
@@ -5541,10 +5541,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
         "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee",
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-STO-032": {
@@ -6048,9 +6048,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "3872dc0a3f4e65ecdb0f30179d742a06c21c1be6ecc0abae9f89c187fc79481f",
-        "reviewer": "source-reader-pesticide-final-5",
-        "reason": "NDSU says flow rate increases as nozzles wear and treats a nozzle 10% or more over the maker's rating as worn out. That rules out less than rated and unchanged output, and NDSU links low or stopped flow to plugging. The core manual says to replace worn nozzles. 'Usually' in the stem fits.",
+        "revision": "59c8f08a4a25fd4970bb64e5a096e054c7c35fac75ebb9e0297b0d1708d6498c",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "NDSU AE73 says nozzles wear and flow rate increases, calls a nozzle 10% or more above the maker's rating worn out, and warns that worn nozzles can cause illegal rates. Flow depends on orifice size, so a worn opening passes more, not less or the same. Low or stopped flow is its sign of a plugged tip. The core manual also says to replace worn nozzles.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6058,9 +6058,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73",
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364",
         "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee"
       }
     },
@@ -6406,9 +6406,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "547fa6d2de483f44845b559483ad32a7dffee9ac8013b034a05fe2545c005673",
-        "reviewer": "source-reader-pesticide-final-5",
-        "reason": "The core manual says high pressure produces small droplets likely to drift, which excludes coarser droplets and less drift. NDSU says pressure above the recommended range raises delivery and cuts droplet size, while low pressure may not form a full-width pattern, so raising pressure does not tend to narrow the fan. Chapter 11 supports using nozzle size and not pressure for major rate changes.",
+        "revision": "a23445976d1ddf97a71ac27cdd6a9f0b3def0d24fe7e9eea08cdd6cff8dc1d55",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "The core manual says high pressure produces small droplets likely to drift, and AE73 says higher pressure raises the delivery rate and reduces droplet size. That rules out coarser droplets and less drift. AE73 ties an incomplete spray width to low pressure, so raising pressure does not narrow the fan. The core manual backs the advice on changing nozzles for large rate changes.",
         "math": "none",
         "official": true,
         "question": true,
@@ -6416,10 +6416,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
         "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee",
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-APP-017": {
@@ -6581,9 +6581,9 @@
         }
       ],
       "review": {
-        "revision": "a1d0f525d0160c909ac51914ec5a226543a50ceed0a50424ba1f92c88ed25196",
-        "reviewer": "source-reader-pesticide-final-4",
-        "reason": "Equation 4 gives 264 x 60 / (45 x 88) = 15,840 / 3,960 = 4 mph; the independent check 264/45 = 5.87 ft/s x 3,600/5,280 = 4.0 mph agrees. 3 ignores the 45 seconds, 6 is about the speed in feet per second and 8 is double. Re-read against the final version on 2026-12-24.",
+        "revision": "86e9998d7ee92e4d194c6d62db9b4e42250afd7134bde847d211d5fbeafce05f",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "AE73 Equation 4 is feet x 60 over seconds x 88. I get 15,840 / 3,960 = 4 mph, and 264 feet in 45 seconds is 352 feet a minute, or 4 x 88. At 3, 6 and 8 mph the strip would take 60, 30 and 22.5 seconds.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -6591,9 +6591,9 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-APP-034": {
@@ -6668,9 +6668,9 @@
         }
       ],
       "review": {
-        "revision": "c00a3818381495745c6a6521fb825ef8b1cb144aa55bfe7c7fdf2c7ce692b808",
-        "reviewer": "source-reader-pesticide-final-6",
-        "reason": "The test run gives 3 / 0.2 = 15 gallons per acre. 150 / 15 = 10 acres, 10 x 2 = 20 pints, and at 8 pints to the gallon that is 2.5 gallons. 20 leaves the answer in pints, 5 uses four pints to the gallon and 12.5 takes 3 gallons as the rate per acre. The manual's worked calibration and tank formulas use the same steps, and NDSU gives the conversion.",
+        "revision": "6c3c74daa6b7502608f2a2f6d128cd166af2a8f2dd0b672cd3a15717d7519c38",
+        "reviewer": "reader-pesticide-national-3",
+        "reason": "The core manual takes the rate from the test run, 3 / 0.2 = 15 gallons per acre, and Appendix C gives 150 / 15 = 10 acres a tank and 10 x 2 = 20 pints. AE73 lists 8 pints to a gallon, so 2.5 gallons. 20 gallons leaves pints unconverted, 5 divides by 4, and 12.5 matches none of the steps.",
         "math": "checked",
         "official": true,
         "question": true,
@@ -6678,10 +6678,10 @@
         "alternatives": true,
         "explanation": true
       },
-      "verified_on": "2026-12-24",
+      "verified_on": "2027-01-02",
       "documents": {
         "https://www.epa.gov/system/files/documents/2022-09/national-pesticide-applicator-cert-core-manual-2014.pdf": "dbe30ab4cb940c810a153b6eda6251de184f8fe1a711d909bc22a0623bdefeee",
-        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "62a2c1da977a2d1d15d1e1f0e47b42effeeef8efef174e82934bc7850a4bad73"
+        "https://www.ndsu.edu/agriculture/extension/publications/spray-equipment-and-calibration": "07c78315c21b334ae8b41a3f8a0f890d90676a82c43e02a82241517b23e9f364"
       }
     },
     "PESTICIDE-APP-036": {

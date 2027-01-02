@@ -242,6 +242,10 @@ verified. Run `verify` without a selection for the final decision.
   time limit, or a short bot-check page ("request is being verified") served in
   place of the document. These rows are not checked, so each one prints a warning. Checks
   uses this flag on main only.
+- HTTP 429 means the site asked the checker to slow down, so it waits as long as
+  `Retry-After` says (60 seconds when the site does not say) and then reads that site at one page
+  every 1.5 seconds. After 180 seconds of such waits it stops asking, and the rest of that site's pages
+  count as unreachable. Ohio's code site (`codes.ohio.gov`) needs this on GitHub.
 - Without the flag, as on a pull request, a source that could not be fetched fails
   every new or edited question. It only warns for a question whose text, evidence
   record and source list are the same as in the base, and whose saved review still

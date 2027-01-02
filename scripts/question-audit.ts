@@ -44,7 +44,7 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
-import { carryNow } from "@/lib/auditCarry";
+import { carryNow, MAX_PER_FIX_RUN } from "@/lib/auditCarry";
 import { AiSession } from "@/lib/server/ai";
 import { AiUnavailable } from "@/lib/ai/budget";
 import { ALL_EXAMS } from "@/lib/exams";
@@ -641,19 +641,23 @@ const summary = {
 const ownerAskLine = (a: { kind: string; detail: string; at: string } | undefined) =>
   a ? [`- John decided (${a.at.slice(0, 10)}, the owner's call): ${a.kind === "change" ? "change the answer" : "reword the question"}. ${a.detail}`] : [];
 const waiting = carried.filter((c) => !confirmed.some((r) => `${r.examId}__${r.questionId}` === c.id));
-const carriedFindings = carryNow(waiting, confirmed.length);
+const carriedFindings = carryNow(waiting);
+// The backlog goes first; today's findings fill what is left. The rest stay open in Firestore for a later run.
+const fixToday = confirmed.slice(0, MAX_PER_FIX_RUN - carriedFindings.length);
+const later = confirmed.slice(fixToday.length);
 if (waiting.length > carriedFindings.length) console.log(`[audit] ${waiting.length - carriedFindings.length} earlier findings wait for a later run`);
+if (later.length) console.log(`[audit] ${later.length} of today's findings wait for a later run`);
 writeFileSync(
   `${OUT}/${today}.json`,
-  JSON.stringify({ ...summary, findings: [...confirmed, ...carriedFindings.map((c) => ({ ...c, carried: true }))] }, null, 1) + "\n",
+  JSON.stringify({ ...summary, later, findings: [...fixToday, ...carriedFindings.map((c) => ({ ...c, carried: true }))] }, null, 1) + "\n",
 );
 
 const md = [
   `# Question audit ${today}`,
   "",
-  `${summary.checked} questions checked (${summary.blindChecked} answered blind, ${summary.disagreements} disagreed with the key or raised a problem, ${summary.adjudicated} reviewed against the key and sources). ${summary.findings} confirmed problems.${summary.signalsCleared ? ` ${summary.signalsCleared} flagged or reported questions were checked and found right.` : ""}`,
+  `${summary.checked} questions checked (${summary.blindChecked} answered blind, ${summary.disagreements} disagreed with the key or raised a problem, ${summary.adjudicated} reviewed against the key and sources). ${summary.findings} confirmed problems.${summary.signalsCleared ? ` ${summary.signalsCleared} flagged or reported questions were checked and found right.` : ""}${later.length ? ` ${later.length} of the confirmed problems wait for a later run.` : ""}`,
   "",
-  ...confirmed.flatMap((r) => [
+  ...fixToday.flatMap((r) => [
     `## ${r.verdict!.verdict.replace("_", " ")}: ${r.examId} ${r.questionId} (${r.verdict!.confidence})`,
     "",
     `- File: \`${r.file}\` (fix the source in \`tools/\` when the bank is built from one)`,

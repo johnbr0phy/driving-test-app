@@ -11,6 +11,10 @@ export interface Ledger {
   reserve(provider: Provider, usd: number, deadlineMs: number): Promise<(actual: number) => Promise<void>>;
 }
 const DEADLINE_MS = 180_000;
+const COUNT_DEADLINE_MS = 30_000;
+function authHeaders(provider: Provider, key: string, betas: string): Record<string, string> {
+  return { 'Content-Type': 'application/json', ...(provider === 'claude' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01', ...(betas ? { 'anthropic-beta': betas } : {}) } : { Authorization: `Bearer ${key}` }) };
+}
 function openaiRates() {
   const input = Number(process.env.OPENAI_INPUT_USD_PER_MTOK), output = Number(process.env.OPENAI_OUTPUT_USD_PER_MTOK);
   if (!(input > 0 && output > 0) || !process.env.OPENAI_TEXT_MODEL) throw new AiUnavailable('OpenAI model and verified prices are not configured');
@@ -45,6 +49,18 @@ export class AiSession {
     this.queue = next.catch(() => undefined);
     return next;
   }
+  /** The provider's own input count plus a tenth, since it is an estimate. Infinity when it gives none. */
+  private async countTokens(provider: Provider, key: string, body: object, betas: string): Promise<number> {
+    const fields = provider === 'claude' ? ['model', 'system', 'messages', 'tools', 'tool_choice', 'output_config'] : ['model', 'instructions', 'input', 'tools', 'tool_choice', 'parallel_tool_calls', 'reasoning', 'text'];
+    try {
+      const res = await this.fetcher(provider === 'claude' ? 'https://api.anthropic.com/v1/messages/count_tokens' : 'https://api.openai.com/v1/responses/input_tokens', {
+        method: 'POST', signal: AbortSignal.timeout(COUNT_DEADLINE_MS), headers: authHeaders(provider, key, betas),
+        body: JSON.stringify(Object.fromEntries(Object.entries(body).filter(([k]) => fields.includes(k)))),
+      });
+      const tokens = res.ok ? (await res.json()).input_tokens : 0;
+      return Number.isFinite(tokens) && tokens > 0 ? Math.ceil(tokens * 1.1) : Infinity;
+    } catch { return Infinity; }
+  }
   private async request(ask: Ask, betas: string): Promise<Reply> {
     ask = withoutDocuments({ ...ask, tools: ask.tools?.map((t) => String(t.type).startsWith('web_search_') ? { ...t, max_uses: 1 } : t) });
     const bound = inputTokenBound(ask);
@@ -62,13 +78,18 @@ export class AiSession {
         // No provider-side model fallback: an unpriced model could exceed the reservation.
       };
       const searches = (ask.tools ?? []).reduce((n, t) => n + (String(t.type).startsWith('web_search_') ? Number(t.max_uses ?? 1) : 0), 0);
-      // UTF-8 bytes bound text tokens, and pictures have a fixed ceiling. Tool results can add a full context window per search.
-      const inputBound = (provider === 'claude' ? bound.tokens : Buffer.byteLength(JSON.stringify(body))) + 8192 + searches * 200_000;
       // Claude's dearest input is a one-hour cache write, 2x input: the rate it is charged at below.
       const inputRate = provider === 'claude' ? prices.input * 2 : Math.max(prices.input, prices.cacheWrite);
       const outputRate = prices.output;
-      const reserveUsd = Math.ceil((inputBound * inputRate / 1e6 + ask.max_tokens * outputRate / 1e6 + searches * prices.webSearch) * 1e6) / 1e6;
-      if (reserveUsd > this.capUsd - this.heldUsd) { unavailable = 'Run budget cannot cover another request'; continue; }
+      // Tool results can add a full context window per search.
+      const reserveFor = (tokens: number) => Math.ceil(((tokens + 8192 + searches * 200_000) * inputRate / 1e6 + ask.max_tokens * outputRate / 1e6 + searches * prices.webSearch) * 1e6) / 1e6;
+      const room = this.capUsd - this.heldUsd;
+      // UTF-8 bytes bound text tokens (about four times the real count), and pictures have a fixed ceiling.
+      const byteBound = provider === 'claude' ? bound.tokens : Buffer.byteLength(JSON.stringify(body));
+      let reserveUsd = reserveFor(byteBound);
+      // Ask the provider for its own count, which is free, before stopping a run that has room for the real cost.
+      if (reserveUsd > room && reserveFor(0) <= room) reserveUsd = reserveFor(Math.min(byteBound, await this.countTokens(provider, key, body, betas)));
+      if (reserveUsd > room) { unavailable = 'Run budget cannot cover another request'; continue; }
       let settle: (actual: number) => Promise<void>;
       try { settle = await this.ledger.reserve(provider, reserveUsd, DEADLINE_MS); }
       catch (e) { if (e instanceof AiUnavailable) { unavailable = e.message; continue; } throw e; }
@@ -78,7 +99,7 @@ export class AiSession {
       try {
         res = await this.fetcher(provider === 'claude' ? 'https://api.anthropic.com/v1/messages' : 'https://api.openai.com/v1/responses', {
           method: 'POST', signal: AbortSignal.timeout(DEADLINE_MS),
-          headers: { 'Content-Type': 'application/json', ...(provider === 'claude' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01', ...(betas ? { 'anthropic-beta': betas } : {}) } : { Authorization: `Bearer ${key}` }) },
+          headers: authHeaders(provider, key, betas),
           body: JSON.stringify(body),
         });
       } catch {

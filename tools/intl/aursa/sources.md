@@ -17,3 +17,7 @@ Not confirmed / judgment calls: the 80% readiness line (there is no national pas
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://tps.dtwd.wa.gov.au/unit-of-competency/6c08ea2a-48a3-4a2a-bc92-e5d116e324e9 . SITHFAB021 is current (release 3.00) on the Western Australia training department product page, which shows the national register status as of 2 January 2027, and Liquor and Gaming NSW names it as the national unit.

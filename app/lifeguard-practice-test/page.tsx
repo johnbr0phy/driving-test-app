@@ -72,7 +72,7 @@ const jsonLd = {
           name: "What score do I need to pass the lifeguard written exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Most lifeguard certification courses require 80 percent or higher on the written exam, and some set the bar at 80 percent on each section. Your instructor will tell you the exact passing score for your course. The practice tests here use an 80 percent pass line to match.",
+            text: "It depends on the course. The American Red Cross, for example, requires 80 percent or higher on its 50-question final exam. Your instructor will tell you the exact passing score for your course. The practice tests here use an 80 percent pass line to match.",
           },
         },
         {
@@ -80,7 +80,7 @@ const jsonLd = {
           name: "Does this cover the in-water skills test?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "No. Lifeguard certification has two parts: a written exam and hands-on skills scenarios in the water and on deck. Most courses also have swimming prerequisites before you can enroll, such as a 300 yard continuous swim, treading water for two minutes without using your hands, and a timed brick retrieval from the deep end. This prep is for the written portion only.",
+            text: "No. Lifeguard certification has two parts: a written exam and hands-on skills scenarios in the water and on deck. Most courses also have swimming prerequisites before you can enroll, such as the American Red Cross sequence of a 150 yard swim, two minutes of treading water using only the legs and a 50 yard swim, plus a timed retrieval of a 10 pound object from the deep end. This prep is for the written portion only.",
           },
         },
         {
@@ -257,7 +257,7 @@ export default function LifeguardLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then retest to 90 percent</h3>
               <p>
-                Tigertest tracks your accuracy by content area. Most courses require 80 percent on the written exam, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 90 percent with room to spare, then take all four practice tests back to back.
+                Tigertest tracks your accuracy by content area. The Red Cross asks for 80 percent on its written exam, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 90 percent with room to spare, then take all four practice tests back to back.
               </p>
             </div>
           </div>
@@ -273,13 +273,13 @@ export default function LifeguardLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What score do I need to pass the lifeguard written exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Most lifeguard certification courses require 80 percent or higher on the written exam, and some set the bar at 80 percent on each section. Your instructor will tell you the exact passing score for your course. The practice tests here use an 80 percent pass line to match.
+              It depends on the course. The American Red Cross, for example, requires 80 percent or higher on its 50-question final exam. Your instructor will tell you the exact passing score for your course. The practice tests here use an 80 percent pass line to match.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Does this cover the in-water skills test?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              No. Lifeguard certification has two parts: a written exam and hands-on skills scenarios in the water and on deck. Most courses also have swimming prerequisites before you can enroll, such as a 300 yard continuous swim, treading water for two minutes without using your hands, and a timed brick retrieval from the deep end. This prep is for the written portion only.
+              No. Lifeguard certification has two parts: a written exam and hands-on skills scenarios in the water and on deck. Most courses also have swimming prerequisites before you can enroll, such as the American Red Cross sequence of a 150 yard swim, two minutes of treading water using only the legs and a 50 yard swim, plus a timed retrieval of a 10 pound object from the deep end. This prep is for the written portion only.
             </p>
           </div>
           <div>

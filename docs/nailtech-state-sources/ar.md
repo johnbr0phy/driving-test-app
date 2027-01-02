@@ -10,7 +10,7 @@
 | Bulletin | AR CIB 2026.12.31, version 1.21, effective October 31, 2026, last revised December 31, 2026 | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Questions | 125, of which 10 are unscored pilot questions, so 115 scored | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Time | Not stated for this exam in the bulletin or on the Prov page | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
-| Passing score | Not stated for this exam in the bulletin or on the Prov page. The rules ask for a grade of 70 on the written examination and 70 on the state law examination | https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F26562%2FD.3.f+DOH+SBH+Rules+for+Cosmetology+and+Body+Art+in+AR+and+Relevant+Acts.pdf |
+| Passing score | Not stated for this exam in the bulletin or on the Prov page. The rules ask for a grade of 70 on the written examination and 70 on the state law examination | https://codeofarrules.arkansas.gov/Rules/Rule?levelType=section&titleID=17&chapterID=93&subChapterID=118&partID=1234&subPartID=7481&sectionID=48746 |
 | Languages | English, Spanish, Korean, Russian and Vietnamese | https://provexam.com/test-information/arkansas-board-of-cosmetology/bulletin.pdf |
 | Scored areas | Scientific Concepts 40, Nail Technology Procedures 60, NIC AR State Law 15 | https://provexam.com/test-information/arkansas-board-of-cosmetology |
 | National outline | NIC Nail Technology Theory, effective September 1, 2025, revised March 1, 2026 | https://prov-testing.github.io/nic_cib/nail_technology_national_theory_english.html |
@@ -47,3 +47,5 @@ practice exam, which stays as it was: the added questions (IDs `NAILAR-X...`) ar
 sets and in the three short tests, which split all 200. Each one keeps the evidence and
 difficulty record of the bank it comes from. The independent state-fit review of the list is
 recorded in its `review` field; while that is null the list is unreviewed.
+
+- Read 2027-01-01: 17 CAR 54-203 (codeofarrules.arkansas.gov) still sets a grade of 70 for the written and state law examinations.

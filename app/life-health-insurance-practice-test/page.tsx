@@ -90,7 +90,7 @@ const jsonLd = {
           name: "How many questions are on the life and health insurance exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A combined life, accident and health exam usually has about 150 scored questions with 2 to 3 hours, and most states pass at 70 percent. Stand-alone life or health exams are shorter. The general portion is the larger part; the state portion is the rest.",
+            text: "It depends on the state. Indiana's combined life and health exam, for example, has 150 questions in 3 hours with a passing score of 70, while Mississippi's has 115 scored questions. Stand-alone life or health exams are shorter. The general portion is the larger part; the state portion is the rest.",
           },
         },
         {
@@ -321,7 +321,7 @@ export default function InsuranceLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the life and health insurance exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              A combined life, accident and health exam usually has about 150 scored questions with 2 to 3 hours, and most states pass at 70 percent. Stand-alone life or health exams are shorter. The general portion is the larger part; the state portion is the rest.
+              It depends on the state. Indiana&apos;s combined life and health exam, for example, has 150 questions in 3 hours with a passing score of 70, while Mississippi&apos;s has 115 scored questions. Stand-alone life or health exams are shorter. The general portion is the larger part; the state portion is the rest.
             </p>
           </div>
           <div>

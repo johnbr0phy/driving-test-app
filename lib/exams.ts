@@ -3559,8 +3559,8 @@ const ausa: ExamConfig = {
   // South Australia learner's theory test, Department for Infrastructure and Transport (mylicence.sa.gov.au,
   // read Oct 2026). At Service SA it is 50 questions: Part 1 is 8 give-way diagram questions that must all
   // be correct, Part 2 is 42 multiple-choice questions on road rules and safe driving, 32 correct to pass
-  // (40 of 50, so 80% here; the all-8 give-way rule is not modelled). The online myLs route ends in a
-  // 30-question test needing 27 correct. Questions come from The Driver's Handbook (February 2026 edition).
+  // (40 of 50, so 80% here; the all-8 give-way rule is not modelled). The online myLs course has
+  // its own test. Questions come from The Driver's Handbook (February 2026 edition).
   // DIT publishes no topic weighting beyond the 8 give-way items, so giving way is 8 per test and the
   // other 42 follow the handbook's road rules and licensing chapters: licensing and demerits, speed
   // limits and following distance, signs, signals and markings, lanes, turning and overtaking, sharing

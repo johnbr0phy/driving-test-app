@@ -155,3 +155,7 @@ a different fact or angle. Final run: 14 flags, all on different facts or differ
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://www.business.qld.gov.au/industries/service-industries/security/unarmed-security-officer/training . Queensland (updated November 26 2026), South Australia, Victoria Police and WA Police all name CPP20218 as the current qualification, and South Australia lists 14 required core units.

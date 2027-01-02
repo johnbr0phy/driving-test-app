@@ -72,7 +72,7 @@ const jsonLd = {
           name: "How many questions are on the food handler test?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Most ANAB-accredited course tests have 40 multiple-choice questions and require 75 percent to pass, with no time limit. The questions cover hygiene, contamination, time and temperature, and cleaning. This practice bank uses the same topics in the same proportions.",
+            text: "Each course sets its own test. ServSafe's food handler test, for example, has 40 questions, requires 75 percent to pass and has no time limit. The questions cover hygiene, contamination, time and temperature, and cleaning. This practice bank uses the same topics in the same proportions.",
           },
         },
         {
@@ -80,7 +80,7 @@ const jsonLd = {
           name: "Do I need a food handler card?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "It depends on where you work. Some states (for example Texas, California, Illinois, Washington, Utah and Arizona counties) require every food employee to hold a card, and many employers require one everywhere. Check your local health department; cards are usually valid two to three years.",
+            text: "It depends on where you work. Some states, such as California, require food employees to hold a card, and many employers require one everywhere. Check your local health department for who needs a card and how long it lasts.",
           },
         },
         {
@@ -256,7 +256,7 @@ export default function FoodhandlerLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Drill your weak topic</h3>
               <p>
-                Tigertest tracks your accuracy by topic. Most courses require 75 percent on a 40-question test, so drill the questions you missed, retrain your weakest topic and retake until you clear 85 percent with room to spare.
+                Tigertest tracks your accuracy by topic. ServSafe asks for 75 percent on a 40-question test, so drill the questions you missed, retrain your weakest topic and retake until you clear 85 percent with room to spare.
               </p>
             </div>
           </div>
@@ -272,13 +272,13 @@ export default function FoodhandlerLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the food handler test?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Most ANAB-accredited course tests have 40 multiple-choice questions and require 75 percent to pass, with no time limit. The questions cover hygiene, contamination, time and temperature, and cleaning. This practice bank uses the same topics in the same proportions.
+              Each course sets its own test. ServSafe&apos;s food handler test, for example, has 40 questions, requires 75 percent to pass and has no time limit. The questions cover hygiene, contamination, time and temperature, and cleaning. This practice bank uses the same topics in the same proportions.
             </p>
           </div>
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Do I need a food handler card?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              It depends on where you work. Some states (for example Texas, California, Illinois, Washington, Utah and Arizona counties) require every food employee to hold a card, and many employers require one everywhere. Check your local health department; cards are usually valid two to three years.
+              It depends on where you work. Some states, such as California, require food employees to hold a card, and many employers require one everywhere. Check your local health department for who needs a card and how long it lasts.
             </p>
           </div>
           <div>

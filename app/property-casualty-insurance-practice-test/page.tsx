@@ -90,7 +90,7 @@ const jsonLd = {
           name: "How many questions are on the property and casualty insurance exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "A combined property and casualty producer exam typically has 100 to 150 scored questions with 2 to 3 hours to finish, delivered through Pearson VUE, PSI or Prometric depending on the state. Most states pass at 70 percent. The exam has a general portion and a state portion, and each state sets the exact count and time.",
+            text: "It depends on the state. Indiana's combined property and casualty exam, for example, has 150 questions in 3 hours with a passing score of 70, while Mississippi's has 90 scored questions. Exams are delivered through Pearson VUE, PSI or Prometric depending on the state. The exam has a general portion and a state portion, and each state sets the exact count and time.",
           },
         },
         {
@@ -106,7 +106,7 @@ const jsonLd = {
           name: "Do I need pre-licensing education before I can take the exam?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Pre-licensing hours vary by state. Some states require 20 to 40 hours of approved coursework for each line before you can sit for the exam, others require none. Check your state's insurance department for the requirement, then use these tests to find out whether you actually know the material.",
+            text: "Pre-licensing hours vary by state. Some states require approved coursework for each line before you can sit for the exam, others require none. Check your state's insurance department for the requirement, then use these tests to find out whether you actually know the material.",
           },
         },
         {
@@ -303,7 +303,7 @@ export default function PncLandingPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 dark:text-gray-50 mb-3">4. Fix your misses, then book the state portion</h3>
               <p>
-                Tigertest tracks your accuracy by content area. Most states pass at 70 percent, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 85 percent with room to spare, then spend your last week on your state&apos;s own license law, which this site covers in its state versions.
+                Tigertest tracks your accuracy by content area. States set their own passing score, so after each practice test drill the questions you missed, retrain your weakest topic, and retake until you clear 85 percent with room to spare, then spend your last week on your state&apos;s own license law, which this site covers in its state versions.
               </p>
             </div>
           </div>
@@ -319,7 +319,7 @@ export default function PncLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">How many questions are on the property and casualty insurance exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              A combined property and casualty producer exam typically has 100 to 150 scored questions with 2 to 3 hours to finish, delivered through Pearson VUE, PSI or Prometric depending on the state. Most states pass at 70 percent. The exam has a general portion and a state portion, and each state sets the exact count and time.
+              It depends on the state. Indiana&apos;s combined property and casualty exam, for example, has 150 questions in 3 hours with a passing score of 70, while Mississippi&apos;s has 90 scored questions. Exams are delivered through Pearson VUE, PSI or Prometric depending on the state. The exam has a general portion and a state portion, and each state sets the exact count and time.
             </p>
           </div>
           <div>
@@ -331,7 +331,7 @@ export default function PncLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">Do I need pre-licensing education before I can take the exam?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Pre-licensing hours vary by state. Some states require 20 to 40 hours of approved coursework for each line before you can sit for the exam, others require none. Check your state&apos;s insurance department for the requirement, then use these tests to find out whether you actually know the material.
+              Pre-licensing hours vary by state. Some states require approved coursework for each line before you can sit for the exam, others require none. Check your state&apos;s insurance department for the requirement, then use these tests to find out whether you actually know the material.
             </p>
           </div>
           <div>

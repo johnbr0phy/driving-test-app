@@ -70,3 +70,7 @@ directly). All fetched 2026-11-15.
 ## Official recheck for 2027
 
 - 2027-01-01 (repair): Wording updated 2027-01-01 now that CAT 2026 has been held. The official PDFs refused access, so the 40 minutes per section could not be re-read and there is no badge.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://cdn.digialm.com/per/g06/pub/32842/EForms/image/CAT2026/CAT_2026_Press_Release_26-07-2026.pdf . The CAT 2026 press release gives 120 minutes, three sections and exactly 40 minutes each with no switching; the bulletin gives the fees and a score valid to December 31 2027; the FAQs give +3, -1 and the on-screen calculator. All match. No CAT 2027 notice yet.

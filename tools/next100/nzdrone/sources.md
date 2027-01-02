@@ -140,3 +140,7 @@ beyond the consent rules Part 101 states (the Privacy Act is not part of Part 10
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://www.aviation.govt.nz/rules/rule-part/part-101/ . The CAA Part 101 page opened in a browser: the latest amendment is Amendment 1 of 22 December 2025, with CATI 101-1 and AC101-1 still listed, as our page says.

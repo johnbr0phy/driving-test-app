@@ -133,3 +133,7 @@ text listed here. Checked 2026-11-21 unless noted.
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://kirp.pl/wyniki-egzaminu-wstepnego-na-aplikacje-radcowska-2026/ . The National Chamber of Attorneys-at-Law gives the exam of September 26 2026 150 minutes, 150 single-answer questions and at least 100 to pass; the Krakow chamber reprints the Ministry list of 52 acts; the Bar Act gives three options. All match. gov.pl did not load, so no 2027 notice was seen.

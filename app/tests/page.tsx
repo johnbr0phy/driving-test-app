@@ -76,9 +76,7 @@ export default function TestsHubPage() {
             We add new tests based on requests. Tell us which certification you are studying for.
           </p>
           <a
-            href="https://johnbrophy.net/#contact"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:john@tigertest.io"
             className="inline-flex items-center gap-2 bg-brand text-white px-6 py-3 rounded-full font-medium hover:bg-brand-hover transition-colors"
           >
             Request a test

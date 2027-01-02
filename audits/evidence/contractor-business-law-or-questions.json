@@ -1819,11 +1819,18 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "developer limits",
+          "claim": "once a term",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.042",
-          "quote": "Shall act only in association with licensed general contractors, one or a combination of whom must have sole responsibility for overseeing all phases of construction activity on a property; and (2) May not perform any construction work on a property"
+          "locator": "ORS 701.063(5)",
+          "quote": "A license may not be placed or maintained in inactive status more than once during any two-year licensing term"
+        },
+        {
+          "claim": "not working",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.063(5)",
+          "quote": "A contractor may convert a license to inactive status if the contractor is not engaged in work as a contractor"
         }
       ],
       "calculations": []
@@ -2071,18 +2078,25 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "license number and statement",
+          "claim": "$1 million",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.325(1)",
-          "quote": "If the applicant is a contractor, the contractor shall provide the contractor’s license number and state that the license is in full force and effect"
+          "locator": "ORS 701.084(3)(b)",
+          "quote": "A commercial general contractor level 2 shall: Page 16 (2023 Edition) CONSTRUCTION CONTRACTORS AND CONTRACTS (a) Obtain a surety bond under ORS 701.068 in the amount of $25,000; (b) Obtain general liability insurance under ORS 701.073 in an amount of not less than $1 million"
         },
         {
-          "claim": "valid endorsed license",
+          "claim": "$2 million",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.325(1)",
-          "quote": "may not issue the person a building permit unless the person has a current, valid contractor license properly endorsed for the work to be performed"
+          "locator": "ORS 701.084(1)(b)",
+          "quote": "A commercial general contractor level 1 shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $80,000; (b) Obtain general liability insurance under ORS 701.073 in an amount of not less than $2 million"
+        },
+        {
+          "claim": "$500,000",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(4)(b)",
+          "quote": "A commercial specialty contractor level 2 shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $25,000; (b) Obtain general liability insurance under ORS 701.073 in an amount not less than $500,000"
         }
       ],
       "calculations": []
@@ -2169,18 +2183,18 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "no limit on complaints, arbitration allowed",
+          "claim": "fee cap",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.315",
-          "quote": "A contract that is for the performance of work on a residential structure and that is subject to this chapter may not contain a provision that limits the right of a person to file a complaint described in ORS 701.140 with the Construction Contractors Board. A contract described in this section may contain a provision requiring mediation or arbitration of a dispute arising from the contract"
+          "locator": "ORS 701.133(3)",
+          "quote": "The board by rule may impose a processing fee for complaints filed under ORS 701.139. The fee amount may not exceed $100"
         },
         {
-          "claim": "5 percent retainage",
-          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
-          "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
-          "locator": "Section 3, ORS 701.420(1), as amended",
-          "quote": "may withhold as retainage an amount equal to not more than five percent of the contract price of the work completed"
+          "claim": "waiver",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.133(4)(b)",
+          "quote": "Must provide that the board may waive or defer all or part of the processing fee upon application by the person filing the complaint that shows the person is unable to pay all or part of the fee"
         }
       ],
       "calculations": []
@@ -2211,7 +2225,21 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "no notice on commercial work",
+          "claim": "when notice is needed",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.021(1)",
+          "quote": "Except when material, equipment, services or labor described in ORS 87.010 (1) to (3), (5) and (6) is furnished at the request of the owner, a person furnishing any materials"
+        },
+        {
+          "claim": "lien depends on notice",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.021(3)(a)",
+          "quote": "may be perfected under ORS 87.035 only to the extent that the notice required by subsection (1) of this section is given"
+        },
+        {
+          "claim": "commercial exceptions",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
           "locator": "ORS 87.021(3)(b)",
@@ -2385,11 +2413,11 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "defenses removed",
+          "claim": "five days",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 656",
-          "locator": "ORS 656.020",
-          "quote": "In such actions, it is no defense for the employer to show that: (1) The injury was caused in whole or in part by the negligence of a fellow-servant of the injured worker. (2) The negligence of the injured worker, other than a willful act committed for the purpose of sustaining the injury, contributed to the accident. (3) The injured worker had knowledge of the danger or assumed the risk that resulted in the injury"
+          "locator": "ORS 656.262(3)(a)",
+          "quote": "Employers shall, immediately and not later than five days after notice or knowledge of any claims or accidents which may result in a compensable injury claim, report the same to their insurer"
         }
       ],
       "calculations": []
@@ -2692,18 +2720,18 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "same business day",
+          "claim": "30 days",
           "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
           "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
-          "locator": "Schedule A, track-out",
-          "quote": "Remove the sediment prior to precipitation events and no later than the end of the same business day. ii. Track-out must be removed by sweeping, or vacuuming these surfaces, or by using other similarly effective means of sediment removal"
+          "locator": "Permit coverage, application",
+          "quote": "The operator must submit complete application materials at least 30 days before the commencement of any construction activities"
         },
         {
-          "claim": "no hosing",
+          "claim": "plan included",
           "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
           "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
-          "locator": "Schedule A, track-out",
-          "quote": "Hosing or sweeping tracked-out sediment into any stormwater conveyance, storm drain inlet, or water of the state is prohibited"
+          "locator": "Permit coverage, application",
+          "quote": "Complete and accurate application form; b. Erosion and Sediment Control Plan"
         }
       ],
       "calculations": []
@@ -2832,11 +2860,11 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "secondary drainage",
+          "claim": "100-year rate",
           "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
           "edition": "EPA 402-F-13053, December 2013",
-          "locator": "Chapter 2, Roof Guidance 3",
-          "quote": "For parapets or other architectural protrusions above the roofline, provide a secondary method for draining rainwater if the primary roof drainage system does not function. Two methods are often used: yy The installation of scuppers through the parapet. yy The installation of an additional system of roof drains and down pipes"
+          "locator": "Chapter 2, Roof Guidance 2",
+          "quote": "requires that the size of vertical conductors and leaders, building storm drains, building storm sewers, and any horizontal branches of such drains or sewers be based on the 100-year hourly rainfall rate"
         }
       ],
       "calculations": []

@@ -29,12 +29,12 @@ All questions are original Tigertest practice material. This list backs the 65 q
 ## Documents cited
 
 - [Oregon Revised Statutes, 2023 Edition, chapter 701](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf), fetched 2027-01-02
-- [Oregon Laws 2024, chapter 2, effective March 7, 2024](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 87](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 656](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 657B](https://www.oregonlegislature.gov/bills_laws/archive/2023ors657B.pdf), fetched 2027-01-02
 - [Oregon Laws 2024, chapter 20](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0020.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 653](https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf), fetched 2027-01-02
+- [Oregon Laws 2024, chapter 2, effective March 7, 2024](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 279C](https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf), fetched 2027-01-02
 - [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 455](https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf), fetched 2027-01-02
@@ -172,7 +172,7 @@ How the law was checked on 2027-01-02:
 | CBLOR-VLAW-022 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.086(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.086(3)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-023 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.082(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.082(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.082(1)(c)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-024 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.046(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
-| CBLOR-VLAW-025 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.042](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
+| CBLOR-VLAW-025 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.063(5)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-026 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.031(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-027 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.117(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-028 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.109(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.109(3)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
@@ -187,13 +187,13 @@ How the law was checked on 2027-01-02:
 | CBLOR-VLAW-037 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.227(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-038 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.312](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.312(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-039 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.320(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
-| CBLOR-VLAW-040 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.325(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
+| CBLOR-VLAW-040 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(4)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-041 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(2)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-042 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(2)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(4)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-043 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.992(4)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.117(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
-| CBLOR-VLAW-044 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.315](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Laws 2024, chapter 2, effective March 7, 2024, Section 3, ORS 701.420(1), as amended](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf) |
+| CBLOR-VLAW-044 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.133(3)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.133(4)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-045 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.131(2)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
-| CBLOR-VLIE-006 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.021(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
+| CBLOR-VLIE-006 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.021(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.021(3)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.021(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
 | CBLOR-VLIE-007 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.010(3)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
 | CBLOR-VLIE-008 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.057(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
 | CBLOR-VLIE-009 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.027](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
@@ -203,7 +203,7 @@ How the law was checked on 2027-01-02:
 | CBLOR-VLIE-013 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.039(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.039(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
 | CBLOR-VEMP-008 | [Oregon Revised Statutes, 2023 Edition, chapter 656, ORS 656.265(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf) |
 | CBLOR-VEMP-009 | [Oregon Revised Statutes, 2023 Edition, chapter 657B, ORS 657B.020(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors657B.pdf); [Oregon Laws 2024, chapter 20, Section 7, ORS 657B.020(2), as amended](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0020.pdf) |
-| CBLOR-VEMP-010 | [Oregon Revised Statutes, 2023 Edition, chapter 656, ORS 656.020](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf) |
+| CBLOR-VEMP-010 | [Oregon Revised Statutes, 2023 Edition, chapter 656, ORS 656.262(3)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf) |
 | CBLOR-VEMP-011 | [Oregon Revised Statutes, 2023 Edition, chapter 653, ORS 653.045(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 653, ORS 653.045(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 653, ORS 653.045(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf) |
 | CBLOR-VSUB-003 | [Oregon Revised Statutes, 2023 Edition, chapter 656, ORS 656.029(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 656, ORS 656.021(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf) |
 | CBLOR-VCON-049 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.305(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
@@ -220,7 +220,7 @@ How the law was checked on 2027-01-02:
 | CBLOR-VCOD-010 | [Oregon Revised Statutes, 2023 Edition, chapter 455, ORS 455.475(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf) |
 | CBLOR-VSAF-044 | [Oregon OSHA Division 3, Subdivision M (Fall Protection), OAR 437-003-1501(1)](https://osha.oregon.gov/OSHARules/div3/div3M.pdf) |
 | CBLOR-VENV-005 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule B, inspection frequency options 1 and 2](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
-| CBLOR-VENV-006 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule A, track-out](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
+| CBLOR-VENV-006 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Permit coverage, application](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
 | CBLOR-VENV-007 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule A, corrective actions](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
 | CBLOR-VENV-008 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule A.17.a](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf); [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule A.17](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
 | CBLOR-VENV-009 | [DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025, Schedule A, sanitary wastes](https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf) |
@@ -228,6 +228,6 @@ How the law was checked on 2027-01-02:
 | CBLOR-VSHL-006 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.340](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VSHL-007 | [EPA 402-F-13053, December 2013, Chapter 1, Foundations](https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf) |
 | CBLOR-VSHL-008 | [EPA 402-F-13053, December 2013, Chapter 2, Foundations](https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf) |
-| CBLOR-VSHL-009 | [EPA 402-F-13053, December 2013, Chapter 2, Roof Guidance 3](https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf) |
+| CBLOR-VSHL-009 | [EPA 402-F-13053, December 2013, Chapter 2, Roof Guidance 2](https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf) |
 | CBLOR-VSHL-010 | [EPA 402-F-13053, December 2013, Chapter 2, Roof Guidance 2](https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf) |
 | CBLOR-VTAX-043 | [Oregon Revised Statutes, 2023 Edition, chapter 317A, ORS 317A.131(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors317A.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 317A, ORS 317A.137(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors317A.pdf) |

@@ -980,7 +980,7 @@
    "optionD": "It is automatically revoked",
    "correctAnswer": "A",
    "correctIndex": 0,
-   "explanation": "Notice is due within 10 days after the qualifier leaves. A firm that misses it has its license automatically suspended until a qualified replacement is approved.",
+   "explanation": "A firm that misses the deadline for reporting the departure has its license automatically suspended until a qualified replacement is approved.",
    "sourceQuestionId": "CBLNV-VLIC-014"
   }
  },
@@ -1252,7 +1252,7 @@
    "optionD": "2",
    "correctAnswer": "B",
    "correctIndex": 1,
-   "explanation": "Three substantiated wage claims filed within a 2-year period require the Board to order a bond or cash deposit, even if it had relieved the licensee after 5 years.",
+   "explanation": "Three substantiated wage claims filed within a 2-year period require the Board to order a bond or cash deposit, even if it had relieved the licensee earlier.",
    "sourceQuestionId": "CBLNV-VLIC-030"
   }
  },
@@ -1364,14 +1364,14 @@
    "state": "NV",
    "questionId": "CBLNV-VLIEN-006",
    "category": "nvCblLien",
-   "question": "When may a claimant sue to foreclose a recorded Nevada lien, if no extension is signed?",
-   "optionA": "After 30 days but within 1 year",
-   "optionB": "After 30 days but within 6 months",
-   "optionC": "After 10 days but within 6 months",
-   "optionD": "After 90 days but within 1 year",
+   "question": "How long after recording a Nevada lien must the claimant wait before it starts a new suit to foreclose?",
+   "optionA": "60 days",
+   "optionB": "30 days",
+   "optionC": "10 days",
+   "optionD": "90 days",
    "correctAnswer": "B",
    "correctIndex": 1,
-   "explanation": "A foreclosure suit must wait until 30 days after recording. Without a suit or a recorded extension, the lien ends 6 months after recording.",
+   "explanation": "No complaint to foreclose may be filed until 30 days have passed after recording. The wait does not apply to joining a foreclosure action that is already filed.",
    "sourceQuestionId": "CBLNV-VLIEN-006"
   }
  },
@@ -1456,7 +1456,7 @@
    "optionD": "120 days",
    "correctAnswer": "B",
    "correctIndex": 1,
-   "explanation": "The owner must mail the copy within 10 days after recording. Without it the notice has no effect on that subcontractor, so the ordinary 90-day period applies and not the 40-day one.",
+   "explanation": "The owner must mail the copy within 10 days after recording. Without it the notice has no effect on that subcontractor, so the ordinary 90-day period applies and not the shorter one.",
    "sourceQuestionId": "CBLNV-VLIEN-011"
   }
  },
@@ -1823,7 +1823,7 @@
    "state": "NV",
    "questionId": "CBLNV-VLAB-008",
    "category": "nvCblLabor",
-   "question": "A nonunion worker at $60 an hour on a Nevada public work logs 11 hours on Monday and 19 over three other days, none above 8. No four-tens schedule was agreed. How many overtime hours are due?",
+   "question": "A nonunion worker covered by Nevada's prevailing wage rules logs 11 hours on Monday and 19 over three other days, none above 8. No four-tens schedule was agreed. How many overtime hours are due?",
    "optionA": "None",
    "optionB": "1 hour",
    "optionC": "3 hours",

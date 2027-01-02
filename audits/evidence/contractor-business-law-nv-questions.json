@@ -1645,7 +1645,24 @@
           "target": "explanation"
         }
       ],
-      "sources": "tools/contractorlaw/states/contractorlaw-nv/corrections/sources.md"
+      "sources": "tools/contractorlaw/states/contractorlaw-nv/corrections/sources.md",
+      "review": {
+        "revision": "b009971889e6e4dfca502c1f154d768fe1712718f7aac422eaebe25723ae3c41",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 608.018(1)(b), unchanged in the current code, pays overtime past 8 hours in a workday to anyone paid under 1 1/2 times the NRS 608.250 minimum. That minimum is $12.00, so the line is $18 and a $15 worker is under it; 12 - 8 = 4 hours on each of 3 days is 12 hours. None follows only the 40-hour weekly rule in subsection 2 for higher pay, 6 hours assumes the 10-hour day that the stem says was not agreed, and 4 hours counts one day only. The stem's words covered and nonunion remove the subsection 3 exemptions.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/81st2021/Bills/SB/SB340_EN.pdf": "85493b6a65e77250013e5263838023058b730d941e4d36598c1b409948cb620b",
+        "https://www.labor.nv.gov/uploadedFiles/labornvgov/content/Employer/Rules%20to%20be%20Observed%20by%20Employers%2005.08.2025.pdf": "8d8c40ff2bdf736d39db0eaa6fe797f7ca9fce537ff7486165479b253cf72a49",
+        "https://www.labor.nv.gov/siteassets/x-employer-old/2026-annual-bulletin---daily-overtime-effective-july-1-2026.pdf": "8337598e90a4d25daef1ddf1cd77d2d39837036a51e2400288f1cc2180641381"
+      }
     },
     "CBLNV-NVLAB-003": {
       "author": "builder-contractorlaw-nv",
@@ -2621,9 +2638,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "323824c062bef0282ec73fe6cec9df99ffe2ecd78e89f8dcb84edcbad962b8ae",
-        "reviewer": "reader3-contractorlaw-nv",
-        "reason": "NRS 624.285(1) gives 10 days to report the qualifier's departure and subsection 3 says that if the licensee fails to do so the license must be automatically suspended, and three weeks is past that date. Inactive status is something a licensee applies for, no 60-day grace exists (30 days is the most, and only if notice was given), and revocation is discretionary under subsection 4, not automatic.",
+        "revision": "db5bc5a1e4611a55fb063d38859d1057ec60bbc1a123a3a2b018e6c7983de3c0",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 624.285(1) gives the firm 10 days to tell the Board in writing that the qualifier has left, and three weeks of silence is past that. Subsection 3 then says the license must be automatically suspended and must be reinstated once an approved replacement is in place, which is the key and the explanation. Inactive status is a separate choice a licensee makes, no 60-day period appears in the section and even a firm that gives notice has at most 30 days, and revocation is only a discretionary step under subsection 4, never automatic.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3171,9 +3188,9 @@
       ],
       "calculations": [],
       "review": {
-        "revision": "bacae093592d259d195face49b9ab1e58bd52c83293a19cb1ba1d3ec30409548",
-        "reviewer": "reader5-contractorlaw-nv",
-        "reason": "NRS 624.270(6) says the Board shall require a bond or deposit when three substantiated wage claims are filed within a 2-year period, and subsection 5(b) applies that to a licensee relieved after 5 years. One or two claims do not trigger the mandatory duty. Five is the number of valid complaints in 15 days in subsection 7(e) for pool and solar contractors, a different and discretionary rule.",
+        "revision": "1957efb7c238557e443468c44cc2b1a88a2798252a34fa1458066e062c92f1e1",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 624.270(6) in the current code says that on notice of three substantiated wage claims filed within a 2-year period the Board shall require a bond or cash deposit, and subsection 5(b) applies that to a licensee it had relieved. One or two claims do not reach the mandatory trigger, although the Board may still act on other evidence under subsection 5(a), and the stem asks only what forces it. Five is the number of valid complaints within 15 days in subsection 7, which concerns pool, spa and solar contractors.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3371,7 +3388,22 @@
           "unit": "days",
           "target": "answer"
         }
-      ]
+      ],
+      "review": {
+        "revision": "e9f03f9454e914d47d266db063a57bbac637102ebd0390ef8c379400cb0d832e",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 108.226(1)(a) gives 90 days from the latest of completion, last delivery or last work, and with the house completed that runs from completion. Subsection 6 says service of the 15-day notice of intent on a residential job extends the time by 15 days, and 90 + 15 = 105. 90 days leaves out the extension, 55 days is 40 + 15 and needs a recorded and served notice of completion that the stem rules out, and 75 days subtracts the 15 days instead of adding them. The roofer is not a laborers-only claimant, so the notice rule applies to it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1"
+      }
     },
     "CBLNV-VLIEN-006": {
       "author": "builder2-contractorlaw-nv",
@@ -3385,18 +3417,18 @@
           "quote": "may not file a complaint for foreclosure of his notice of lien or the assigned notice of lien or notices of lien until 30 days have expired"
         },
         {
-          "claim": "6 months",
-          "url": "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf",
-          "edition": "Senate Bill 206, 2003 regular session, as enrolled",
-          "locator": "NRS 108.233(1), as amended",
-          "quote": "period longer than 6 months after [such lien has been] the date on which the notice of lien was recorded"
+          "claim": "exception",
+          "url": "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf",
+          "edition": "Senate Bill 343, 2005 regular session, as enrolled",
+          "locator": "NRS 108.244(1), as amended",
+          "quote": "In an action already filed for foreclosure of a notice of lien"
         }
       ],
       "calculations": [],
       "review": {
-        "revision": "7369472c93de6100b2ee48012e8ade657b1dfd13e32ce53f8a62a70900bc0e45",
-        "reviewer": "reader4-contractorlaw-nv",
-        "reason": "NRS 108.244 bars a foreclosure complaint until 30 days have expired after the notice of lien is recorded, and NRS 108.233(1) ends the lien 6 months after recording unless suit is started or a signed extension is recorded. The two together give only after 30 days but within 6 months; the 1-year options use the outer limit for an extension, and 10 and 90 days are not the waiting period.",
+        "revision": "c01adfc5318ee4154ad516e67a6029322d29bd2d87f71bb6ae3678847cf79000",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 108.244, unchanged in the current code, bars a complaint for foreclosure until 30 days have expired immediately following the recording of the notice of lien, or of the assigned notice. Its two exceptions cover only a statement of facts filed in an action already under way or to comply with NRS 108.239, whose subsection 3 lets other claimants join that way; the words new suit in the stem exclude them and the explanation states them fairly. NRS 108.239 sets no other waiting period, so 10, 60 and 90 days have no support; 90 days is the time to record the lien under NRS 108.226.",
         "math": "none",
         "official": true,
         "question": true,
@@ -3406,8 +3438,7 @@
       },
       "verified_on": "2027-01-02",
       "documents": {
-        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1",
-        "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf": "296c24051946fdc07720ed8a9791ee472b00116c2122c30de8b77a0948fa3aac"
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1"
       }
     },
     "CBLNV-VLIEN-007": {
@@ -3566,7 +3597,23 @@
           "quote": "Within 40 days after the recording of a valid notice of completion, if the notice of completion is recorded and served in the manner required pursuant to NRS 108.228."
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "104eec29eaa9665a017d6cde91682cc9ff6161113d34a7ff37a09e75f41d77a1",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "The sub had given notice of right to lien before the notice of completion, so NRS 108.228(4)(b) required the owner to send it a copy by certified mail within 10 days, and under subsection 5 the failure makes the notice of completion ineffective as to that sub. NRS 108.226(1)(b) ties the 40 days to a notice that was both recorded and served, so 40 fails and the 90 days of paragraph (1)(a) remain. No 120-day or 180-day recording period exists in the section, and the new closing words of the explanation are still accurate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/72nd2003/Bills/SB/SB206_EN.pdf": "296c24051946fdc07720ed8a9791ee472b00116c2122c30de8b77a0948fa3aac",
+        "https://archive.leg.state.nv.us/Session/73rd2005/Bills/SB/SB343_EN.pdf": "6c29469ec8a34568bbcd2db4cab3935670c975996fcbfd4ec686438f1e4d37e1"
+      }
     },
     "CBLNV-VEST-007": {
       "author": "builder2-contractorlaw-nv",
@@ -4358,7 +4405,22 @@
           "unit": "hours",
           "target": "explanation"
         }
-      ]
+      ],
+      "review": {
+        "revision": "f8fb00b0f1d1607dd130bb855b3182fd21d5ea9a7ebf1d75a22141386fa1c23a",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "Being covered by the prevailing wage rules takes the worker out of the NRS 338.080 exemptions, and nonunion removes the bargaining agreement exception in NRS 338.020(4). NRS 338.020(3)(b) then pays overtime past 8 hours in any workday when no four-tens schedule was agreed, so Monday gives 11 - 8 = 3 hours, the other days give none, and the 30-hour week is under 40. None looks only at the week, 1 hour uses a 10-hour limit that was not agreed, and 11 hours counts the regular hours too.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB243_EN.pdf": "c0474649308401f9df3388db3120ba5a95961c04f61a5faef9460e5558ff78d9"
+      }
     },
     "CBLNV-VLAB-009": {
       "author": "builder2-contractorlaw-nv",
@@ -4401,7 +4463,22 @@
           "quote": "on or before the last day of the month immediately following each calendar quarter for which the employer is required to pay a contribution pursuant to NRS 612.535:"
         }
       ],
-      "calculations": []
+      "calculations": [],
+      "review": {
+        "revision": "72b21f82df605caa71b8005616ec68a2d466af06897e4aebf5b916bf76490f4b",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 363B.110(3) requires the return and the tax on or before the last day of the month immediately following each calendar quarter. The quarter of July through September is followed by October, so the date is October 31, and normally covers a weekend or holiday shift. October 15 and October 20 fall inside the right month but before its last day, and November 15 is after the deadline.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB551_EN.pdf": "fd7c7e501f1ed6bc769947b074c695294a21e6020061258e9bda0e9000667796"
+      }
     },
     "CBLNV-VTAX-006": {
       "author": "builder2-contractorlaw-nv",
@@ -4437,7 +4514,22 @@
           "format": "grouped-en",
           "target": "explanation"
         }
-      ]
+      ],
+      "review": {
+        "revision": "dca7e138cc9a4bf5af937c5d8901fc9f60914838f58e1cc63fda8fc4d8508a56",
+        "reviewer": "reader6-contractorlaw-nv",
+        "reason": "NRS 363B.110(4) still sets the credit at 50 percent of the commerce tax paid for the preceding taxable year, and $12,000 x 0.50 = $6,000. It may be used only in the 4 calendar quarters after that taxable year and not above the tax calculated for a quarter, as the explanation says. $3,000 is a 25 percent credit, $9,000 is 75 percent and $12,000 is the full tax, and the statute allows none of these.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://archive.leg.state.nv.us/Session/80th2019/Bills/SB/SB551_EN.pdf": "fd7c7e501f1ed6bc769947b074c695294a21e6020061258e9bda0e9000667796"
+      }
     },
     "CBLNV-VTAX-007": {
       "author": "builder2-contractorlaw-nv",

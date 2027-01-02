@@ -7,7 +7,7 @@
 // Sending requires the Firestore send log. A dry run can preview candidates
 // without credentials, but cannot tell which ones Bing has already received.
 //
-//   node scripts/indexnow-recent.mjs            # lastmod within 2 days
+//   node scripts/indexnow-recent.mjs            # lastmod within 30 days
 //   node scripts/indexnow-recent.mjs --days 7
 //   node scripts/indexnow-recent.mjs --dry-run
 
@@ -18,7 +18,7 @@ import { lastRunFields, mergeSent, parseDays, runRecord, RUNS_COLLECTION, SENT_C
 const SITE = process.env.SITE_URL || "https://www.tigertest.io";
 const args = process.argv.slice(2);
 const daysArg = args.indexOf("--days");
-const days = parseDays(daysArg >= 0 ? args[daysArg + 1] : process.env.INDEXNOW_DAYS ?? "2");
+const days = parseDays(daysArg >= 0 ? args[daysArg + 1] : process.env.INDEXNOW_DAYS ?? "30");
 const dryRun = args.includes("--dry-run");
 const MAX_URLS = 10_000;
 
@@ -67,7 +67,12 @@ console.log(
 for (const u of list.slice(0, 50)) console.log(`  ${u}`);
 if (list.length > 50) console.log(`  ...and ${list.length - 50} more`);
 
-if (list.length === 0 || dryRun) process.exit(0);
+if (dryRun) process.exit(0);
+if (list.length === 0) {
+  // Logged too, so the watchdog can tell a quiet deploy from a stopped sender.
+  await record([], 0, true);
+  process.exit(0);
+}
 
 const key = (await text(`${SITE}/api/indexnow/key`)).trim();
 if (!/^[0-9a-fA-F]{8,128}$/.test(key)) throw new Error("IndexNow key not served");
@@ -128,13 +133,13 @@ async function record(urls, status, ok) {
   try {
     const at = new Date().toISOString();
     const sentRef = db.collection(SENT_COLLECTION).doc(SENT_DOC);
-    if (ok) {
+    if (ok && urls.length) {
       await db.runTransaction(async (tx) => {
         const snap = await tx.get(sentRef);
         tx.set(sentRef, { urls: mergeSent(snap.get("urls") || {}, urls, at), updatedAt: at }, { merge: true });
       });
     }
-    const source = process.env.GITHUB_EVENT_NAME === "workflow_dispatch" ? "manual" : "deploy";
+    const source = process.env.INDEXNOW_SOURCE === "deploy" ? "deploy" : "manual";
     const run = runRecord({ source, urls, status, ok, at, days, sha: process.env.GITHUB_SHA || null });
     await db.collection(RUNS_COLLECTION).add(run);
     await sentRef.set(lastRunFields(source, run), { merge: true });

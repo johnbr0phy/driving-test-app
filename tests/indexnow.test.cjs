@@ -24,10 +24,34 @@ test('only URLs changed on or after the cutoff are sent, once each', () => {
 
 test('the nightly cron sends recent pages only, and a deploy workflow pings too', () => {
   const vercel = JSON.parse(fs.readFileSync('vercel.json', 'utf8'));
-  assert.ok(vercel.crons.some((c) => c.path === '/api/indexnow/ping?days=2'));
+  assert.ok(vercel.crons.some((c) => c.path === '/api/indexnow/ping?days=30'));
   const wf = fs.readFileSync('.github/workflows/indexnow.yml', 'utf8');
-  assert.match(wf, /deployment_status/);
+  assert.match(wf, /workflow_call:/);
   assert.match(wf, /scripts\/indexnow-recent\.mjs/);
+  // CLI uploads post no deployment status, so the deploy must call the sender.
+  const deploy = fs.readFileSync('.github/workflows/deploy-production.yml', 'utf8');
+  assert.match(deploy, /uses: \.\/\.github\/workflows\/indexnow\.yml/);
+  assert.equal(deploy.match(/echo "deployed=true"/g).length, 2, 'the normal and the fallback deploy both report');
+});
+
+test('a page that goes live days after its lastmod is still sent', () => {
+  const live = new Date('2026-12-21T02:00:00Z');
+  const days = Number(JSON.parse(fs.readFileSync('vercel.json', 'utf8')).crons.find((c) => c.path.startsWith('/api/indexnow/ping')).path.split('days=')[1]);
+  const page = { url: 'https://www.tigertest.io/late', lastModified: '2026-12-18' };
+  assert.deepEqual(recentUrls([page], 2, live), []);
+  assert.deepEqual(recentUrls([page], days, live), [page.url]);
+});
+
+test('the watchdog watches both senders, and a deploy with nothing to send still logs a run', async () => {
+  const { readJobHeartbeats } = require('../lib/server/ownerWatch.ts');
+  const lastRun = { nightly: { at: '2027-01-02T02:00:00Z' }, deploy: { at: '2027-01-01T12:00:00Z' } };
+  const jobs = await readJobHeartbeats({
+    doc: (p) => ({ get: async () => ({ data: () => (p === 'indexNow/sent' ? { lastRun } : undefined) }) }),
+    collection: () => ({ orderBy: () => ({ limit: () => ({ get: async () => ({ docs: [] }) }) }) }),
+  });
+  assert.equal(jobs.find((j) => j.id === 'indexnow-nightly').lastAt, lastRun.nightly.at);
+  assert.equal(jobs.find((j) => j.id === 'indexnow-deploy').lastAt, lastRun.deploy.at);
+  assert.match(fs.readFileSync('scripts/indexnow-recent.mjs', 'utf8'), /await record\(\[\], 0, true\)/);
 });
 
 // The record the /admin New tests tab reads (lib/indexNowSent.mjs), written by

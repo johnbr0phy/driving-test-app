@@ -2,6 +2,9 @@
 // reads Bing) re-crawls what it is told about, so the deploy hook and the
 // nightly cron send only pages whose lastmod is recent; a full resubmit of
 // every URL every night reads as noise and can slow Bing down for the site.
+// The window is 30 days: lastmod is the commit date, and a page can go live
+// days later (a red main held releases in Dec 2026, and a 2-day window then
+// skipped new landings for good). The send log stops repeats.
 
 export type DatedUrl = { url: string; lastModified: string };
 

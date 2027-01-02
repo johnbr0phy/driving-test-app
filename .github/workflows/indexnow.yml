@@ -1,17 +1,29 @@
 name: IndexNow after deploy
 
 # Tells Bing (and so ChatGPT search) about recently changed pages as soon as
-# a production deploy is live, instead of waiting for the nightly cron. Vercel
-# posts a deployment status to GitHub when a deploy finishes. The sitemap and key are public.
+# a production deploy is live, instead of waiting for the nightly cron.
+# deploy-production.yml calls this after it uploads a build. Those uploads post
+# no deployment status to GitHub (this sender was silent from Dec 5 2026 to
+# Jan 2 2027 because of that); the deployment_status trigger stays only for a
+# rollback to Vercel's own Git builds. The sitemap and key are public.
 # FIREBASE_SERVICE_ACCOUNT_KEY is required to check the send log before
 # submission and record the result for the admin New tests tab.
 on:
+  workflow_call:
+    inputs:
+      source:
+        description: "Name of the sender in the run log"
+        type: string
+        default: "deploy"
+      days:
+        type: string
+        default: "30"
   deployment_status:
   workflow_dispatch:
     inputs:
       days:
         description: "Send pages whose sitemap lastmod is within this many days"
-        default: "2"
+        default: "30"
 
 permissions:
   contents: read
@@ -23,7 +35,7 @@ concurrency:
 jobs:
   ping:
     if: >-
-      github.event_name == 'workflow_dispatch' ||
+      github.event_name != 'deployment_status' ||
       (github.event.deployment_status.state == 'success' &&
        github.event.deployment.environment == 'Production')
     runs-on: ubuntu-latest
@@ -41,7 +53,7 @@ jobs:
           node-version: 22
 
       # Give the production alias and edge cache a moment to serve the new build.
-      - if: github.event_name == 'deployment_status'
+      - if: inputs.source == 'deploy' || github.event_name == 'deployment_status'
         run: sleep 45
 
       # Read and update the send log. Pinned to the app version.
@@ -50,7 +62,9 @@ jobs:
 
       - name: Send recent pages to IndexNow
         env:
-          INDEXNOW_DAYS: ${{ github.event.inputs.days || '2' }}
+          INDEXNOW_DAYS: ${{ inputs.days || '30' }}
+          # A called workflow sees its caller's event name, so name the sender.
+          INDEXNOW_SOURCE: ${{ inputs.source || (github.event_name == 'deployment_status' && 'deploy') || 'manual' }}
           FIREBASE_SERVICE_ACCOUNT_KEY: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KEY }}
           FIREBASE_ADMIN_DIR: ${{ runner.temp }}/fa
         run: node scripts/indexnow-recent.mjs

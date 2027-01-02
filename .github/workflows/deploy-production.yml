@@ -45,6 +45,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 75
+    outputs:
+      deployed: ${{ steps.upload.outputs.deployed || steps.fallback.outputs.deployed }}
     # One production build at a time; a newer request waits, then builds the
     # newest `production` (an older waiting one is replaced, which is fine).
     concurrency:
@@ -166,6 +168,7 @@ jobs:
           exit "$STATUS"
 
       - name: Deploy the prebuilt output to production
+        id: upload
         if: steps.decide.outputs.build == 'true' && env.BUILD_ONLY != 'true'
         run: |
           set -euo pipefail
@@ -174,6 +177,7 @@ jobs:
             --meta githubCommitSha=${{ steps.decide.outputs.sha }} \
             --meta githubCommitRef=production \
             --meta deployedBy=github-actions)
+          echo "deployed=true" >> "$GITHUB_OUTPUT"
           echo "Deployed ${{ steps.decide.outputs.sha }} to production: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
 
       # If the runner cannot build (out of memory, say), do not leave production
@@ -181,6 +185,7 @@ jobs:
       # build machine. That costs what every build used to cost, so the run
       # still fails, to be looked at. Not for build_only runs.
       - name: Fallback, build on Vercel
+        id: fallback
         if: failure() && steps.build.outcome == 'failure' && env.BUILD_ONLY != 'true'
         run: |
           set -euo pipefail
@@ -190,5 +195,14 @@ jobs:
             --meta githubCommitSha=${{ steps.decide.outputs.sha }} \
             --meta githubCommitRef=production \
             --meta deployedBy=github-actions-fallback)
+          echo "deployed=true" >> "$GITHUB_OUTPUT"
           echo "Runner build failed; Vercel built and deployed ${{ steps.decide.outputs.sha }} instead: $URL" | tee -a "$GITHUB_STEP_SUMMARY"
           exit 1
+
+  # Tell Bing about the changed pages. Called here because a CLI upload posts no
+  # deployment status to GitHub. !cancelled(): the fallback deploys, then fails.
+  indexnow:
+    needs: deploy
+    if: ${{ !cancelled() && needs.deploy.outputs.deployed == 'true' }}
+    uses: ./.github/workflows/indexnow.yml
+    secrets: inherit

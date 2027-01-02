@@ -3,6 +3,7 @@ import type { DigestPr, HandledWeek, JobHeartbeat, JobProblem, WatchdogState } f
 import FRESHNESS from "@/lib/examFreshness.json";
 import REVIEWS from "@/lib/examReviews.json";
 import type { GscTotals } from "@/lib/server/weeklyMoney";
+import { SENT_COLLECTION, SENT_DOC } from "@/lib/indexNowSent.mjs";
 import { isHeldForOwner } from "@/lib/reportOutcome";
 
 // Firestore and GitHub reads for the watchdog and the weekly owner digest
@@ -18,7 +19,7 @@ const iso = (v: unknown): string | null => (typeof v === "string" && v ? v : nul
  * for a broken job.
  */
 export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> {
-  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello, paymentWatch] = await Promise.all([
+  const [stats, flags, source, brief, audit, aiAnswers, gsc, tiger, gifts, teacherHello, paymentWatch, indexNow] = await Promise.all([
     db.doc("globalStats/studyTimes").get(),
     db.doc("globalStats/questionFlags").get(),
     db.collection("sourceWatch").orderBy("checkedAt", "desc").limit(1).get(),
@@ -30,8 +31,24 @@ export async function readJobHeartbeats(db: Firestore): Promise<JobHeartbeat[]> 
     db.doc("globalStats/giftDelivery").get(),
     db.doc("globalStats/teacherHello").get(),
     db.doc("globalStats/paymentWatch").get(),
+    db.doc(`${SENT_COLLECTION}/${SENT_DOC}`).get(),
   ]);
   const jobs: JobHeartbeat[] = [
+    {
+      id: "indexnow-nightly",
+      title: "Nightly send of changed pages to Bing",
+      lastAt: iso(indexNow.data()?.lastRun?.nightly?.at),
+      maxAgeHours: 36,
+      hint: "Check /api/indexnow/ping in the Vercel logs.",
+    },
+    {
+      id: "indexnow-deploy",
+      title: "Send of changed pages to Bing after each deploy",
+      lastAt: iso(indexNow.data()?.lastRun?.deploy?.at),
+      // Runs only when production deploys; a week allows a quiet stretch.
+      maxAgeHours: 7 * 24,
+      hint: "Check the indexnow job of the Release to production workflow in GitHub Actions.",
+    },
     {
       id: "payment-watch",
       title: "Hourly payment watch (emails you if Premium payments stop or fail to unlock)",

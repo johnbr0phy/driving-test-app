@@ -11,7 +11,8 @@ How a merge to main reaches www.tigertest.io, and how to undo the Dec 2026 move 
    - checks out `production`;
    - asks the Vercel API for the commit of the newest ready production deploy (`meta.deployedSha`, which this workflow sets, or `meta.githubCommitSha` on older Git deploys) and skips when `scripts/site-files-changed.sh` lists nothing between the two (docs, tests, tools, bots, `.github`, mobile and `*.md` don't count). The same script backs `scripts/vercel-ignore-build.sh`;
    - makes room on the runner (16 GB swap file, removes unused SDKs), runs `vercel pull --environment=production`, then `vercel build --prod` with `NODE_OPTIONS=--max-old-space-size=12288`, logging build minutes and peak memory (RAM plus swap) in the run summary;
-   - uploads with `vercel deploy --prebuilt --prod --archive=tgz`.
+   - uploads with `vercel deploy --prebuilt --prod --archive=tgz`;
+   - after an upload (the fallback's too), calls `.github/workflows/indexnow.yml` to send changed pages to Bing.
 
    "Run workflow" inputs: **force** builds even when nothing changed (for example after a failed deploy, or to pick up a changed Vercel env var); **build_only** builds without deploying, to measure a build.
 

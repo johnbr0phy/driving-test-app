@@ -27,7 +27,6 @@ export const publishedBatches = spanishReleaseDates.length || (spanishRelease.pa
  * each entry.
  */
 export const HELD_FROM_INDEX: readonly string[] = [
-  "/ar/alberta-class-7-practice-test",
   "/ar/vic-learner-permit-practice-test",
   "/ar/nz-learner-licence-practice-test",
   "/ar/az-900",
@@ -94,7 +93,6 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/jp/dp-700",
   "/jp/sc-300",
   "/de/cia-teil-1-uebungstest",
-  "/de/alberta-klasse-7-uebungstest",
   "/de/manitoba-klasse-5-uebungstest",
   "/de/pl-300-uebungstest",
   "/de/daenemark-lkw-theoriepruefung",
@@ -113,7 +111,6 @@ export const HELD_FROM_INDEX: readonly string[] = [
   "/fr/examen-blanc/snowpro-core",
   "/fr/examen-blanc/sc-900",
   "/fr/examen-blanc/ai-901",
-  "/fr/examen-classe-5-manitoba",
   "/fr/examen-blanc/az-104",
   "/fr/examen-blanc/pmi-acp",
   "/de/dp-700-uebungstest",

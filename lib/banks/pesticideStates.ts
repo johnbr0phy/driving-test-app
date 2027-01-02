@@ -6,3 +6,4 @@ import "./states/pesticide-nc";
 import "./states/pesticide-va";
 import "./states/pesticide-ga";
 import "./states/pesticide-pa";
+import "./states/pesticide-ca";

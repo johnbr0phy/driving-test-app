@@ -185,6 +185,14 @@ export const zh: TranslationKeys = {
 
   // Question categories (human-friendly display names)
   categories: {
+    autrafficFitness: "Accreditation, Fitness & Breaks",
+    autrafficRisk: "Risk Management & Hierarchy of Control",
+    autrafficStation: "Station Set-Up, Signs & Cones",
+    autrafficBat: "Stop-Slow Bat & Hand Signals",
+    autrafficQueues: "Multilane Roads, Queues & Signals",
+    autrafficComms: "Radios, Incidents & Reporting",
+    autrafficDevices: "Portable Traffic Control Devices",
+    autrafficRoadUsers: "Pedestrians, Stopping Distance & Night Work",
     cansairBraking: "Braking principles",
     cansairComponents: "Air brake components",
     cansairBasic: "Basic air brake systems",

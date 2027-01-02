@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  autraffic: {
+    answer:
+      "Queensland's traffic controller course for new entrants includes written and practical assessments in class. You then complete supervised work placement and a final on-site assessment. These questions help you practise the knowledge component.",
+    rows: [
+      { label: "Course", value: "Queensland TMR Traffic Controller Training Program" },
+      { label: "In class", value: "Written and practical assessments" },
+      { label: "Work placement", value: "At least 20 supervised hours in Queensland" },
+      { label: "Final assessment", value: "On site after placement" },
+      { label: "Practice score", value: "Number correct out of 50 on each Tigertest paper" },
+    ],
+    basedOn: "Queensland TMR approved traffic controller course information and FAQ, November 2026, checked 2 January 2027",
+    source: { name: "Queensland TMR traffic controller course information and FAQ", url: "https://www.tmr.qld.gov.au/_/media/busind/businesswithus/traffic-management/traffic-management-training/approved-traffic-controller-course-info-and-faq.pdf?extension=pdf&hash=9DBB8258F0B92B1EB4ABAFA9CADB958B&rev=2ef3f1732b8c4d51b71aa5fd050ec9aa&sc_lang=en&size=282133" },
+  },
   cansair: {
     answer:
       "The Nova Scotia air brake endorsement knowledge test has 20 multiple-choice questions. You have 30 minutes to answer at least 16 correctly.",

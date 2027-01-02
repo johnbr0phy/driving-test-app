@@ -6,14 +6,14 @@
   "landingPath": "/traffic-controller-practice-test",
   "bankFile": "data/au-traffic-controller-questions.json",
   "sourcesDir": "tools/next100/autraffic",
-  "name": "Australia Traffic Controller Practice Test",
-  "shortName": "Traffic Controller (AU)",
-  "examLabel": "traffic controller course assessment",
-  "fullName": "Australian traffic controller course (RIIWHS205E Control traffic with stop-slow bat), with Queensland TMR rules",
+  "name": "Queensland Traffic Controller Practice Test",
+  "shortName": "Traffic Controller (QLD)",
+  "examLabel": "Queensland traffic controller written assessment",
+  "fullName": "Queensland Traffic Controller Training Program for new entrants",
   "questionIdPrefix": "AUTC-",
   "icon": "hardhat",
-  "passPct": 80,
-  "blueprintComment": "Unit RIIWHS205E Control traffic with stop-slow bat, Release 2 (training.gov.au, read 2026-12-12), with the Queensland TMR approved course units RIIWHS201E and RIICOM201E. Competency based: RTOs set their own knowledge test, so there are no official weights, question count or pass mark. State figures follow one jurisdiction, Queensland: the TMR Traffic Controller Accreditation Scheme Approved Procedure (January 2022) and QGTTM Part 7 (November 2025), because the national AGTTM Part 7 text could not be read. The split is Tigertest's, by element and knowledge evidence: accreditation, fitness and breaks 8, risk management 6, station set-up 7, stop-slow bat 5, multilane roads, queues and signals 7, radios and incidents 7, portable traffic control devices 4, pedestrians, stopping distance and night work 6 (50). The 80% line is Tigertest's readiness target.",
+  "passPct": null,
+  "blueprintComment": "Queensland TMR new entrant course FAQ, November 2026, sections 2 and 5. Practice for the classroom written component only. TMR gives no marks or topic split in the FAQ. The four 50-question sets use an internal allocation of 8, 6, 7, 5, 7, 7, 4 and 6 across the eight topics. Scores show correct answers only.",
   "categories": [
     {
       "key": "autrafficFitness",
@@ -96,95 +96,91 @@
   ],
   "copy": {
     "guestPrompt": "to save your traffic controller progress and track every question you miss",
-    "trainingSub": "Four sets that follow the stop-slow bat unit, from fitness for duty and risk control to station set-up, the bat, queues, radios, portable devices and night work. Missed questions come back until you master them.",
-    "testsHeading": "Practice tests · 50 questions across the traffic control topics, 80% readiness line",
+    "trainingSub": "Practise the Queensland rules for setting up a station, directing traffic and handling incidents.",
+    "testsHeading": "Practice tests · 50 questions each",
     "heroSubs": [
-      "Four training sets, four practice tests. Start with Working Safely & Managing Risk.",
-      "Master each topic, then test yourself.",
-      "Keep going. Every topic you master shows up on the tests.",
-      "Review your mistakes, then retake any test under 80%.",
-      "All done. You are ready for your traffic controller course."
+      "Start with Working Safely & Managing Risk.",
+      "Practise one topic at a time.",
+      "Review the decisions you missed before your next test.",
+      "Compare your scores across the eight topics.",
+      "Review missed questions from your four practice tests."
     ],
-    "sourceLine": "Based on unit RIIWHS205E on training.gov.au, the Queensland TMR traffic controller procedure and QGTTM Part 7, and the Queensland risk management code. Original questions; state figures are Queensland's."
+    "sourceLine": "Based on the Queensland TMR approved procedure, the Queensland Guide to Temporary Traffic Management and Queensland work health and safety guidance."
   },
   "region": "AU",
   "nonDriving": true,
   "theme": {
-    "hue": 35,
-    "saturation": 85,
-    "lightness": 12,
-    "comment": "Australia traffic controller theme: deep stop-slow bat orange"
+    "hue": 9,
+    "saturation": 0,
+    "lightness": 17,
+    "comment": "Queensland traffic controller, asphalt grey"
   },
   "mascot": "auwhite",
   "catalog": {
-    "blurb": "Practice for an Australian traffic controller course: the stop-slow bat and hand signals, station set-up and escape routes, queues and multilane roads, two-way radios and incidents, portable traffic control devices, pedestrians, stopping distances and night work, with Queensland TMR rules named wherever a figure is state based and an explanation on every question.",
-    "org": "Unit RIIWHS205E · Queensland TMR Traffic Controller Accreditation Scheme",
+    "blurb": "Practise decisions for Queensland's traffic controller course, from signs and bat signals to queues and incidents.",
+    "org": "Queensland Department of Transport and Main Roads",
     "group": "Australia work certificates",
-    "aliases": "traffic controller traffic control course stop slow bat stop-slow bat traffic control ticket traffic controller card riiwhs205e riiwhs205d traffic controller 1 tc1 lollipop person roadworks stop slow traffic controller qld traffic controller queensland tmr traffic controller accreditation qgttm",
+    "aliases": "Queensland traffic controller training program TMR QLD",
     "searchCases": [
       [
-        "traffic controller",
+        "Queensland Traffic Controller",
         "AU"
       ],
       [
-        "stop slow bat",
-        "AU"
-      ],
-      [
-        "riiwhs205e",
+        "Queensland TMR Traffic Controller",
         "AU"
       ]
     ]
   },
-  "teacherLed": "a traffic controller course",
+  "teacherLed": "Queensland traffic controller training",
   "facts": {
-    "answer": "Traffic controllers in Australia are trained in the nationally recognised unit RIIWHS205E Control traffic with stop-slow bat, delivered by a registered training organisation. Assessment is competency based: the trainer checks knowledge and practical skill in a live road setting, so there is no national question count or pass mark. Licensing and accreditation rules are set by each state and territory.",
+    "answer": "Queensland's traffic controller course for new entrants includes written and practical assessments in class. You then complete supervised work placement and a final on-site assessment. These questions help you practise the knowledge component.",
     "rows": [
       {
-        "label": "Core unit",
-        "value": "RIIWHS205E Control traffic with stop-slow bat"
+        "label": "Course",
+        "value": "Queensland TMR Traffic Controller Training Program"
       },
       {
-        "label": "Assessment",
-        "value": "Competency based, by the RTO, including work in a live road setting under supervision"
+        "label": "In class",
+        "value": "Written and practical assessments"
       },
       {
-        "label": "Pass mark",
-        "value": "None published nationally; the 80% line here is Tigertest's target"
+        "label": "Work placement",
+        "value": "At least 20 supervised hours in Queensland"
       },
       {
-        "label": "Queensland course",
-        "value": "Class part with written and practical assessment, then at least 20 hours of supervised placement"
+        "label": "Final assessment",
+        "value": "On site after placement"
       },
       {
-        "label": "Licensing",
-        "value": "Varies by state and territory"
+        "label": "Practice score",
+        "value": "Number correct out of 50 on each Tigertest paper"
       }
     ],
-    "basedOn": "training.gov.au unit record for RIIWHS205E and the Queensland TMR approved traffic controller course information, checked December 2026",
+    "basedOn": "Queensland TMR approved traffic controller course information and FAQ, November 2026, checked 2 January 2027",
     "source": {
-      "name": "training.gov.au: RIIWHS205E Control traffic with stop-slow bat",
-      "url": "https://training.gov.au/TrainingComponentFiles/RII/RIIWHS205E_R2.pdf"
+      "name": "Queensland TMR traffic controller course information and FAQ",
+      "url": "https://www.tmr.qld.gov.au/_/media/busind/businesswithus/traffic-management/traffic-management-training/approved-traffic-controller-course-info-and-faq.pdf?extension=pdf&hash=9DBB8258F0B92B1EB4ABAFA9CADB958B&rev=2ef3f1732b8c4d51b71aa5fd050ec9aa&sc_lang=en&size=282133"
     }
   },
   "landing": {
-    "title": "Free Traffic Controller Practice Test 2026 - Australia Stop-Slow Bat Course Prep",
-    "metaDescription": "Australian traffic controller practice: 200 original questions on the stop-slow bat, station set-up, queues, radios, incidents and night work. Start free.",
-    "description": "Practice for an Australian traffic controller course: 200 original questions built on unit RIIWHS205E Control traffic with stop-slow bat, covering accreditation and fitness for duty, risk control, station set-up, the bat and hand signals, multilane roads and queues, radios and incidents, portable traffic control devices, pedestrians, stopping distances and night work. Where a rule or figure is set by a state, the questions use Queensland's TMR rules and say so. Four 50-question tests with an 80% readiness line and an explanation on every question.",
-    "keywords": "traffic controller practice test, traffic control course questions, stop slow bat test, RIIWHS205E questions, traffic controller Queensland, TMR traffic controller accreditation, traffic controller 2026",
+    "title": "Free Queensland Traffic Controller Practice Test 2027 - TMR Course Knowledge",
+    "metaDescription": "Practise for Queensland's traffic controller written assessment with 200 questions on bat signals, worksite signs, queues and incidents. Free to start.",
+    "description": "Work through 200 original questions on Queensland traffic control. Review each decision, then practise the topics you missed.",
+    "keywords": "Queensland traffic controller practice test, TMR traffic controller training, Queensland traffic controller written assessment",
     "currency": "AUD",
-    "subtitle": "200 traffic control questions on the stop-slow bat course. Free to start, no account needed.",
+    "subtitle": "Practise Queensland traffic control with 200 questions and explanations. Free to start, no account needed.",
     "featureList": [
-      "200 traffic controller practice questions",
-      "4 practice tests of 50 questions with an 80% readiness line",
-      "Every element of the stop-slow bat unit covered",
-      "4 training sets by topic",
-      "Instant feedback with explanations"
+      "200 original questions",
+      "Four tests of 50 questions",
+      "Eight Queensland traffic control topics",
+      "Four training sets",
+      "Explanations for each answer"
     ],
-    "howTrain": "Four training sets by topic, from Working Safely & Managing Risk to Devices, Road Users & Night Work. Master a topic, then take a test. Questions you miss come back until you have mastered them.",
-    "howTest": "Four 50-question tests that cover all eight topics, with an 80% readiness line and an explanation of the right answer on every question.",
-    "blueprintHeading": "Built on the Stop-Slow Bat Unit of Competency",
-    "blueprintIntro": "Traffic control courses are assessed on units of competency, not a national exam, and no official weighting exists. The practice tests here follow the elements and knowledge evidence of RIIWHS205E. Where a rule is set by a state, the questions use Queensland's TMR traffic controller procedure and name it. The split is Tigertest's own.",
+    "howTrain": "Choose a training set. Practise bat signals, warning signs or another topic and review your mistakes.",
+    "howTest": "Each test mixes 50 questions from eight topics. Check your score and read the explanation for each answer.",
+    "blueprintHeading": "What the Queensland Practice Tests Cover",
+    "blueprintIntro": "These questions follow the controller's tasks in Queensland TMR guidance. The counts below show how Tigertest divides each practice test.",
     "contentAreas": [
       {
         "name": "Accreditation, fitness for duty and breaks",
@@ -219,51 +215,51 @@
         "weight": "6 of 50 here"
       }
     ],
-    "studyHeading": "How to Prepare for Your Traffic Controller Course",
+    "studyHeading": "How to Prepare for the Written Assessment",
     "studyTips": [
       {
-        "title": "Learn the bat sequences in order",
-        "body": "Most station questions test the order of steps: when to turn the bat, what you confirm with the other controller before you release traffic, and where you stand while you hold a queue. Say each sequence out loud until it is automatic."
+        "title": "Walk through a stop",
+        "body": "Picture where you stand, which way the bat faces and what your free hand does as traffic stops."
       },
       {
-        "title": "Know your escape route",
-        "body": "Every station needs an escape route to a closed or non-trafficked area. Learn what you check before you set up, and what you do first when a driver ignores your directions."
+        "title": "Check a station",
+        "body": "Sketch the queue and your escape route. Mark where advance warnings go under the traffic guidance scheme."
       },
       {
-        "title": "Learn the hierarchy of control",
-        "body": "Elimination, substitution, isolation, engineering, administrative controls, then PPE. Know which level signs, training and PPE sit at, and when a control must be reviewed."
+        "title": "Compare controls",
+        "body": "Identify the hazard in a worksite example. Decide which measures change the hazard and which rely on worker behaviour."
       },
       {
-        "title": "Fix your misses, then retest",
-        "body": "Tigertest tracks your accuracy by topic. Aim for 80% or better on all four practice tests before your course. After each test, drill the questions you missed and retrain your weakest topic."
+        "title": "Review one decision at a time",
+        "body": "For each mistake, find the condition that changes the answer. Try a different practice test to check the same skill."
       }
     ],
-    "faqHeading": "Traffic Controller Course Frequently Asked Questions",
+    "faqHeading": "Queensland Traffic Controller Training Questions",
     "faqs": [
       {
-        "q": "Which unit is a traffic controller course built on?",
-        "a": "The core unit is RIIWHS205E Control traffic with stop-slow bat. It covers preparing to control traffic, directing traffic with the bat and hand signals, using radios or telephones, and housekeeping at the end of the shift. Many courses add units on working safely and communicating in the workplace."
+        "q": "Who is this practice for?",
+        "a": "New entrants preparing for the written part of Queensland's approved traffic controller course. The questions use Queensland rules."
       },
       {
-        "q": "Is there a written test on a traffic controller course?",
-        "a": "Yes, but it is set by the training provider. The unit is competency based: the RTO checks your knowledge and assesses you controlling traffic in a live road setting under supervision. There is no national question count or pass mark, so the 80% line on the practice tests here is Tigertest's own target."
+        "q": "Does the course include practical work?",
+        "a": "Yes. The course includes practical assessment in class, supervised placement and an on-site assessment."
       },
       {
-        "q": "Why do some questions name Queensland?",
-        "a": "Rules such as break times, eyesight standards and station distances are set by each state's road authority, not by the national unit. So that every answer is checkable, the questions use one state, Queensland, and name its TMR rules in the question. If you will work in another state, check that state's rules with your trainer."
+        "q": "How long is the placement?",
+        "a": "The new entrant program requires at least 20 hours of supervised placement in Queensland. Complete the program, including the final on-site assessment, within three months of the classroom training."
       },
       {
-        "q": "Do I need a card or accreditation to work as a traffic controller?",
-        "a": "Rules vary by state and territory. In Queensland, for example, anyone authorised to control traffic must be accredited by the Department of Transport and Main Roads after an approved course. Check the rules with the regulator where you will work."
+        "q": "How is each practice test scored?",
+        "a": "Your score shows how many of the 50 questions you answered correctly. TMR's November 2026 course FAQ gives no numeric pass mark for the written assessment."
       },
       {
-        "q": "Are these the real course questions?",
-        "a": "No. Every question here is written by Tigertest from the unit of competency on training.gov.au, Queensland TMR traffic controller documents and the Queensland risk management code, so it covers the same ground without copying any RTO assessment. Tigertest is not affiliated with any RTO or regulator, and this practice does not replace the course or earn a card. Follow the traffic guidance scheme and the rules of your state on the job."
+        "q": "Are these official questions?",
+        "a": "Tigertest writes its own questions from published sources. It is independent of TMR and training providers. Completing these tests confers no accreditation."
       }
     ],
-    "ctaHeading": "Ready for Your Traffic Controller Course?",
-    "ctaText": "Start for free. No account required. 200 questions across every traffic control topic.",
-    "teachClass": "a traffic controller course",
-    "teachWhat": "traffic control skills"
+    "ctaHeading": "Practise Queensland Traffic Control",
+    "ctaText": "Start with a training set or take a 50-question practice test.",
+    "teachClass": "Queensland traffic controller training",
+    "teachWhat": "Queensland traffic control skills"
   }
 }

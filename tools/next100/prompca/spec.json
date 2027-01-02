@@ -1,0 +1,261 @@
+{
+  "id": "prompca",
+  "stateCode": "PROMPCA",
+  "idBase": 9713700,
+  "slug": "/prometheus-pca",
+  "landingPath": "/prometheus-certified-associate-practice-test",
+  "bankFile": "data/prompca-questions.json",
+  "sourcesDir": "tools/next100/prompca",
+  "name": "Prometheus Certified Associate Practice Test",
+  "shortName": "Prometheus PCA",
+  "examLabel": "Prometheus Certified Associate exam",
+  "fullName": "Prometheus Certified Associate (PCA) exam",
+  "questionIdPrefix": "PROMPCA-",
+  "icon": "cloud",
+  "passPct": 75,
+  "testCount": 4,
+  "questionsPerTest": 60,
+  "blueprintComment": "CNCF PCA curriculum and Linux Foundation exam instructions checked 2027-01-01. The five domains carry 18%, 20%, 28%, 16% and 18%. Rounding by largest remainder gives 11, 12, 17, 9 and 11 practice questions. The two PromQL sets contribute 8 and 9 of those 17.",
+  "categories": [
+    {
+      "key": "prompcaSignals",
+      "label": "Observability concepts",
+      "perTest": 11,
+      "segment": "OBS"
+    },
+    {
+      "key": "prompcaFundamentals",
+      "label": "Prometheus fundamentals",
+      "perTest": 12,
+      "segment": "FUN"
+    },
+    {
+      "key": "prompcaSelectors",
+      "label": "PromQL selectors and rates",
+      "perTest": 8,
+      "segment": "SEL"
+    },
+    {
+      "key": "prompcaOperators",
+      "label": "PromQL operators and aggregation",
+      "perTest": 9,
+      "segment": "AGG"
+    },
+    {
+      "key": "prompcaInstrumentation",
+      "label": "Instrumentation and exporters",
+      "perTest": 9,
+      "segment": "INS"
+    },
+    {
+      "key": "prompcaAlerting",
+      "label": "Alerting and dashboards",
+      "perTest": 11,
+      "segment": "ALT"
+    }
+  ],
+  "trainingSets": [
+    {
+      "name": "Observability concepts",
+      "categories": [
+        "prompcaSignals"
+      ]
+    },
+    {
+      "name": "Prometheus fundamentals",
+      "categories": [
+        "prompcaFundamentals"
+      ]
+    },
+    {
+      "name": "PromQL selectors and rates",
+      "categories": [
+        "prompcaSelectors"
+      ]
+    },
+    {
+      "name": "PromQL operators and aggregation",
+      "categories": [
+        "prompcaOperators"
+      ]
+    },
+    {
+      "name": "Instrumentation and exporters",
+      "categories": [
+        "prompcaInstrumentation"
+      ]
+    },
+    {
+      "name": "Alerting and dashboards",
+      "categories": [
+        "prompcaAlerting"
+      ]
+    }
+  ],
+  "copy": {
+    "guestPrompt": "to save your Prometheus PCA progress and revisit the queries you missed",
+    "trainingSub": "Work through six sets on monitoring, Prometheus and PromQL. Questions you miss come back for another try.",
+    "testsHeading": "Prometheus PCA practice tests · 60 questions each · 75% to pass",
+    "heroSubs": [
+      "Start with Observability concepts, then follow a metric from collection to alerting.",
+      "Check which labels identify each series before you read the query.",
+      "Try a PromQL set. Predict the output before looking at the choices.",
+      "Take a mixed test and review the explanations for any missed questions.",
+      "You finished all six sets and four tests. Revisit the queries that took you longest."
+    ],
+    "sourceLine": "Independent practice based on the CNCF Prometheus Certified Associate curriculum and the Prometheus documentation."
+  },
+  "region": "GLOBAL",
+  "nonDriving": true,
+  "theme": {
+    "hue": 339,
+    "saturation": 75,
+    "lightness": 6,
+    "comment": "Deep berry for Prometheus PCA"
+  },
+  "mascot": "aws",
+  "catalog": {
+    "blurb": "Follow a scrape, read a PromQL expression and decide when an alert should fire. Four 60-question tests cover all five Prometheus Certified Associate domains.",
+    "org": "Cloud Native Computing Foundation and The Linux Foundation",
+    "group": "IT certifications",
+    "aliases": "prometheus certified associate prometheus pca cncf pca promql alertmanager prometheus metrics monitoring observability linux foundation",
+    "searchCases": [
+      [
+        "Prometheus Certified Associate",
+        "US"
+      ],
+      [
+        "Prometheus PCA",
+        "GB"
+      ],
+      [
+        "CNCF PCA",
+        "US"
+      ]
+    ],
+    "related": [
+      "kcna",
+      "kcsa",
+      "linuxplus"
+    ]
+  },
+  "shareCard": {
+    "title": "Prometheus PCA",
+    "description": "Practice PromQL, instrumentation and alerting with 240 original questions for the Prometheus Certified Associate exam."
+  },
+  "facts": {
+    "answer": "The Prometheus Certified Associate (PCA) exam covers how to collect, query and act on monitoring data. The Linux Foundation gives you 90 minutes for 60 multiple-choice questions. The passing score is 75%.",
+    "rows": [
+      {
+        "label": "Questions",
+        "value": "60 multiple choice"
+      },
+      {
+        "label": "Time limit",
+        "value": "90 minutes"
+      },
+      {
+        "label": "Passing score",
+        "value": "75%"
+      },
+      {
+        "label": "Delivery",
+        "value": "Online with remote proctoring"
+      }
+    ],
+    "basedOn": "the CNCF PCA curriculum and The Linux Foundation's multiple-choice exam instructions and FAQ, checked January 2027",
+    "source": {
+      "name": "The Linux Foundation, Prometheus Certified Associate",
+      "url": "https://training.linuxfoundation.org/certification/prometheus-certified-associate/"
+    }
+  },
+  "landing": {
+    "title": "Free Prometheus Certified Associate Practice Test 2027 - PCA",
+    "metaDescription": "Prepare for the Prometheus PCA with 240 original questions on PromQL, scraping, exporters and alerting. Try a 60-question practice test or study by topic.",
+    "description": "Practice for the Prometheus Certified Associate exam with 240 original questions. Work out which series a PromQL query returns, diagnose a failed scrape and follow an alert through Alertmanager. Each of the four tests has 60 questions with explanations.",
+    "keywords": "Prometheus Certified Associate practice test, PCA exam 2027, CNCF PCA questions, PromQL practice, Prometheus alerting, Alertmanager, Linux Foundation Prometheus certification",
+    "currency": "USD",
+    "subtitle": "Practice with 240 original questions across all five PCA domains. Free to start, no account needed.",
+    "featureList": [
+      "Four 60-question Prometheus PCA tests",
+      "Six training sets, including two for PromQL",
+      "Practice scoring at the 75% pass mark",
+      "Short queries and monitoring scenarios",
+      "An explanation for every answer"
+    ],
+    "howTrain": "Choose one of six sets. For a query question, try writing down the labels and values that should survive each operation. Check the explanation and try missed questions again.",
+    "howTest": "Each mixed test has 60 questions. Aim for 45 correct to reach 75%. Review where your reasoning changed, such as the point where a counter reset or a target disappeared.",
+    "blueprintHeading": "What does the Prometheus PCA cover?",
+    "blueprintIntro": "CNCF gives PromQL the largest share at 28%. Applying the published weights to 60 questions gives our practice split of 11 on observability, 12 on fundamentals, 17 on PromQL, 9 on instrumentation and exporters, and 11 on alerting and dashboards. The counts are rounded for practice.",
+    "contentAreas": [
+      {
+        "name": "Observability Concepts",
+        "weight": "18%"
+      },
+      {
+        "name": "Prometheus Fundamentals",
+        "weight": "20%"
+      },
+      {
+        "name": "PromQL",
+        "weight": "28%"
+      },
+      {
+        "name": "Instrumentation and Exporters",
+        "weight": "16%"
+      },
+      {
+        "name": "Alerting & Dashboarding",
+        "weight": "18%"
+      }
+    ],
+    "studyHeading": "Four ways to practice with Prometheus",
+    "studyTips": [
+      {
+        "title": "Trace a single scrape",
+        "body": "Pick a target and follow it from discovery to storage. Note when the job and instance labels appear, then predict the value of up if the request times out."
+      },
+      {
+        "title": "Sketch a counter reset",
+        "body": "Write down sample values on either side of a restart. Apply rate to each instance before adding the rates and explain what an early sum could hide."
+      },
+      {
+        "title": "Read the bucket labels",
+        "body": "For a classic histogram, mark the upper bound of each bucket. Check which buckets already include an observation before you add any counts."
+      },
+      {
+        "title": "Separate firing from delivery",
+        "body": "Draw a timeline for a rule with a for duration. Mark the first firing evaluation, then add the initial Alertmanager wait to estimate when a new group might send a page."
+      }
+    ],
+    "faqHeading": "Prometheus Certified Associate practice questions",
+    "faqs": [
+      {
+        "q": "How long is the PCA exam?",
+        "a": "The Linux Foundation allows 90 minutes for 60 multiple-choice questions in an online, remotely proctored exam. That gives you about 90 seconds per question on average."
+      },
+      {
+        "q": "What score do I need to pass?",
+        "a": "The Linux Foundation publishes a 75% passing score. On each Tigertest practice test, 45 correct answers out of 60 reach that target."
+      },
+      {
+        "q": "Do I need a Kubernetes certification first?",
+        "a": "The Linux Foundation lists no prerequisites for the PCA. You can start by learning how Prometheus collects a metric and what its labels represent."
+      },
+      {
+        "q": "Why are there two PromQL sets?",
+        "a": "One covers selectors, timestamps and rates. The other covers aggregation, operators and histograms. Together they account for 17 questions on each practice test."
+      },
+      {
+        "q": "Do I need to run a Prometheus server to practice?",
+        "a": "You can answer the questions here without installing anything. If you have a server available, use its expression browser to check a query against your own data."
+      },
+      {
+        "q": "Are these official PCA exam questions?",
+        "a": "Tigertest writes independent practice questions from the public CNCF curriculum and project documentation. CNCF and The Linux Foundation do not supply or endorse these questions."
+      }
+    ],
+    "ctaHeading": "Try a Prometheus PCA practice set",
+    "ctaText": "Start with monitoring signals or go straight to a 60-question practice test."
+  }
+}

@@ -2500,6 +2500,46 @@
       "what": "The new North Carolina title agent outline applies; foundation surveys drop out.",
       "action": "Confirm the outline number and update the source line.",
       "source": "https://www.pearsonvue.com/content/dam/VUE/vue/en/documents/publications/123415.pdf"
+    },
+    {
+      "exam": "prompca",
+      "date": "2027-07-31",
+      "kind": "review",
+      "what": "Prometheus 3.13 LTS reaches the end of support. The PCA curriculum does not prescribe a server version.",
+      "action": "Check the successor LTS, release notes and current PCA outline for changed behavior or newly required versions.",
+      "source": "https://prometheus.io/docs/introduction/release-cycle/"
+    },
+    {
+      "exam": "ab900",
+      "date": "2027-01-25",
+      "kind": "review",
+      "what": "Microsoft retires legacy Power Platform scheduled prompts in favor of scheduled tasks.",
+      "action": "Check Task Hub controls and scheduling guidance. The practice uses the current task model.",
+      "source": "https://learn.microsoft.com/en-us/copilot/manage/scheduled-prompts"
+    },
+    {
+      "exam": "ab900",
+      "date": "2027-02-01",
+      "kind": "review",
+      "what": "The first phase of Microsoft-provided SMS and voice retirement begins for Entra sign-in.",
+      "action": "Review sign-in and authentication guidance. No answer relies on Microsoft-provided phone methods.",
+      "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience"
+    },
+    {
+      "exam": "ab900",
+      "date": "2027-04-01",
+      "kind": "review",
+      "what": "SharePoint agents in the old .agent file format stop responding after March 2027.",
+      "action": "Recheck SharePoint agent permissions and usage billing following the transition. The bank omits file upgrade steps.",
+      "source": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents"
+    },
+    {
+      "exam": "ab900",
+      "date": "2027-07-01",
+      "kind": "review",
+      "what": "Microsoft schedules the next phase of SMS and voice retirement for Global Administrators and external users.",
+      "action": "Check Entra authentication support and role-specific rollout dates. Telephony-dependent cases remain excluded.",
+      "source": "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement-experience"
     }
   ]
 }

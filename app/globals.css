@@ -13118,6 +13118,20 @@
     --brand-gradient-to: 338.5 40% 96%;
   }
 
+  /* Queensland traffic controller, asphalt grey */
+  [data-theme="autraffic"] {
+    --brand: 9 0% 17%;
+    --brand-foreground: 0 0% 100%;
+    --brand-light: 9 40% 96%;
+    --brand-hover: 9 0% 13%;
+    --brand-dark: 9 0% 11%;
+    --brand-darker: 9 0% 8%;
+    --brand-muted: 9 30% 68%;
+    --brand-border: 9 30% 80%;
+    --brand-border-light: 9 25% 90%;
+    --brand-gradient-to: 359 40% 96%;
+  }
+
   /* Dark mode. Tokens follow Tailwind's gray scale so the dark: variants
      written in components (gray-950 page, gray-900 card, gray-800 border)
      and the shadcn primitives read as one surface system. */
@@ -13164,6 +13178,18 @@
     --chart-3: 30 80% 55%;
     --chart-4: 280 65% 60%;
     --chart-5: 340 75% 55%;
+  }
+
+  .dark [data-theme="autraffic"] {
+    --brand: 9 0% 45.9%;
+    --brand-hover: 9 0% 37.9%;
+    --brand-light: 9 40% 13%;
+    --brand-gradient-to: 359 40% 11%;
+    --brand-border-light: 9 25% 24%;
+    --brand-border: 9 30% 34%;
+    --brand-muted: 9 30% 45%;
+    --brand-dark: 9 0% 65%;
+    --brand-darker: 9 0% 78%;
   }
 
   .dark [data-theme="cansair"] {

@@ -792,3 +792,4 @@ import "./aucada";
 import "./ab900";
 import "./generalappraiser";
 import "./cansair";
+import "./autraffic";

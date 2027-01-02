@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 // consent and children's pages), app/api/account/delete (what deletion
 // removes), lib/classes.ts and lib/quizzes.ts (what teachers and quiz makers
 // see), lib/funnel.ts and the other anonymous counters.
-const UPDATED = "December 21, 2026";
-const CONTACT = "john@johnbrophy.net";
+const UPDATED = "January 2, 2027";
+const CONTACT = "john@tigertest.io";
 
 const h2 = "text-2xl font-semibold mb-4 mt-2";
 const p = "text-gray-700 dark:text-gray-200 leading-relaxed";

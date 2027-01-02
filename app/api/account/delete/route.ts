@@ -101,6 +101,6 @@ export async function POST(request: NextRequest) {
     return NextResponse.json({ ok: true });
   } catch (err) {
     console.error("[account/delete]", uid, err);
-    return NextResponse.json({ error: "Could not delete the account. Email john@johnbrophy.net and we will do it by hand." }, { status: 500 });
+    return NextResponse.json({ error: "Could not delete the account. Email john@tigertest.io and we will do it by hand." }, { status: 500 });
   }
 }

@@ -11,3 +11,4 @@ import "./states/contractorlaw-ms";
 import "./states/contractorlaw-ut";
 import "./states/contractorlaw-al";
 import "./states/contractorlaw-nv";
+import "./states/contractorlaw-or";

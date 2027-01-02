@@ -47,6 +47,18 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  cansair: {
+    answer:
+      "The Nova Scotia air brake endorsement knowledge test has 20 multiple-choice questions. You have 30 minutes to answer at least 16 correctly.",
+    rows: [
+      { label: "Province", value: "Nova Scotia" },
+      { label: "Format", value: "20 multiple-choice questions" },
+      { label: "Official time limit", value: "30 minutes" },
+      { label: "Pass mark", value: "16 out of 20 (80%)" },
+    ],
+    basedOn: "Nova Scotia Registry of Motor Vehicles test instructions and Air Brake Manual, checked January 2027",
+    source: { name: "Nova Scotia air brake endorsement knowledge test", url: "https://novascotia.ca/air-brake-endorsement-knowledge-test/" },
+  },
   generalappraiser: {
     answer:
       "The Certified General Real Property Appraiser exam is the AQB national exam for the Certified General appraiser credential. It has 125 questions, 110 scored and 15 unscored, with six hours allowed. Scores are scaled from 0 to 110, and 75 passes.",

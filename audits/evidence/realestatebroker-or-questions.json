@@ -1,0 +1,3269 @@
+{
+  "bank": "data/realestatebroker-or-questions.json",
+  "sources": "tools/realestatebroker/states/realestatebroker-or/sources.md",
+  "items": {
+    "REBROR-PROP-024": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An easement created by grant is not lost just because no one uses it.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Termination of Easements",
+          "quote": "An easement obtained by grant cannot be lost by nonuse."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-011": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Ranges are counted east or west from a principal meridian.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "In land descriptions, we move “townships” (north or south) from a principal base line and “ranges” (east or west) from a principal meridian"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-020": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A contractor must file the claim no later than 75 days after ceasing work, or 75 days after the whole project is completed if that is earlier.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 87.035(1)",
+          "quote": "shall perfect the lien not later than 75 days after the person has ceased to provide labor, rent equipment or furnish materials or 75 days after completion of construction, whichever is earlier"
+        },
+        {
+          "claim": "Anyone supplying labor or material for an improvement at the owner's request has a construction lien, so a plumber on a home is covered.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 87.010(1)",
+          "quote": "Any person performing labor upon, transporting or furnishing any material to be used in, or renting equipment used in the construction of any improvement shall have a lien upon the improvement"
+        },
+        {
+          "claim": "The lien is perfected by filing the claim with the county recording officer.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 87.035(2)",
+          "quote": "A lien created under ORS 87.010 shall be perfected by filing a claim of lien with the recording officer of the county or counties"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Oregon requires actual, open, exclusive, hostile and continuous possession for 10 years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.620(1)(a)",
+          "quote": "have maintained actual, open, notorious, exclusive, hostile and continuous possession of the property for a period of 10 years"
+        },
+        {
+          "claim": "The possessor must also have honestly believed the land was hers.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.620(1)(b)",
+          "quote": "the person entering into possession had the honest belief that the person was the actual owner of the property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-053": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An acre is 43,560 square feet, so the lot has 1.5 x 43,560 = 65,340 square feet.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Land measurements",
+          "quote": "an acre is 43,560 square feet"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "1.5*43560/330",
+          "result": "198",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "1.5*43560",
+          "result": "65,340",
+          "unit": "square feet",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1.5*43560/330",
+          "result": "198",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-PROP-054": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A quarter of a quarter section is 40 acres, and half of that is 20 acres.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Section and township measurements",
+          "quote": "a quarter of a quarter-section (the smallest squares in the township plat) is 40 acres"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40/2",
+          "result": "20",
+          "unit": "acres",
+          "target": "answer"
+        },
+        {
+          "expression": "40/2",
+          "result": "20",
+          "unit": "acres",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-TITLE-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Each tenant in common may possess the whole property, whatever the size of the share.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Tenancy in common",
+          "quote": "each owner has a right to possession and none can exclude the others nor claim any specific portion for him or herself alone"
+        },
+        {
+          "claim": "None can be charged rent for using it unless all of them agree.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Tenancy in common",
+          "quote": "no tenant in common can be charged rent for the use of the land/property, unless otherwise agreed to by all the cotenants"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-TITLE-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A tenant in common needs 20 years or more of uninterrupted possession that excludes the other co-owners, and must pay all the taxes.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.615",
+          "quote": "exclusive of all other cotenants, for an uninterrupted period of 20 years or more and has paid all taxes assessed against such property while in possession"
+        },
+        {
+          "claim": "A tenant in common can gain full title against co-owners by adverse possession, unless otherwise agreed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.615",
+          "quote": "Unless otherwise agreed or provided in a granting document, a tenant in common of real property may acquire fee simple title to the real property by adverse possession as against all other cotenants"
+        },
+        {
+          "claim": "The usual adverse possession period is 10 years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.620(1)(a)",
+          "quote": "continuous possession of the property for a period of 10 years"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-056": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A county may allow the use to be restored after a fire, but the work must begin within one year of it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 215; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 215.130(6)",
+          "quote": "Restoration or replacement must be commenced within one year from the occurrence of the fire, casualty or natural disaster."
+        },
+        {
+          "claim": "A county may allow the use to be restored after a fire, but the work must begin within one year of it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 215; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 215.130(6)",
+          "quote": "Restoration or replacement of any use described in subsection (5) of this section may be permitted when the restoration or replacement is made necessary by fire, other casualty or natural disaster."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-057": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "If a required property report is not given before signing, the buyer may revoke the contract within two years from signing.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap42-sec1703.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 1703(c)",
+          "quote": "such contract or agreement may be revoked at the option of the purchaser or lessee within two years from the date of such signing"
+        },
+        {
+          "claim": "The two-year period applies when a required report was not given before signing.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap42-sec1703.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 1703(c)",
+          "quote": "a lot for which a property report is required by this chapter and the property report has not been given to the purchaser or lessee in advance of his or her signing"
+        },
+        {
+          "claim": "The seven-day right is the general one, not the one for a missing report.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap42-sec1703.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 1703(b)",
+          "quote": "until midnight of the seventh day following the signing of such contract or agreement"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-058": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The statewide minimum is 80 acres for this farmland and 160 acres for rangeland.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 215; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 215.780(1)(a)-(b)",
+          "quote": "For land zoned for exclusive farm use and not designated rangeland, at least 80 acres; (b) For land zoned for exclusive farm use and designated rangeland, at least 160 acres"
+        },
+        {
+          "claim": "A county may adopt a lower minimum in some cases.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 215; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 215.780(2)",
+          "quote": "A county may adopt a lower minimum lot or parcel size than that"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PROP-059": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Creating up to three parcels in a calendar year is a partition.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 92.010(9)",
+          "quote": "“Partitioning land” means dividing land to create not more than three parcels of land within a calendar year"
+        },
+        {
+          "claim": "Creating four or more lots is a subdivision.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 92.010(16)",
+          "quote": "“Subdivide land” means to divide land to create four or more lots within a calendar year."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-VALUE-006": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Clearing nets $500,000 - $110,000 = $390,000, less than the house is worth now.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Highest and best use",
+          "quote": "The appraiser applies four accepted tests in arriving at the highest and best use for a property. The use must be (1) Legally permissible; (2) Physically possible; (3) Economically feasible; and (4) The most productive use."
+        },
+        {
+          "claim": "Highest and best use is the most productive one, and demolition is a cost.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Cost approach, indirect expenses",
+          "quote": "Indirect expenses such as legal, title, appraisal and feasibility study fees, licenses, permits, ad valorem taxes during construction, demolition and removal costs"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000-110000",
+          "result": "390,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-VALUE-007": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Adjust first for time, then subtract where the comparable is superior: $400,000 x 105% - $12,000 = $408,000.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Elements of comparison, sequence",
+          "quote": "1. finance terms 2. time (market conditions) 3. sale conditions 4. location 5. physical characteristics"
+        },
+        {
+          "claim": "Adjust first for time, then subtract where the comparable is superior: $400,000 x 105% - $12,000 = $408,000.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Sales comparison example, note",
+          "quote": "Subtract the adjustment if the comparable is superior to the subject property."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000*105/100-12000",
+          "result": "408,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*105/100-12000",
+          "result": "408,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-VALUE-015": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Functional obsolescence is curable when the fix costs less than the market will pay for it.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Functional obsolescence",
+          "quote": "Curable functional obsolescence will provide a positive return if repaired. This occurs when it costs less to correct the deficiency than the market is willing to pay for it."
+        },
+        {
+          "claim": "A dated layout is a deficiency inside the property, so it is functional and not external.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Functional obsolescence",
+          "quote": "External obsolescence is caused by external factors or economic changes outside the boundaries of a property. External obsolescence is not curable. Functional obsolescence is caused by either a deficiency or a superadequacy."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-VALUE-020": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The monthly multiplier is $336,000 / $2,000 = 168.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Gross rent multiplier",
+          "quote": "may be derived on either a monthly or annual basis, but must be applied consistently to the gross income of the subject property."
+        },
+        {
+          "claim": "The monthly rent is $27,600 / 12 = $2,300, and $2,300 x 168 = $386,400.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Gross rent multiplier",
+          "quote": "The Gross Rent Multiplier is found by dividing the sales price of an income property by its monthly rent."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "336000/2000*27600/12",
+          "result": "386,400",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "336000/2000",
+          "result": "168",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "27600/12",
+          "result": "2,300",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2300*168",
+          "result": "386,400",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-VALUE-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A residential real estate transaction of $400,000 or less is exempt from the appraisal requirement.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)(1)",
+          "quote": "The transaction is a residential real estate transaction that has a transaction value of $400,000 or less"
+        },
+        {
+          "claim": "A residential real estate transaction of $400,000 or less is exempt from the appraisal requirement.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec34-43.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 34.43(a)",
+          "quote": "appraiser is required for all real estate-related financial transactions except those in which:"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-VALUE-052": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The cost approach adds the land value to the depreciated cost of the improvements: $360,000 x 75% + $120,000 = $390,000.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Cost approach",
+          "quote": "This approach considers the value of the land, assumed vacant, added to the depreciated cost new of the improvements."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "360000*75/100+120000",
+          "result": "390,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "360000*75/100+120000",
+          "result": "390,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-FIN-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The borrower must pay at least 3.5% of the appraised value: $320,000 x 3.5% = $11,200.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap13-subchapII-sec1709.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 1709(b)(9)(A)",
+          "quote": "an amount equal to not less than 3.5 percent of the appraised value of the property or such larger amount as the Secretary may determine"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "320000*3.5/100",
+          "result": "11,200",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "320000*3.5/100",
+          "result": "11,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-FIN-052": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The youngest borrower must be at least 62 at closing, and 62 - 60 = 2 years.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol2/pdf/CFR-2025-title24-vol2-sec206-33.pdf",
+          "edition": "Code of Federal Regulations, title 24, April 1, 2025 edition",
+          "locator": "24 CFR 206.33",
+          "quote": "The youngest borrower shall be 62 years of age or older at the time of loan closing."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "62-60",
+          "result": "2",
+          "unit": "years",
+          "target": "answer"
+        },
+        {
+          "expression": "62-60",
+          "result": "2",
+          "unit": "years",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-FIN-053": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The Loan Estimate must go out by the seventh business day before consummation.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(e)(1)(iii)(B)",
+          "quote": "the creditor shall deliver or place in the mail the disclosures required under paragraph (e)(1)(i) of this section not later than the seventh business day before consummation of the transaction. (C)"
+        },
+        {
+          "claim": "It is also due within three business days after the application.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-19.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.19(e)(1)(iii)(A)",
+          "quote": "not later than the third business day after the creditor receives the consumer’s application"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FIN-054": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A resale 90 days or less after the seller acquired the property is not eligible for an FHA-insured mortgage.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol2/pdf/CFR-2025-title24-vol2-sec203-37a.pdf",
+          "edition": "Code of Federal Regulations, title 24, April 1, 2025 edition",
+          "locator": "24 CFR 203.37a(b)(2)",
+          "quote": "If the re-sale date is 90 days or less following the date of acquisition by the seller, the property is not eligible for a mortgage to be insured by FHA."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FIN-055": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "These limits on due-on-sale clauses apply to a loan on a home the borrower occupies or will occupy.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec191-5.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 191.5(b)(1)",
+          "quote": "With respect to any loan on the security of a home occupied or to be occupied by the borrower, (1) A lender shall not (except with regard to a reverse mortgage) exercise its option pursuant to a due-on-sale clause upon:"
+        },
+        {
+          "claim": "A lease is protected only if it runs three years or less with no option to purchase.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec191-5.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 191.5(b)(1)(iv)",
+          "quote": "The granting of a leasehold interest which has a term of three years or less and which does not contain an option to purchase (that is, either a lease of more than three years or a lease with an option to purchase will allow the exercise of a due-on-sale clause)"
+        },
+        {
+          "claim": "Junior liens are protected, as are transfers to a child or divorced spouse who will live in the home.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec191-5.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 191.5(b)(1)(i)",
+          "quote": "The creation of a lien or other encumbrance subordinate to the lender’s security instrument which does not relate to a transfer of rights of occupancy in the property"
+        },
+        {
+          "claim": "Junior liens are protected, as are transfers to a child or divorced spouse who will live in the home.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec191-5.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 191.5(b)(1)(v)(B)",
+          "quote": "A transfer, in which the transferee is a person who occupies or will occupy the property, which is: (A) A transfer to a relative resulting from the death of the borrower; (B) A transfer where the spouse or child(ren) becomes an owner of the property"
+        },
+        {
+          "claim": "Junior liens are protected, as are transfers to a child or divorced spouse who will live in the home.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol1/pdf/CFR-2026-title12-vol1-sec191-5.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 191.5(b)(1)(v)(C)",
+          "quote": "A transfer resulting from a decree of dissolution of marriage, legal separation agreement, or from an incidental property settlement agreement by which the spouse becomes an owner of the property"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FIN-056": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "With a good payment history, the borrower may ask in writing once the balance reaches 80% of the original value.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4901.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4901(2)(A)",
+          "quote": "is first scheduled to reach 80 percent of the original value of the property securing the loan"
+        },
+        {
+          "claim": "With a good payment history, the borrower may ask in writing once the balance reaches 80% of the original value.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap49-sec4902.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 4902(a)",
+          "quote": "submits a request in writing to the servicer that cancellation be initiated; (2) has a good payment history with respect to the residential mortgage"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FIN-057": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "For missed payments, the servicer may not make the first foreclosure notice or filing until the loan is more than 120 days delinquent.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-41.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1024.41(f)(1)(i)",
+          "quote": "A borrower’s mortgage loan obligation is more than 120 days delinquent"
+        },
+        {
+          "claim": "For missed payments, the servicer may not make the first foreclosure notice or filing until the loan is more than 120 days delinquent.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/pdf/CFR-2026-title12-vol8-sec1024-41.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1024.41(f)(1)",
+          "quote": "shall not make the first notice or filing required by applicable law for any judicial or non-judicial foreclosure process unless"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-006": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Changing the price is a counteroffer, and it cancels the original offer.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Termination of offers",
+          "quote": "If the offeree makes a qualified acceptance (as by changing the price), in effect a counteroffer is made and the original offer is cancelled."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-010": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "She did not know what she was signing, so there is no contract.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Fraud",
+          "quote": "if the fraud goes to the inception or execution of the agreement so that the promisor is deceived as to the nature of his or her act and actually does not know what is being signed, and does not intend to enter into a contract at all, it is void"
+        },
+        {
+          "claim": "If she had known it was a contract but was lied to about the deal, it would be voidable.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Fraud",
+          "quote": "if the promisor knows what he or she is signing and the consent is induced by fraud, the contract is voidable by the promisor"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-017": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A novation substitutes a new obligation and extinguishes the old one.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Novation",
+          "quote": "Novation is the substitution by agreement of a new obligation for an existing one, with intent to extinguish the latter."
+        },
+        {
+          "claim": "A modification only changes the obligation.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Modification",
+          "quote": "Modification or alteration of a contract is a change in the obligation by a modifying agreement, which requires mutual assent."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-036": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "When the offer sets no method, acceptance may be by any reasonable one.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Acceptance",
+          "quote": "then acceptance may be by any reasonable and usual mode"
+        },
+        {
+          "claim": "The contract is made when the acceptance is mailed.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Acceptance",
+          "quote": "A contract is made when the acceptance is mailed or put in the course of transmission by a prescribed or reasonable mode"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "In Oregon, a real estate agreement made by a party's agent is void unless the agent's authority is in writing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 41; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 41.580(1)(f)",
+          "quote": "An agreement concerning real property made by an agent of the party sought to be charged unless the authority of the agent is in writing."
+        },
+        {
+          "claim": "In Oregon, a real estate agreement made by a party's agent is void unless the agent's authority is in writing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 41; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 41.580(1)",
+          "quote": "In the following cases the agreement is void unless it, or some note or memorandum thereof, expressing the consideration, is in writing and subscribed by the party to be charged"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-052": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Oregon generally gives six years to sue on a contract.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors012.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 12; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 12.080(1)",
+          "quote": "An action upon a contract or liability, express or implied, excepting those mentioned in ORS 12.070, 12.110 and 12.135"
+        },
+        {
+          "claim": "Oregon generally gives six years to sue on a contract.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors012.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 12; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 12.080",
+          "quote": "shall be commenced within six years."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-053": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "An agreement hiring a broker to sell real estate for a commission is void in Oregon unless it is in writing and signed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 41; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 41.580(1)(g)",
+          "quote": "An agreement authorizing or employing an agent or broker to sell or purchase real estate for a compensation or commission"
+        },
+        {
+          "claim": "An agreement hiring a broker to sell real estate for a commission is void in Oregon unless it is in writing and signed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 41; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 41.580(1)",
+          "quote": "In the following cases the agreement is void unless it, or some note or memorandum thereof, expressing the consideration, is in writing and subscribed by the party to be charged"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-054": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The Act's rule does not apply to a notice ending utility service.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7003.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7003(b)(2)(A)",
+          "quote": "the cancellation or termination of utility services (including water, heat, and power)"
+        },
+        {
+          "claim": "The Act's rule does not apply to a notice ending utility service.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7003.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7003(b)",
+          "quote": "The provisions of section 7001 of this title shall not apply to—"
+        },
+        {
+          "claim": "Its insurance exception covers only health and life insurance.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap96-subchapI-sec7003.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7003(b)(2)(C)",
+          "quote": "the cancellation or termination of health insurance or benefits or life insurance benefits (excluding annuities)"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-055": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An electronic record is received when it enters the recipient's system, even if nobody is aware of it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors084.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 84; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 84.043(2)(a)",
+          "quote": "It enters an information processing system that the recipient has designated or uses for the purpose of receiving electronic records"
+        },
+        {
+          "claim": "An electronic record is received when it enters the recipient's system, even if nobody is aware of it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors084.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 84; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 84.043(5)",
+          "quote": "An electronic record is received under subsection (2) of this section even if no individual is aware of its receipt."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-056": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "In exchange for the payment, the seller gives up the power to revoke the offer to sell.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Options",
+          "quote": "in exchange for consideration paid by the buyer, the seller is deprived of the right and power to revoke the basic offer to sell"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-057": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A land sale contract that conveys title more than 12 months later, or a memorandum of it, must be recorded by the seller within 15 days after signing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.635(1)",
+          "quote": "all such instruments, or a memorandum thereof, shall be recorded by the conveyor not later than 15 days after the instrument is executed and the parties are bound thereby"
+        },
+        {
+          "claim": "A land sale contract that conveys title more than 12 months later, or a memorandum of it, must be recorded by the seller within 15 days after signing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.635(1)",
+          "quote": "All instruments contracting to convey fee title to any real property, at a time more than 12 months from the date that the instrument is executed and the parties are bound"
+        },
+        {
+          "claim": "Earnest money agreements and options are exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.635(2)(a)-(b)",
+          "quote": "that subsection does not require such recordation of: (a) Earnest money or preliminary sales agreements; (b) Options"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-058": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Transferring the whole remaining term is an assignment.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref09.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 9, Landlord and Tenant, as posted 2026-12-22",
+          "locator": "Transfer of the tenant's interest",
+          "quote": "transfer its entire remaining interest in the premises for the remainder of the lease term"
+        },
+        {
+          "claim": "The nature of the transfer decides, not its title.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref09.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 9, Landlord and Tenant, as posted 2026-12-22",
+          "locator": "Transfer of the tenant's interest",
+          "quote": "the nature of the transfer will determine whether it will be legally treated as an assignment or a sublease"
+        },
+        {
+          "claim": "A sublease covers part of the premises or less than the whole remaining term.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref09.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 9, Landlord and Tenant, as posted 2026-12-22",
+          "locator": "Transfer of interest in leased premises by tenant",
+          "quote": "its right to the entire premises for less than the entire remaining lease term"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-060": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The death of the person making the offer revokes it.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref06.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 6, Transfer of Interests in Real Property, as posted 2026-12-22",
+          "locator": "Termination of offers",
+          "quote": "Death or insanity of the offeror or offeree revokes the offer."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-061": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The seller must allow at least 120 days when the unpaid balance is 50% of the price or less.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.915(3)(c)",
+          "quote": "One hundred twenty days, when the purchaser has reduced the unpaid balance to an amount which is 50 percent or less of the purchase price."
+        },
+        {
+          "claim": "It is 60 or 90 days when more is owed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.915(3)(a)-(b)",
+          "quote": "Sixty days, when the purchaser has reduced the unpaid balance to an amount greater than 75 percent of the purchase price; (b) Ninety days, when the purchaser has reduced the unpaid balance to an amount which is more than 50 percent but less than 75 percent of the purchase price"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-016": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The owner's death ends a broker's authority.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Time when revocation can be made",
+          "quote": "right to earn a commission under a listing agreement is not considered to be an interest in the contract which precludes termination by death, incapacity or revocation on the part of the principal. This is true even if the broker is given a particular time within which to perform under the terms of the listing agreement."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-021": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Commingling occurs when client money goes into the licensee's own account instead of a proper trust account.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Commingling and Conversion",
+          "quote": "Commingling occurs when real estate licensees deposit money belonging to another or others into a bank account owned or controlled by the licensee that is other than a properly constructed trust account."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-028": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "With the seller's authority, the second broker is the seller's subagent.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Subagency",
+          "quote": "the second broker becomes the subagent of the principal."
+        },
+        {
+          "claim": "Without it, the second broker is the listing broker's agent.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Subagency",
+          "quote": "where the listing broker appoints another broker without the consent of the principal, the second broker becomes the agent of the listing broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-030": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An exclusive agency listing protects the broker against other brokers.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency",
+          "quote": "right to a commission is protected as against other brokers for the duration of the listing agreement"
+        },
+        {
+          "claim": "The owner may still sell without the broker and owe no commission.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency",
+          "quote": "the owner can terminate the agency agreement and defeat the broker's claim to a commission or other compensation"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-064": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The commission is earned by producing a buyer who is ready, willing and able to buy on the listing terms.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Compensation - Performance Required",
+          "quote": "To be entitled to a commission the broker must (l) produce a buyer ready, willing and able to purchase upon the terms and at the price stipulated by the seller"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000*0.06",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*0.06",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-AGENCY-066": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The broker is paid if the home sells during the listing period, no matter who finds the buyer.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Right to Sell",
+          "quote": "the broker is entitled to a commission provided only that the property is sold, rented or leased, or encumbered during the listing period, regardless of who procures the buyer"
+        },
+        {
+          "claim": "An exclusive agency listing would let the owner sell on her own without paying.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref10.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 10, Agency, as posted 2026-12-22",
+          "locator": "Exclusive Agency Listing",
+          "quote": "under an exclusive agency agreement, the owner retains the right to sell, encumber or rent/lease the property on his or her own and, in that event, the owner can terminate the agency agreement and defeat the broker's claim to a commission"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-069": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "In Oregon, a seller's agent may list competing properties without breaching any affirmative duty to the seller.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(7)",
+          "quote": "may list competing properties for sale without breaching any affirmative duty to the seller"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-070": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "No duty to investigate without a written agreement.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.805(9)",
+          "quote": "Nothing in this section implies a duty to investigate matters that are outside the scope of the real estate licensee’s expertise, including but not limited to investigation of the condition of property, the legal status of the title or the owner’s past conformance with law, unless the licensee or the licensee’s agent agrees in writing to investigate a matter."
+        },
+        {
+          "claim": "Disclosure covers known facts.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.805(5)(c)",
+          "quote": "To disclose material facts known by the seller’s agent and not apparent or readily ascertainable to a party"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-072": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The pamphlet is due at the first contact with each party, in person, by phone or online.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.820(2)",
+          "quote": "An agent shall provide a copy of the initial agency disclosure pamphlet at the first contact with each party to a real property transaction, including but not limited to contacts in person, by telephone, over the Internet"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGENCY-073": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "In Oregon, a principal is not liable for an agent's act unless she took part in it or authorized it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.822(1)",
+          "quote": "A principal is not liable for an act, error or omission by an agent or subagent of the principal arising out of an agency relationship established under ORS 696.805, 696.810, 696.815 or 696.820: (a) Unless the principal participates in or authorizes the act, error or omission; and (b) Only to the extent that: (A) The principal benefited from the act, error or omission"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ENV-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Federal rules give the buyer a 10-day period, unless both sides agree in writing to a different one.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-110.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 745.110(a)",
+          "quote": "the seller shall permit the purchaser a 10-day period (unless the parties mutually agree, in writing, upon a different period of time)"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ENV-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The landlord must keep it for at least three years from the start of the leasing period.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-113.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 745.113(c)(1)",
+          "quote": "no less than 3 years from the commencement of the leasing period"
+        },
+        {
+          "claim": "A seller keeps it for three years after the sale is completed.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title40-vol34/pdf/CFR-2025-title40-vol34-sec745-113.pdf",
+          "edition": "Code of Federal Regulations, title 40, July 1, 2025 edition",
+          "locator": "40 CFR 745.113(c)(1)",
+          "quote": "for no less than 3 years from the completion date of the sale"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ENV-008": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The EPA says to fix a home at 4 pCi/L or higher and to consider fixing one between 2 and 4.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA, Home Buyer's and Seller's Guide to Radon, as posted 2026-12-22",
+          "locator": "Radon risk section",
+          "quote": "Consider fixing when the radon level is between 2 and 4 pCi/L."
+        },
+        {
+          "claim": "The EPA says to fix a home at 4 pCi/L or higher and to consider fixing one between 2 and 4.",
+          "url": "https://www.epa.gov/sites/default/files/2015-05/documents/hmbuygud.pdf",
+          "edition": "EPA, Home Buyer's and Seller's Guide to Radon, as posted 2026-12-22",
+          "locator": "Recommendations",
+          "quote": "Fix the home if the radon level is 4 picocuries per liter (pCi/L) or higher."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ENV-010": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The EPA advises drying water-damaged areas and items within 24 to 48 hours.",
+          "url": "https://www.epa.gov/sites/default/files/2016-10/documents/moldguide12.pdf",
+          "edition": "EPA, A Brief Guide to Mold, Moisture, and Your Home, as posted 2026-12-22",
+          "locator": "Mold Basics",
+          "quote": "It is important to dry water-damaged areas and items within 24-48 hours to prevent mold growth."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ENV-014": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "All appropriate inquiries come before the purchase.",
+          "url": "https://www.epa.gov/enforcement/bona-fide-prospective-purchasers",
+          "edition": "EPA web page, read 2027-01-02",
+          "locator": "Overview",
+          "quote": "must meet certain threshold criteria that include the performance of “all appropriate inquiries” (AAI) before acquiring the property"
+        },
+        {
+          "claim": "Obligations continue afterwards.",
+          "url": "https://www.epa.gov/enforcement/bona-fide-prospective-purchasers",
+          "edition": "EPA web page, read 2027-01-02",
+          "locator": "Overview",
+          "quote": "In addition, a person wishing to assert BFPP status must meet continuing obligations"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-011": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Negative balances are not deducted, so the account owes $8,000 and is short $8,000 - $7,700 = $300.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref21.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 21, Trust Funds, as posted 2026-12-22",
+          "locator": "Trust Fund Liability",
+          "quote": "Note that beneficiary accounts with negative balances are not deducted from other accounts when calculating the aggregate trust fund liability."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8000-7700",
+          "result": "300",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "8000-7700",
+          "result": "300",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-PRACT-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The landlord must permit a reasonable modification that is needed, but at the tenant's expense.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/pdf/CFR-2025-title24-vol1-sec100-203.pdf",
+          "edition": "Code of Federal Regulations, title 24, April 1, 2025 edition",
+          "locator": "24 CFR 100.203(a)",
+          "quote": "It shall be unlawful for any person to refuse to permit, at the expense of a handicapped person, reasonable modifications of existing premises"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-052": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The tenant may recover twice the amount withheld in bad faith: $600 x 2 = $1,200.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 90.300(16)",
+          "quote": "the tenant may recover the money due in an amount equal to twice the amount: (a) Withheld without a written accounting under subsection (12) of this section; or (b) Withheld in bad faith."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600*2",
+          "result": "1,200",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600*2",
+          "result": "1,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-PRACT-053": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A landlord may require only one screening charge from an applicant in any 60-day period, however many units are involved.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 90.295(1)(b)",
+          "quote": "A landlord may only require an applicant to pay a single applicant screening charge within any 60-day period, regardless of the number of rental units owned or managed by the landlord for which the applicant has applied to rent."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-TITLE-016": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A matter excepted in Schedule B is outside the policy, so loss or damage it causes is not covered.",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ord-3_13-cv-01600/pdf/USCOURTS-ord-3_13-cv-01600-0.pdf",
+          "edition": "United States District Court for the District of Oregon, No. 3:13-cv-01600-HZ, opinion and order filed December 31, 2013",
+          "locator": "Page 13, Schedule B",
+          "quote": "Schedule B to the policy contains certain exclusions from coverage, including for any loss or damage or expenses that arise by reason of \"[d]iscrepancies, conflicts in boundary lines, shortage in area, encroachments or any other facts which a correct survey would"
+        },
+        {
+          "claim": "A policy exception for easements excludes coverage for them.",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca10-18-01128/pdf/USCOURTS-ca10-18-01128-0.pdf",
+          "edition": "United States Court of Appeals for the Tenth Circuit, No. 18-1128, order and judgment filed January 23, 2019",
+          "locator": "Page 5, Schedule B exceptions",
+          "quote": "Exception number 2 expressly excluded coverage for “[e]asements, or claims of easements, not shown by the public records.”"
+        },
+        {
+          "claim": "Where the exceptions were deleted, the insurer was committed to cover easements, so the exception is what removes the cover.",
+          "url": "https://www.govinfo.gov/content/pkg/USCOURTS-ca10-18-01128/pdf/USCOURTS-ca10-18-01128-0.pdf",
+          "edition": "United States Court of Appeals for the Tenth Circuit, No. 18-1128, order and judgment filed January 23, 2019",
+          "locator": "Page 2",
+          "quote": "Fidelity’s policies ordinarily excluded coverage for easements or claims of easements, but the policy issued by Pitkin to the Henns deleted that and other exceptions. Consequently, the Henns’ policy committed Fidelity to extended coverage for unrecorded easements on the property."
+        },
+        {
+          "claim": "Known encumbrances are listed in the policy as exceptions to its coverage.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref05.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 5, Title to Real Property, as posted 2026-12-22",
+          "locator": "Encumbrances and title insurance",
+          "quote": "listing the encumbrances as exceptions to the coverage"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-TITLE-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A bargain and sale deed gives no covenants of title but passes after-acquired title.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.860(3)",
+          "quote": "A bargain and sale deed shall not operate to provide any covenants of title in the grantee and the successors of the grantee."
+        },
+        {
+          "claim": "A quitclaim deed passes only what the seller has at its date.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.860(2)(b)",
+          "quote": "the deed shall pass any and all after acquired title. (3) A bargain and sale deed"
+        },
+        {
+          "claim": "A quitclaim deed passes only what the seller has at its date.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.865(2)",
+          "quote": "shall not transfer any title or interest which the grantor may thereafter obtain"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-TITLE-052": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Its covenant is limited to encumbrances created or suffered by the person giving the deed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.855(2)",
+          "quote": "the covenant of freedom from encumbrances shall be limited to those encumbrances created or suffered by the grantor"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-TITLE-053": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The only instruments that can revoke a recorded transfer on death deed are another deed or a revocation instrument, recorded before the owner dies.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.965(1)",
+          "quote": "An instrument is effective to revoke a recorded transfer on death deed, or any part of it, only if the instrument:"
+        },
+        {
+          "claim": "The only instruments that can revoke a recorded transfer on death deed are another deed or a revocation instrument, recorded before the owner dies.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.965(1)(b)-(c)",
+          "quote": "Is recorded before the transferor’s death in the deed records of the county in which the property is located; and (c) Is one of the following:"
+        },
+        {
+          "claim": "Only another transfer on death deed, an instrument of revocation or a lifetime deed can revoke; a will is not listed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.965(1)(c)(A)-(C)",
+          "quote": "(A) A transfer on death deed that revokes the deed, or part of the deed, expressly or by inconsistency; (B) An instrument of revocation that expressly revokes the deed, or part of the deed; or (C) An inter vivos deed that transfers an interest in property that is the subject of a transfer on death deed"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-054": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Calls to a home are allowed between 8:00 a.m. and 9:00 p.m., local time at the called person's location.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(c)",
+          "quote": "at any time other than between 8:00 a.m. and 9:00 p.m. local time at the called person’s location"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-055": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The safe harbor requires a version of the registry obtained no more than 31 days before the call.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(b)(3)(iv)",
+          "quote": "employing a version of the ‘‘do-not-call’’ registry obtained from the Commission no more than thirty-one (31) days prior to the date any call is made"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-057": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The exemption covers a building of no more than four units when the owner lives in one of them.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3603.pdf",
+          "edition": "United States Code, title 42, 2024 edition",
+          "locator": "42 U.S.C. 3603(b)(2)",
+          "quote": "no more than four families living independently of each other, if the owner actually maintains and occupies one of such living quarters as his residence"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-059": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A complaint must be filed with the Secretary within one year after the discriminatory housing practice occurred or ended.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3610.pdf",
+          "edition": "United States Code, title 42, 2024 edition",
+          "locator": "42 U.S.C. 3610(a)(1)(A)(i)",
+          "quote": "An aggrieved person may, not later than one year after an alleged discriminatory housing practice has occurred or terminated, file a complaint with the Secretary"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-061": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The agreement must include a succession plan for cases such as the managing principal broker's death or incapacity.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.310(1)(a)(E)",
+          "quote": "Include a succession plan that: (i) Addresses scenarios where the managing principal broker becomes deceased or incapacitated"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-062": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An inquiry allows calls to a number on the Do Not Call Registry for 90 days, unless she has asked the firm not to call.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-2.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.2, established business relationship",
+          "quote": "inquiry or application regarding a good or service offered by the seller, within the 90 days immediately preceding the date of a telemarketing call"
+        },
+        {
+          "claim": "An inquiry allows calls to a number on the Do Not Call Registry for 90 days, unless she has asked the firm not to call.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-4.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.4(b)(1)(iii)(B)",
+          "quote": "Can demonstrate that the seller has an established business relationship with such person, and that person has not stated that he or she does not wish to receive outbound telephone calls"
+        },
+        {
+          "claim": "A past purchase or financial transaction allows them for 540 days.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title16-vol1/pdf/CFR-2026-title16-vol1-sec310-2.pdf",
+          "edition": "Code of Federal Regulations, title 16, January 1, 2026 edition",
+          "locator": "16 CFR 310.2, established business relationship",
+          "quote": "purchase, rental, or lease of the seller’s goods or services or a financial transaction between the person and seller, within the 540 days"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-063": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The Act sets a fine of up to $100 million for a corporation and up to $1 million for any other person.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap1-sec1.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 1",
+          "quote": "shall be punished by fine not exceeding $100,000,000 if a corporation, or, if any other person, $1,000,000"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-PRACT-064": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Violators owe the person charged three times what was paid for the settlement service: $900 x 3 = $2,700.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2607.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 2607(d)(2)",
+          "quote": "in an amount equal to three times the amount of any charge paid for such settlement service"
+        },
+        {
+          "claim": "Violators are liable to the person charged for the service.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title12/pdf/USCODE-2024-title12-chap27-sec2607.pdf",
+          "edition": "United States Code, title 12, 2024 edition",
+          "locator": "12 U.S.C. 2607(d)(2)",
+          "quote": "shall be jointly and severally liable to the person or persons charged for the settlement service involved in the violation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "900*3",
+          "result": "2,700",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "900*3",
+          "result": "2,700",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-PRACT-065": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "It is unlawful to send commercial email more than 10 business days after receiving an opt-out request.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap103-sec7704.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7704(a)(4)(A)",
+          "quote": "for the sender to initiate the transmission to the recipient, more than 10 business days after the receipt of such request"
+        },
+        {
+          "claim": "The limit runs from the recipient's opt-out request.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title15/pdf/USCODE-2024-title15-chap103-sec7704.pdf",
+          "edition": "United States Code, title 15, 2024 edition",
+          "locator": "15 U.S.C. 7704(a)(4)(A)",
+          "quote": "not to receive some or any commercial electronic mail messages from such sender, then it is unlawful"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MATH-015": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The seller owes $4,380 / 365 x 100 = $1,200.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(j)(2)(viii)",
+          "quote": "The prorated amount of any unpaid taxes due from the seller to reimburse the consumer at the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4380/365*100",
+          "result": "1,200",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4380/365*100",
+          "result": "1,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-MATH-051": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The loan is paid off at closing, so the seller needs $285,000 + $95,000 = $380,000 after the commission.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(k)(2)(v)",
+          "quote": "The amount of any loan secured by a first lien on the property that will be paid off as part of the real estate closing"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(285000+95000)*100/95",
+          "result": "400,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "285000+95000",
+          "result": "380,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "380000*100/95",
+          "result": "400,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-MATH-052": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "One point is 1% of the $288,000 loan.",
+          "url": "https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/",
+          "edition": "CFPB web page, read 2026-12-22",
+          "locator": "How points work",
+          "quote": "One point equals one percent of the loan amount."
+        },
+        {
+          "claim": "$72,000 + $2,880 + $4,000 - $10,000 = $68,880.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(i)(5)(ii)",
+          "quote": "the amount disclosed under paragraph (j)(2)(ii) of this section, stated as a negative number"
+        },
+        {
+          "claim": "The deposit is money already paid and held under the sale agreement.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/pdf/CFR-2026-title12-vol9-sec1026-38.pdf",
+          "edition": "Code of Federal Regulations, title 12, January 1, 2026 edition",
+          "locator": "12 CFR 1026.38(j)(2)(ii)",
+          "quote": "Any amount that is paid to the seller or held in trust or escrow by an attorney or other party under the terms of the agreement for the sale of the property"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "360000*20/100+360000*80/100*1/100+4000-10000",
+          "result": "68,880",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "360000*80/100",
+          "result": "288,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "72000+2880+4000-10000",
+          "result": "68,880",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "360000*20/100",
+          "result": "72,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "288000*1/100",
+          "result": "2,880",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-MATH-053": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Value is net income divided by the rate: $72,000 / 6% = $1,200,000 and $72,000 / 8% = $900,000.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref15.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 15, Appraisal and Valuation, as posted 2026-12-22",
+          "locator": "Overall Rate",
+          "quote": "dividing the income by the rate if the income is considered to be in perpetuity, as in Overall Rate analysis."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "72000/0.06-72000/0.08",
+          "result": "300,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "72000/0.06",
+          "result": "1,200,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "72000/0.08",
+          "result": "900,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "1200000-900000",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-LIC-001": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A late renewal term runs 24 months from the last expiration date.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0030(7)",
+          "quote": "that will start on the license renewal date and end 24 months from the last license expiration date"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-002": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "When the name's registration becomes void, every licensee working under it is inactivated until transferred.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0097(4)",
+          "quote": "If a registered business name becomes void, all real estate licensees authorized to conduct professional real estate activity under the name will be inactivated and may not engage in any professional real estate activity until transferred"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The written authorization may not exceed 90 days.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0090(2)(a)",
+          "quote": "Authorization by the managing principal broker, including the effective date and termination date of such authorization, which may not exceed 90 days"
+        },
+        {
+          "claim": "The broker needs at least three years of active experience.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0090(2)(b)(A)",
+          "quote": "Has acquired at least three years of active experience as a real estate broker"
+        },
+        {
+          "claim": "The managing principal broker may authorize an associated broker to supervise temporarily, in writing.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0090(1)",
+          "quote": "the managing principal broker may authorize a real estate broker associated with the managing principal broker to temporarily supervise"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The managing principal broker need not own any part of the company or be an officer of it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.026(10)",
+          "quote": "who registers a business name need not be an owner or officer of any entity lawfully entitled to use or have an ownership interest in the registered business name"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A first offense brings $1,000 to $2,500.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.990(4)(a)",
+          "quote": "Not less than $1,000 nor more than $2,500 for the first offense of unlicensed professional real estate activity"
+        },
+        {
+          "claim": "The Commissioner may add up to the profit made.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.990(5)",
+          "quote": "a civil penalty in an amount determined by the commissioner but not to exceed the amount by which such person profited in any transaction that violates ORS 696.020"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-006": {
+      "author": "builder-realestatebroker-or-2027",
+      "calculations": [],
+      "citations": [
+        {
+          "claim": "No suspension or revocation without one of four findings.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.396(2)(c)",
+          "quote": "May not authorize imposition of a suspension or a revocation of a real estate license unless the material facts establish a violation of a ground for discipline under ORS 696.301 that"
+        },
+        {
+          "claim": "The four findings.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.396(2)(c)(A)-(D)",
+          "quote": "Results in significant damage or injury; (B) Exhibits incompetence in the performance of professional real estate activity; (C) Exhibits dishonesty or fraudulent conduct; or (D) Repeats conduct"
+        },
+        {
+          "claim": "Discipline is suspension, revocation or reprimand.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.301",
+          "quote": "may suspend or revoke the real estate license of any real estate licensee, reprimand any real estate licensee"
+        }
+      ]
+    },
+    "REBROR-LIC-007": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Two or more consecutive years off active status triggers the exam.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0065(7)",
+          "quote": "If a license has not been on active status for two or more consecutive years"
+        },
+        {
+          "claim": "The exam must be passed to reactivate.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0065(7)(a)",
+          "quote": "take and pass the real estate reactivation examination"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A held check must be deposited within three banking days after the offer or a later counteroffer is accepted.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(3)",
+          "quote": "within three banking days following the acceptance of the offer or a subsequent counter offer must:"
+        },
+        {
+          "claim": "An earnest money check may be held until acceptance if the sale agreement says so.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(2)(a)",
+          "quote": "The check may be held un-deposited until the offer is accepted or rejected"
+        },
+        {
+          "claim": "After acceptance the held check must be deposited.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(3)(a)",
+          "quote": "Deposit the check into a clients' trust account established under ORS 696.241"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-002": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The Agency must be told within 10 business days from the date the account is opened.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0255(2)",
+          "quote": "Within 10 business days from the date a clients’ trust account is opened, the authorized principal broker must notify the Agency using an online process established by the Agency"
+        },
+        {
+          "claim": "The same limit applies when it is closed.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0255(3)",
+          "quote": "Within 10 business days from the date a clients’ trust account is closed or transferred"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Without a signed agreement allowing the reduction, the broker must maintain the full face amount of the card payment.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(5)(a)",
+          "quote": "The face amount of the credit card payment, without reducing the face amount by any merchant's discount and processing fee charged to the principal broker, is the amount he or she must maintain, use, and refund as necessary"
+        },
+        {
+          "claim": "Without a signed agreement allowing the reduction, the broker must maintain the full face amount of the card payment.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(5)(b)",
+          "quote": "when he or she has a separate written agreement signed by the credit card user authorizing this reduction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Compensation held in the trust account must be disbursed within 10 calendar days after the transaction is completed or terminated.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(9)",
+          "quote": "the money must be disbursed to the managing principal broker within ten calendar days from the date the transaction is completed or terminated"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The bank balance is adjusted for outstanding checks and must equal the total of the ledgers: $52,000 - $3,500 = $48,500.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0275(2)(a)",
+          "quote": "The bank statement balance, adjusted for outstanding checks and other reconciling bank items"
+        },
+        {
+          "claim": "The bank balance is adjusted for outstanding checks and must equal the total of the ledgers: $52,000 - $3,500 = $48,500.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0275(2)(c)-(3)",
+          "quote": "The sum of all the balances of the individual trust account ledgers as of the bank statement closing date. (3) The balances of each component of the reconciliation must be equal to and reconciled with each other."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "52000-3500",
+          "result": "48,500",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "52000-3500",
+          "result": "48,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-AGY-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "When brokers at one firm represent different sides, the managing principal broker is the only disclosed limited agent for both.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.815(4)",
+          "quote": "In a real estate transaction in which different real estate [brokers] licensees associated with the same [principal real estate broker] managing principal broker establish agency relationships with different parties to the real estate transaction, the [principal real estate broker] managing principal broker shall be the only broker acting as a disclosed limited agent representing both seller and buyer."
+        },
+        {
+          "claim": "Each of the other brokers keeps representing only her own client, unless all parties agree otherwise in writing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.815(4)",
+          "quote": "Other brokers shall continue to represent only the party with whom the broker has an agency relationship unless all parties agree otherwise in writing."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-002": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "When a team represents both sides, all of its members are disclosed limited agents.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0200(3)(e)",
+          "quote": "the disclosed limited agents to the parties are: (A) The members of the real estate team; (B) An authorized principal broker who supervises or controls the members of the real estate team; and (C) The managing principal broker."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An affirmative duty may not be waived, except the duty to make a continuous, good faith effort to find a buyer.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(6)(g)",
+          "quote": "Unless agreed otherwise in writing, to make a continuous, good faith effort to find a buyer for the property"
+        },
+        {
+          "claim": "An affirmative duty may not be waived, except the duty to make a continuous, good faith effort to find a buyer.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(8)",
+          "quote": "of this section, an affirmative duty may not be waived"
+        },
+        {
+          "claim": "Written offers must be presented even after a sale contract is signed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(5)(b)",
+          "quote": "To present all written offers, written notices and other written communications to and from the parties in a timely manner without regard to whether the property is subject to a contract for sale"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The definition covers information from a buyer or seller of one to four residential units.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.800(3)",
+          "quote": "“Confidential information” means information communicated to an agent by the buyer or seller of one to four residential units regarding the real property transaction, including but not limited to price"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The seller signs it when the offer is first submitted, even if she will reject or counter the offer.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0200(12)(a)",
+          "quote": "Seller shall sign this acknowledgment at the time this Agreement is first submitted to Seller, even if this Agreement will be rejected or a counter offer will be made."
+        },
+        {
+          "claim": "Signing it does not accept the offer.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0200(12)(a)",
+          "quote": "signature to this Final Agency Acknowledgment shall not constitute acceptance of the Agreement or any terms therein"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A licensee may not enter into a listing agreement of more than 24 months, renewals included.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(2)",
+          "quote": "A real estate licensee may not enter into a listing agreement if the duration of the listing agreement, including any automatic renewals of the listing agreement, exceeds 24 months."
+        },
+        {
+          "claim": "Commercial property is exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.805(3)",
+          "quote": "do not apply to real estate licensees when engaged in a transaction for property that is improved or available for improvement by commercial structures or five or more residential dwelling units"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-002": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The document is a letter opinion.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.294(1)",
+          "quote": "conclusion regarding a recommended listing, selling or purchase price or a rental or lease consideration of certain real estate and that results from the licensee’s competitive market analysis"
+        },
+        {
+          "claim": "It is distinguished from an appraisal.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.294(2)",
+          "quote": "the distinction between a letter opinion and a real estate appraisal"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The self-dealing disclosure rule applies when the licensee owns more than five percent of the entity and negotiates for it.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0145(6)",
+          "quote": "owner\" means an individual having an ownership interest equaling more than five percent of the total ownership interest in the legal entity"
+        },
+        {
+          "claim": "The self-dealing disclosure rule applies when the licensee owns more than five percent of the entity and negotiates for it.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0145(6)",
+          "quote": "in which any real estate licensee, active or inactive, is an owner and where the licensee at any time participates in negotiations concerning the offer or transaction on behalf of the entity"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A manager may authorize a referral fee to a current tenant, or to a former tenant who lived there within the previous six months.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.290(6)",
+          "quote": "from authorizing the payment of a referral fee, rent credit or other compensation to an existing tenant of the owner or real estate licensee, or a former tenant if the former tenant resided in the building or facility within the previous six months"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A registered alternative name may be used in advertising with the license number.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0125(3)(c)",
+          "quote": "An alternative name registered with the Agency per OAR 863-014-0067 and the licensee’s license number."
+        },
+        {
+          "claim": "The registered business name must also be easy to notice.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0125(4)",
+          "quote": "The registered business name, as registered with the Agency, shall be immediately noticeable in all advertising."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-006": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The agreement must state self-representation.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0145(2)",
+          "quote": "also shall state that the real estate licensee is self-represented as either the buyer or the seller in the transaction"
+        },
+        {
+          "claim": "Advertising must disclose the license.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0145(1)",
+          "quote": "(a) On all advertising; and (b) In writing on at least the first written document of agreement concerning the offer or transaction."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-007": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Only the managing principal broker the licensee was with when the claim arose may sue the client.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.710(2)",
+          "quote": "managing principal broker may not be brought or maintained except by the"
+        },
+        {
+          "claim": "Only the managing principal broker the licensee was with when the claim arose may sue the client.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.710(2)",
+          "quote": "managing principal broker with whom the real estate"
+        },
+        {
+          "claim": "Only the managing principal broker the licensee was with when the claim arose may sue the client.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.710(2)",
+          "quote": "was associated when the alleged cause of action arose"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-008": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "An authorized principal broker must review each document of agreement within seven banking days after it is accepted, rejected or withdrawn.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0140(4)",
+          "quote": "must review each document of agreement generated in a real estate transaction within seven banking days after it has been accepted, rejected, or withdrawn"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-REC-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Transaction records are kept at least six years after the date the sale closed or failed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.280(4)",
+          "quote": "for a period of not less than six years after the following date"
+        },
+        {
+          "claim": "Transaction records are kept at least six years after the date the sale closed or failed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.280(4)(b)",
+          "quote": "For real estate transactions, the date a transaction closed or failed, whichever is later"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2026+6",
+          "result": "2032",
+          "unit": "",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBROR-REC-002": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Attendance records are kept for at least three years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2026-12-22",
+          "locator": "ORS 696.280(2)",
+          "quote": "shall maintain records of the licensee’s attendance in continuing education courses for a period of at least three years"
+        },
+        {
+          "claim": "Most other records are kept for six.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.280(4)",
+          "quote": "for a period of not less than six years after the following date"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-REC-003": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A reconciliation review needs written notice at least 10 business days ahead.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0092(2)",
+          "quote": "written notice of a clients’ trust account reconciliation review at least 10 business days before required information and documentation must be provided to the Agency"
+        },
+        {
+          "claim": "A compliance review needs five.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0081(1)",
+          "quote": "written notice at least five business days before conducting a compliance review"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-REC-004": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The acknowledged notice is kept for at least six years after the account closes.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 696.245(5)",
+          "quote": "shall retain the acknowledged copy of the notice described in subsection (1) of this section for at least six years following the closing of the account"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-001": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The delegate must be a supervised licensee.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-025-0020(6)",
+          "quote": "principal broker engaging in the management of rental real estate may delegate such authority under OAR 863-0250015(5) to a real estate licensee who is under the supervision and control of the authorized principal broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-002": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The sale agreement must be separate.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-025-0020(5)",
+          "quote": "which must be separate from the property management agreement, authorizing the principal broker or real estate broker to represent an owner in the purchase, sale, lease-option or exchange of the rental real estate"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-003": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The accounting is due within 31 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.300(12)",
+          "quote": "within 31 days after the tenancy terminates and the tenant delivers possession the landlord shall give to the tenant a written accounting"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10+31-30",
+          "result": "11",
+          "unit": "",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBROR-MGT-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The cap is the lesser of 10% or 7% plus the index: 7 + 3.6 = 10.6, so 10% applies.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0387.pdf",
+          "edition": "Oregon Laws 2025, chapter 387",
+          "locator": "ORS 90.324(1)(b)",
+          "quote": "as the lesser of: [(a)] (A) Ten percent; or [(b)] (B) Seven percent plus"
+        },
+        {
+          "claim": "The limit covers tenancies subject to the general rent cap, ORS 90.323.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0387.pdf",
+          "edition": "Oregon Laws 2025, chapter 387",
+          "locator": "ORS 90.324(1)(b)",
+          "quote": "for tenancies subject to ORS 90.323, as the lesser of:"
+        },
+        {
+          "claim": "The index added to seven percent is the Consumer Price Index figure.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0387.pdf",
+          "edition": "Oregon Laws 2025, chapter 387",
+          "locator": "ORS 90.324(1)(b)",
+          "quote": "as most recently published by the Bureau of Labor Statistics of the United States Department of Labor] CPI."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "7+3.6",
+          "result": "10.6",
+          "unit": "",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-MGT-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A landlord with an interest in four or fewer units is excused.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0291.pdf",
+          "edition": "Oregon Laws 2025, chapter 291, effective September 26, 2025; the amended ORS 90.427 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 90.427(6)(b)",
+          "quote": "of this subsection do not apply to a landlord who has an ownership interest in four or fewer residential dwelling units subject to this chapter"
+        },
+        {
+          "claim": "Others pay the tenant one month's rent when they give the notice.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0291.pdf",
+          "edition": "Oregon Laws 2025, chapter 291, effective September 26, 2025; the amended ORS 90.427 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 90.427(6)(a)(B)",
+          "quote": "At the time the landlord delivers the tenant the notice to terminate the tenancy, pay the tenant an amount equal to one month’s periodic rent."
+        },
+        {
+          "claim": "A landlord with an interest in four or fewer units is excused.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0291.pdf",
+          "edition": "Oregon Laws 2025, chapter 291, effective September 26, 2025; the amended ORS 90.427 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 90.427(5)(a)(C)",
+          "quote": "The landlord intends for the landlord or a member of the landlord’s immediate family to occupy the dwelling unit as a primary residence"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-006": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A late charge is allowed only if the rent is not received by the fourth day of the rental period.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 90.260(1)(a)",
+          "quote": "The rent payment is not received by the fourth day of the weekly or monthly rental period for which rent is payable"
+        },
+        {
+          "claim": "A written rental agreement must also provide for the late charge.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 90.260(1)(b)",
+          "quote": "There exists a written rental agreement that specifies: (A) The tenant’s obligation to pay a late charge on delinquent rent payments"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+1",
+          "result": "5",
+          "unit": "",
+          "target": "answer"
+        }
+      ]
+    },
+    "REBROR-STAT-001": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Paying the full tax by November 15 earns a 3% discount: $4,800 x 97% = $4,656.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors311.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 311; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 311.505(3)",
+          "quote": "Discounts shall be allowed on partial or full payments of such taxes, made on or before November 15 as follows: (a) Two percent on two-thirds of such taxes so paid. (b) Three percent where all of such taxes are so paid."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4800*97/100",
+          "result": "4,656",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "4800*97/100",
+          "result": "4,656",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-STAT-002": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Nobody may negotiate to sell a subdivision lot before a tentative plan is approved, and advertising counts as negotiating.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 92.016(1)",
+          "quote": "No person shall negotiate to sell any lot in a subdivision until a tentative plan has been approved."
+        },
+        {
+          "claim": "Nobody may negotiate to sell a subdivision lot before a tentative plan is approved, and advertising counts as negotiating.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 92.010(5)",
+          "quote": "“Negotiate” means any activity preliminary to the execution of a binding agreement for the sale of land in a subdivision or partition, including but not limited to advertising"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-003": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Five successive years of nonuse create a rebuttable presumption that the right is forfeited.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors540.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 540; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 540.610(1)",
+          "quote": "ceases or fails to use all or part of the water appropriated for a period of five successive years"
+        },
+        {
+          "claim": "Five successive years of nonuse create a rebuttable presumption that the right is forfeited.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors540.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 540; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 540.610(1)",
+          "quote": "the failure to use shall establish a rebuttable presumption of forfeiture of all or part of the water right"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-004": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The bond must be at least 150% of the lien claim, or $1,000 if that is greater: $20,000 x 150% = $30,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 87.076(1)",
+          "quote": "The bond shall be in an amount not less than 150 percent of the amount claimed under the lien, or in the amount of $1,000, whichever is greater."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000*150/100",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*150/100",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "REBROR-STAT-005": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "For shared space in the owner's home, Oregon lifts the ban on refusals based on sex, sexual orientation, gender identity or familial status only.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors659A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 659A; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 659A.421(8)",
+          "quote": "that prohibit actions based upon sex, sexual orientation, gender identity or familial status do not apply to the renting of space within"
+        },
+        {
+          "claim": "For shared space in the owner's home, Oregon lifts the ban on refusals based on sex, sexual orientation, gender identity or familial status only.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors659A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 659A; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 659A.421(8)",
+          "quote": "the owner actually maintains and occupies the residence as the owner’s primary residence and all occupants share some common space within the residence"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-006": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "No action for a deficiency may be brought against the borrower after a trustee's sale.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 86.797(2)",
+          "quote": "an action for a deficiency may not be brought after a trustee’s sale under ORS 86.705 to 86.815"
+        },
+        {
+          "claim": "The lender may still foreclose on other collateral.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 86.797(4)(a)",
+          "quote": "An action that forecloses, judicially or nonjudicially: (A) Other property covered by the trust deed"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-007": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A notice of intent to appeal must be filed no later than 21 days after the decision becomes final.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors197.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 197; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 197.830(9)",
+          "quote": "A notice of intent to appeal a land use decision or limited land use decision shall be filed not later than 21 days after the date the decision sought to be reviewed becomes final."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-008": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "If the seller fails to provide the statement, the right to revoke lasts until the buyer closes.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.475(4)",
+          "quote": "If the seller fails or refuses to provide a seller’s property disclosure statement as required under this section, the buyer shall have a right of revocation until the right is terminated pursuant to subsection (3) of this section."
+        },
+        {
+          "claim": "If the seller fails to provide the statement, the right to revoke lasts until the buyer closes.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.475(3)",
+          "quote": "If a buyer closes the transaction, the buyer’s right to revoke based on"
+        },
+        {
+          "claim": "Closing terminates the right to revoke.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 105.475(3)",
+          "quote": "696.301 and 696.870 is terminated."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-009": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "For this land the additional tax covers up to 10 years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf",
+          "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 308A.703(3)(a)",
+          "quote": "Ten years, in the case of exclusive farm use zone farmland, but only if the land, immediately following disqualification, remains outside an urban growth boundary"
+        },
+        {
+          "claim": "If the land were inside the boundary, the limit would generally be five.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf",
+          "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 308A.703(3)(d)(D)",
+          "quote": "Five years, in the case of: (A) Nonexclusive farm use zone farmland; (B) Western Oregon designated forestland; (C) Eastern Oregon designated forestland; (D) Exclusive farm use zone farmland that is not described in paragraph (a) of this subsection"
+        },
+        {
+          "claim": "If the land were inside the boundary, the limit would generally be five.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf",
+          "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 308A.703(3)(e)",
+          "quote": "Notwithstanding paragraphs (a) and (d) of this subsection, 10 years in the case of exclusive farm use zone farmland and nonexclusive farm use zone farmland disqualified under section 2 of this 2025 Act"
+        },
+        {
+          "claim": "The additional tax covers up to 10 years: with 18 straight years of assessment, the lesser figure is 10.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf",
+          "edition": "Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703 as in the 2025 edition, read 2026-12-22",
+          "locator": "ORS 308A.703(3)",
+          "quote": "The number of years for which additional taxes shall be calculated shall equal the lesser of the number of consecutive years the land had qualified for the special assessment program for which disqualification has occurred"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-010": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A default may be cured at any time before five days before the last date set for the sale.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 86.778(1)",
+          "quote": "may cure the default or defaults at any time prior to five days before the date last set for the sale"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-011": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The buyer may cancel within five business days after the last of the required signings.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors100.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 100; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 100.730(1)",
+          "quote": "within five business days (excluding Saturdays and holidays) after the date on which the latest of the following events occurs"
+        },
+        {
+          "claim": "The period starts at the latest signing for the sale agreement, disclosure statement and required documents.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors100.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 100; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 100.730(1)(a)-(c)",
+          "quote": "The signing by the purchaser of the unit sales agreement; (b) The signing by the purchaser of the receipt required under ORS 100.705 (2) upon the delivery of the disclosure statement, if any; or (c) The signing by the purchaser of the receipt required under ORS 100.725 (4)"
+        },
+        {
+          "claim": "The right covers a purchase from a developer.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors100.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 100; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 100.730(1)",
+          "quote": "A purchaser of a condominium unit may cancel for any reason the sale of a condominium unit from a developer"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-012": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "A deed to two or more people creates a tenancy in common unless it clearly declares survivorship.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.180(1)(a)",
+          "quote": "Creates a tenancy in common unless the conveyance or devise clearly and expressly declares that the grantees or devisees take the real property with right of survivorship."
+        },
+        {
+          "claim": "Tenancy by the entirety is for spouses.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 93.180(1)(b)",
+          "quote": "Creates a tenancy by the entirety if the conveyance or devise is to spouses married to each other"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-013": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "The holder of a recorded lease of 20 years or more may record the home, if the lease permits it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors446.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 446; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 446.626(1)(b)",
+          "quote": "Is the holder of a recorded leasehold estate of 20 years or more if the lease specifically permits the manufactured structure owner to record the structure under this section"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-014": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "After accepting an offer, the seller must have the well tested for arsenic, nitrates and total coliform bacteria.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors448.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 448; passage unchanged in the 2025 edition as read 2026-12-22",
+          "locator": "ORS 448.271(1)",
+          "quote": "the seller of the real estate shall, upon accepting an offer to purchase that real estate, have the well tested for arsenic, nitrates and total coliform bacteria"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-015": {
+      "author": "builder-realestatebroker-or",
+      "citations": [
+        {
+          "claim": "Townships are counted from the base line, and each is six miles on a side: 3 x 6 = 18 miles.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Section and township measurements",
+          "quote": "a township is a square, six miles on each side"
+        },
+        {
+          "claim": "Townships are counted from the base line, and each is six miles on a side: 3 x 6 = 18 miles.",
+          "url": "https://www.dre.ca.gov/files/pdf/refbook/ref04.pdf",
+          "edition": "California Department of Real Estate, Reference Book, chapter 4, Property, as posted 2026-12-22",
+          "locator": "Description by Township and Section",
+          "quote": "In land descriptions, we move “townships” (north or south) from a principal base line"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3*6",
+          "result": "18",
+          "unit": "miles",
+          "target": "answer"
+        },
+        {
+          "expression": "3*6",
+          "result": "18",
+          "unit": "miles",
+          "target": "explanation"
+        }
+      ]
+    },
+    "REBROR-LIC-008": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A nephew acting under a recorded power of attorney is exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.030(3)",
+          "quote": "niece or nephew of the principal or of the spouse of the principal, authorizing real estate activity if the power of attorney is recorded in the office of the recording officer for the county in which the real estate to be sold, leased or exchanged is located"
+        },
+        {
+          "claim": "The exemption covers a nonlicensed individual acting as attorney in fact.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.030(3)",
+          "quote": "A nonlicensed individual who acts as attorney in fact under a duly executed power of attorney in which the authorized agent is the spouse of the principal"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-009": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A renewed registered business name lasts one year.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0097(7)",
+          "quote": "A registered business name renewed under this rule expires one year from the date of the original expiration date."
+        },
+        {
+          "claim": "License renewals run 24 months.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0030(6)",
+          "quote": "The Agency will renew an active or inactive license for a term of 24 months from the last license expiration date."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-010": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "All three licensees sign the agreement.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0063(6)(c)(F)",
+          "quote": "Be signed by the sending authorized principal broker, receiving authorized principal broker, and transferring broker."
+        },
+        {
+          "claim": "Client approval is separate.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0063(6)(b)",
+          "quote": "May only be done with the involved client’s documented approval"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-LIC-011": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The transfer route is open for 30 days.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0065(5)",
+          "quote": "For a period of 30 days after a real estate license becomes inactive, the licensee may change such license status from inactive to active and be transferred by an authorized principal broker"
+        },
+        {
+          "claim": "Afterwards a reactivation application and fee are required.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-014-0065(8)",
+          "quote": "the Agency will change the license status from inactive to active after receiving the following: (a) An online application for license reactivation; (b) Payment of the reactivation fee"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-006": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Other funds must be deposited within five banking days.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(4)",
+          "quote": "the real estate broker or principal broker within five banking days following receipt of the funds must"
+        },
+        {
+          "claim": "The rule covers funds other than earnest money.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0257(4)",
+          "quote": "For all other funds not earnest money"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-007": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The broker may pay the person who delivered the funds.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0186(5)",
+          "quote": "the authorized principal broker may disburse the disputed funds to the person who delivered the funds"
+        },
+        {
+          "claim": "The payment does not decide the claim.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0186(4)(c)",
+          "quote": "will not affect any right or claim a person may have to such funds"
+        },
+        {
+          "claim": "Interpleader stays optional.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0186(7)",
+          "quote": "Nothing in this rule prevents the authorized principal broker from filing an action to interplead the disputed funds."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-FUND-008": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The journal or register balance is one of three components.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0275(2)(b)",
+          "quote": "The balance of the receipts and disbursements journal or check book register as of the bank statement closing date"
+        },
+        {
+          "claim": "There are three components that must be equal.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0275(3)",
+          "quote": "The balances of each component of the reconciliation must be equal to and reconciled with each other."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-006": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Property with five or more units is outside the requirement.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf",
+          "edition": "Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.810(3)",
+          "quote": "do not apply to real estate licensees when engaged in a transaction for property that is improved or available for improvement by commercial structures or five or more residential dwelling units"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-007": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "An agent's knowledge is not imputed to the principal.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.822(3)",
+          "quote": "facts known by an agent or subagent of the principal may not be imputed to the principal if the principal does not have actual knowledge"
+        },
+        {
+          "claim": "Written acknowledgment is the exception.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.822(3)",
+          "quote": "Unless acknowledged by a principal in writing"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-AGY-008": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Representing two or more buyers in one transaction is disclosed limited agency.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.800(4)",
+          "quote": "Disclosed limited agency” means a real property transaction in which the representation of a buyer and seller or the representation of two or more buyers occurs within the same real estate business."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-009": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A licensee may form a company to receive compensation.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(4)",
+          "quote": "for the purpose of receiving compensation"
+        },
+        {
+          "claim": "No real estate activity may run through it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(4)",
+          "quote": "may not conduct professional real estate activity under a business organization created pursuant to this subsection"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-010": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The earlier managing principal broker may pay directly.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(5)",
+          "quote": "The compensation may be paid directly to the real estate licensee by the managing principal broker with whom the real estate licensee was associated at the time the professional real estate activity for which the compensation was earned was conducted."
+        },
+        {
+          "claim": "Otherwise only the current managing principal broker may pay her.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(2)",
+          "quote": "may not accept compensation from any person other than the managing principal broker with whom the real estate licensee is associated at the time"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-011": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The listing principal broker closes by default.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0150(1)",
+          "quote": "Unless all parties to the transaction agree in writing to delegate the closing function to an escrow agent licensed in Oregon"
+        },
+        {
+          "claim": "The duty is the listing broker's.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0150(1)",
+          "quote": "must promptly close any real estate transaction in which the authorized principal broker is the listing broker"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-012": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The brokers agree in writing before she acts.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(7)(a)(A)",
+          "quote": "agree in writing that the acts constituting professional real estate activity conducted in this state will be under the supervision and control"
+        },
+        {
+          "claim": "The rule covers nonresidential transactions.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(7)(a)",
+          "quote": "on a cooperative nonresidential real estate transaction with a person who holds an active real estate license in another state or country"
+        },
+        {
+          "claim": "Commercial buildings are nonresidential.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.290(7)(b)",
+          "quote": "real property that is improved or available for improvement by commercial structures"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-ACT-013": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Responsibility cannot be limited by the agreement.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.310(1)(a)(F)",
+          "quote": "responsibility for professional real estate activities of all real estate licensees associated with the registered business name may not be limited by the supervisory agreement"
+        },
+        {
+          "claim": "The agreement may allocate supervision.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf",
+          "edition": "Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon Revised Statutes as read 2027-01-02",
+          "locator": "ORS 696.310(1)(a)(A)",
+          "quote": "Allocate all or some of the supervisory control and responsibility"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-REC-005": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Documents go to the principal broker within three banking days.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0250(2)",
+          "quote": "transmit the document to the licensee’s authorized principal broker within 3 banking days"
+        },
+        {
+          "claim": "The records include all offers received.",
+          "url": "https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf",
+          "edition": "Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter 863, effective January 1, 2026",
+          "locator": "OAR 863-015-0250(1)",
+          "quote": "including all offers received by or through real estate brokers or principal brokers to the client"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-REC-006": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The period runs from when the record ceased to be in effect.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.280(4)(c)",
+          "quote": "For management of rental real estate, the date on which the record expired, was superseded or terminated, or otherwise ceased to be in effect"
+        },
+        {
+          "claim": "The period is six years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 696.280(4)",
+          "quote": "for a period of not less than six years after the following date"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-007": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Ninety days' written notice is needed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.323(2)(b)",
+          "quote": "At any time after the first year of the tenancy without giving the tenant written notice at least 90 days prior to the effective date of the rent increase."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-008": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A 10-day notice waits until the eighth day.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.394(2)(a)",
+          "quote": "The landlord shall give this notice no sooner than on the eighth day of the rental period, including the first day the rent is due"
+        },
+        {
+          "claim": "A 13-day notice is allowed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.394(2)(b)",
+          "quote": "At least 13 days’ written notice of nonpayment and the landlord’s intention to terminate"
+        },
+        {
+          "claim": "A 13-day notice waits until the fifth day.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.394(2)(b)",
+          "quote": "The landlord shall give this notice no sooner than on the fifth day of the rental period, including the first day the rent is due. (3) The notice"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-009": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Twenty-four hours' actual notice is required.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.322(1)(f)",
+          "quote": "the landlord shall give the tenant at least 24 hours’ actual notice of the intent of the landlord to enter and the landlord or landlord’s agent may enter only at reasonable times"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-MGT-010": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The tenant gets three months.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 90.300(5)(b)",
+          "quote": "If a landlord requires a new or increased security deposit after the first year of the tenancy, the landlord shall allow the tenant at least three months to pay the new or increased deposit."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-016": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The lien starts July 1.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors311.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 311; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 311.405(2)",
+          "quote": "Taxes on real property shall be a lien thereon from and including July 1 of the year in which they are levied until paid"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-017": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The right lasts three business days from signing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 92.427(1)",
+          "quote": "within three business days from the date of signing by the purchaser of the first written offer or contract to purchase"
+        },
+        {
+          "claim": "It needs the seller's address.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 92.427(2)",
+          "quote": "does not begin until the seller provides the purchaser with seller’s address for cancellation purposes"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-018": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Domestic use up to 15,000 gallons is exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors537.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 537; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 537.545(1)(d)",
+          "quote": "Single or group domestic purposes in an amount not exceeding 15,000 gallons a day"
+        },
+        {
+          "claim": "No permit is required.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors537.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 537; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 537.545(1)",
+          "quote": "application for a permit, permit, certificate of completion or ground water right certificate under ORS 537.505 to 537.795 and 537.992 is not required for the use of ground water for"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-019": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The lien lasts 120 days without suit.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 87.055",
+          "quote": "shall bind any improvement for a longer period than 120 days after the claim of lien is filed unless suit is brought in a proper court within that time to enforce the lien"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-020": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "A suicide on the property is not a material fact.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 93.275(1)(a)",
+          "quote": "was the site of a death by violent crime, by suicide or by any other manner"
+        },
+        {
+          "claim": "The listed incidents are not material facts.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 93.275(1)",
+          "quote": "The following are among incidents that are not material facts to a real property transaction"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-021": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Notice is due at least 120 days ahead.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 86.764(1)",
+          "quote": "at least 120 days before the day the trustee conducts the sale, notice of the sale"
+        },
+        {
+          "claim": "The grantor gets the notice.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 86.764(2)(a)",
+          "quote": "The grantor in the trust deed."
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-022": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "The right lasts five calendar days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors094.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 94; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 94.836(1)",
+          "quote": "within five calendar days from the date the purchaser signs the first written offer or contract to purchase"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-023": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Foreclosing lenders are excluded.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 105.470(2)",
+          "quote": "Sales by financial institutions that acquired the property as custodian, agent or trustee, or by foreclosure or deed in lieu of foreclosure."
+        },
+        {
+          "claim": "Other sellers of one to four dwelling units are covered.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 105.465(2)",
+          "quote": "a seller shall complete, sign and deliver a seller’s property disclosure statement"
+        }
+      ],
+      "calculations": []
+    },
+    "REBROR-STAT-024": {
+      "author": "builder-realestatebroker-or-2027",
+      "citations": [
+        {
+          "claim": "Oregon's list includes marital status.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors659A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 edition, chapter 659A; passage unchanged in the 2025 edition as read 2027-01-02",
+          "locator": "ORS 659A.421(2)",
+          "quote": "race, color, religion, sex, sexual orientation, gender identity, national origin, marital status, familial status or source of income"
+        },
+        {
+          "claim": "The federal list does not.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3604.pdf",
+          "edition": "United States Code, title 42, 2024 edition",
+          "locator": "42 U.S.C. 3604(a)",
+          "quote": "because of race, color, religion, sex, familial status, or national origin"
+        }
+      ],
+      "calculations": []
+    }
+  }
+}

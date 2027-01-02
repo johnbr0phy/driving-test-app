@@ -2,6 +2,27 @@
   "_": "Candidates for the daily build run (.github/workflows/daily-builds.yml). Ranked each day by scripts/build-queue.ts from the live results of the tests named in siblings (sells: 1 when a job or licence rides on it, 0.5 when that kind of test gets use but has not sold). Add a row to queue a test. trends: Google Trends worldwide interest over the last 12 months for trendsTerm, with \"cna practice test\" = 100 (read 2026-11-23); adds trends x WEIGHTS.perTrend to the score. Leave it out when the term is ambiguous. Before adding a row, run npx tsx scripts/check-duplicates.ts --name \"<exam name>\" --search \"<terms>\": a \"block\" (already built, including a state version of an existing family such as Real Estate, Life & Health Insurance or Boating) is never added; a \"review\" needs a notDuplicate sentence saying why the real exam is a different test from each hit.",
   "candidates": [
     {
+      "id": "nes519",
+      "name": "NYSTCE Foundations of Classroom Support and Instruction (519)",
+      "owner": "New York State Education Department and Pearson",
+      "region": "US",
+      "engine": "v1",
+      "siblings": [
+        "parapro",
+        "praxis5205",
+        "praxis5001"
+      ],
+      "sells": 1,
+      "search": [
+        "NES 519",
+        "NYSTCE 519",
+        "New York teaching assistant test",
+        "Foundations of Classroom Support and Instruction"
+      ],
+      "note": "Checked 2027-01-02. New York uses NES 519 for the teaching assistant content knowledge requirement. See https://www.nystce.nesinc.com/TestView.aspx?f=HTML_FRAG/NT519_TestPage.html",
+      "notDuplicate": "New York uses Pearson NES 519 for this requirement. The existing ETS ParaPro 1755 examination has a separate outline and different scoring. NYSTCE ATAS 095 has retired."
+    },
+    {
       "id": "cansair",
       "name": "Nova Scotia Air Brake Endorsement Knowledge Test",
       "owner": "Registry of Motor Vehicles, Nova Scotia",

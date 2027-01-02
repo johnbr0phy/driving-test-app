@@ -47,6 +47,19 @@ export function examCostRows(examId: string): (ExamFactRow & { url: string })[] 
 }
 
 export const EXAM_FACTS: Record<string, ExamFacts> = {
+  nes519: {
+    answer:
+      "New York uses Foundations of Classroom Support and Instruction (519) for the teaching assistant content knowledge requirement. The exam has 80 selected-response questions and two hours of testing time. The passing score is 205 on a scale of 100 to 300.",
+    rows: [
+      { label: "Test", value: "Foundations of Classroom Support and Instruction (519)" },
+      { label: "Official exam", value: "80 questions, which may include unscored items" },
+      { label: "Time", value: "120 minutes of testing plus 15 minutes for the tutorial and agreement" },
+      { label: "New York passing score", value: "205 on a scale of 100 to 300" },
+      { label: "Tigertest practice", value: "Four untimed tests of 50 questions each" },
+    ],
+    basedOn: "NYSTCE field 519 test page, NES framework and January 2026 alignment, checked January 2027",
+    source: { name: "NYSTCE test profile for field 519", url: "https://www.nystce.nesinc.com/TestView.aspx?f=HTML_FRAG/NT519_TestPage.html" },
+  },
   autraffic: {
     answer:
       "Queensland's traffic controller course for new entrants includes written and practical assessments in class. You then complete supervised work placement and a final on-site assessment. These questions help you practise the knowledge component.",

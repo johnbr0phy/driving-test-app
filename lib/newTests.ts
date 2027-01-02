@@ -51,6 +51,22 @@ export function sumSince(daily: Record<string, number> | undefined, since: strin
   return n;
 }
 
+/** Who a test's first visits were, for telling real visitors from scrapers. */
+export interface TrafficDetail {
+  /** Visits whose first page was the main landing (the rest landed on app, topic or translated pages). */
+  landing: number;
+  /** Browsers that landed on this test and answered any question while signed out. */
+  answered: number;
+  /** Largest first. Sources and countries are recorded since Nov 16 2026. */
+  countries: [string, number][];
+  sources: [string, number][];
+}
+
+/** The `limit` largest entries of a count map, ties by name. */
+export function topCounts(counts: Map<string, number>, limit: number): [string, number][] {
+  return [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, limit);
+}
+
 /** The newest launches first (ties by id), capped at RECENT_TESTS (no cap by default). */
 export function mostRecent<T extends { id: string; day: string }>(launches: T[], limit = RECENT_TESTS): T[] {
   return [...launches].sort((a, b) => b.day.localeCompare(a.day) || a.id.localeCompare(b.id)).slice(0, limit);
@@ -94,6 +110,9 @@ export interface NewTestRow {
   daysLive: number;
   /** First visits (new browsers) that landed on this test's pages, since launch. */
   visitors: number;
+  /** The same over the last 7 UTC days, today included (never before launch). */
+  visitors7d: number;
+  traffic: TrafficDetail;
   /** Accounts whose first visit landed on this test's pages, since launch. */
   signups: number;
   /** Questions answered on this test since launch (analytics/questions.byExam). */

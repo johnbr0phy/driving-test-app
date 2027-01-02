@@ -7,7 +7,7 @@ import { getCatalogEntry } from "@/lib/testCatalog";
 import { landingFromKey } from "@/lib/funnelLanding";
 import { paymentNetUsdCents } from "@/lib/pricing";
 import launchDates from "@/lib/examLaunchDates.json";
-import { bingSentFor, daysLive, mostRecent, onTestPages, sumSince, testPages, type NewTestRow, type TestPages } from "@/lib/newTests";
+import { bingSentFor, dayMinus, daysLive, mostRecent, onTestPages, sumSince, testPages, topCounts, type NewTestRow, type TestPages } from "@/lib/newTests";
 import { pathFromSentKey, RUNS_COLLECTION, SENT_COLLECTION, SENT_DOC } from "@/lib/indexNowSent.mjs";
 
 // Data for the /admin New tests tab: every launched test, newest first
@@ -106,10 +106,36 @@ export async function buildNewTestsAdmin(db: Firestore, internalUids: Set<string
   const bump = (m: Map<string, number>, id: string, n: number) => m.set(id, (m.get(id) ?? 0) + n);
 
   const visitors = new Map<string, number>();
+  const visitors7d = new Map<string, number>();
+  const onLanding = new Map<string, number>();
+  const triers = new Map<string, number>();
+  const countries = new Map<string, Map<string, number>>();
+  const sources = new Map<string, Map<string, number>>();
+  const weekStart = dayMinus(today, 6);
+  const mainOf = new Map(launched.map((l) => [l.id, mainLanding(l.id).toLowerCase().replace(/\/+$/, "")]));
   for (const d of landingSnap.docs) {
+    const ownerOn = (key: string) => {
+      const owner = ownerOf(landingFromKey(key));
+      return owner && d.id >= owner.day ? owner.id : null;
+    };
     for (const [k, n] of Object.entries((d.get("visit") ?? {}) as Record<string, number>)) {
-      const owner = ownerOf(landingFromKey(k));
-      if (owner && d.id >= owner.day && typeof n === "number") bump(visitors, owner.id, n);
+      const id = ownerOn(k);
+      if (!id || typeof n !== "number") continue;
+      bump(visitors, id, n);
+      if (d.id >= weekStart) bump(visitors7d, id, n);
+      if (landingFromKey(k) === mainOf.get(id)) bump(onLanding, id, n);
+    }
+    for (const [k, n] of Object.entries((d.get("answered") ?? {}) as Record<string, number>)) {
+      const id = ownerOn(k);
+      if (id && typeof n === "number") bump(triers, id, n);
+    }
+    for (const [field, into] of [["cty", countries], ["src", sources]] as const) {
+      for (const [k, counts] of Object.entries((d.get(field) ?? {}) as Record<string, Record<string, number>>)) {
+        const id = ownerOn(k);
+        if (!id) continue;
+        if (!into.has(id)) into.set(id, new Map());
+        for (const [name, n] of Object.entries(counts ?? {})) if (typeof n === "number") bump(into.get(id)!, name, n);
+      }
     }
   }
 
@@ -146,6 +172,13 @@ export async function buildNewTestsAdmin(db: Firestore, internalUids: Set<string
       launched: day,
       daysLive: daysLive(day, today),
       visitors: visitors.get(id) ?? 0,
+      visitors7d: visitors7d.get(id) ?? 0,
+      traffic: {
+        landing: onLanding.get(id) ?? 0,
+        answered: triers.get(id) ?? 0,
+        countries: topCounts(countries.get(id) ?? new Map(), 5),
+        sources: topCounts(sources.get(id) ?? new Map(), 4),
+      },
       signups: signups.get(id) ?? 0,
       answered: sumSince(byExam[id]?.daily, day),
       sales: sales.get(id) ?? 0,

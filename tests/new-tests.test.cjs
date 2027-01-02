@@ -38,3 +38,33 @@ test('every exam has a launch date, so a new test shows on the tab', () => {
   const missing = [...EXAMS.map((e) => e.id), ...EXAMS_V2.map((e) => e.id)].filter((id) => !/^\d{4}-\d{2}-\d{2}$/.test(launchDates[id] || ''));
   assert.deepEqual(missing, [], 'run npx tsx scripts/build-landing-dates.ts');
 });
+
+test('traffic: last 7 days, and who the visitors were', async () => {
+  const { buildNewTestsAdmin } = require('../lib/server/newTestsAdmin.ts');
+  const { landingKey } = require('../lib/funnelLanding.ts');
+  const main = landingKey('/cdl-practice-test');
+  const app = landingKey('/cdl/practice/1');
+  const day = (id, data) => ({ id, get: (f) => data[f] });
+  const landings = [
+    day('2026-12-26', { visit: { [main]: 100 }, cty: { [main]: { US: 100 } } }),
+    day('2026-12-27', { visit: { [main]: 3, [app]: 4 }, answered: { [main]: 2 }, cty: { [main]: { US: 3 }, [app]: { SG: 4 } }, src: { [app]: { direct: 4 } } }),
+    day('2027-01-02', { visit: { [main]: 5 } }),
+  ];
+  const query = (docs) => ({ where: () => query(docs), select: () => query(docs), orderBy: () => query(docs), limit: () => query(docs), get: async () => ({ docs }), doc: () => ({ get: async () => ({ get: () => undefined }) }) });
+  const db = { collection: (name) => query(name === 'funnelLandings' ? landings : []) };
+  const { tests } = await buildNewTestsAdmin(db, new Set(), new Date('2027-01-02T12:00:00Z'));
+  const cdl = tests.find((t) => t.id === 'cdl');
+  assert.equal(cdl.visitors, 112);
+  assert.equal(cdl.visitors7d, 12, 'Dec 27 to Jan 2, both included');
+  assert.deepEqual(cdl.traffic, { landing: 108, answered: 2, countries: [['US', 103], ['SG', 4]], sources: [['direct', 4]] });
+});
+
+test('every exam files its answers under its own family, so none show 0 by mistake', () => {
+  const X = require('../lib/exams.ts');
+  for (const e of X.ALL_EXAMS) {
+    const family = X.examFamilyId(e);
+    const keys = [X.getExamForQuestionId(`${e.questionIdPrefix}1`), X.getExamForTestId(e.idBase + 1), ...e.trainingSets.map((s) => X.getExamForSetId(s.id))].map(X.examAnalyticsKey);
+    assert.deepEqual([...new Set(keys)], [family], e.id);
+    assert.ok(X.EXAM_ANALYTICS_KEYS.includes(family), `${e.id}: the server would drop its answers`);
+  }
+});

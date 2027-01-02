@@ -1,0 +1,1693 @@
+{
+  "bank": "data/contractor-business-law-or-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-or/sources.md",
+  "items": {
+    "CBLOR-LAW-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Three or more trades are allowed at $2,500 or less.",
+          "url": "https://www.oregon.gov/ccb/Documents/Endorsement%20Chart.pdf",
+          "edition": "CCB License Endorsements chart, 11/2024",
+          "locator": "Page 2, Residential Specialty Contractor",
+          "quote": "may perform work on a single property involving three or more unrelated building trades if the contract for labor and materials is $2,500 or less"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The annual cap is $40,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.038(1)",
+          "quote": "Perform work as a contractor exceeding $40,000 in gross annual volume"
+        },
+        {
+          "claim": "The contract cap is $5,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.038(2)",
+          "quote": "Enter into contracts to perform work as a contractor in excess of $5,000"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Level 1 needs $2 million.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(1)(b)",
+          "quote": "Obtain general liability insurance under ORS 701.073 in an amount of not less than $2 million"
+        },
+        {
+          "claim": "Level 2 needs $1 million.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(3)(b)",
+          "quote": "(a) Obtain a surety bond under ORS 701.068 in the amount of $25,000; (b) Obtain general liability insurance under ORS 701.073 in an amount of not less than $1 million"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "A bond is filed for each endorsement.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.068(2)",
+          "quote": "the applicant shall file with the board a surety bond for each endorsement in the amount set forth in ORS 701.081 or 701.084"
+        },
+        {
+          "claim": "The residential general bond is $25,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.081(1)(a)",
+          "quote": "A residential general contractor shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $25,000"
+        },
+        {
+          "claim": "The level 1 commercial general bond is $80,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(1)(a)",
+          "quote": "A commercial general contractor level 1 shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $80,000"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "25000+80000",
+          "result": "105,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "25000+80000",
+          "result": "105,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-LAW-005": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Level 1 needs eight combined years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(1)(d)",
+          "quote": "Have one or more key employees with a combined total of at least eight years of experience"
+        },
+        {
+          "claim": "Level 2 needs four.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.084(3)(d)",
+          "quote": "Have one or more key employees with a combined total of at least four years of experience"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-006": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Eight hours are basic.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.082(1)(a)",
+          "quote": "the licensee must complete eight hours of continuing education during the two-year licensing period preceding the renewal"
+        },
+        {
+          "claim": "Eight more hours apply without six years of licensing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.082(2)(a)",
+          "quote": "the licensee must complete an additional eight hours of continuing education during the two-year licensing period preceding the renewal if the residential contractor was not licensed by the board as a residential contractor during any part of the six-year period immediately preceding the renewal"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "8+8",
+          "result": "16",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "8+8",
+          "result": "16",
+          "unit": "",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-LAW-007": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Renewal is possible up to two years after a lapse.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.063(4)",
+          "quote": "If a contractor applies for renewal not more than two years after the contractor’s license lapses, upon the contractor’s compliance with the requirements of subsection (2) of this section, the board may renew the lapsed license"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-008": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Notice is due within 10 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.117(2)",
+          "quote": "The contractor shall notify the board of a change described in subsection (1) of this section within 10 days after the date upon which the change occurs"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-009": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The limit is 14 days after notice, or earlier approval.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.093(2)",
+          "quote": "may operate with a temporary responsible managing individual for the earlier of 14 days after giving the notification or until the date on which the contractor or business receives notice that the board has approved an individual"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-010": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The list is due in 72 hours.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.345(2)",
+          "quote": "The contractor must deliver the list referred to in subsection (1) of this section to the Construction Contractors Board within 72 hours after a board request made during reasonable working hours"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-011": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The earlier of the two limits applies.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.143(1)",
+          "quote": "if the owner of a new structure files the complaint, the board must receive the complaint no later than the earlier of: (a) One year after the date the structure was first occupied; or (b) Two years after substantial completion of the structure by the contractor filed against"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-012": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The exemption ends at $1,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.010(4)",
+          "quote": "when the aggregate price of all of that person’s contracts for labor, materials and all other items is less than $1,000 and such work is of a casual, minor or inconsequential nature"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-013": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The licensed partner must be named in the business name.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.021(1)",
+          "quote": "a partnership or joint venture is licensed and endorsed if any partner or joint venturer whose name appears in the business name of the partnership or joint venture has a current license issued by the board and possesses an appropriate endorsement"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-014": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The bar lasts 12 months.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.450",
+          "quote": "A business licensed as a contractor under this chapter and providing home inspector services by a home inspector certified under ORS 701.445 may not undertake, offer to undertake or offer to submit a bid to undertake work to repair a structure inspected by an owner or employee of the business within the 12 months following the inspection"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-015": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The general limit is $5,000 per offense.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.992(1)",
+          "quote": "a civil penalty in an amount determined by the board of not more than $5,000 for each offense"
+        },
+        {
+          "claim": "Some violations have a lower limit.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.992(5)",
+          "quote": "The board may impose a civil penalty not to exceed $100 for each violation of ORS 87.007 (3)"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-016": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "More than two members, not all family, makes a firm nonexempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.035(2)(a)(B)",
+          "quote": "Partnerships, corporations and limited liability companies with more than two partners, corporate officers or members, if any of the partners, corporate officers or members are not part of the same family"
+        },
+        {
+          "claim": "All other firms are exempt.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.035(2)(b)",
+          "quote": "The exempt class is composed of all sole proprietorships, partnerships, corporations and limited liability companies that do not qualify as nonexempt"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-017": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The bond can reach five times the ordinary amount.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.068(5)",
+          "quote": "The board, as a condition of ending the suspension, may require a contractor requesting reinstatement of a license to file a bond of an amount up to five times as much as the amount required ordinarily"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LAW-018": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "A license is needed at bidding or signing and throughout the work.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.131(1)",
+          "quote": "unless the contractor had a valid license issued by the board and properly endorsed for the work performed: (a) At the time the contractor bid or entered into the contract for performance of the work; and (b) Continuously while performing the work for which compensation is sought"
+        },
+        {
+          "claim": "The exception needs lack of awareness.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.131(2)(a)(A)",
+          "quote": "The contractor was not aware of the requirement that the contractor be licensed or properly endorsed for the work performed"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ORG-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The S election is made on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-pdf/i2553.pdf",
+          "edition": "IRS Instructions for Form 2553 (Rev. December 2020)",
+          "locator": "Purpose of Form",
+          "quote": "A corporation or other entity eligible to elect to be treated as a corporation must use Form 2553 to make an election under section 1362(a) to be an S corporation."
+        },
+        {
+          "claim": "Form 8832 is the entity classification election.",
+          "url": "https://www.irs.gov/pub/irs-prior/f8832--2013.pdf",
+          "edition": "IRS Form 8832 (Rev. December 2013)",
+          "locator": "Purpose of Form",
+          "quote": "An eligible entity uses Form 8832 to elect how it will be classified for federal tax purposes, as a corporation, a partnership, or an entity disregarded as separate from its owner."
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ORG-007": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Partners share profits equally.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors067.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 67",
+          "locator": "ORS 67.140(2)",
+          "quote": "Each partner is entitled to an equal share of the partnership profits"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40000/2",
+          "result": "20,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000/2",
+          "result": "20,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "40000*60000/80000",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-ORG-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The report is due by the anniversary.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors060.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 60",
+          "locator": "ORS 60.787(1)",
+          "quote": "shall by the corporation’s anniversary deliver to the office of the Secretary of State for filing an annual report"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ORG-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Skipped formalities create no personal liability.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors063.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 63",
+          "locator": "ORS 63.165(2)",
+          "quote": "The failure of a limited liability company to observe the usual limited liability company formalities or requirements relating to the exercise of its limited liability company powers or management of its business is not a ground for imposing personal liability on the members or managers"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Wages are due by the end of the first business day after discharge.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.140(1)",
+          "quote": "all wages earned and unpaid at the time of the discharge or termination become due and payable not later than the end of the first business day after the discharge or termination"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The earlier of five working days or payday applies.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.140(2)(b)",
+          "quote": "the wages become due and payable within five days, excluding Saturdays, Sundays and holidays, after the employee has quit, or at the next regularly scheduled payday after the employee has quit, whichever event first occurs"
+        },
+        {
+          "claim": "Full notice is 48 hours.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.140(2)(a)",
+          "quote": "if the employee has given to the employer not less than 48 hours’ notice, excluding Saturdays, Sundays and holidays, of intention to quit employment"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The limit is 35 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.120(2)",
+          "quote": "Payday may not extend beyond a period of 35 days from the time that the employees entered upon their work, or from the date of the last regular payday"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The general threshold is 10 employees.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 653",
+          "locator": "ORS 653.606(1)(a)",
+          "quote": "Employers that employ at least 10 employees working anywhere in this state shall implement a sick time policy that allows an employee to accrue at least one hour of paid sick time for every 30 hours"
+        },
+        {
+          "claim": "In a large city it is six.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 653",
+          "locator": "ORS 653.606(13)(a)",
+          "quote": "If an employer located in a city with a population exceeding 500,000 employs at least six employees working anywhere in this state, the employer shall implement a policy consistent with this section as it applies to employers with at least 10 employees"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-005": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "A shortfall of five percent or more is due in three days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.120(5)(b)",
+          "quote": "If the unpaid amount is five percent or more of the employee’s gross wages due on the regular payday, the employer shall pay the employee the unpaid amount within three days after the employer has notice of the unpaid amount, excluding Saturdays, Sundays and holidays"
+        },
+        {
+          "claim": "A smaller shortfall is due by the next payday.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 652",
+          "locator": "ORS 652.120(5)(a)",
+          "quote": "the employer shall pay the employee the unpaid amount no later than the next regular payday"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EMP-006": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The penalty is the greater of $1,000 or twice the premium.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 656",
+          "locator": "ORS 656.735(1)",
+          "quote": "a civil penalty of not more than $1,000 or twice the premium that would have been due for the period of noncompliance, whichever is the greater"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3000*2",
+          "result": "6,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3000*2",
+          "result": "6,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-EMP-007": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The threshold is 25 employees.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0027.pdf",
+          "edition": "Oregon Laws 2025, chapter 27, effective September 26, 2025",
+          "locator": "ORS 657B.150(4)(a)",
+          "quote": "Employers that employ fewer than 25 employees are not required to pay the employer contributions"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SUB-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Any three are enough.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors670.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 670",
+          "locator": "ORS 670.600(3)",
+          "quote": "a person is considered to be customarily engaged in an independently established business if any three of the following requirements are met"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SUB-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Owner and direct contractor are jointly liable.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0287.pdf",
+          "edition": "Oregon Laws 2025, chapter 287, effective January 1, 2026",
+          "locator": "ORS 652.197(2)",
+          "quote": "An owner that enters into a construction contract with a direct contractor shall be jointly and severally liable with the direct contractor for any unpaid wages, including fringe benefit contributions and penalties, owed to any unrepresented employee of the direct contractor and any unrepresented employee of a subcontractor at any tier"
+        },
+        {
+          "claim": "Projects of five or fewer units are left out.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0287.pdf",
+          "edition": "Oregon Laws 2025, chapter 287, effective January 1, 2026",
+          "locator": "ORS 652.197(7)",
+          "quote": "real property consisting of five or fewer residential or commercial units on a single tract"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The threshold is $2,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.305(1)",
+          "quote": "without a written contract if the aggregate contract price exceeds $2,000"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Cancellation runs to midnight of the next business day.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.310(1)",
+          "quote": "may cancel the contract by delivery of a written notice of cancellation anytime prior to 12 midnight at the end of the next business day"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-043": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Progress payments are due in 14 days, final payment in seven.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.625(3)(a)",
+          "quote": "Make progress payments no later than 14 days after the date the billing is received; and (B) Make final payment of all remaining amounts no later than seven days after the date that the owner approves the work"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-044": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The subcontractor is paid within seven days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.630(2)(a)",
+          "quote": "the original contractor shall pay the subcontractor for that work no later than seven days after the original contractor receives the payment"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+7",
+          "result": "10",
+          "unit": "",
+          "target": "answer"
+        }
+      ]
+    },
+    "CBLOR-CON-045": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Retainage is capped at five percent.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
+          "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
+          "locator": "ORS 701.420(1)",
+          "quote": "may withhold as retainage an amount equal to not more than five percent of the contract price of the work completed"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "80000*0.05",
+          "result": "4,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "80000*0.05",
+          "result": "4,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-CON-046": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Interest is one and one-half percent a month.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.625(11)",
+          "quote": "the owner shall pay the original contractor interest on the unpaid balance at the rate of one and one-half percent a month or fraction of a month, or at a higher rate as the parties to the construction contract may agree"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "40000*0.015",
+          "result": "600",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "40000*0.015",
+          "result": "600",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-CON-047": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Seven days of notice are required.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.635(1)",
+          "quote": "An original contractor shall provide written notice to an owner at least seven days before the original contractor suspends performance or terminates the construction contract, unless a shorter notice period is prescribed in the construction contract"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-048": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The outer limit for a residential structure is ten years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors012.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 12",
+          "locator": "ORS 12.135(2)",
+          "quote": "must be commenced before the earliest of: (a) The applicable period of limitation otherwise established by law; (b) Ten years after substantial completion or abandonment of the construction, alteration or repair of a small commercial structure, as defined in ORS 701.005, a residential structure"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-CON-022": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "A novation replaces a party with the consent of the others and discharges the original party.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LIE-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The 75 days run from the earlier event.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.035(1)",
+          "quote": "shall perfect the lien not later than 75 days after the person has ceased to provide labor, rent equipment or furnish materials or 75 days after completion of construction, whichever is earlier"
+        },
+        {
+          "claim": "The lien is perfected by filing with the county.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.035(2)",
+          "quote": "shall be perfected by filing a claim of lien with the recording officer of the county or counties in which the improvement"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "75-(30-4)-31",
+          "result": "18",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "75-(30-4)-31",
+          "result": "18",
+          "unit": "",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-LIE-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Protection reaches back eight working days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.021(1)",
+          "quote": "the notice only protects the right to perfect a lien for materials, equipment and labor or services provided after a date which is eight days, not including Saturdays, Sundays and other holidays as defined in ORS 187.010, before the notice is delivered or mailed"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LIE-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "A suit is needed within 120 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.055",
+          "quote": "shall bind any improvement for a longer period than 120 days after the claim of lien is filed unless suit is brought in a proper court within that time to enforce the lien"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LIE-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Notice is due 20 days after filing.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.039(1)",
+          "quote": "The notice shall be mailed not later than 20 days after the date of filing"
+        },
+        {
+          "claim": "It goes to owner and mortgagee with a copy.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.039(1)",
+          "quote": "shall mail to the owner and to the mortgagee a notice in writing that the claim has been filed. A copy of the claim of lien shall be attached to the notice"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-LIE-005": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The bond is 150 percent of the claim.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.076(1)",
+          "quote": "The bond shall be in an amount not less than 150 percent of the amount claimed under the lien, or in the amount of $1,000, whichever is greater"
+        },
+        {
+          "claim": "The property is then free of the lien.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
+          "locator": "ORS 87.083(1)",
+          "quote": "The property described in the claim of lien is thereafter entirely free of the lien"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20000*1.5",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*1.5",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-EST-011": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Projects up to $50,000 are outside the rules.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.810(2)(a)",
+          "quote": "Projects for which the contract price does not exceed $50,000"
+        },
+        {
+          "claim": "The federal threshold is $2,000.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIV-sec3142.pdf",
+          "edition": "United States Code, 2023 Edition, title 40",
+          "locator": "40 U.S.C. 3142(a)",
+          "quote": "every contract in excess of $2,000, to which the Federal Government or the District of Columbia is a party"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EST-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Gross margin is revenue above cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "The gross profit margin ratio shows the margin of revenue above the cost of goods sold that can be used to cover operating expenses and profit."
+        },
+        {
+          "claim": "The ratio divides by sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "60000/0.75",
+          "result": "80,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "60000/0.75",
+          "result": "80,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "60000*1.25",
+          "result": "75,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-EST-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Disclosure is due in two working hours.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.370(1)(a)",
+          "quote": "Within two working hours after the date and time of the deadline when bids are due to a contracting agency for a public improvement contract, a bidder shall submit to the contracting agency a disclosure of the first-tier subcontractors"
+        },
+        {
+          "claim": "The rule covers public improvement contracts of more than $100,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.370(1)(c)",
+          "quote": "This subsection applies only to public improvement contracts with a value, estimated by the contracting agency, of more than $100,000"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-EST-043": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The threshold is the greater of five percent or $15,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.370(1)(a)(B)",
+          "quote": "Will have a contract value that is equal to or greater than five percent of the total project bid or $15,000, whichever is greater, or $350,000 regardless of the percentage of the total project bid"
+        },
+        {
+          "claim": "The rule covers public improvement contracts of more than $100,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.370(1)(c)",
+          "quote": "This subsection applies only to public improvement contracts with a value, estimated by the contracting agency, of more than $100,000"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "500000*0.05",
+          "result": "25,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*0.05",
+          "result": "25,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-EST-044": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Bid security is capped at 10 percent.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.365(5)",
+          "quote": "The security may not exceed 10 percent of the amount bid for the contract"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "400000*0.10",
+          "result": "40,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "400000*0.10",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-EST-045": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The bond is $30,000.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 279C",
+          "locator": "ORS 279C.836(1)",
+          "quote": "a contractor or subcontractor shall file with the Construction Contractors Board a public works bond with a corporate surety authorized to do business in this state in the amount of $30,000"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-PRJ-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "3+2+4+2",
+          "result": "11",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "3+5+2",
+          "result": "10",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-PRJ-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Retainage can end after 50 percent.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
+          "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
+          "locator": "ORS 279C.570(7)",
+          "quote": "the contracting agency may eliminate retainage on any remaining monthly contract payments after 50 percent of the work under the contract is completed if, in the contracting agency’s opinion, such work is progressing satisfactorily"
+        },
+        {
+          "claim": "A written application is needed.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
+          "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
+          "locator": "ORS 279C.570(7)",
+          "quote": "Elimination or reduction of retainage shall be allowed only upon written application by the contractor"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-PRJ-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Notice is due two to 10 business days ahead.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors757.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 757",
+          "locator": "ORS 757.557(2)",
+          "quote": "Any person intending to excavate shall notify the Oregon Utility Notification Center at least two but not more than 10 business days before commencing an excavation"
+        },
+        {
+          "claim": "Weekends are not business days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors757.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 757",
+          "locator": "ORS 757.542(1)",
+          "quote": "“Business day” means any 24-hour day other than a Saturday, Sunday or federal or state legal holiday"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-PRJ-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The response is due in 15 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
+          "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
+          "locator": "ORS 701.420(2)",
+          "quote": "The party shall, within 15 days after receiving the notice, either accept the work or notify the contractor or subcontractor of work yet to be performed under the contract"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-PRJ-043": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The threshold is 60 days.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.625(1)",
+          "quote": "If a construction contract is for construction work that is expected to take 60 or more days to complete, an owner shall make progress payments to the original contractor"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-COD-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The limit is 10 business days under 300,000 people.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 455",
+          "locator": "ORS 455.467(1)(a)",
+          "quote": "For a jurisdiction with a population that is less than 300,000, within 10 business days of receiving a complete application"
+        },
+        {
+          "claim": "It is 15 at 300,000 or more.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 455",
+          "locator": "ORS 455.467(1)(b)",
+          "quote": "For a jurisdiction with a population that is 300,000 or more, within 15 business days of receiving a complete application"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-COD-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The area limit is 200 square feet.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.2, Building, item 1",
+          "quote": "Nonhabitable One-story detached accessory structures, not intended to be used for sleeping or containing permanent cooking provisions, provided that the building area, or floor area where a roof is not present, does not exceed 200 square feet"
+        },
+        {
+          "claim": "The exempt structure is also limited to 15 feet in height.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.2, Building, item 1",
+          "quote": "does not exceed a height of 15 feet (4572 mm) measured from grade plane"
+        },
+        {
+          "claim": "On two acres or more it may be 400.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.2, Building, item 1, Exception 1",
+          "quote": "Where the structure is located on a parcel not less than 2 acres in area, the building area or floor area limit may be increased to 400 square feet"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-COD-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The limit is 30 inches.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.2, Building, item 10",
+          "quote": "Porches and decks attached to or directly serving a regulated building where the walking surface is not more than 30 inches (762 mm) above adjacent grade"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-COD-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Work must start within 180 days.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.5",
+          "quote": "Every permit issued shall become invalid unless the work authorized by such permit is commenced within 180 days after its issuance"
+        },
+        {
+          "claim": "Extensions may be granted.",
+          "url": "https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf",
+          "edition": "2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026",
+          "locator": "Section R105.5",
+          "quote": "The building official is authorized to grant, in writing, one or more extensions of time"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SAF-005": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The ladder base is set out about one-quarter of the working length.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol8/pdf/CFR-2025-title29-vol8-sec1926-1053.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1926.1053(b)(5)(i)",
+          "quote": "Non-self-supporting ladders shall be used at an angle such that the horizontal distance from the top support to the foot of the ladder is approximately one-quarter of the working length of the ladder (the distance along the ladder between the foot and the top support)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "answer"
+        },
+        {
+          "expression": "20/4",
+          "result": "5",
+          "unit": "feet",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-SAF-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Nets 5 to 10 feet down extend 10 feet.",
+          "url": "https://osha.oregon.gov/OSHARules/div3/div3M.pdf",
+          "edition": "Oregon OSHA Division 3, Subdivision M (Fall Protection)",
+          "locator": "1926.502(c)(2), Table 1",
+          "quote": "Up to 5 feet More than 5 feet up to 10 feet More than 10 feet"
+        },
+        {
+          "claim": "The matching distances are 8, 10 and 13 feet.",
+          "url": "https://osha.oregon.gov/OSHARules/div3/div3M.pdf",
+          "edition": "Oregon OSHA Division 3, Subdivision M (Fall Protection)",
+          "locator": "1926.502(c)(2), Table 1",
+          "quote": "Minimum required horizontal distance of outer edge of net from the edge of the working surface 8 feet 10 feet 13 feet"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SAF-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Construction employers meet monthly.",
+          "url": "https://osha.oregon.gov/OSHAPubs/0989.pdf",
+          "edition": "Oregon OSHA, Safety committees and safety meetings, 440-0989 (07/23)",
+          "locator": "Page 8, How often must we meet?",
+          "quote": "If you have construction workers: Meet at least monthly and meet before the start of each job that lasts more than one week"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SAF-043": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The threshold is $1 million.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors654.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 654",
+          "locator": "ORS 654.150(1)",
+          "quote": "At the site of every construction project estimated to cost $1 million or more the employer or owner of such place of employment shall provide toilet facilities"
+        },
+        {
+          "claim": "Flush toilets and warm water are required.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors654.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 654",
+          "locator": "ORS 654.150(1)",
+          "quote": "Flush toilets shall be provided and the washing facilities shall consist of warm water, wash basins and soap"
+        },
+        {
+          "claim": "Highway and utility transmission projects are left out.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors654.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 654",
+          "locator": "ORS 654.150(2)",
+          "quote": "Subsection (1) of this section does not apply to highway construction or maintenance projects or to electricity, water, sewer or gas transmission facility construction or maintenance projects"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ENV-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The limit is one-third of the height.",
+          "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
+          "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
+          "locator": "Schedule A.5.c, Perimeter Controls",
+          "quote": "Remove accumulated sediment from sediment barriers (e.g., sediment fence, straw wattles, compost socks) before it reaches one-third of the above ground barrier height"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ENV-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The trigger is 75 percent full.",
+          "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
+          "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
+          "locator": "Schedule A.12.b, Concrete Management",
+          "quote": "Washout facilities must be cleaned, or new facilities must be constructed and ready for use, once the washout is 75% full"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ENV-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The minimum without extra controls is a 50-foot buffer.",
+          "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
+          "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
+          "locator": "Schedule A.3, Compliance Option 1",
+          "quote": "Compliance Option 1: Maintain an undisturbed 50-foot natural buffer"
+        },
+        {
+          "claim": "A narrower buffer needs more controls.",
+          "url": "https://www.oregon.gov/deq/wq/Documents/1200CPermit.pdf",
+          "edition": "DEQ 1200-C NPDES Construction Stormwater General Permit, effective December 15, 2025",
+          "locator": "Schedule A.3, Compliance Option 2",
+          "quote": "Maintain less than the 50-foot natural buffer (but greater than 5-foot) and provide additional erosion and sediment control measures"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-ENV-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "DEQ issues the license, which is generally required.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors468A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 468A",
+          "locator": "ORS 468A.710(1)",
+          "quote": "no contractor shall work on an asbestos abatement project unless the contractor holds a license issued by the Department of Environmental Quality"
+        },
+        {
+          "claim": "The rule has exceptions.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors468A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 468A",
+          "locator": "ORS 468A.710(1)",
+          "quote": "Except as provided in ORS 468A.707 (1)(c) and (3), after the Environmental Quality Commission adopts rules under ORS 468A.707 and 468A.745, no contractor shall work on an asbestos abatement project"
+        },
+        {
+          "claim": "Rules may exempt some contractor classes.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors468A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 468A",
+          "locator": "ORS 468A.707(3)",
+          "quote": "within the category of contractor, sublevels shall be separately licensed or exempted"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SHL-001": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The envelope warranty is two years.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.340",
+          "quote": "A commercial general contractor level 1 or level 2 that constructs a new large commercial structure shall provide the owner with a two-year warranty of the building envelope and penetration components against defects in materials and workmanship"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SHL-002": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "At least 8 inches of foundation stays exposed.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, Foundations, Guidance 1, page 32",
+          "quote": "Design the foundation and surrounding grade so there is a minimum of 8 inches of exposed foundation after the final grading"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SHL-003": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The minimum is 1/4:12, metal roofs excepted.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, Roof and Ceiling Assemblies, Design Goal 3",
+          "quote": "However, with the exception of metal roofs, most low-slope roofs must have a minimum slope of ¼:12 (2 percent)"
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-SHL-004": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The slope is 6 inches per 10 feet.",
+          "url": "https://www.epa.gov/sites/default/files/2014-08/documents/moisture-control.pdf",
+          "edition": "EPA 402-F-13053, December 2013",
+          "locator": "Chapter 2, Foundations, Guidance 1, page 32",
+          "quote": "Specify a 5 percent—6 inches per 10 feet—slope to the finish grade away from the foundation"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "10*12*0.05",
+          "result": "6",
+          "unit": "inches",
+          "target": "answer"
+        },
+        {
+          "expression": "10*12*0.05",
+          "result": "6",
+          "unit": "inches",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-FIN-009": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-FIN-013": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ]
+    },
+    "CBLOR-FIN-014": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Debt-to-equity divides liabilities by equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        },
+        {
+          "claim": "Total assets equal liabilities plus equity, and are the base of debt-to-assets.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "The denominator for the debt-to-assets ratio is total assets, or total liabilities plus total equity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "450000-200000",
+          "result": "250,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "200000/(450000-200000)",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/(450000-200000)",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "200000/450000",
+          "places": 2,
+          "result": "0.44",
+          "unit": "",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-FIN-015": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        },
+        {
+          "claim": "Costs and estimated earnings above billings are an asset; billings above them are a liability.",
+          "url": "https://www.irs.gov/pub/irs-pdf/p5522.pdf",
+          "edition": "IRS Publication 5522 (Rev. 4-2021), Construction Industry Audit Technique Guide",
+          "locator": "Page 99, B.4 Balance Sheet Reporting",
+          "quote": "The net balance, for each contract, will be a debit if the total costs and estimated earnings exceed the billings and a credit if the billings exceed the costs and estimated earnings. • All contracts that have a debit balance are added together with the total shown as an asset on the balance sheet."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100000/400000*100",
+          "result": "25",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "500000*100000/400000",
+          "result": "125,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000-110000",
+          "result": "15,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "500000*100000/400000-110000",
+          "result": "15,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "110000-100000",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    },
+    "CBLOR-TAX-018": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period (see Deposit period, earlier in this section), you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-TAX-014": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "Backup withholding is 24% when the payee gives no correct TIN.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Backup withholding",
+          "quote": "You must generally withhold 24% of certain taxable payments if the payee fails to furnish you with their correct TIN."
+        },
+        {
+          "claim": "Backup withholding is reported on Form 945.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2026.pdf",
+          "edition": "IRS Publication 15 (2026), (Circular E), Employer's Tax Guide",
+          "locator": "Nonpayroll Federal Income Tax Withholding",
+          "quote": "Nonpayroll federal income tax withholding (reported on Forms 1099 and Form W-2G, Certain Gambling Winnings) must be reported on Form 945, Annual Return of Withheld Federal Income Tax."
+        }
+      ],
+      "calculations": []
+    },
+    "CBLOR-TAX-041": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The rate is one-tenth of 1 percent.",
+          "url": "https://www.oregon.gov/dor/programs/businesses/Pages/statewide-transit-tax.aspx",
+          "edition": "Oregon Department of Revenue page, after the May 19, 2026 vote",
+          "locator": "About the Statewide Transit Tax",
+          "quote": "Please continue to withhold at the rate of one-tenth of 1 percent or .001."
+        },
+        {
+          "claim": "A 2025 rate change was rejected, so this is the current rate.",
+          "url": "https://www.oregon.gov/dor/programs/businesses/Pages/statewide-transit-tax.aspx",
+          "edition": "Oregon Department of Revenue page, after the May 19, 2026 vote",
+          "locator": "About the Statewide Transit Tax",
+          "quote": "Measure 120 did not pass in the May 19, 2026 primary election."
+        },
+        {
+          "claim": "The employer withholds it.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors320.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 320",
+          "locator": "ORS 320.550(3)",
+          "quote": "Every employer at the time of the payment of wages shall deduct and withhold"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "50000*0.001",
+          "result": "50",
+          "unit": "$",
+          "target": "answer"
+        },
+        {
+          "expression": "50000*0.001",
+          "result": "50",
+          "unit": "$",
+          "target": "explanation"
+        }
+      ]
+    },
+    "CBLOR-TAX-042": {
+      "author": "builder-contractorlaw-or",
+      "citations": [
+        {
+          "claim": "The tax is $250 plus 0.57 percent above $1 million.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors317A.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 317A",
+          "locator": "ORS 317A.125(1)",
+          "quote": "shall equal $250 plus the product of the taxpayer’s taxable commercial activity in excess of $1 million for the tax year multiplied by 0.57 percent"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "250+2000000*0.0057",
+          "result": "11,650",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "250+2000000*0.0057",
+          "result": "11,650",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ]
+    }
+  }
+}

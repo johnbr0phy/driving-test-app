@@ -64,9 +64,15 @@ function variantBank(id: string): string[] {
   return [...dataImports(`lib/banks/states/${id}.ts`).values()];
 }
 
+/**
+ * Site-wide edits that change nothing an exam's landing says (a link target, a
+ * class name) carry this line in the commit message, so they move no dates.
+ */
+const SKIP_TRAILER = "^Landing-Dates: skip$";
+
 function lastCommitDate(paths: string[]): string | null {
   if (paths.length === 0) return null;
-  const out = execFileSync("git", ["log", "-1", "--format=%cs", "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim();
+  const out = execFileSync("git", ["log", "-1", "--invert-grep", `--grep=${SKIP_TRAILER}`, "--format=%cs", "--", ...paths], { cwd: ROOT, encoding: "utf8" }).trim();
   return out || null;
 }
 

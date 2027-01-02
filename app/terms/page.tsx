@@ -8,8 +8,8 @@ import { SITE_URL } from "@/lib/siteUrl";
 // the privacy policy (classes, refunds, safety, consumer law).
 
 const SITE = SITE_URL;
-const CONTACT = "john@johnbrophy.net";
-const UPDATED = "December 14, 2026";
+const CONTACT = "john@tigertest.io";
+const UPDATED = "January 2, 2027";
 
 export const metadata: Metadata = {
   title: "Terms of Service",

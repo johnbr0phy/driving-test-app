@@ -232,9 +232,7 @@ export default function UscgabLandingPage() {
             Have an idea, a topic you&apos;d like covered, or a question that could be clearer? We read every message and use it to improve every test.
           </p>
           <a
-            href="https://johnbrophy.net/#contact"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:john@tigertest.io"
             className="inline-flex items-center gap-2 bg-brand text-white px-6 py-3 rounded-xl font-medium hover:bg-brand-hover transition-colors"
           >
             Share Feedback

@@ -2,7 +2,7 @@
 import { randomBytes } from 'node:crypto';
 import { spawn } from 'node:child_process';
 import { getAdminDb } from '@/lib/firebase-admin';
-import { AiSession } from '@/lib/server/ai';
+import { AGENT_PATIENCE, AiSession } from '@/lib/server/ai';
 import { createAiGateway } from '@/lib/server/aiGateway';
 
 
@@ -11,7 +11,7 @@ async function main() {
   if (!executable) throw new Error('Missing CLI executable');
   const cap = Number(args[args.indexOf('--max-budget-usd') + 1]);
   if (!(cap > 0) || !process.env.AI_JOB) throw new Error('AI_JOB and a positive run budget are required');
-  const ai = new AiSession(getAdminDb(), process.env.AI_JOB, cap);
+  const ai = new AiSession(getAdminDb(), process.env.AI_JOB, cap, fetch, AGENT_PATIENCE);
   const token = randomBytes(32).toString('hex');
   const server = createAiGateway(ai, token);
   await new Promise<void>((resolve) => server.listen(0, '127.0.0.1', resolve));

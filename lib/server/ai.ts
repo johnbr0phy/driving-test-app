@@ -11,6 +11,8 @@ export interface Ledger {
   reserve(provider: Provider, usd: number, deadlineMs: number): Promise<(actual: number) => Promise<void>>;
 }
 const DEADLINE_MS = 180_000;
+/** Maintenance agents run on GitHub, so they can wait for a long answer and try once more. Fetch gives up at 300 s and the CLI at 600 s. */
+export const AGENT_PATIENCE = { deadlineMs: 290_000, retries: 1, retryWaitMs: 10_000 };
 const COUNT_DEADLINE_MS = 30_000;
 function authHeaders(provider: Provider, key: string, betas: string): Record<string, string> {
   return { 'Content-Type': 'application/json', ...(provider === 'claude' ? { 'x-api-key': key, 'anthropic-version': '2023-06-01', ...(betas ? { 'anthropic-beta': betas } : {}) } : { Authorization: `Bearer ${key}` }) };
@@ -30,7 +32,8 @@ export class AiSession {
   readonly disabled = new Set<Provider>();
   lastProvider: Provider = 'claude';
   lastModel = '';
-  constructor(db: Firestore | Ledger, readonly job: string, readonly capUsd: number, private fetcher: typeof fetch = fetch) {
+  constructor(db: Firestore | Ledger, readonly job: string, readonly capUsd: number, private fetcher: typeof fetch = fetch,
+    private patience = { deadlineMs: DEADLINE_MS, retries: 0, retryWaitMs: 0 }) {
     this.ledger = 'available' in db ? db : new AiLedger(db, job);
   }
   async allowance(): Promise<number> {
@@ -49,6 +52,12 @@ export class AiSession {
     this.queue = next.catch(() => undefined);
     return next;
   }
+  /** Whether to send a failed request to the same provider once more, after a pause. */
+  private async again(attempt: number): Promise<boolean> {
+    if (attempt >= this.patience.retries) return false;
+    await new Promise((resolve) => setTimeout(resolve, this.patience.retryWaitMs));
+    return true;
+  }
   /** The provider's own input count plus a tenth, since it is an estimate. Infinity when it gives none. */
   private async countTokens(provider: Provider, key: string, body: object, betas: string): Promise<number> {
     const fields = provider === 'claude' ? ['model', 'system', 'messages', 'tools', 'tool_choice', 'output_config'] : ['model', 'instructions', 'input', 'tools', 'tool_choice', 'parallel_tool_calls', 'reasoning', 'text'];
@@ -64,7 +73,8 @@ export class AiSession {
   private async request(ask: Ask, betas: string): Promise<Reply> {
     ask = withoutDocuments({ ...ask, tools: ask.tools?.map((t) => String(t.type).startsWith('web_search_') ? { ...t, max_uses: 1 } : t) });
     const bound = inputTokenBound(ask);
-    let unavailable = 'No provider has budget';
+    // Every provider's reason, so the log names the first failure and not only the last.
+    const reasons: string[] = [];
     for (const provider of ['claude', 'openai'] as const) {
       const key = this.key(provider);
       if (!key || this.disabled.has(provider)) continue;
@@ -72,7 +82,7 @@ export class AiSession {
       try { prices = provider === 'claude' ? claudePrices(ask.model, bound.tokens) : openaiRates(); }
       catch (e) { if (e instanceof AiUnavailable) continue; throw e; }
       // The OpenAI bridge carries text only. Going on without the picture would drop evidence.
-      if (provider === 'openai' && bound.images) { unavailable = 'Only Claude can read the pictures in this request'; continue; }
+      if (provider === 'openai' && bound.images) { reasons.push('Only Claude can read the pictures in this request'); continue; }
       const body = provider === 'openai' ? toResponses(ask, process.env.OPENAI_TEXT_MODEL!) : {
         ...ask, stream: false,
         // No provider-side model fallback: an unpriced model could exceed the reservation.
@@ -83,55 +93,61 @@ export class AiSession {
       const outputRate = prices.output;
       // Tool results can add a full context window per search.
       const reserveFor = (tokens: number) => Math.ceil(((tokens + 8192 + searches * 200_000) * inputRate / 1e6 + ask.max_tokens * outputRate / 1e6 + searches * prices.webSearch) * 1e6) / 1e6;
-      const room = this.capUsd - this.heldUsd;
-      // UTF-8 bytes bound text tokens (about four times the real count), and pictures have a fixed ceiling.
-      const byteBound = provider === 'claude' ? bound.tokens : Buffer.byteLength(JSON.stringify(body));
-      let reserveUsd = reserveFor(byteBound);
-      // Ask the provider for its own count, which is free, before stopping a run that has room for the real cost.
-      if (reserveUsd > room && reserveFor(0) <= room) reserveUsd = reserveFor(Math.min(byteBound, await this.countTokens(provider, key, body, betas)));
-      if (reserveUsd > room) { unavailable = 'Run budget cannot cover another request'; continue; }
-      let settle: (actual: number) => Promise<void>;
-      try { settle = await this.ledger.reserve(provider, reserveUsd, DEADLINE_MS); }
-      catch (e) { if (e instanceof AiUnavailable) { unavailable = e.message; continue; } throw e; }
-      // Count unresolved requests against the run as well as the shared provider ledger.
-      this.heldUsd += reserveUsd;
-      let res: Response;
-      try {
-        res = await this.fetcher(provider === 'claude' ? 'https://api.anthropic.com/v1/messages' : 'https://api.openai.com/v1/responses', {
-          method: 'POST', signal: AbortSignal.timeout(DEADLINE_MS),
-          headers: authHeaders(provider, key, betas),
-          body: JSON.stringify(body),
-        });
-      } catch {
-        // The provider may have processed a timed-out request. Keep its reservation.
-        this.disabled.add(provider); unavailable = `${provider} connection failed`; continue;
+      for (let attempt = 0; ; attempt++) {
+        const room = this.capUsd - this.heldUsd;
+        // UTF-8 bytes bound text tokens (about four times the real count), and pictures have a fixed ceiling.
+        const byteBound = provider === 'claude' ? bound.tokens : Buffer.byteLength(JSON.stringify(body));
+        let reserveUsd = reserveFor(byteBound);
+        // Ask the provider for its own count, which is free, before stopping a run that has room for the real cost.
+        if (reserveUsd > room && reserveFor(0) <= room) reserveUsd = reserveFor(Math.min(byteBound, await this.countTokens(provider, key, body, betas)));
+        if (reserveUsd > room) { reasons.push(`Run budget cannot cover another ${provider} request ($${reserveUsd.toFixed(2)} needed, $${room.toFixed(2)} left)`); break; }
+        let settle: (actual: number) => Promise<void>;
+        try { settle = await this.ledger.reserve(provider, reserveUsd, this.patience.deadlineMs); }
+        catch (e) { if (e instanceof AiUnavailable) { reasons.push(`${provider}: ${e.message}`); break; } throw e; }
+        // Count unresolved requests against the run as well as the shared provider ledger.
+        this.heldUsd += reserveUsd;
+        let res: Response;
+        try {
+          res = await this.fetcher(provider === 'claude' ? 'https://api.anthropic.com/v1/messages' : 'https://api.openai.com/v1/responses', {
+            method: 'POST', signal: AbortSignal.timeout(this.patience.deadlineMs),
+            headers: authHeaders(provider, key, betas),
+            body: JSON.stringify(body),
+          });
+        } catch (e) {
+          // The provider may have processed a timed-out request. Keep its reservation.
+          reasons.push(`${provider} ${e instanceof Error && e.name === 'TimeoutError' ? `gave no answer in ${this.patience.deadlineMs / 1000} s` : 'connection failed'}`);
+          if (await this.again(attempt)) continue;
+          this.disabled.add(provider); break;
+        }
+        if (!res.ok) {
+          // An error without a completed response is not a billable completion.
+          // 5xx/timeout outcomes are uncertain, so retain those reservations.
+          if (res.status < 500 && res.status !== 408) { await settle(0); this.heldUsd -= reserveUsd; }
+          const errorBody = await res.text();
+          const creditError = res.status === 400 && /credit balance|insufficient.quota|billing/i.test(errorBody);
+          if (!mayFallback(res.status) && !creditError) throw new AiRejected(provider, res.status, refusalReason(errorBody));
+          reasons.push(`${provider} unavailable (${res.status})`);
+          if ((res.status >= 500 || res.status === 408 || res.status === 429) && !creditError && await this.again(attempt)) continue;
+          this.disabled.add(provider); break;
+        }
+        const raw = await res.json();
+        // Read usage BEFORE parsing content. Invalid/truncated replies still cost money.
+        const usage = raw.usage;
+        if (!usage || !Number.isFinite(usage.input_tokens) || !Number.isFinite(usage.output_tokens)) throw new Error('Missing API usage; reservation retained');
+        const billedUsage = provider === 'openai' ? { ...usage, server_tool_use: { web_search_requests: (raw.output ?? []).filter((o: { type: string }) => o.type === 'web_search_call').length } } : usage;
+        // Claude is charged at list price from the reported usage: no long-context premium on
+        // Opus or Sonnet, a higher Haiku price for long prompts, and cache writes at the
+        // one-hour rate (2x input) in case they were. OpenAI keeps the conservative rates.
+        const listed = claudePrices(ask.model, (usage.input_tokens ?? 0) + (usage.cache_creation_input_tokens ?? 0) + (usage.cache_read_input_tokens ?? 0));
+        const actual = provider === 'claude'
+          ? Math.min(reserveUsd, usageCostUsd(usage, { ...listed, cacheWrite: listed.input * 2 }))
+          : usageCostUsd(billedUsage, { ...prices, input: inputRate, output: outputRate, cacheWrite: inputRate, cacheRead: inputRate });
+        await settle(actual); this.heldUsd -= reserveUsd - actual;
+        if (provider === 'claude' && raw.stop_reason === 'max_tokens') throw new Error('AI response was truncated');
+        this.lastProvider = provider; this.lastModel = raw.model;
+        return provider === 'openai' ? fromResponses(raw) : raw as Reply;
       }
-      if (!res.ok) {
-        // An error without a completed response is not a billable completion.
-        // 5xx/timeout outcomes are uncertain, so retain those reservations.
-        if (res.status < 500 && res.status !== 408) { await settle(0); this.heldUsd -= reserveUsd; }
-        const errorBody = await res.text();
-        const creditError = res.status === 400 && /credit balance|insufficient.quota|billing/i.test(errorBody);
-        if (!mayFallback(res.status) && !creditError) throw new AiRejected(provider, res.status, refusalReason(errorBody));
-        this.disabled.add(provider); unavailable = `${provider} unavailable (${res.status})`; continue;
-      }
-      const raw = await res.json();
-      // Read usage BEFORE parsing content. Invalid/truncated replies still cost money.
-      const usage = raw.usage;
-      if (!usage || !Number.isFinite(usage.input_tokens) || !Number.isFinite(usage.output_tokens)) throw new Error('Missing API usage; reservation retained');
-      const billedUsage = provider === 'openai' ? { ...usage, server_tool_use: { web_search_requests: (raw.output ?? []).filter((o: { type: string }) => o.type === 'web_search_call').length } } : usage;
-      // Claude is charged at list price from the reported usage: no long-context premium on
-      // Opus or Sonnet, a higher Haiku price for long prompts, and cache writes at the
-      // one-hour rate (2x input) in case they were. OpenAI keeps the conservative rates.
-      const listed = claudePrices(ask.model, (usage.input_tokens ?? 0) + (usage.cache_creation_input_tokens ?? 0) + (usage.cache_read_input_tokens ?? 0));
-      const actual = provider === 'claude'
-        ? Math.min(reserveUsd, usageCostUsd(usage, { ...listed, cacheWrite: listed.input * 2 }))
-        : usageCostUsd(billedUsage, { ...prices, input: inputRate, output: outputRate, cacheWrite: inputRate, cacheRead: inputRate });
-      await settle(actual); this.heldUsd -= reserveUsd - actual;
-      if (provider === 'claude' && raw.stop_reason === 'max_tokens') throw new Error('AI response was truncated');
-      this.lastProvider = provider; this.lastModel = raw.model;
-      return provider === 'openai' ? fromResponses(raw) : raw as Reply;
     }
-    throw new AiUnavailable(unavailable);
+    throw new AiUnavailable(reasons.join('; ') || 'No provider has budget');
   }
 }

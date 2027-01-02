@@ -15110,6 +15110,103 @@
           "Worker Safety & Work Rules"
         ]
       }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "idBase": 14092000,
+      "examLabel": "Florida Pesticide Applicator Core",
+      "fullName": "Florida pesticide applicator general standards (core) exam",
+      "total": 50,
+      "general": 38,
+      "passPct": 70,
+      "blueprint": {
+        "pestFLLicense": 3,
+        "pestFLUse": 3,
+        "pestFLRecords": 3,
+        "pestFLDrift": 3,
+        "pestLaws": 2,
+        "pestLabel": 6,
+        "pestMgmt": 4,
+        "pestForm": 5,
+        "pestHazard": 4,
+        "pestPpe": 3,
+        "pestStore": 4,
+        "pestEnv": 5,
+        "pestApply": 5
+      },
+      "bank": {
+        "pestFLLicense": 19,
+        "pestFLUse": 14,
+        "pestFLRecords": 11,
+        "pestFLDrift": 14,
+        "pestLaws": 13,
+        "pestLabel": 19,
+        "pestMgmt": 17,
+        "pestForm": 16,
+        "pestHazard": 17,
+        "pestPpe": 12,
+        "pestStore": 12,
+        "pestEnv": 17,
+        "pestApply": 19
+      },
+      "categoryLabels": {
+        "pestFLLicense": "Florida: Licenses",
+        "pestFLUse": "Florida: Use and Supervision",
+        "pestFLRecords": "Florida: Records and Information",
+        "pestFLDrift": "Florida: Organo-Auxin Drift Rule",
+        "pestLaws": "Federal Pesticide Laws",
+        "pestLabel": "Labels & Labeling",
+        "pestMgmt": "Pest Identification & Management",
+        "pestForm": "Formulations & Mixing Chemistry",
+        "pestHazard": "Hazards & First Aid",
+        "pestPpe": "Protective Equipment",
+        "pestStore": "Storage, Disposal & Spills",
+        "pestEnv": "Environment & Drift",
+        "pestApply": "Equipment, Calibration & Application"
+      },
+      "vendor": "FDACS",
+      "sourceLine": "Source-checked practice on the FDACS core competency standards (Rule 5E-9.023), Chapter 487, Florida Statutes, and the EPA-hosted national core manual. Exam length and passing score from the UF/IFAS license guide. Not affiliated with FDACS, UF/IFAS or EPA.",
+      "trainingCovers": "Florida pesticide law, labels, safety, formulations, the environment and calibration",
+      "setNames": {
+        "1": "Florida & Federal Pesticide Law",
+        "2": "Labels, Pests & Formulations",
+        "3": "Hazards, PPE, Storage & Spills",
+        "4": "Environment, Drift & Calibration"
+      },
+      "setCategories": {
+        "1": [
+          "pestFLLicense",
+          "pestFLUse",
+          "pestFLRecords",
+          "pestFLDrift",
+          "pestLaws"
+        ],
+        "2": [
+          "pestLabel",
+          "pestMgmt",
+          "pestForm"
+        ],
+        "3": [
+          "pestHazard",
+          "pestPpe",
+          "pestStore"
+        ],
+        "4": [
+          "pestEnv",
+          "pestApply"
+        ]
+      },
+      "heroLead": "Florida pesticide law, labels, safety, drift and spray math.",
+      "testsHeading": "Full practice exam with 50 questions",
+      "passLine": "You need 70% (35 of 50) on the core exam, according to the UF/IFAS license guide. The topic split here is a practice choice.",
+      "note": "FDACS General Standards (core) exam under Chapter 487, F.S., on the eight areas of Rule 5E-9.023, F.A.C. UF/IFAS Extension guide PI292 (revised November 2025): 50 multiple-choice questions, 2 hours, 70% to pass. FDACS does not publish area weights, so the split is Tigertest's. The bank has 200 questions: 134 in the state file (58 on Florida rules) and 66 listed from the national bank. Chapter 482 structural pest control is a separate license. Recheck rules 5E-9 and 5E-2.033 and chapter 487 after each July 1.",
+      "partNames": {
+        "1": [
+          "Licenses & the Drift Rule",
+          "Use, Records & Federal Law"
+        ]
+      }
     }
   ]
 }

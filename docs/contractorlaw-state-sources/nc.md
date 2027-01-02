@@ -1,6 +1,6 @@
 # North Carolina Contractor Business and Law exam (accessed 2026-12-22)
 
-State version `contractorlaw-nc` of `contractorlaw`. PSI gives the exam for the North Carolina Licensing Board for General Contractors. This form follows the scored counts of the 40-question Business and Law exam and omits the unscored experimental questions. Three shorter tests divide the same questions among them. All questions are original Tigertest material. No actual, sample or third-party prep questions were used.
+State version `contractorlaw-nc` of `contractorlaw`. PSI gives the exam for the North Carolina Licensing Board for General Contractors. This form follows the scored counts of the 40-question Business and Law exam and omits the unscored experimental questions. Three shorter tests divide the 200 questions of the bank among them. All questions are original Tigertest material. No actual, sample or third-party prep questions were used.
 
 ## Official exam facts
 
@@ -40,7 +40,20 @@ The editable file `tools/contractorlaw/states/nc.json` maps 3 existing questions
 
 The [source list](../../tools/contractorlaw/states/contractorlaw-nc/sources.md) links every document and gives the source of each question.
 
+## Second round of questions (2027-01-02)
+
+The bank holds 200 questions. The first 40 are the full-length exam above. The other 160 are on North Carolina law and keep the outline's proportions: 84 on licensing, 32 on liens and bonds, 20 on One Call, 12 on erosion control and 12 on subcontractor pay. The PSI outline lists no subtopics, so the spread inside each area is ours. They rest on the [second source list](../../tools/contractorlaw/states/contractorlaw-nc/round2/sources.md), which gives the source of each question, the current law checks and what was left out.
+
+Recheck:
+
+- Public retainage: Session Law 2026-9 raised the line to $150,000 on June 19, 2026 (G.S. 143-134.1(b1)).
+- 21 NCAC 12A .0701: an amendment proposed in September 2026 is not in force. It would make not answering a complaint a willful violation.
+- The Board's 2027 law book, when it is posted. The 2026 book is still the current one.
+- Statutes after the 2027 legislative session.
+
 ## References by question
+
+These are the first 40 questions.
 
 Questions appear in bank order. 21 NCAC references are to the board's law book.
 

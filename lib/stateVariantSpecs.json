@@ -7664,6 +7664,85 @@
       "testsHeading": "Full practice exam with 40 questions",
       "passLine": "You need 28 of 40 correct (70%) to pass.",
       "note": "Alabama HBLB Business and Law, Prov bulletin AL CIB 2027.01.02 (version 1.23, effective October 31, 2026): 40 questions, 120 minutes, 70%, open book, twelve topics. The separate Skill exam and the Alabama Licensing Board for General Contractors exam are not modelled. The bank holds 200 questions: the form (15 adapted national items and 25 new ones), 30 more questions on Alabama law in the state's own file and 130 general questions of other contractor banks, listed by ID in data/universal/contractorlaw-al.json. No official Alabama lien statute text was open, so the one lien item is on federal payment bond claims. Dashboard: four training sets (35, 56, 57 and 52 questions), three short tests that split the bank and the full exam, 8 steps."
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "idBase": 15691050,
+      "examLabel": "Nevada Contractor Management Survey (CMS)",
+      "fullName": "Nevada contractor Business and Law (CMS) exam",
+      "total": 60,
+      "general": 15,
+      "passPct": 75,
+      "blueprint": {
+        "nvCblLicense": 10,
+        "nvCblEstimate": 7,
+        "nvCblLien": 3,
+        "nvCblFinance": 12,
+        "nvCblTax": 5,
+        "nvCblLabor": 5,
+        "nvCblProject": 3,
+        "nvCblContract": 6,
+        "nvCblRisk": 4,
+        "nvCblSafety": 5
+      },
+      "bank": {
+        "nvCblLicense": 34,
+        "nvCblEstimate": 24,
+        "nvCblLien": 11,
+        "nvCblFinance": 39,
+        "nvCblTax": 17,
+        "nvCblLabor": 17,
+        "nvCblProject": 11,
+        "nvCblContract": 20,
+        "nvCblRisk": 12,
+        "nvCblSafety": 15
+      },
+      "categoryLabels": {
+        "nvCblLicense": "Licensing",
+        "nvCblEstimate": "Estimating and Bidding",
+        "nvCblLien": "Lien Law",
+        "nvCblFinance": "Financial Management",
+        "nvCblTax": "Tax Laws",
+        "nvCblLabor": "Labor Laws",
+        "nvCblProject": "Project Management",
+        "nvCblContract": "Contracts",
+        "nvCblRisk": "Risk Management",
+        "nvCblSafety": "Environmental and Safety"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Nevada contractor bulletin (updated March 25, 2026), Nevada statutes and board rules, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "Nevada licensing and lien law, bidding, contracts, finance, taxes, labor, risk and safety",
+      "setNames": {
+        "1": "Nevada Licensing & Lien Law",
+        "2": "Bidding, Projects & Contracts",
+        "3": "Finance & Tax",
+        "4": "Labor, Risk & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "nvCblLicense",
+          "nvCblLien"
+        ],
+        "2": [
+          "nvCblEstimate",
+          "nvCblProject",
+          "nvCblContract"
+        ],
+        "3": [
+          "nvCblFinance",
+          "nvCblTax"
+        ],
+        "4": [
+          "nvCblLabor",
+          "nvCblRisk",
+          "nvCblSafety"
+        ]
+      },
+      "heroLead": "Practice the 60-question Nevada Contractor Management Survey (CMS) exam. The real exam is open book and allows 2 hours.",
+      "testsHeading": "Full practice exam with 60 questions",
+      "passLine": "You need 45 of 60 correct (75%) to pass.",
+      "note": "Nevada CMS (business and law), PSI bulletin updated 3/25/2026: 60 scored questions, 120 minutes, 75%, open book. Nevada's own outline (10/7/3/12/5/5/3/6/4/5). Three unscored questions (6 more minutes) and the separate trade exams are not modelled. The bank holds 200 questions close to the outline's proportions: the form (15 adapted national items and 45 new ones), 62 more questions on Nevada law in the state's own file and 78 general questions of other contractor banks, listed by ID in data/universal/contractorlaw-nv.json. Dashboard: four training sets (45, 55, 56 and 44 questions), three short tests that split the bank and the full exam."
     }
   ],
   "adjuster": [

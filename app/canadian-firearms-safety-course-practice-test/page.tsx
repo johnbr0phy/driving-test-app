@@ -145,7 +145,7 @@ export default function CanadianFirearmsLandingPage() {
           <ExamLandingHero
             dashboardHref="/canadian-firearms/dashboard"
             shortName="CFSC"
-            subtitle="200 questions for the PAL written test, with the real 80% pass mark. Free to start, no account needed."
+            subtitle="200 questions for the PAL written test, with an 80% pass mark. Free to start, no account needed."
             shots={{ mobile: "/landing/capal-mobile.png", desktop: "/landing/capal-desktop.png" }}
           />
         </div>

@@ -3559,8 +3559,8 @@ const ausa: ExamConfig = {
   // South Australia learner's theory test, Department for Infrastructure and Transport (mylicence.sa.gov.au,
   // read Oct 2026). At Service SA it is 50 questions: Part 1 is 8 give-way diagram questions that must all
   // be correct, Part 2 is 42 multiple-choice questions on road rules and safe driving, 32 correct to pass
-  // (40 of 50, so 80% here; the all-8 give-way rule is not modelled). The online myLs route ends in a
-  // 30-question test needing 27 correct. Questions come from The Driver's Handbook (February 2026 edition).
+  // (40 of 50, so 80% here; the all-8 give-way rule is not modelled). The online myLs course has
+  // its own test. Questions come from The Driver's Handbook (February 2026 edition).
   // DIT publishes no topic weighting beyond the 8 give-way items, so giving way is 8 per test and the
   // other 42 follow the handbook's road rules and licensing chapters: licensing and demerits, speed
   // limits and following distance, signs, signals and markings, lanes, turning and overtaking, sharing
@@ -46955,12 +46955,13 @@ const hklesfi1: ExamConfig = {
   testCount: 3,
   questionsPerTest: 60,
   passPct: 70,
-  // HKSI Institute LE Paper 1 (checked November 2026): 60 MCQs, 90 minutes, 70% pass, English or
-  // Traditional Chinese; syllabus Version 3.5 effective 30 June 2026, nine topics. HKSI publishes
+  // HKSI Institute LE Paper 1 (checked January 2027): 60 MCQs, 90 minutes, 70% pass, English or
+  // Traditional Chinese; syllabus Version 3.6 for exams from 15 February 2027, nine topics. HKSI publishes
   // no topic weights; per test (Tigertest's split): overview 6, law and CO 5, SFO 9, licensing and
   // subsidiary legislation 9, business conduct 9, operations/ICG/AML/PDPO 8, exchanges 5, public
-  // capital 5, market misconduct 4. Pools are 3x per test plus 20 training-only spares.
-  // Hong Kong law as of November 2026. All items original.
+  // capital 5, market misconduct 4. Pools cover three tests without a repeat; 35 items
+  // are training-only. cyclicTestPools puts the Version 3.6 items (uncertificated securities market,
+  // approved securities registrars) in every test. Hong Kong law as of January 2027. All items original.
   blueprint: {
     hkle1Overview: 6,
     hkle1Law: 5,
@@ -46972,11 +46973,16 @@ const hklesfi1: ExamConfig = {
     hkle1Capital: 5,
     hkle1Misconduct: 4,
   },
+  cyclicTestPools: {
+    hkle1Sfo: [[30, 8], [3, 1]],
+    hkle1Licensing: [[30, 7], [9, 2]],
+    hkle1Conduct: [[30, 8], [3, 1]],
+  },
   trainingSets: [
     { setNumber: 1, id: 18201, name: "Regulatory Overview & Hong Kong Law", categories: ["hkle1Overview", "hkle1Law"], size: 36, weightLabel: "11 of 60 test questions" },
-    { setNumber: 2, id: 18202, name: "The SFO & Market Misconduct", categories: ["hkle1Sfo", "hkle1Misconduct"], size: 44, weightLabel: "13 of 60 test questions" },
-    { setNumber: 3, id: 18203, name: "Licensing, Client Assets & Records", categories: ["hkle1Licensing"], size: 30, weightLabel: "9 of 60 test questions" },
-    { setNumber: 4, id: 18204, name: "Business Conduct & Client Relations", categories: ["hkle1Conduct"], size: 30, weightLabel: "9 of 60 test questions" },
+    { setNumber: 2, id: 18202, name: "The SFO & Market Misconduct", categories: ["hkle1Sfo", "hkle1Misconduct"], size: 47, weightLabel: "13 of 60 test questions" },
+    { setNumber: 3, id: 18203, name: "Licensing, Client Assets & Records", categories: ["hkle1Licensing"], size: 39, weightLabel: "9 of 60 test questions" },
+    { setNumber: 4, id: 18204, name: "Business Conduct & Client Relations", categories: ["hkle1Conduct"], size: 33, weightLabel: "9 of 60 test questions" },
     { setNumber: 5, id: 18205, name: "Internal Control, AML & Privacy", categories: ["hkle1Operations"], size: 28, weightLabel: "8 of 60 test questions" },
     { setNumber: 6, id: 18206, name: "Exchanges & Public Capital", categories: ["hkle1Exchanges", "hkle1Capital"], size: 32, weightLabel: "10 of 60 test questions" },
   ],
@@ -47003,7 +47009,7 @@ const hklesfi1: ExamConfig = {
       "Review your mistakes, then retake any mock test you haven't passed.",
       "All done. Book your Paper 1.",
     ],
-    sourceLine: "Based on the HKSI Institute's LE Paper 1 syllabus (Version 3.5, from 30 June 2026) and Hong Kong law as of November 2026. Original questions; 60 per test, topic split by Tigertest. Not affiliated with the HKSI Institute, the SFC or HKEX.",
+    sourceLine: "Based on the HKSI Institute's LE Paper 1 syllabus (Version 3.6, for exams from 15 February 2027) and Hong Kong law as of January 2027. Original questions; 60 per test, topic split by Tigertest. Not affiliated with the HKSI Institute, the SFC or HKEX.",
     analyticsKey: "hklesfi1",
   },
 };

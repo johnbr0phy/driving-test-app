@@ -59,3 +59,7 @@ pop-up messages, advertising detail.
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://tps.dtwd.wa.gov.au/unit-of-competency/0b767bb3-8f49-4fca-b9e6-785a8e3760b1 . SITHGAM022 is current (release 1.00) on the Western Australia training department product page, which shows the national register status as of 2 January 2027, and NSW Education (December 15 2026) lists it for 2026-27.

@@ -24,3 +24,7 @@ lines (all "vary by state"); the official instrument's own marking rules.
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://tps.dtwd.wa.gov.au/unit-of-competency/e759acd9-f9c9-45f4-9591-3d0d9ecda111 . TLILIC0003 is current on the Western Australia training department product page, which shows the national register status as of 2 January 2027. The WA high risk work guide (October 21 2026) gives age 18, 60 days and 5 years, and SafeWork NSW agrees.

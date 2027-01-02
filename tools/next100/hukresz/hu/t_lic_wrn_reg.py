@@ -263,8 +263,8 @@ T = {
     ),
     "HUKRZ-REG-013": (
         "E tábla mellett a személygépkocsi mégis megelőzheti:",
-        "A kerékpárt", "A lassú tehergépkocsit", "Egy másik személygépkocsit", "A lakókocsit vontató autót",
-        "A tilalom nem vonatkozik arra, ha gépjármű kétkerekű motorkerékpárt, segédmotoros kerékpárt, kerékpárt, motoros rollert, állati erővel vont járművet vagy kézikocsit, illetve az úttest közepén haladó villamost, autóbuszt vagy trolibuszt előz.",
+        "A kétkerekű kerékpárt", "A lassú tehergépkocsit", "Egy másik személygépkocsit", "A lakókocsit vontató autót",
+        "Az autó megelőzhet kétkerekű motorkerékpárt, kétkerekű segédmotoros kerékpárt és kétkerekű kerékpárt. Kivétel még a motoros roller, az állati erővel vont jármű, a kézikocsi és az úttest közepén haladó villamos, autóbusz vagy trolibusz.",
     ),
     "HUKRZ-REG-014": (
         "Be akar kanyarodni egy egyirányú utcába, és ezt a táblát látja. Mit jelent?",

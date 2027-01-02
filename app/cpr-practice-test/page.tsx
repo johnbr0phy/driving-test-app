@@ -80,7 +80,7 @@ const jsonLd = {
           name: "What score do I need to pass?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "Most training providers require 84 percent or higher on the written portion, which is 21 of 25 questions on a typical 25-question exam. Some first aid only courses use a lower cutoff. Tigertest marks a pass at 84 percent so you practice against the stricter standard.",
+            text: "It depends on the course. The American Heart Association's Basic Life Support course requires at least 84 percent on the exam, and other providers set their own pass mark. Tigertest marks a pass at 84 percent so you practice against the stricter standard.",
           },
         },
         {
@@ -279,7 +279,7 @@ export default function CprLandingPage() {
           <div>
             <h3 className="font-semibold text-lg text-gray-900 dark:text-gray-50 mb-2">What score do I need to pass?</h3>
             <p className="text-gray-600 dark:text-gray-300">
-              Most training providers require 84 percent or higher on the written portion, which is 21 of 25 questions on a typical 25-question exam. Some first aid only courses use a lower cutoff. Tigertest marks a pass at 84 percent so you practice against the stricter standard.
+              It depends on the course. The American Heart Association&apos;s Basic Life Support course requires at least 84 percent on the exam, and other providers set their own pass mark. Tigertest marks a pass at 84 percent so you practice against the stricter standard.
             </p>
           </div>
           <div>

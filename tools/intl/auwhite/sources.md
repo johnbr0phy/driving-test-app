@@ -32,3 +32,7 @@ All 200 questions are original. Nothing is copied from any RTO's assessment, com
 ## Official recheck for 2027
 
 - 
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://tps.dtwd.wa.gov.au/unit-of-competency/ab28c77b-eee5-41a2-94ca-94c833c7d0f3 . CPCWHS1001 is current (release 2.00) on the Western Australia training department product page, which shows the national register status as of 2 January 2027. SafeWork NSW conditions in force from November 30 2026 require it and list the same protective equipment; SafeWork SA confirms the 2 year lapse rule.

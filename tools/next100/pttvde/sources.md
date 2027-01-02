@@ -167,3 +167,7 @@ copying and no item is taken from it, from a past paper or from a commercial app
 ## Official recheck for 2027
 
 - Diário da República, Lei 59/2026 with Lei 45/2018 republished https://files.diariodarepublica.pt/1s/2026/08/16400/0000300044.pdf, fetched 2027-01-01: 30 questions, 27 to pass, 50-hour course, 80% attendance, certificate valid five years. IMT page blocked by a CAPTCHA, so the portarias and any extension remain unchecked.
+
+## Official recheck for 2027
+
+- Read 2027-01-01: https://www.imt-ip.pt/rodoviario/infraestruturas-rodoviarias/tvde/certificacao-de-motoristas-tvde/ . IMT gives 30 questions, 27 correct, a 50 hour course, 80 percent attendance per module, a five year certificate and a category B licence held for more than three years. The 60 minutes stays credited to press reports, as our page says.

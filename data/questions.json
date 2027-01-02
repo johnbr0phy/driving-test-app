@@ -9608,28 +9608,28 @@
     "state": "IN",
     "questionId": "IN-007",
     "category": "gdlLicensing",
-    "question": "After the first 180 days, when can probationary drivers not drive Sunday through Thursday?",
+    "question": "After the first 180 days, when can probationary drivers under 18 not drive Sunday through Thursday in Indiana?",
     "optionA": "Midnight to 5 AM Sunday through Thursday",
     "optionB": "10 PM to 5 AM Sunday through Thursday",
     "optionC": "11 PM to 5 AM the next morning",
     "optionD": "9 PM to 6 AM Sunday through Thursday",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "After the first 180 days, probationary drivers may not drive from 11 PM to 5 AM the next morning on Sunday through Thursday nights. The 10 PM limit applies only during the first 180 days."
+    "explanation": "After the first 180 days, probationary drivers under 18 may not drive from 11 PM to 5 AM the next morning on Sunday through Thursday nights. The 10 PM limit applies only during the first 180 days. Exceptions cover work, school activities, religious events, and riding with a licensed driver 25 or older or a licensed spouse 21 or older in the front seat."
   },
   {
     "type": "State-Specific",
     "state": "IN",
     "questionId": "IN-008",
     "category": "gdlLicensing",
-    "question": "At what age do probationary license restrictions end in Indiana?",
+    "question": "After the first 180 days, at what age do the nighttime limits on an Indiana probationary license end?",
     "optionA": "21 years old",
     "optionB": "19 years old",
     "optionC": "17 years old",
     "optionD": "18 years old",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Probationary license restrictions end when a driver turns 18 years old."
+    "explanation": "After the first 180 days, the nighttime driving limits apply only to drivers under 18, so they end at 18. The license itself is still considered probationary until 21."
   },
   {
     "type": "State-Specific",
@@ -9657,7 +9657,7 @@
     "optionD": "Friends of any age",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "For the first 180 days you may carry only your child, stepchild, sibling or spouse on your own. Other passengers are allowed when a licensed driver aged 25 or older, a licensed spouse aged 21 or older or a driving instructor sits in the front passenger seat."
+    "explanation": "For the first 180 days, the only passengers you may carry on your own are your child, stepchild, sibling (step and half-siblings included), spouse, parent, legal guardian or grandparent. Others may ride when a licensed driver aged 25 or older or a licensed spouse aged 21 or older sits in the front passenger seat."
   },
   {
     "type": "State-Specific",
@@ -18512,28 +18512,28 @@
     "state": "NJ",
     "questionId": "NJ-003",
     "category": "gdlLicensing",
-    "question": "How long must you hold a learner's permit before applying for a probationary license in New Jersey?",
+    "question": "How long must a driver under 21 hold a learner's permit before getting a probationary license in New Jersey?",
     "optionA": "3 months minimum",
     "optionB": "1 year minimum",
     "optionC": "6 months minimum",
     "optionD": "9 months minimum",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A learner's permit must be held for a minimum of 6 months before applying for a probationary license."
+    "explanation": "Drivers under 21 must complete at least 6 months of practice driving on a permit before they can get a probationary license. For drivers 21 or older it is 3 months."
   },
   {
     "type": "State-Specific",
     "state": "NJ",
     "questionId": "NJ-004",
     "category": "gdlLicensing",
-    "question": "What is the curfew for probationary license holders in New Jersey?",
+    "question": "What is the curfew for probationary license holders under 21 in New Jersey?",
     "optionA": "Midnight to 6 AM",
     "optionB": "10 PM to 5 AM",
     "optionC": "Midnight to 5 AM",
     "optionD": "11 PM to 5 AM",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Probationary license holders are prohibited from driving between 11 PM and 5 AM."
+    "explanation": "Probationary license holders under 21 may not drive between 11:01 PM and 5 AM. The curfew can be waived for an emergency, work or a religious activity."
   },
   {
     "type": "State-Specific",
@@ -18547,21 +18547,21 @@
     "optionD": "Criminal record will be created",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Violating any GDL restriction as a permit or probationary license holder in New Jersey carries a $100 fine. It does not restart the probationary period or create a criminal record."
+    "explanation": "New Jersey law sets a $100 fine for breaking the conditions of a permit or probationary license, such as the passenger limit, the driving hours or the phone rule."
   },
   {
     "type": "State-Specific",
     "state": "NJ",
     "questionId": "NJ-006",
     "category": "gdlLicensing",
-    "question": "How many non-family passengers can a probationary driver have in New Jersey?",
+    "question": "Besides dependents, how many passengers may a New Jersey probationary driver under 21 carry without a parent or guardian?",
     "optionA": "Two passengers maximum",
-    "optionB": "One non-family passenger",
+    "optionB": "One additional passenger",
     "optionC": "Three passengers maximum",
     "optionD": "No passengers allowed",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Probationary drivers are permitted to carry only one non-family passenger."
+    "explanation": "A probationary driver under 21 may carry only one passenger besides any dependents, such as the driver's own child. The limit does not apply when a parent or guardian is in the car."
   },
   {
     "type": "State-Specific",
@@ -18610,14 +18610,14 @@
     "state": "NJ",
     "questionId": "NJ-010",
     "category": "gdlLicensing",
-    "question": "What exception allows probationary drivers to drive during curfew hours in New Jersey?",
+    "question": "What exception allows probationary drivers under 21 to drive during curfew hours in New Jersey?",
     "optionA": "Social events only allowed",
     "optionB": "Work or religious reasons, with a letter",
     "optionC": "Any time with passengers here",
     "optionD": "No exceptions are allowed here",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "New Jersey probationary drivers may drive during the 11:01 PM to 5 AM curfew only for work or religious reasons, carrying a letter on official letterhead. Social events are not an exception."
+    "explanation": "Probationary drivers under 21 may drive during the 11:01 PM to 5 AM curfew for work or religious activities if they carry a letter on official letterhead. Police may also excuse a serious emergency. Social events are not an exception."
   },
   {
     "type": "State-Specific",
@@ -18680,14 +18680,14 @@
     "state": "NJ",
     "questionId": "NJ-015",
     "category": "cellPhone",
-    "question": "What phone use is allowed for probationary license holders in New Jersey?",
+    "question": "Except in an emergency, what phone use is allowed while driving for probationary license holders in New Jersey?",
     "optionA": "Hands-free calls only",
     "optionB": "Voice-activated texting",
     "optionC": "None, all use prohibited",
     "optionD": "GPS navigation only allowed",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Probationary license holders are prohibited from all phone use while driving, including hands-free calls."
+    "explanation": "Except in an emergency, probationary license holders may not use a hand-held or hands-free phone while driving."
   },
   {
     "type": "State-Specific",
@@ -20787,21 +20787,21 @@
     "optionD": "Cannot drive from 11 PM to 6 AM time",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Probationary license holders in their first year may not drive between midnight and 6 AM unless traveling for work, school, or with a parent."
+    "explanation": "In the first 12 months, a probationary license holder may not drive from midnight to 6 AM without a parent or guardian in the car. Trips to or from work, an official school function or an official religious event are allowed with written documentation."
   },
   {
     "type": "State-Specific",
     "state": "OH",
     "questionId": "OH-006",
     "category": "gdlLicensing",
-    "question": "How many non-family passengers can a probationary license holder have in Ohio?",
+    "question": "In the first 12 months of an Ohio probationary license, how many non-family passengers may you carry without a parent or guardian?",
     "optionA": "Three passengers maximum",
     "optionB": "One non-family passenger",
     "optionC": "Two passengers maximum",
     "optionD": "No passengers allowed",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Probationary license holders are limited to one non-family passenger in the vehicle."
+    "explanation": "For the first 12 months, a probationary license holder may carry no more than one person who is not a family member, unless a parent, guardian or custodian is in the car."
   },
   {
     "type": "State-Specific",
@@ -28046,42 +28046,42 @@
     "state": "WI",
     "questionId": "WI-004",
     "category": "gdlLicensing",
-    "question": "What nighttime restriction applies in the first 9 months of a Wisconsin probationary license?",
+    "question": "What nighttime restriction applies to drivers under 18 in the first 9 months of a Wisconsin probationary license?",
     "optionA": "No driving midnight to 6 AM",
     "optionB": "No driving 10 PM to 6 AM",
     "optionC": "No driving 11 PM to 5 AM",
     "optionD": "No driving midnight to 5 AM",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "For at least the first nine months, probationary drivers may not drive between midnight and 5 AM unless traveling between home and school or work."
+    "explanation": "For the first nine months, drivers under 18 may not drive between midnight and 5 AM unless they are traveling between home, school and work, or a parent, guardian or other qualified licensed driver sits beside them. Emergencies and documented teen ride programs are also exempt."
   },
   {
     "type": "State-Specific",
     "state": "WI",
     "questionId": "WI-005",
     "category": "gdlLicensing",
-    "question": "What are the exceptions to nighttime curfew for probationary license holders in Wisconsin?",
-    "optionA": "Trips between home, school or work",
-    "optionB": "Religious activities only",
-    "optionC": "Family events only",
-    "optionD": "Sports activities only",
+    "question": "In the first 9 months, when may a Wisconsin probationary driver under 18 drive alone between midnight and 5 AM?",
+    "optionA": "Between home, school and work",
+    "optionB": "To religious activities only",
+    "optionC": "To family events only",
+    "optionD": "To sports activities only",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "In the first nine months, a probationary license holder may not drive from midnight to 5 AM unless traveling between home and school or work."
+    "explanation": "In the first nine months, a driver under 18 who is alone may still drive from midnight to 5 AM between home, school and work. Emergencies and documented teen ride programs are also exempt."
   },
   {
     "type": "State-Specific",
     "state": "WI",
     "questionId": "WI-006",
     "category": "gdlLicensing",
-    "question": "How many passengers under 19 can a probationary license holder have in the first 9 months in Wisconsin?",
-    "optionA": "Up to three passengers",
-    "optionB": "One unless family members",
-    "optionC": "Two unless family members",
-    "optionD": "No restrictions on passengers",
+    "question": "Besides immediate family and a qualified licensed adult, how many passengers may a Wisconsin probationary driver under 18 carry in the first 9 months?",
+    "optionA": "Up to three others",
+    "optionB": "One other person",
+    "optionC": "Two other people",
+    "optionD": "No limit on passengers",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "During the first 9 months, probationary license holders may carry only one passenger under 19 unless those passengers are family members."
+    "explanation": "For the first nine months, a driver under 18 may carry any number of immediate family members, a qualified licensed adult such as an instructor, and no more than one other person of any age."
   },
   {
     "type": "State-Specific",
@@ -28130,14 +28130,14 @@
     "state": "WI",
     "questionId": "WI-010",
     "category": "gdlLicensing",
-    "question": "What happens if a probationary license holder gets a conviction in Wisconsin?",
+    "question": "What happens if a Wisconsin probationary driver under 18 is convicted of a moving violation during the first 9 months?",
     "optionA": "License suspended 30 days",
-    "optionB": "License extension 6 months",
+    "optionB": "Restrictions last 6 months longer",
     "optionC": "Must retake road test",
-    "optionD": "Probation period reset",
+    "optionD": "The nine months start over",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "A conviction during the probationary period extends the probationary license by 6 months."
+    "explanation": "A moving violation conviction extends the passenger and nighttime restrictions by six months, or until the driver turns 18 if that comes first."
   },
   {
     "type": "State-Specific",
@@ -28203,11 +28203,11 @@
     "question": "What phone restrictions apply to probationary license holders in Wisconsin?",
     "optionA": "Only texting is banned",
     "optionB": "Only video calls banned",
-    "optionC": "All wireless use banned",
+    "optionC": "Banned except to report emergencies",
     "optionD": "No phone restrictions",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Probationary license holders are banned from all wireless device use while driving."
+    "explanation": "Probationary license holders may not use a cell phone while driving, even hands-free, except to report an emergency."
   },
   {
     "type": "State-Specific",

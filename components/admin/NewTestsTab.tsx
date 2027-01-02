@@ -7,7 +7,7 @@ import {
   CARD, ROW, STICKY_COL, ShowAllButton, TableScroll, TabError, TabHeader, TabLoading, fmtUpdated, useAdminFetch, useTopN,
 } from "@/components/admin/AdminTabParts";
 import type { IndexNowRunRow, NewTestsPayload } from "@/lib/server/newTestsAdmin";
-import type { BingSent } from "@/lib/newTests";
+import type { BingSent, NewTestRow } from "@/lib/newTests";
 
 // The New tests tab on /admin, from /api/admin/new-tests
 // (lib/server/newTestsAdmin.ts): every launched test, newest first, each
@@ -99,6 +99,18 @@ function Num({ n }: { n: number }) {
   return n ? <>{fmtInt(n)}</> : <span className="text-gray-300 dark:text-gray-600">0</span>;
 }
 
+/** Hover text on a traffic count: who the visitors were, so a scraper run shows itself. */
+function trafficTitle({ visitors, traffic: t }: NewTestRow): string | undefined {
+  if (!visitors) return undefined;
+  const list = (rows: [string, number][]) => rows.map(([name, n]) => `${name} ${fmtInt(n)}`).join(", ");
+  return [
+    `${fmtInt(t.landing)} on the landing page, ${fmtInt(visitors - t.landing)} on its other pages`,
+    `${fmtInt(t.answered)} answered a question signed out`,
+    t.countries.length && `Countries: ${list(t.countries)}`,
+    t.sources.length && `Sources: ${list(t.sources)}`,
+  ].filter(Boolean).join("\n");
+}
+
 export function NewTestsTab() {
   const { data, error, loading, refreshing, updating, reload } = useAdminFetch<NewTestsPayload>("/api/admin/new-tests");
   if (loading) return <TabLoading />;
@@ -107,6 +119,7 @@ export function NewTestsTab() {
   const sum = (f: (r: (typeof rows)[number]) => number) => rows.reduce((s, r) => s + f(r), 0);
   const total = {
     visitors: sum((r) => r.visitors),
+    visitors7d: sum((r) => r.visitors7d),
     signups: sum((r) => r.signups),
     answered: sum((r) => r.answered),
     sales: sum((r) => r.sales),
@@ -130,6 +143,7 @@ export function NewTestsTab() {
               <th className={`${STICKY_COL} px-3 py-2 text-left font-medium`}>Test</th>
               <th className={TH}>Launched</th>
               <th className={TH} title="New visitors whose first page was one of this test's pages">Traffic</th>
+              <th className={TH} title="The same, over the last 7 days including today (UTC)">Last 7 days</th>
               <th className={TH} title="Accounts whose first visit landed on this test">Signups</th>
               <th className={TH}>Questions answered</th>
               <th className={TH}>Premium sales</th>
@@ -147,7 +161,8 @@ export function NewTestsTab() {
                 <td className={`${TD} text-gray-500 dark:text-gray-400`}>
                   {fmtDay(r.launched)} <span className="text-[11px]">({r.daysLive}d)</span>
                 </td>
-                <td className={TD}><Num n={r.visitors} /></td>
+                <td className={TD} title={trafficTitle(r)}><Num n={r.visitors} /></td>
+                <td className={TD}><Num n={r.visitors7d} /></td>
                 <td className={TD}><Num n={r.signups} /></td>
                 <td className={TD}><Num n={r.answered} /></td>
                 <td className={TD}>{r.sales ? `${r.sales} · ${fmtUsd(r.revenueUsdCents)}` : <Num n={0} />}</td>
@@ -160,6 +175,7 @@ export function NewTestsTab() {
               <td className={`${STICKY_COL} px-3 py-2`}>Total</td>
               <td className={TD} />
               <td className={TD}>{fmtInt(total.visitors)}</td>
+              <td className={TD}>{fmtInt(total.visitors7d)}</td>
               <td className={TD}>{fmtInt(total.signups)}</td>
               <td className={TD}>{fmtInt(total.answered)}</td>
               <td className={TD}>{total.sales} · {fmtUsd(total.revenue)}</td>
@@ -172,7 +188,8 @@ export function NewTestsTab() {
       {data.indexNow && <BingRuns runs={data.indexNow.runs} />}
       <p className="text-xs text-gray-500 dark:text-gray-400">
         Traffic and signups count new people whose first page was one of the test&apos;s pages (landing, app or topic pages).
-        Questions count every answer on the test. Sales are Premium purchases made from the test, after refunds.
+        Traffic can include scrapers that look like a normal browser: hover a traffic count for its pages, countries and sources.
+        Questions count every answer on the test, signed in or not. Sales are Premium purchases made from the test, after refunds.
         Sent to Bing is the first day any of the test&apos;s pages went to Bing through IndexNow, and how many of its pages have gone
         (hover for the latest send); &quot;Not yet&quot; can also mean it was sent before records began.
       </p>

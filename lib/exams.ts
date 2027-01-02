@@ -35033,7 +35033,7 @@ const autraffic: ExamConfig = {
   // Queensland TMR new entrant course FAQ, November 2026, sections 2 and 5. Practice for the
   // classroom written component only. TMR gives no marks or topic split in the FAQ. The four
   // 50-question sets use an internal allocation of 8, 6, 7, 5, 7, 7, 4 and 6 across the eight
-  // topics. Scores show correct answers only.
+  // topics. Results show the count and percentage correct without a pass mark.
   blueprint: {
     autrafficFitness: 8,
     autrafficRisk: 6,
@@ -35069,7 +35069,7 @@ const autraffic: ExamConfig = {
       "Start with Working Safely & Managing Risk.",
       "Practise one topic at a time.",
       "Review the decisions you missed before your next test.",
-      "Compare your scores across the eight topics.",
+      "Review questions you missed across the eight topics.",
       "Review missed questions from your four practice tests.",
     ],
     sourceLine: "Based on the Queensland TMR approved procedure, the Queensland Guide to Temporary Traffic Management and Queensland work health and safety guidance.",

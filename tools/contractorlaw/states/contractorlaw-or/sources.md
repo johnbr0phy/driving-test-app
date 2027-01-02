@@ -6,7 +6,7 @@ All questions are original Tigertest practice material. This list backs the 80 q
 
 - https://test-takers.psiexams.com/api/content/bulletin/4132 PSI candidate information bulletin for the Oregon Construction Contractors Board, effective 8/5/2025. Exam scope and format. Fetched 2027-01-02.
 - https://www.oregon.gov/ccb/Pages/CCB%20License.aspx Board page on getting a license. Names the same exam: 80 questions, 70 percent, three hours, open book, and announces no change. Fetched 2027-01-02.
-- https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf Table of ORS sections added, amended or repealed in 2026. It lists no section quoted here. The one amended section of chapter 701 is 701.990, which is not tested. Fetched 2027-01-02.
+- https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2026OrLawAR.pdf Table of ORS sections added, amended or repealed in 2026. Of the sections the Oregon questions quote, it lists only 656.262. Chapter 109, section 49 of the 2026 laws (House Bill 4040) changed it and left the five-day employer report in subsection (3)(a) as it was. The one amended section of chapter 701 is 701.990, which is not tested. Fetched 2027-01-02.
 - https://www.oregonlegislature.gov/bills_laws/ors/ors701.html ORS chapter 701, 2025 edition, construction contractors. Controls the license, contract, payment and warranty questions. Fetched 2027-01-02.
 - https://www.oregonlegislature.gov/bills_laws/ors/ors087.html ORS chapter 87, 2025 edition, liens. Fetched 2027-01-02.
 - https://www.oregonlegislature.gov/bills_laws/ors/ors279C.html ORS chapter 279C, 2025 edition, public improvements and public works. Fetched 2027-01-02.
@@ -225,7 +225,7 @@ The bulletin gives 80 scored questions in 180 minutes, 70 percent to pass, open 
 | CBLOR-LAW-017 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.068(5)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-LAW-018 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.131(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.131(2)(a)(A)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-ORG-004 | [IRS Instructions for Form 2553 (Rev. December 2020), Purpose of Form](https://www.irs.gov/pub/irs-pdf/i2553.pdf); [IRS Form 8832 (Rev. December 2013), Purpose of Form](https://www.irs.gov/pub/irs-prior/f8832--2013.pdf) |
-| CBLOR-ORG-007 | [Oregon Revised Statutes, 2023 Edition, chapter 67, ORS 67.140(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors067.pdf) |
+| CBLOR-ORG-007 | [Oregon Revised Statutes, 2023 Edition, chapter 67, ORS 67.140(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors067.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 67, ORS 67.042(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors067.pdf) |
 | CBLOR-ORG-041 | [Oregon Revised Statutes, 2023 Edition, chapter 60, ORS 60.787(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors060.pdf) |
 | CBLOR-ORG-042 | [Oregon Revised Statutes, 2023 Edition, chapter 63, ORS 63.165(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors063.pdf) |
 | CBLOR-EMP-001 | [Oregon Revised Statutes, 2023 Edition, chapter 652, ORS 652.140(1)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors652.pdf) |

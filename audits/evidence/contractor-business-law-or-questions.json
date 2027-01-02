@@ -356,6 +356,13 @@
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 67",
           "locator": "ORS 67.140(2)",
           "quote": "Each partner is entitled to an equal share of the partnership profits"
+        },
+        {
+          "claim": "An agreement can change the split.",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors067.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 67",
+          "locator": "ORS 67.042(1)",
+          "quote": "To the extent the partnership agreement does not otherwise provide, this chapter governs relations among the partners and between the partners and the partnership"
         }
       ],
       "calculations": [
@@ -1046,7 +1053,7 @@
           "url": "https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf",
           "edition": "Oregon Laws 2024, chapter 2, effective March 7, 2024",
           "locator": "ORS 279C.570(7)",
-          "quote": "Elimination or reduction of retainage shall be allowed only upon written application by the contractor"
+          "quote": "Elimination or reduction of retainage shall be allowed only upon written application by the contractor, and the application shall include written approval of the contractor’s surety"
         }
       ],
       "calculations": []
@@ -1880,6 +1887,13 @@
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
           "locator": "ORS 701.109(3)(a)",
           "quote": "The contractor paid the damages and other amounts payable by the contractor under the judgment no later than 30 days after recording of the judgment"
+        },
+        {
+          "claim": "appeal",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.109(3)(b)",
+          "quote": "The contractor is appealing the judgment and has filed any undertaking on appeal required by ORS 19.300"
         }
       ],
       "calculations": []
@@ -2078,25 +2092,18 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "$1 million",
+          "claim": "three complaints",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.084(3)(b)",
-          "quote": "A commercial general contractor level 2 shall: Page 16 (2023 Edition) CONSTRUCTION CONTRACTORS AND CONTRACTS (a) Obtain a surety bond under ORS 701.068 in the amount of $25,000; (b) Obtain general liability insurance under ORS 701.073 in an amount of not less than $1 million"
+          "locator": "ORS 701.102(3)",
+          "quote": "The board may place a contractor on probation if a total of three or more complaints are filed with the board under ORS 701.139 within a 12-month period against the contractor"
         },
         {
-          "claim": "$2 million",
+          "claim": "investigation first",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.084(1)(b)",
-          "quote": "A commercial general contractor level 1 shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $80,000; (b) Obtain general liability insurance under ORS 701.073 in an amount of not less than $2 million"
-        },
-        {
-          "claim": "$500,000",
-          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
-          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
-          "locator": "ORS 701.084(4)(b)",
-          "quote": "A commercial specialty contractor level 2 shall: (a) Obtain a surety bond under ORS 701.068 in the amount of $25,000; (b) Obtain general liability insurance under ORS 701.073 in an amount not less than $500,000"
+          "locator": "ORS 701.102(3)",
+          "quote": "A contractor may not be placed on probation unless the board determines after investigation"
         }
       ],
       "calculations": []
@@ -2344,11 +2351,11 @@
       "sources": "tools/contractorlaw/states/contractorlaw-or/round2/sources.md",
       "citations": [
         {
-          "claim": "20 days",
+          "claim": "notice of filing",
           "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
           "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
           "locator": "ORS 87.039(1)",
-          "quote": "The notice shall be mailed not later than 20 days after the date of filing"
+          "quote": "A person filing a claim of lien pursuant to ORS 87.035 shall mail to the owner and to the mortgagee a notice in writing that the claim has been filed"
         },
         {
           "claim": "loss of fees",
@@ -2497,11 +2504,11 @@
           "quote": "Failure to have a written contract will not void the contract"
         },
         {
-          "claim": "no lien",
-          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf",
-          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 87",
-          "locator": "ORS 87.037",
-          "quote": "An original contractor may not claim a lien arising from the improvement of real property if a written contract for the work is required by ORS 701.305 and the contractor does not have a written contract"
+          "claim": "writing required",
+          "url": "https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf",
+          "edition": "Oregon Revised Statutes, 2023 Edition, chapter 701",
+          "locator": "ORS 701.305(1)",
+          "quote": "A contractor may not perform work to construct, improve or repair a residential structure or zero-lot-line dwelling for a property owner without a written contract if the aggregate contract price exceeds $2,000"
         }
       ],
       "calculations": []

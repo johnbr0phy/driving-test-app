@@ -41,7 +41,7 @@
     "optionD": "$3 million",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Level 1 commercial general contractors need at least $2 million of general liability insurance. Level 2 needs at least $1 million.",
+    "explanation": "Level 1 commercial general contractors need at least $2 million of general liability insurance.",
     "sourceQuestionId": "CBLOR-LAW-003"
   },
   {
@@ -86,7 +86,7 @@
     "optionD": "16 hours",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "The basic requirement is eight hours in the two-year period. A contractor not licensed for the whole prior six years needs eight more, for 16.",
+    "explanation": "The basic requirement is eight hours in the two-year period. A contractor that was unlicensed for any part of the prior six years needs eight more, for 16.",
     "sourceQuestionId": "CBLOR-LAW-006"
   },
   {
@@ -266,7 +266,7 @@
     "optionD": "No, it had no license at signing",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "To sue for payment, a contractor needs a valid license when it bid or entered into the contract and continuously while it did the work.",
+    "explanation": "To sue for payment, a contractor needs a valid license when it bid or entered into the contract and continuously while it did the work. The exception for a contractor unaware of the rule does not apply here.",
     "sourceQuestionId": "CBLOR-LAW-018"
   },
   {
@@ -319,11 +319,11 @@
     "state": "OR",
     "questionId": "CBLOR-ORG-042",
     "category": "cblORStructure",
-    "question": "An Oregon LLC skips its yearly meetings and other formalities. What protection from the LLC's debts remains?",
-    "optionA": "Protection for managers only",
-    "optionB": "Protection for debts made before the lapse",
-    "optionC": "No protection until the records are fixed",
-    "optionD": "Full protection for members and managers",
+    "question": "An Oregon LLC skips its yearly meetings and other formalities. Who stays protected from the LLC's debts?",
+    "optionA": "Members, but not managers",
+    "optionB": "Managers, but not members",
+    "optionC": "Neither members nor managers",
+    "optionD": "Both members and managers",
     "correctAnswer": "D",
     "correctIndex": 3,
     "explanation": "Failing to observe the usual formalities is not a ground for holding the members or managers personally liable for the LLC's liabilities.",
@@ -349,7 +349,7 @@
     "state": "OR",
     "questionId": "CBLOR-EMP-002",
     "category": "cblORHiring",
-    "question": "An Oregon laborer who does not have to turn in time records quits without notice Monday, June 8. The next payday is Monday, June 22. When is final pay due at the latest?",
+    "question": "A nonunion Oregon laborer who does not have to turn in time records quits without notice Monday, June 8. The next payday is Monday, June 22. When is final pay due at the latest?",
     "optionA": "June 9",
     "optionB": "June 13",
     "optionC": "June 15",
@@ -484,7 +484,7 @@
     "state": "OR",
     "questionId": "CBLOR-CON-042",
     "category": "cblORContracts",
-    "question": "An Oregon homeowner signs a first remodel contract at the contractor's office on Tuesday. No work has begun. The cancellation right ends at midnight on:",
+    "question": "An Oregon homeowner signs a first remodel contract at the contractor's office on Tuesday. Work starts next month. The cancellation right ends at midnight on:",
     "optionA": "Tuesday",
     "optionB": "Wednesday",
     "optionC": "Friday",
@@ -559,7 +559,7 @@
     "state": "OR",
     "questionId": "CBLOR-CON-047",
     "category": "cblORContracts",
-    "question": "A private Oregon commercial owner misses a certified payment. How much written notice must the general contractor give before stopping work?",
+    "question": "A private Oregon commercial owner misses a certified payment. With no shorter period in the contract, how much written notice must the general contractor give before stopping work?",
     "optionA": "3 days",
     "optionB": "14 days",
     "optionC": "7 days",
@@ -697,8 +697,8 @@
     "question": "A job will cost $60,000. What price gives a gross margin of 25% of the price?",
     "optionA": "$75,000",
     "optionB": "$80,000",
-    "optionC": "$85,000",
-    "optionD": "$90,000",
+    "optionC": "$90,000",
+    "optionD": "$100,000",
     "correctAnswer": "B",
     "correctIndex": 1,
     "explanation": "Gross margin is measured on price, so divide cost by 0.75: $60,000 / 0.75 = $80,000. Adding 25% to cost gives only $75,000.",
@@ -791,7 +791,7 @@
     "optionD": "90%",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "After 50 percent of the work is complete, the agency may end retainage on the remaining monthly payments if progress is satisfactory. The contractor must apply in writing.",
+    "explanation": "After 50 percent of the work is complete, the agency may end retainage on the remaining monthly payments if progress is satisfactory. The contractor must apply in writing, with its surety's written approval.",
     "sourceQuestionId": "CBLOR-PRJ-004"
   },
   {
@@ -806,7 +806,7 @@
     "optionD": "Thursday, May 28",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Notice goes to the Oregon Utility Notification Center at least two but not more than 10 business days before digging.",
+    "explanation": "Notice goes to the Oregon Utility Notification Center at least two but not more than 10 business days before digging. June 9 is four business days ahead. June 12 is only one, and both May dates are more than 10.",
     "sourceQuestionId": "CBLOR-PRJ-041"
   },
   {
@@ -1046,7 +1046,7 @@
     "optionD": "12 inches",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "EPA's guide calls for a minimum of 8 inches of exposed foundation after final grading. The 6 inches in the guide is the ground's fall over 10 feet.",
+    "explanation": "EPA's guide calls for a minimum of 8 inches of exposed foundation after final grading.",
     "sourceQuestionId": "CBLOR-SHL-002"
   },
   {
@@ -1309,7 +1309,7 @@
     "state": "OR",
     "questionId": "CBLOR-VLAW-026",
     "category": "cblORLaw",
-    "question": "Within what period does offering two newly built homes for sale suggest the Oregon builder is acting as a contractor?",
+    "question": "What is the longest period in which offering two newly built homes for sale suggests that the Oregon builder is acting as a contractor?",
     "optionA": "24 months",
     "optionB": "36 months",
     "optionC": "12 months",
@@ -1339,14 +1339,14 @@
     "state": "OR",
     "questionId": "CBLOR-VLAW-028",
     "category": "cblORLaw",
-    "question": "An Oregon court orders a contractor to pay for bad work on a house. If it stays unpaid, when must the board get a copy?",
+    "question": "An Oregon court orders a contractor to pay for bad work on a house. If it stays unpaid, by when must the board get a copy?",
     "optionA": "90 days after it is recorded",
     "optionB": "10 days after it is recorded",
     "optionC": "45 days after it is recorded",
     "optionD": "30 days after it is recorded",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The contractor must get a copy of the judgment to the board within 45 days after it is recorded. No copy is needed if the contractor pays it in full within 30 days.",
+    "explanation": "The contractor must get a copy of the judgment to the board within 45 days after it is recorded. No copy is needed if it pays in full within 30 days, or if it appeals and files any bond the appeal requires.",
     "sourceQuestionId": "CBLOR-VLAW-028"
   },
   {
@@ -1466,7 +1466,7 @@
     "optionD": "$25,000",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Homeowners are paid first, up to the whole bond. All nonowner claims together can take no more than $5,000 of it.",
+    "explanation": "Owners of homes and small commercial buildings are paid first, up to the whole bond. All nonowner claims together can take no more than $5,000 of it.",
     "sourceQuestionId": "CBLOR-VLAW-036"
   },
   {
@@ -1519,14 +1519,14 @@
     "state": "OR",
     "questionId": "CBLOR-VLAW-040",
     "category": "cblORLaw",
-    "question": "How much liability insurance must an Oregon commercial general contractor level 2 carry, at a minimum?",
-    "optionA": "$2 million",
-    "optionB": "$300,000",
-    "optionC": "$1 million",
-    "optionD": "$500,000",
+    "question": "What is the fewest complaints within 12 months that can lead the Oregon board to put a contractor on probation?",
+    "optionA": "10",
+    "optionB": "2",
+    "optionC": "3",
+    "optionD": "5",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "A commercial general contractor level 2 needs at least $1 million. Level 1 needs $2 million, and a commercial specialty contractor level 2 needs $500,000.",
+    "explanation": "Three or more complaints filed within a 12-month period can lead to probation. The board must first investigate and find that it is needed.",
     "sourceQuestionId": "CBLOR-VLAW-040"
   },
   {
@@ -1639,7 +1639,7 @@
     "state": "OR",
     "questionId": "CBLOR-VLIE-008",
     "category": "cblORLien",
-    "question": "How long before suing to foreclose an Oregon lien must the claimant notify the owner?",
+    "question": "At least how long before suing to foreclose an Oregon lien must the claimant notify the owner?",
     "optionA": "60 days",
     "optionB": "5 days",
     "optionC": "30 days",
@@ -1684,14 +1684,14 @@
     "state": "OR",
     "questionId": "CBLOR-VLIE-011",
     "category": "cblORLien",
-    "question": "A contractor orally agrees to remodel an Oregon home for $15,000 and finishes the work. What lien may it claim on the home?",
+    "question": "A contractor orally agrees with an Oregon homeowner to remodel the home for $15,000 and finishes the work. What lien may it claim on the home?",
     "optionA": "The full $15,000",
     "optionB": "None",
     "optionC": "The cost of labor only",
     "optionD": "The cost of materials only",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "Oregon requires a written contract with a homeowner above $2,000. An original contractor that lacks one cannot claim a lien.",
+    "explanation": "A job of this size for a homeowner needs a written contract. An original contractor that lacks a required written contract cannot claim a lien.",
     "sourceQuestionId": "CBLOR-VLIE-011"
   },
   {
@@ -1721,7 +1721,7 @@
     "optionD": "Its attorney fees and costs",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "A claimant that does not mail the notice within 20 days after filing cannot recover costs or attorney fees.",
+    "explanation": "A claimant that does not mail the owner the required notice of the filing cannot recover costs or attorney fees.",
     "sourceQuestionId": "CBLOR-VLIE-013"
   },
   {
@@ -1751,7 +1751,7 @@
     "optionD": "14 weeks",
     "correctAnswer": "D",
     "correctIndex": 3,
-    "explanation": "Paid leave is limited to 12 weeks a benefit year. Limits caused by pregnancy or childbirth can add two more weeks: 12 + 2 = 14 weeks.",
+    "explanation": "Paid leave is limited to 12 weeks a benefit year. Health limitations from pregnancy or childbirth can add two more weeks: 12 + 2 = 14 weeks.",
     "sourceQuestionId": "CBLOR-VEMP-009"
   },
   {
@@ -1811,7 +1811,7 @@
     "optionD": "Within 24 hours",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "The contractor must mail or deliver a written contract within five days after it knows, or should know, that the price will pass $2,000.",
+    "explanation": "The contractor must mail or deliver a written contract within five days after it knows, or should know, that the price will pass the limit.",
     "sourceQuestionId": "CBLOR-VCON-049"
   },
   {
@@ -1826,7 +1826,7 @@
     "optionD": "It is void from the start",
     "correctAnswer": "A",
     "correctIndex": 0,
-    "explanation": "Above $2,000 the contract must be in writing, but failing to write it does not void the agreement. The contractor does lose its right to a lien.",
+    "explanation": "The contract had to be in writing at this price, but failing to write it does not void the agreement.",
     "sourceQuestionId": "CBLOR-VCON-050"
   },
   {
@@ -1849,14 +1849,14 @@
     "state": "OR",
     "questionId": "CBLOR-VCON-052",
     "category": "cblORContracts",
-    "question": "A general contractor on a private Oregon commercial job does not pay a subcontractor's approved bill. How much written notice must the subcontractor give before stopping work?",
+    "question": "A private Oregon commercial owner misses a certified payment that covers a subcontractor's work. How much written notice must the subcontractor give before stopping work?",
     "optionA": "7 days",
     "optionB": "3 days",
     "optionC": "14 days",
     "optionD": "1 day",
     "correctAnswer": "B",
     "correctIndex": 1,
-    "explanation": "When certified work goes unpaid, a subcontractor must give written notice at least three days before it stops work, unless the contract allows less.",
+    "explanation": "When the owner does not pay a certified amount on time, a subcontractor must give written notice at least three days before it stops work, unless the contract allows less.",
     "sourceQuestionId": "CBLOR-VCON-052"
   },
   {
@@ -2059,11 +2059,11 @@
     "state": "OR",
     "questionId": "CBLOR-VENV-009",
     "category": "cblOREnvironment",
-    "question": "Where must a portable toilet stand on an Oregon 1200-C site that has enough room?",
-    "optionA": "50 feet from storm drain inlets",
-    "optionB": "10 feet from storm drain inlets",
-    "optionC": "25 feet from storm drain inlets",
-    "optionD": "100 feet from storm drain inlets",
+    "question": "What is the shortest distance allowed between a portable toilet and a storm drain inlet on an Oregon 1200-C site that has enough room?",
+    "optionA": "50 feet",
+    "optionB": "10 feet",
+    "optionC": "25 feet",
+    "optionD": "100 feet",
     "correctAnswer": "A",
     "correctIndex": 0,
     "explanation": "Portable toilets must be at least 50 feet from storm drain inlets, drainage channels and waters of the state, and secured against tipping. A tight site may use secondary containment instead.",
@@ -2096,7 +2096,7 @@
     "optionD": "Every month",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "The contractor must inspect the building envelope and its penetration components every year of the two-year warranty.",
+    "explanation": "The contractor must inspect the building envelope and its penetration components every year during the warranty period.",
     "sourceQuestionId": "CBLOR-VSHL-006"
   },
   {
@@ -2156,7 +2156,7 @@
     "optionD": "2 feet",
     "correctAnswer": "C",
     "correctIndex": 2,
-    "explanation": "Downspouts should connect to leaders that slope at least 6 inches in 10 feet and reach at least 10 feet from the foundation.",
+    "explanation": "Downspouts should connect to sloped leaders that reach at least 10 feet from the foundation, unless the local code asks for more.",
     "sourceQuestionId": "CBLOR-VSHL-010"
   },
   {

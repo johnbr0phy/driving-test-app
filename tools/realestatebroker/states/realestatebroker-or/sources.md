@@ -1,11 +1,12 @@
 # Oregon principal broker exam
 
 All 155 questions in this file are original Tigertest practice material. The Oregon form
-reuses 16 questions from the national broker bank. The other 139 are new: 109 in the
+adapts 16 questions from the national broker bank. The other 139 are new: 109 in the
 full-length exam and 30 more Oregon law questions for the practice bank. No official exam
 questions, sample items, past papers or commercial prep questions were used, and none
 was taken from the salesperson banks. The first 125 were drafted from sources read
-2026-12-22. Every page listed here was opened again on 2027-01-02.
+2026-12-22. Every cited document was fetched again on
+2027-01-02 and each quoted passage was found in it.
 
 ## Format and scored outline
 
@@ -78,55 +79,56 @@ Secretary of State's rules database refuses automated readers, so no question re
 rule found only there. Seven earlier questions did; six were replaced by questions on other
 facts, and LIC-006 is now cited to the statute behind its rule. LIC-001 was replaced too.
 The Agency's [rulemaking page](https://www.oregon.gov/rea/Pages/Rulemaking.aspx), fetched
-2027-01-02, lists no later rule change. It notes that the limit on "real estate" and
+2027-01-02, also lists order REA 5-2025 on timeshare sales agents, in force the same day. It
+changes no rule cited here. The page notes that the limit on "real estate" and
 "realty" in team names was put off to July 1, 2027.
 
 - [Oregon Revised Statutes, 2023 edition, chapter 87; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf),
   fetched 2027-01-02. Supports PROP-020, STAT-004, STAT-019.
 - [Oregon Revised Statutes, 2023 edition, chapter 105; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors105.pdf),
   fetched 2027-01-02. Supports PROP-051, TITLE-005, STAT-008, STAT-023.
 - [Oregon Revised Statutes, 2023 edition, chapter 215; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors215.pdf),
   fetched 2027-01-02. Supports PROP-056, PROP-058.
 - [Oregon Revised Statutes, 2023 edition, chapter 92; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors092.pdf),
   fetched 2027-01-02. Supports PROP-059, STAT-002, STAT-017.
 - [Oregon Revised Statutes, 2023 edition, chapter 41; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors041.pdf),
   fetched 2027-01-02. Supports AGENCY-051, AGENCY-053.
 - [Oregon Revised Statutes, 2023 edition, chapter 12; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors012.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors012.pdf),
   fetched 2027-01-02. Supports AGENCY-052.
 - [Oregon Revised Statutes, 2023 edition, chapter 84; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors084.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors084.pdf),
   fetched 2027-01-02. Supports AGENCY-055.
 - [Oregon Revised Statutes, 2023 edition, chapter 93; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors093.pdf),
   fetched 2027-01-02. Supports AGENCY-057, AGENCY-061, TITLE-051, TITLE-052, TITLE-053,
   STAT-012, STAT-020.
 - [Oregon Laws 2024, chapter 3; passage unchanged in the 2025 edition of the Oregon
   Revised Statutes as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0003.pdf),
   fetched 2027-01-02. Supports AGENCY-069, AGENCY-070, AGY-003, ACT-001, AGY-006.
 - [Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf),
   fetched 2027-01-02. Supports AGENCY-072, AGENCY-073, LIC-004, LIC-005, LIC-006,
   AGY-004, ACT-002, ACT-004, REC-001, REC-002, REC-004, LIC-008, AGY-007, AGY-008,
   REC-006.
 - [Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf),
   fetched 2027-01-02. Supports PRACT-052, PRACT-053, MGT-001, MGT-003, MGT-006, MGT-007,
   MGT-008, MGT-009, MGT-010.
 - [Oregon Laws 2025, chapter 580, effective January 1,
@@ -134,7 +136,7 @@ The Agency's [rulemaking page](https://www.oregon.gov/rea/Pages/Rulemaking.aspx)
   fetched 2027-01-02. Supports PRACT-054.
 - [Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon
   Revised Statutes as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf),
   fetched 2027-01-02. Supports PRACT-061, AGY-001, ACT-007, REC-002, ACT-009, ACT-010,
   ACT-012, ACT-013.
 - [Oregon Real Estate Agency, Permanent Administrative Order REA 4-2025, OAR chapter
@@ -149,43 +151,43 @@ The Agency's [rulemaking page](https://www.oregon.gov/rea/Pages/Rulemaking.aspx)
   fetched 2027-01-02. Supports MGT-004.
 - [Oregon Laws 2025, chapter 291, effective September 26, 2025; the amended ORS 90.427
   as in the 2025 edition, read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0291.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0291.pdf),
   fetched 2027-01-02. Supports MGT-005.
 - [Oregon Revised Statutes, 2023 edition, chapter 311; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors311.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors311.pdf),
   fetched 2027-01-02. Supports STAT-001, STAT-016.
 - [Oregon Revised Statutes, 2023 edition, chapter 540; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors540.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors540.pdf),
   fetched 2027-01-02. Supports STAT-003.
 - [Oregon Revised Statutes, 2023 edition, chapter 659A; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors659A.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors659A.pdf),
   fetched 2027-01-02. Supports STAT-005, STAT-024.
 - [Oregon Revised Statutes, 2023 edition, chapter 86; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors086.pdf),
   fetched 2027-01-02. Supports STAT-006, STAT-010, STAT-021.
 - [Oregon Revised Statutes, 2023 edition, chapter 197; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors197.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors197.pdf),
   fetched 2027-01-02. Supports STAT-007.
 - [Oregon Laws 2025, chapter 533, effective September 26, 2025; the amended ORS 308A.703
   as in the 2025 edition, read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0533.pdf),
   fetched 2027-01-02. Supports STAT-009.
 - [Oregon Revised Statutes, 2023 edition, chapter 100; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors100.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors100.pdf),
   fetched 2027-01-02. Supports STAT-011.
 - [Oregon Revised Statutes, 2023 edition, chapter 446; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors446.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors446.pdf),
   fetched 2027-01-02. Supports STAT-013.
 - [Oregon Revised Statutes, 2023 edition, chapter 448; passage unchanged in the 2025
   edition as read
-  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors448.pdf),
+  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors448.pdf),
   fetched 2027-01-02. Supports STAT-014.
 - [Oregon Revised Statutes, 2023 edition, chapter 537; passage unchanged in the 2025
   edition as read
@@ -401,7 +403,7 @@ text itself. No question relies on that book for a rule of Oregon law.
 | LIC-001 | OAR 863-014-0030(7) |
 | LIC-002 | OAR 863-014-0097(4) |
 | LIC-003 | OAR 863-014-0090(2)(a); OAR 863-014-0090(2)(b)(A); OAR 863-014-0090(1) |
-| LIC-004 | ORS 696.026(10) |
+| LIC-004 | ORS 696.990(6)(b); ORS 696.990(6)(a) |
 | LIC-005 | ORS 696.990(4)(a); ORS 696.990(5) |
 | LIC-006 | ORS 696.396(2)(c); ORS 696.396(2)(c)(A)-(D); ORS 696.301 |
 | LIC-007 | OAR 863-014-0065(7); OAR 863-014-0065(7)(a) |
@@ -482,9 +484,10 @@ text itself. No question relies on that book for a rule of Oregon law.
 ## Left out
 
 The exam fee was not confirmed. The real estate team name rule is left out because its
-wording changes on July 1, 2027. The ground water exemption for commercial gardens is
-left out because its text changes in September 2027, and so are landlord rules for well
-testing that start on January 1, 2027. Unscored questions and two-point scoring are not
+wording changes on July 1, 2027. The ground water exemptions for
+stock watering and commercial gardens are left out: the first changes on September 15, 2027,
+and a temporary limit on the second in the Lower Umatilla Basin ends January 2, 2028.
+Landlord rules for well testing that start on January 1, 2027 are left out too. Unscored questions and two-point scoring are not
 modelled. Rules found only in the Secretary of State's database are left out, such as the
 20-day notice of an adverse judgment and the steps for ending a property management
 agreement. The bulletin was last reissued on 1/1/2026 and was still served on 2027-01-02. A federal

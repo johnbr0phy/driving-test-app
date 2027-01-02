@@ -1,8 +1,8 @@
 {
-  "author": "builder-realestatebroker-or",
-  "novice": "novice-realestatebroker-or",
-  "choices": "choices-realestatebroker-or",
-  "reviewer": "reader-realestatebroker-or",
+  "author": "builder-realestatebroker-or-2027",
+  "novice": "novice-realestatebroker-or-2027",
+  "choices": "choices-realestatebroker-or-2027",
+  "reviewer": "reader-realestatebroker-or-2027",
   "items": {
     "REBROR-PROP-024": {
       "mistakes": {
@@ -10,10 +10,10 @@
         "2": "The learner thinks a right that sits idle shrinks to a mere revocable permission.",
         "3": "The learner thinks abandoned rights in land pass to the state, as unclaimed property does."
       },
-      "defence": "Twenty years of nonuse makes ending look natural; one must know that a granted easement, unlike a prescriptive one, survives it.",
+      "defence": "",
       "revision": "92846bb6a1a866719ade93024a85e0093df65a450150eac3be2c4dfe0b8b2127",
       "novice": "knowledge",
-      "rule": "Must know a deeded easement is not lost by nonuse alone; 20 years invites the wrong guess that it ends.",
+      "rule": "That a granted easement is not lost by nonuse alone",
       "pick": 0,
       "why": "K"
     },
@@ -23,12 +23,12 @@
         "1": "The learner thinks survey ranges restart at each county boundary.",
         "2": "The learner confuses the correction lines run every 24 miles with the starting line for ranges."
       },
-      "defence": "Base line, parallel and meridian are all real survey lines, so the learner must know which one ranges are counted from.",
+      "defence": "",
       "revision": "6e0663072241a3da3ce37986a75d0e474e2f4547085f7598f3c675d6240ba407",
       "novice": "knowledge",
-      "rule": "Must know ranges are measured from the principal meridian, not the base line.",
-      "pick": 3,
-      "why": "G"
+      "rule": "That ranges are numbered from the principal meridian, townships from the base line",
+      "pick": 1,
+      "why": "S"
     },
     "REBROR-PROP-020": {
       "mistakes": {
@@ -39,9 +39,9 @@
       "defence": "",
       "revision": "73cc7fbd47619726e2517eb0f49bc076b5265f2b766520dcdfa5301cc9a40ff6",
       "novice": "knowledge",
-      "rule": "Must know Oregon's 75-day recording deadline for construction liens; the four day counts give no order or wording cue.",
-      "pick": 1,
-      "why": "G"
+      "rule": "The Oregon construction lien recording period after work ends",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-PROP-051": {
       "mistakes": {
@@ -49,11 +49,11 @@
         "2": "The learner recalls a seven-year color of title period and applies it to Oregon.",
         "3": "The learner assumes the traditional common-law twenty years still applies."
       },
-      "defence": "",
+      "defence": "All four periods are real adverse possession periods somewhere, so the choice turns on knowing the Oregon statute. A short stem and round numbers give no pointer to 10.",
       "revision": "40b730c290f88c001f5df3ec3b8b586dfefd0a5a1dae8037d0396640b9837dac",
       "novice": "knowledge",
-      "rule": "Must know Oregon's 10-year adverse possession period.",
-      "pick": 2,
+      "rule": "The Oregon adverse possession period",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-PROP-053": {
@@ -62,10 +62,10 @@
         "2": "The learner misremembers the acre as 48,400 square feet, from its 4,840 square yards.",
         "3": "The learner multiplies by one and a half a second time after finding the width."
       },
-      "defence": "The options are all plausible lot widths, so the exact acre figure and a division by depth are needed to reach 198.",
+      "defence": "198 is neither the smallest nor the largest width and all four are plausible lot widths. The learner must know the acre and divide by the depth to separate 198 from 220.",
       "revision": "13d51d8dd991e3de0c353044a5411e16b121cd6557f5b21f97a76b0fad5d9b21",
       "novice": "knowledge",
-      "rule": "Must know 43,560 square feet per acre to get 198 feet.",
+      "rule": "Square feet in an acre, then dividing the area by the depth",
       "pick": 1,
       "why": "G"
     },
@@ -78,7 +78,7 @@
       "defence": "",
       "revision": "703a2e4001bf455dc763c8931f3fb9fa30df4e7796efaccbb3430eab63c39100",
       "novice": "knowledge",
-      "rule": "Must know a section is 640 acres and apply the fractions.",
+      "rule": "Acreage from nested fractions of a 640-acre section",
       "pick": 1,
       "why": "G"
     },
@@ -91,8 +91,8 @@
       "defence": "",
       "revision": "4b2b4a17dabf93c57b9b7df13825b61b32f652eeeee478ff1de207646849b5d7",
       "novice": "knowledge",
-      "rule": "Must know a cotenant in sole possession owes no rent absent agreement or ouster; a share of fair rent seems fairer to a beginner.",
-      "pick": 2,
+      "rule": "That a cotenant in sole possession owes no rent absent ouster or agreement",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-TITLE-005": {
@@ -101,24 +101,24 @@
         "1": "The learner knows a co-owner needs longer than usual but overstates it.",
         "3": "The learner knows a co-owner needs longer than 10 years but guesses a middle figure."
       },
-      "defence": "The ordinary 10-year period is the trap; the longer period between co-owners must be known.",
+      "defence": "",
       "revision": "c230e832af542aa239a968daf0e8dbe22919d93a5d4391777f63580c4b5288f6",
       "novice": "knowledge",
-      "rule": "Must know Oregon's special period for a cotenant who ousts co-owners and pays all taxes to gain full title, which differs from the general adverse possession period; 10, 15, 20 and 30 years are all plausible.",
-      "pick": 3,
+      "rule": "The special longer period for adverse possession against Oregon cotenants",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-PROP-056": {
       "mistakes": {
-        "0": "The learner expects a short six-month limit like many local abandonment rules.",
-        "1": "The learner thinks the owner gets two years, a usual life for a building approval.",
-        "3": "The learner assumes several years are allowed because rebuilding a store is slow."
+        "0": "Borrows the six-month abandonment period found in many local zoning codes.",
+        "1": "Applies a two-year land use or building approval period to the start of rebuilding.",
+        "3": "Assumes several years are allowed because planning and rebuilding a store is slow."
       },
-      "defence": "All four are believable zoning periods, so the statute's one year from the fire has to be known.",
-      "revision": "302b64bdcbfe132a559d57e450381cdc9bcef14c7c3c1d94db844596a1fdae77",
+      "defence": "",
+      "revision": "f5b8556ed7fef944fcba8d8cc3ba727923240a287a790c6b9141dfc783277244",
       "novice": "knowledge",
-      "rule": "Must know the county deadline for restoring a destroyed nonconforming use.",
-      "pick": 2,
+      "rule": "Needs the specific Oregon county deadline for restoring a destroyed nonconforming use; all four periods are plausible.",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-PROP-057": {
@@ -130,7 +130,7 @@
       "defence": "",
       "revision": "25aa53a59ce388f5c7fe623eb84748d224f74bd5ab8d2630fb0b73e565f05f49",
       "novice": "knowledge",
-      "rule": "Must know the two-year ILSA revocation period when no property report was given.",
+      "rule": "The revocation period when the interstate land sales property report was not given",
       "pick": 3,
       "why": "G"
     },
@@ -143,20 +143,20 @@
       "defence": "",
       "revision": "eb9b98c15c0f9a7ee974f4a7ffd30e15bbacff409c8ab710da7d7a346fde45df",
       "novice": "knowledge",
-      "rule": "Must know the 80-acre minimum for non-rangeland farm parcels.",
+      "rule": "The statutory minimum parcel size for non-rangeland exclusive farm use",
       "pick": 2,
       "why": "G"
     },
     "REBROR-PROP-059": {
       "mistakes": {
-        "0": "The learner thinks a partition is always a simple split into two.",
-        "1": "The learner uses the number at which a subdivision begins as the partition limit.",
-        "2": "The learner recalls a five-lot subdivision threshold used elsewhere."
+        "0": "Thinks a partition is always a simple split of one parcel into two.",
+        "1": "Gives the number of lots at which a subdivision begins as the partition limit.",
+        "2": "Recalls a five-lot subdivision threshold used in other states or laws."
       },
-      "defence": "Two, three, four and five are all natural small-division limits; the calendar-year definition decides.",
-      "revision": "7013611fa65102451934f90d08fc2e0192f6035b80f44f2dd2c65bea3fe676b0",
+      "defence": "The options are four bare consecutive numbers with no wording clue, and both neighbours of three are live choices. Picking it needs the Oregon line between a partition (three) and a subdivision (four).",
+      "revision": "8b1e1adf6c030088063679235c32e03a235a413521223a78564db434ad5d838e",
       "novice": "knowledge",
-      "rule": "Must know a partition is limited to three parcels a year.",
+      "rule": "Needs the specific parcel limit in Oregon's definition of partitioning land; the four small numbers give no clue.",
       "pick": 3,
       "why": "G"
     },
@@ -166,11 +166,11 @@
         "1": "The learner assumes redevelopment is always the highest use once its cost is deducted.",
         "2": "The learner adds the clearing cost to the site value."
       },
-      "defence": "",
+      "defence": "The options alone do not show which use wins. The learner must net out the clearing cost and then compare it with the value as improved, and $390,000 is a strong lure.",
       "revision": "42023247a18f071150fbda1a180d383c958448fed8f52455eab81714af1215c4",
       "novice": "knowledge",
-      "rule": "Must know to compare current value with land value net of clearing cost.",
-      "pick": 1,
+      "rule": "Comparing value as improved with site value net of clearing cost for highest and best use",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-VALUE-007": {
@@ -182,8 +182,8 @@
       "defence": "",
       "revision": "f0c86ad3c6b26d58abe9eaa36d3a124f0e852b59cf5d3f4c363135b40f491c91",
       "novice": "knowledge",
-      "rule": "Must apply the market increase and subtract the comparable's extra pool.",
-      "pick": 1,
+      "rule": "Adjusting the comparable up for time and down for a superior pool feature",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-VALUE-015": {
@@ -195,7 +195,7 @@
       "defence": "",
       "revision": "02070e6fce6a5e40af374ae0c4e204214dd7f4f8e30162b90eeb6062d2a0a7bb",
       "novice": "knowledge",
-      "rule": "Must know layout is functional obsolescence and curable when value added exceeds cost.",
+      "rule": "Cost-to-cure versus value added, and functional versus physical or external loss",
       "pick": 3,
       "why": "G"
     },
@@ -205,11 +205,11 @@
         "2": "The learner adds the subject's annual rent to the price of the other houses.",
         "3": "The learner adds the $3,600 gap between the two annual rents to the price, as if rent and value rose dollar for dollar."
       },
-      "defence": "Every amount follows from a wrong use of the rents, so the learner must convert the annual rent to a monthly one before using the monthly multiplier.",
+      "defence": "",
       "revision": "eb53713f39c43eb649a3523a3d459724238c985e542eaabeb2afa82f217831b7",
       "novice": "knowledge",
-      "rule": "Must derive the monthly gross rent multiplier ($336,000 / $2,000 = 168), turn $27,600 a year into $2,300 a month and multiply to get $386,400.",
-      "pick": 3,
+      "rule": "Deriving a rent multiplier and converting yearly rent to monthly before applying it",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-VALUE-051": {
@@ -221,7 +221,7 @@
       "defence": "",
       "revision": "6b39f61193e82a688142f5ff8fe95f68e75405e5e1780499354a1287bb7d9a2c",
       "novice": "knowledge",
-      "rule": "Must know the $400,000 residential appraisal threshold.",
+      "rule": "The national bank home loan dollar threshold for a required appraisal",
       "pick": 2,
       "why": "G"
     },
@@ -231,11 +231,11 @@
         "1": "The learner subtracts only $30,000, taking 25% of the land value instead of the building.",
         "2": "The learner finds the depreciated building and leaves out the land."
       },
-      "defence": "Each amount follows from one wrong treatment of land or depreciation, so the order of the cost approach must be known.",
+      "defence": "",
       "revision": "2c14debc34cd55c70b9ed53890e22a6c15aa5caba69935d54b89505fc4c77d96",
       "novice": "knowledge",
-      "rule": "Must know to depreciate the building only and then add land.",
-      "pick": 3,
+      "rule": "The cost approach: depreciate the building only, then add land",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-FIN-051": {
@@ -244,24 +244,24 @@
         "1": "The candidate uses 5 percent, a common conventional down payment, for an FHA loan.",
         "3": "The candidate uses 10 percent, which FHA policy asks only of borrowers with low credit scores."
       },
-      "defence": "Each amount is a round, familiar down payment share of $320,000, so arithmetic alone cannot choose. The 3.5 percent minimum must be known; the options-only reader chose $16,000.",
+      "defence": "The options show only dollar amounts that match common down payment rates. The learner must know that the FHA rate is 3.5%, not 3, 5 or 10.",
       "revision": "3b4d0c46cd0b41e0e188aa8dbd9ddd9124168f89bd9db0ae8e8332fb2c0c3ba1",
       "novice": "knowledge",
-      "rule": "Must know the FHA minimum investment is 3.5 percent of value ($11,200); 3, 5 and 10 percent are all believable down payments.",
-      "pick": 1,
-      "why": "S"
+      "rule": "The FHA minimum investment rate, applied to a $320,000 price",
+      "pick": 2,
+      "why": "G"
     },
     "REBROR-FIN-052": {
       "mistakes": {
         "0": "The learner thinks one qualifying spouse is enough for both to borrow.",
         "2": "The learner thinks the age requirement is 65.",
-        "3": "The learner thinks the lender averages the spouses' ages."
+        "3": "The learner thinks the younger spouse must reach 70, the age linked to the largest retirement benefit."
       },
-      "defence": "The wait of two years is right only if both the age of 62 and the youngest borrower test are known; the older spouse and average rules are real misreadings.",
-      "revision": "703c68a910cb889bd6249f8f0b0d13de88ec11f48c99b64ee941d5212d267546",
+      "defence": "",
+      "revision": "e80136d7c1744a7e400400a5145ee6f187a95ced49401d1efbf35b1b61726d56",
       "novice": "knowledge",
-      "rule": "Must know the FHA reverse mortgage age rule for borrowing spouses (youngest borrower must be 62).",
-      "pick": 1,
+      "rule": "Needs the FHA reverse mortgage minimum age of 62 and that each borrower must meet it, then the two-year calculation.",
+      "pick": 0,
       "why": "S"
     },
     "REBROR-FIN-053": {
@@ -273,9 +273,9 @@
       "defence": "",
       "revision": "bc9ce1cd5574275c3f8e22c8c77557a8fb452eec5bdc2e5337952200cffc23e5",
       "novice": "knowledge",
-      "rule": "Must know the Loan Estimate is due at least seven business days before consummation.",
+      "rule": "The Loan Estimate waiting period before consummation in business days",
       "pick": 2,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-FIN-054": {
       "mistakes": {
@@ -283,10 +283,10 @@
         "2": "The learner assumes the bar lasts two months.",
         "3": "The learner treats the extra-documentation period up to day 180 as a ban."
       },
-      "defence": "Thirty, 60 and 180 days are all common lending periods, and 180 is in the same rule for another purpose.",
+      "defence": "Each option is a familiar waiting period, and 180 days also appears in the same rule. The learner must know which period is a bar and which only adds paperwork.",
       "revision": "57353189a4c9a2bc95fd1d3947813100947914ae6a95921efed88319d3eb4f2e",
       "novice": "knowledge",
-      "rule": "Must know FHA's 90-day anti-flipping period.",
+      "rule": "The FHA anti-flipping ineligibility period",
       "pick": 0,
       "why": "G"
     },
@@ -296,10 +296,10 @@
         "1": "The learner thinks putting a second lien on the home breaches the first loan.",
         "2": "The learner thinks a transfer ordered in a divorce is treated like a sale to a stranger."
       },
-      "defence": "A lease looks milder than a change of owner or a new lien, so one must know that those three acts are protected and that a lease loses protection past three years.",
+      "defence": "",
       "revision": "9cc808dee1fd421501ac81de17c429e8d3a2d03a264efd92e5ab605117172396",
       "novice": "knowledge",
-      "rule": "One has to know the Garn-St Germain exemptions: a transfer to a spouse or child who occupies, a junior lien, and a lease of three years or less without purchase option are protected, so only a lease over three years triggers. A beginner would likely guess the second mortgage or divorce award.",
+      "rule": "Which transfers federal law shields from a due-on-sale clause, including the lease limit",
       "pick": 3,
       "why": "K"
     },
@@ -309,10 +309,10 @@
         "1": "The learner thinks a full quarter of equity is needed.",
         "3": "The learner thinks ten percent equity is enough."
       },
-      "defence": "Four nearby percentages are offered and 78 is a real figure in the same law for automatic termination.",
+      "defence": "78% is also a figure in the same Act. The learner must know that a request is possible at 80% while automatic termination comes at 78%.",
       "revision": "aae8b3d0ab272868144bba7a11d35b7fee4f187cd688f691c47a885ff8057192",
       "novice": "knowledge",
-      "rule": "Must know request cancellation is at 80% and automatic termination at 78%.",
+      "rule": "The loan-to-original-value share for requested PMI cancellation, versus the automatic one",
       "pick": 2,
       "why": "G"
     },
@@ -325,8 +325,8 @@
       "defence": "",
       "revision": "ce53c91101ef89bb1f0f8ced9f8447b53722759f1f28ed4015fd15affc090c3f",
       "novice": "knowledge",
-      "rule": "Must know the 120-day pre-foreclosure rule.",
-      "pick": 1,
+      "rule": "The federal delinquency period before a servicer may start foreclosure",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-AGENCY-006": {
@@ -335,12 +335,12 @@
         "2": "The learner thinks the first offer stays available beside the counteroffer.",
         "3": "The learner treats a signed change in price as a mere inquiry."
       },
-      "defence": "A signature on the form suggests acceptance; the effect of a changed price on the original offer has to be known.",
+      "defence": "Two options begin with Countered and differ only in whether the first offer survives, so wording does not settle it. The learner must know that a counteroffer ends the offer.",
       "revision": "7f126faada96dfd96ef8a71dd6d8541f33f0a9332fde3ccc92a9fe7697dfaa94",
       "novice": "knowledge",
-      "rule": "Must know a counteroffer rejects and ends the original offer.",
+      "rule": "That a changed price is a counteroffer and terminates the original offer",
       "pick": 1,
-      "why": "K"
+      "why": "G"
     },
     "REBROR-AGENCY-010": {
       "mistakes": {
@@ -351,9 +351,9 @@
       "defence": "",
       "revision": "3ff416e3cdf914c90c4411afe7bff18b4526621b5c5bb03f1d097e78b6ce776e",
       "novice": "knowledge",
-      "rule": "Must know that deception about the nature of the document itself (fraud in the execution) makes the contract void; a beginner would lean to 'voidable by the owner' because she was tricked.",
+      "rule": "That fraud about the nature of the document makes it void, not voidable",
       "pick": 1,
-      "why": "S"
+      "why": "G"
     },
     "REBROR-AGENCY-017": {
       "mistakes": {
@@ -361,12 +361,12 @@
         "1": "The learner confuses a replacement with a court's correction of a written mistake.",
         "2": "The learner confuses a new contract with a transfer of rights under the old one."
       },
-      "defence": "All four are real contract terms; the intent to extinguish has to be tied to novation.",
+      "defence": "All four options are single contract terms of the same kind. The learner must connect the intent to extinguish with novation and not with modification.",
       "revision": "82af5804235d763e067ace5b98d3c41ac2d79caee9e59fc07243e95f7829e5cd",
       "novice": "knowledge",
-      "rule": "Must know the term novation versus modification, assignment and reformation.",
+      "rule": "The term novation as distinct from modification, assignment and reformation",
       "pick": 3,
-      "why": "K"
+      "why": "G"
     },
     "REBROR-AGENCY-036": {
       "mistakes": {
@@ -374,11 +374,11 @@
         "1": "The learner thinks the offeror must actually read the acceptance.",
         "2": "The learner thinks the offeror must confirm before there is a contract."
       },
-      "defence": "",
+      "defence": "Monday and Thursday are both stated in the stem and equally specific. Choosing between them needs the rule that acceptance takes effect on mailing.",
       "revision": "2fdf41a1b35556ee0db1d2cd11e588b0b27146c8f1f3a82ba8bea45bbf3cd087",
       "novice": "knowledge",
-      "rule": "Must know the mailbox rule that acceptance takes effect on mailing; arrival or reading is the intuitive guess.",
-      "pick": 2,
+      "rule": "The mailbox rule: acceptance effective on dispatch, not on receipt",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-AGENCY-051": {
@@ -387,12 +387,12 @@
         "1": "The learner thinks the buyer's deposit makes up for the missing written authority.",
         "3": "The learner thinks only a licensed broker may sign for an owner."
       },
-      "defence": "A written contract looks sufficient; the separate rule that the agent's authority be written must be known.",
+      "defence": "",
       "revision": "c112602242c387bed4b7849a617451aed3afd7c7fdf6d7bd1470db739c8b2b93",
       "novice": "knowledge",
-      "rule": "Must know authority to sign a land contract must itself be in writing.",
+      "rule": "That an agent's authority to sign a land sale contract must itself be written",
       "pick": 2,
-      "why": "S"
+      "why": "K"
     },
     "REBROR-AGENCY-052": {
       "mistakes": {
@@ -400,25 +400,25 @@
         "2": "The learner uses the four-year limit for sales of goods.",
         "3": "The learner uses the ten-year limit for judgments and old sealed instruments."
       },
-      "defence": "Two, four and ten years are all real limitation periods, so the contract period in ORS 12.080 must be known.",
+      "defence": "",
       "revision": "c78d38d529b1265cd99311a1c7bbfa75b6feef03b700f17bc2f9fb6f52eb6719",
       "novice": "knowledge",
-      "rule": "Must know Oregon's six-year contract limitation period.",
+      "rule": "The Oregon limitation period for suing on a contract",
       "pick": 1,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-AGENCY-053": {
       "mistakes": {
-        "1": "The learner thinks success in selling makes an oral commission promise binding.",
-        "2": "The learner thinks the void agreement still gives a right to reasonable pay.",
-        "3": "The learner thinks expenses are always recoverable under a failed listing."
+        "1": "Thinks the broker's full performance cures the missing written agreement.",
+        "2": "Thinks a witness to the spoken promise can stand in for a signed writing.",
+        "3": "Confuses void with voidable and treats the writing rule as an option for the owner alone."
       },
       "defence": "",
-      "revision": "d2e1c284ef679d4cf2db0fbd51390857fcf4daddb7e02a9aed971b853e2770c5",
+      "revision": "70a26ddbf1f6b5a1bb3a6df308ea880dd7288cbf0dde0f52c28f0f21c9f1b796",
       "novice": "knowledge",
-      "rule": "Must know an unwritten commission agreement is unenforceable with no fallback fee.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Needs the writing requirement for broker commission agreements and its effect, void rather than voidable; a witnessed oral deal looks valid to a beginner.",
+      "pick": 0,
+      "why": "K"
     },
     "REBROR-AGENCY-054": {
       "mistakes": {
@@ -429,9 +429,9 @@
       "defence": "",
       "revision": "15218eedeff6dfe750789192d010a95c1f90c1dce481013c881895fd865f80ae",
       "novice": "knowledge",
-      "rule": "Must know E-SIGN excludes utility cancellation notices but, for insurance, only health and life cancellations; homeowners insurance also sounds like a protected notice.",
-      "pick": 3,
-      "why": "G"
+      "rule": "The E-SIGN exceptions list, which covers utility shutoffs but not every cancellation",
+      "pick": 0,
+      "why": "K"
     },
     "REBROR-AGENCY-055": {
       "mistakes": {
@@ -439,12 +439,12 @@
         "1": "The learner thinks receipt waits for business hours.",
         "2": "The learner thinks receipt requires the message to be read."
       },
-      "defence": "Business hours and actual reading are the usual assumptions; the system-entry rule must be known.",
+      "defence": "",
       "revision": "38bc95435c5eb060b3f6ca49ddea1ae230afc2c2abae154ebcee6d5e54101899",
       "novice": "knowledge",
-      "rule": "Must know that delivery to the agreed inbox counts as receipt even if unread and after hours.",
+      "rule": "When an electronic acceptance counts as received under Oregon law, regardless of reading or hours",
       "pick": 3,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-AGENCY-056": {
       "mistakes": {
@@ -452,12 +452,12 @@
         "1": "The learner thinks a refund cancels the seller's promise.",
         "3": "The learner confuses a fixed option with a right to match other offers."
       },
-      "defence": "Notice of revocation ends an ordinary offer, so the effect of paid consideration must be known.",
+      "defence": "",
       "revision": "667572112f7c7c7e4dc02cb2d8789ba860a255779e93b6e0b09748d9bf314b2b",
       "novice": "knowledge",
-      "rule": "Must know a paid-for option is irrevocable for its term.",
+      "rule": "That paid consideration makes an option irrevocable for its term",
       "pick": 2,
-      "why": "S"
+      "why": "K"
     },
     "REBROR-AGENCY-057": {
       "mistakes": {
@@ -465,10 +465,10 @@
         "2": "The candidate assumes the common one-month filing period applies to land sale contracts.",
         "3": "The candidate believes a long contract allows about two months to record."
       },
-      "defence": "All four are ordinary filing periods in the same form and nothing in the stem favours one. The options-only reader chose 30 days; 15 must be known from ORS 93.635(1).",
+      "defence": "",
       "revision": "229797483f2d798189c14bf623ea66e4e5750f7f0420f16fc21f3b6668fe1cee",
       "novice": "knowledge",
-      "rule": "Must know the Oregon recording deadline for a land sale contract (15 days after signing); 5, 30 and 60 days are all reasonable guesses.",
+      "rule": "The recording deadline for Oregon land sale contracts",
       "pick": 2,
       "why": "G"
     },
@@ -478,11 +478,11 @@
         "2": "The learner thinks a new occupant always replaces the old contract and releases the tenant.",
         "3": "The learner thinks a lease that changes hands loses its fixed term."
       },
-      "defence": "",
+      "defence": "The quotation marks hint that the label is doubtful, but they do not say what replaces it. The learner must know that giving up the whole remaining term is an assignment and not a novation.",
       "revision": "a2056d21c9a4f0bdd3cbfd0ba554acfbf6674b4308ae9dc034ed6c57e7a0a6d2",
       "novice": "knowledge",
-      "rule": "Must know that transferring the entire remaining term is an assignment whatever it is called.",
-      "pick": 0,
+      "rule": "That transferring the entire remaining term is an assignment even if called a sublease",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-AGENCY-060": {
@@ -491,10 +491,10 @@
         "2": "The learner thinks the estate can take up the buyer's offer.",
         "3": "The learner thinks a paid deposit keeps the offer alive."
       },
-      "defence": "The seller's innocence suggests a contract; the automatic effect of death on an offer must be known.",
+      "defence": "",
       "revision": "14d4963aa54169dba4bac1636109d2d607b869d13cbc0cfe6c512e2b33950781",
       "novice": "knowledge",
-      "rule": "Must know the offeror's death ends an unaccepted offer even without notice.",
+      "rule": "That an offeror's death terminates an offer even without notice to the offeree",
       "pick": 0,
       "why": "K"
     },
@@ -507,7 +507,7 @@
       "defence": "",
       "revision": "f155aae4e8b93be2f2ed2224eb955568b52ecf7618161fee2c9b58f751e6e23d",
       "novice": "knowledge",
-      "rule": "Must know Oregon's notice tiers by unpaid percentage.",
+      "rule": "Forfeiture notice length tied to the share of a land sale contract still owed",
       "pick": 2,
       "why": "G"
     },
@@ -517,23 +517,23 @@
         "1": "The learner thinks an agency ends only once the agent has notice.",
         "3": "The learner thinks finding a buyer gives the broker an interest that survives the owner."
       },
-      "defence": "The unexpired six months suggest the listing continues; the effect of a principal's death must be known.",
+      "defence": "",
       "revision": "9b1077fe6b81a9cf3cf31d8d08292143151543002be4cabe7a45fcdcca374907",
       "novice": "knowledge",
-      "rule": "Must know that a seller's death terminates the listing agency outright.",
+      "rule": "That a principal's death terminates the listing agency at once",
       "pick": 2,
       "why": "K"
     },
     "REBROR-AGENCY-021": {
       "mistakes": {
-        "0": "The learner confuses mixing client money with using it.",
-        "1": "The learner thinks there is no violation unless money is spent.",
-        "3": "The learner thinks a next-day transfer erases the violation."
+        "0": "Confuses mixing client money with the firm's money with actually using it for the firm.",
+        "1": "Thinks a trust fund violation needs a loss or spending of the client's money.",
+        "3": "Thinks the time allowed to bank client funds lets them sit in the firm's own account meanwhile."
       },
-      "defence": "That nothing was spent and it was only overnight makes no violation tempting; the definition must be known.",
-      "revision": "12ee32ba189e0d14b59eba2353bd634c78b3dcaba3ee4ff8db2bd17ca47c8e26",
+      "defence": "",
+      "revision": "083b609eb2749e2a2652a256e8b7a34a06e5cf4bd63508f8c1e6912ef5c85b49",
       "novice": "knowledge",
-      "rule": "Must know commingling (mixing) versus conversion (using) and that a next-day fix does not excuse it.",
+      "rule": "Needs the distinction between commingling (mixing funds) and conversion (using them); \"overnight, spending none\" also tempts a beginner to see no violation.",
       "pick": 2,
       "why": "K"
     },
@@ -543,11 +543,11 @@
         "2": "The learner thinks whoever looks for a buyer represents the buyer.",
         "3": "The learner thinks working between the parties creates dual agency."
       },
-      "defence": "The task of finding a buyer points to the buyer; the effect of the seller's consent must be known.",
-      "revision": "9b9915f6ad60b3102bcb40a4c94d22c53af30d1ddc38c2ceca1dc2740dd6307e",
+      "defence": "",
+      "revision": "2c779d0216cb21a9b5dbf0b243a692138adf83d538fa006506aaa04cdddb4d68",
       "novice": "knowledge",
-      "rule": "Must know a subagent appointed with the seller's consent is the seller's agent; 'the listing broker's' is a natural wrong guess.",
-      "pick": 1,
+      "rule": "Needs the subagency concept that the appointed broker represents the seller; buyer, both parties and the listing broker are all tempting.",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-AGENCY-030": {
@@ -556,25 +556,25 @@
         "2": "The learner thinks the parties share the commission when the owner finds the buyer.",
         "3": "The learner thinks the broker is always paid for time."
       },
-      "defence": "",
+      "defence": "The same answers would fit an exclusive right to sell, where the full commission is right. The learner must know which listing lets the owner sell without paying.",
       "revision": "0946cc961ae1d955b878335722d6a0fdfbe76b6b30a64ba71b2ece2e37b90ca2",
       "novice": "knowledge",
-      "rule": "Must know exclusive agency pays nothing when the owner sells, unlike exclusive right to sell.",
-      "pick": 1,
-      "why": "S"
+      "rule": "That an exclusive agency listing pays nothing when the owner finds the buyer",
+      "pick": 0,
+      "why": "G"
     },
     "REBROR-AGENCY-064": {
       "mistakes": {
-        "0": "The learner thinks a commission is earned only if the sale closes.",
-        "1": "The learner halves the commission, as if the refusal split it or another broker shared it.",
-        "2": "The learner thinks a refused offer limits the broker to costs."
+        "0": "Thinks a commission is earned only if the sale closes, even when the seller causes the failure.",
+        "1": "Halves the commission, as if another broker shared it or the refusal split the loss.",
+        "2": "Thinks a refused full-price offer leaves the broker only a claim for expenses."
       },
-      "defence": "The failed sale suggests nothing is owed; one must know that a full-price ready buyer earns the fee.",
-      "revision": "b1d59d03b57ef0166a139d413ba0d577a9789147d0d800a454eb39d19d96cd56",
+      "defence": "",
+      "revision": "e8e405c8bccb339508555ae7d82a0569c93f88b86c130f2c0e316c66a3951b16",
       "novice": "knowledge",
-      "rule": "Must know the commission is earned once a ready, willing and able buyer meets the listing terms even if the seller refuses; computing 6% alone does not rule out 'nothing' when no sale closes.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Needs the rule that commission is earned on producing a ready, willing and able buyer, then 6% of $500,000; a beginner may expect nothing without a closing.",
+      "pick": 0,
+      "why": "S"
     },
     "REBROR-AGENCY-066": {
       "mistakes": {
@@ -582,12 +582,12 @@
         "1": "The learner thinks an owner's own sale halves the commission.",
         "2": "The learner thinks a broker who did not find the buyer gets only expenses."
       },
-      "defence": "The broker's lack of help makes no fee attractive; the difference between the two listings must be known.",
+      "defence": "No commission is right for an exclusive agency, so the options do not decide it. The learner must tell the two listing types apart.",
       "revision": "424cf0a1eb64f9ee00c3bbb0b641cbaf95d7cfa3f9583c2185e7d1efd8958699",
       "novice": "knowledge",
-      "rule": "Must know an exclusive right to sell pays the broker no matter who finds the buyer, even the owner; a beginner would lean to 'no commission' since the broker did not help.",
+      "rule": "That an exclusive right to sell pays whoever finds the buyer",
       "pick": 3,
-      "why": "S"
+      "why": "G"
     },
     "REBROR-AGENCY-069": {
       "mistakes": {
@@ -598,22 +598,22 @@
       "defence": "",
       "revision": "12da9577ef3063ec7a9d576e662469da2d52f7c5e079b5d36dac386ade7f7239",
       "novice": "knowledge",
-      "rule": "Must know listing competing homes breaches no duty, against the intuition that consent or notice is needed.",
-      "pick": 0,
-      "why": "S"
+      "rule": "That listing competing properties is not a conflict under Oregon agency law",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-AGENCY-070": {
       "mistakes": {
-        "0": "The learner thinks an older home triggers an inspection duty.",
-        "2": "The learner thinks a buyer's request creates a duty for the seller's agent.",
-        "3": "The learner thinks every listing includes a duty to inspect."
+        "0": "Thinks the duty to present offers ends once a sale contract is signed.",
+        "1": "Thinks an agent's own conflicts need disclosure only if the listing says so.",
+        "2": "Thinks pointing the seller to an expert is an optional courtesy and not a duty."
       },
-      "defence": "A buyer's request or taking the listing seem to create the duty; the written agreement exception must be known.",
-      "revision": "db856b04b584cb59bb761697f786bbdb57c2bc6d4426e109e39c7b8b66483525",
+      "defence": "",
+      "revision": "5776f70ad59e7c4910b979bb526df3eaf8460ddf80ee7228bc29f49508ffecac",
       "novice": "knowledge",
-      "rule": "Must know a seller's agent has no duty to investigate unless agreed in writing.",
-      "pick": 1,
-      "why": "G"
+      "rule": "Needs the statutory list of listing agent duties and its exclusions; presenting offers after a contract is signed also looks like optional extra work to a beginner.",
+      "pick": 3,
+      "why": "K"
     },
     "REBROR-AGENCY-072": {
       "mistakes": {
@@ -624,9 +624,9 @@
       "defence": "",
       "revision": "af1b9633f1fdb8720c62a45c2c42dcb0f5a4b85e057ffd5731d9cfcdcbd8f8fc",
       "novice": "knowledge",
-      "rule": "Must know the pamphlet is due at first contact; before showing or before offer are equally plausible.",
-      "pick": 1,
-      "why": "S"
+      "rule": "The Oregon trigger for delivering the initial agency pamphlet",
+      "pick": 0,
+      "why": "K"
     },
     "REBROR-AGENCY-073": {
       "mistakes": {
@@ -637,9 +637,9 @@
       "defence": "",
       "revision": "6bd7b3a179d6b84edd531c79ee276df7facc479db4bd1eab650222f1f19a1d13",
       "novice": "knowledge",
-      "rule": "Must know Oregon's rule that an innocent principal is not liable for the agent's misrepresentation.",
-      "pick": 1,
-      "why": "S"
+      "rule": "Oregon's rule on a principal's liability for an agent's unknown misrepresentation",
+      "pick": 0,
+      "why": "K"
     },
     "REBROR-ENV-003": {
       "mistakes": {
@@ -647,10 +647,10 @@
         "1": "The learner assumes a one-week inspection period.",
         "2": "The learner assumes a two-week inspection period."
       },
-      "defence": "Three, seven and 14 days are familiar inspection or cancellation periods; the federal 10 must be known.",
+      "defence": "All four are ordinary inspection periods, and 10 is not marked out by wording or length. The learner must know the federal lead paint figure.",
       "revision": "71b9c382a526ba043f9ecf2c5915dbca0103d25aa043e1039fc1943ffba3e3fe",
       "novice": "knowledge",
-      "rule": "Must know the default 10-day lead paint inspection period.",
+      "rule": "The default number of days for a buyer's lead paint inspection",
       "pick": 3,
       "why": "G"
     },
@@ -663,9 +663,9 @@
       "defence": "",
       "revision": "9547c222d1814654c0b24b4661c880464f6c26ecacd50c262a96a5d9b7d54bb6",
       "novice": "knowledge",
-      "rule": "Must know the federal retention period is three years measured from the start of the lease.",
-      "pick": 1,
-      "why": "S"
+      "rule": "The lead disclosure retention period and that it runs from the lease start",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-ENV-008": {
       "mistakes": {
@@ -673,961 +673,1351 @@
         "2": "The learner treats the EPA action level as a safe limit.",
         "3": "The learner has the wrong scale and thinks concern starts at 10."
       },
-      "defence": "Most learners recall only the action level of 4, which leads to no action; the 2 to 4 advice must be known.",
+      "defence": "",
       "revision": "042a9418957282c6d7bc173bd5804d60814ead81dfd54888e28527eddfb73ff4",
       "novice": "knowledge",
-      "rule": "Must know EPA says consider mitigation between 2 and 4 pCi/L.",
+      "rule": "The EPA advice for radon readings between 2 and 4 pCi/L",
       "pick": 1,
-      "why": "S"
+      "why": "K"
     },
     "REBROR-ENV-010": {
       "mistakes": {
-        "0": "The learner thinks mold starts within half a day.",
-        "2": "The learner thinks there are three or four days before mold grows.",
-        "3": "The learner thinks a week of drying is soon enough."
+        "0": "Thinks mold takes hold within half a day, so drying must be finished the same day.",
+        "2": "Thinks there is a safe window of three to four days before mold can grow.",
+        "3": "Thinks a wet carpet can be left to dry out over about a week."
       },
-      "defence": "All four ranges sound possible for a damp carpet; the EPA figure must be known.",
+      "defence": "",
       "revision": "3795a953c99309fbeac2aa4f6903e13dd9b1da5ccf07aa918ed2f6569e90e83e",
       "novice": "knowledge",
-      "rule": "Must know EPA's 24 to 48 hour drying window.",
+      "rule": "The EPA drying window for wet materials",
       "pick": 1,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-ENV-014": {
       "mistakes": {
-        "1": "The learner overlooks that an innocent landowner must not have known.",
-        "2": "The learner overlooks that a contiguous owner must also not have known.",
-        "3": "The learner thinks knowledge defeats every cleanup protection."
+        "0": "Thinks a buyer needs the EPA to sign off on a purchase of contaminated land.",
+        "1": "Thinks a buyer must guarantee cleanup costs in advance to be protected from liability.",
+        "3": "Confuses the investigation before purchase with a duty to put the contamination on the land records."
       },
-      "defence": "Knowledge seems to end all protection; one must know which of the three statutory defenses allows it.",
-      "revision": "1608c00547912ac4afee7633245146bf2c6f4cca9ed45066daa5b5a370102ef5",
+      "defence": "",
+      "revision": "6cb73249a663fa3146a2bd726159d8561a8f7222dff7b4158d39a9282eadda9a",
       "novice": "knowledge",
-      "rule": "Must know the bona fide prospective purchaser defence allows knowledge of contamination.",
-      "pick": 0,
-      "why": "S"
+      "rule": "Needs the federal \"all appropriate inquiries\" condition for a bona fide prospective purchaser; EPA approval, a bond or a notice also sound official.",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-PRACT-011": {
       "mistakes": {
-        "0": "The learner nets B's negative balance against A's money.",
-        "1": "The learner adds B's negative balance to what the account owes.",
-        "2": "The learner treats the whole liability as the shortage."
+        "0": "Nets B's minus $300 against A's $8,000 and sees $7,700 matching the bank.",
+        "1": "Adds B's $300 deficit to A's $8,000 as if it were also owed, then subtracts $7,700.",
+        "2": "Reports the whole liability to A instead of comparing it with the money held."
       },
       "defence": "",
       "revision": "feb58cf89473fd5098604227e33d6b567d1b462428dad206ff0a3e41cde7fa4d",
       "novice": "knowledge",
-      "rule": "Must know a negative ledger cannot offset another client's funds.",
+      "rule": "That a negative client ledger cannot offset money owed to another client",
       "pick": 0,
       "why": "G"
     },
     "REBROR-PRACT-051": {
       "mistakes": {
-        "0": "The learner confuses a physical modification with a policy accommodation the landlord bears.",
-        "1": "The learner thinks the law splits the cost.",
-        "3": "The learner imagines a rent-based cap on what a landlord must spend."
+        "0": "Treats a structural change like a policy accommodation that the landlord must carry out.",
+        "1": "Assumes fair housing law divides the cost because both sides benefit.",
+        "3": "Invents a landlord spending limit, borrowing the month's rent figure from deposit rules."
       },
       "defence": "",
       "revision": "d74d9579cdddec2378804002245d89b1587b7ef00f1603871c4da16b0edb7617",
       "novice": "knowledge",
-      "rule": "Must know the tenant pays for reasonable modifications in unsubsidized housing.",
+      "rule": "That a tenant bears the cost of reasonable modifications in unsubsidized housing",
       "pick": 0,
       "why": "G"
     },
     "REBROR-PRACT-052": {
       "mistakes": {
-        "0": "The learner thinks the tenant only gets the money back.",
-        "1": "The learner thinks the penalty is an extra half.",
-        "3": "The learner assumes treble damages as in some consumer laws."
+        "0": "Thinks the tenant only recovers the money that was kept.",
+        "1": "Thinks bad faith adds a penalty of half the deposit kept.",
+        "3": "Applies treble damages from consumer protection law."
       },
-      "defence": "Single, one and a half, double and treble recovery are all used in law, so Oregon's multiplier must be known.",
+      "defence": "All four amounts are simple multiples of $600 (one, one and a half, two and three times), so the options do not show which multiplier Oregon uses. The doubling rule in ORS 90.300 still has to be known.",
       "revision": "933b7afbe4427cc08f43e35abf0b7b4b1aa050773caf7f28338ab2ea7f7feb28",
       "novice": "knowledge",
-      "rule": "Must know the bad-faith penalty is twice the amount withheld.",
+      "rule": "The multiple of a wrongfully withheld Oregon deposit a tenant recovers",
       "pick": 2,
       "why": "G"
     },
     "REBROR-PRACT-053": {
       "mistakes": {
-        "0": "The learner thinks each unit needs its own screening fee.",
-        "2": "The learner has the right rule but halves the period.",
-        "3": "The learner thinks one screening is good for a year."
+        "0": "Thinks each unit applied for is a separate application with its own charge.",
+        "2": "Knows there is a period between charges but takes it to be one month.",
+        "3": "Thinks one screening report covers an applicant for a full year."
       },
       "defence": "",
       "revision": "56ca68fbe1875e877781a46f4d01dbe08650c39428ef74fec04cbc4ba47d5e01",
       "novice": "knowledge",
-      "rule": "Must know Oregon's 60-day limit on repeat screening fees.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Oregon's screening fee frequency limit per applicant and landlord",
+      "pick": 1,
+      "why": "K"
     },
     "REBROR-TITLE-016": {
       "mistakes": {
-        "1": "The learner thinks the insurer covers any title problem that lowers value.",
-        "2": "The learner thinks the insurer must remove or move a listed burden.",
-        "3": "The learner thinks any title loss pays the policy limit."
+        "1": "Thinks an owner policy pays for any title burden that lowers the value of the land.",
+        "2": "Thinks the insurer must cure or move a burden that it listed in the policy.",
+        "3": "Thinks any title problem that blocks use of the land triggers the policy limit."
       },
-      "defence": "A buyer who paid for a policy expects some payment; one must know that a listed exception is outside the cover.",
-      "revision": "43e2e4a9cd1ab6cae28f07c267865e52c9dc6069430acb93efd17b02deb3aa7b",
+      "defence": "",
+      "revision": "6ab381a20f860ed69499489195b0d56d57d5dfde209fbf611343be2b6b3f43b2",
       "novice": "knowledge",
-      "rule": "One has to know that a title policy does not cover matters listed as exceptions, so the insurer pays nothing. 'Listed as an exception' hints at Nothing to a reader who knows the word, but the beginner must understand what a policy exception does; the other three payout options are plausible.",
+      "rule": "Needs to know that Schedule B lists exceptions from title coverage; a beginner could read a listed easement as an insured one.",
       "pick": 1,
-      "why": "S"
+      "why": "K"
     },
     "REBROR-TITLE-051": {
       "mistakes": {
-        "0": "The learner overlooks that a quitclaim does not pass title gained later.",
-        "1": "The learner overlooks that a special warranty deed makes limited promises.",
-        "2": "The learner overlooks that a warranty deed makes full title promises."
+        "0": "Stops at the lack of promises and forgets that a quitclaim does not carry later title.",
+        "1": "Thinks limited covenants in a special warranty deed amount to no title promises at all.",
+        "2": "Looks only at the passing of later title and overlooks the full covenants in a warranty deed."
       },
-      "defence": "Quitclaim is the familiar deed without promises; the after-acquired title difference must be known.",
+      "defence": "",
       "revision": "a922c52f732a73c21d45b30a36e37a0cd4aaf030218f893adc7ceae3d81607a6",
       "novice": "knowledge",
-      "rule": "Must know a bargain and sale deed passes after-acquired title while a quitclaim does not.",
-      "pick": 3,
+      "rule": "The bargain and sale deed: no title warranties but after-acquired title passes",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-TITLE-052": {
       "mistakes": {
-        "0": "The learner gives the deed the full reach of a general warranty deed.",
-        "1": "The learner thinks the promise covers the time before the seller owned.",
-        "2": "The learner thinks even a lien the buyer agreed to take breaches the promise."
+        "0": "Gives the special warranty deed the full reach of a general warranty deed over all past owners.",
+        "1": "Thinks the seller promises the title was clear when she took it, not just during her ownership.",
+        "2": "Counts any lien recorded at closing as the seller's breach, even one the buyer puts on."
       },
-      "defence": "The options differ by who made the lien and when, so the limited scope of the covenant must be known.",
-      "revision": "437ce78a4e8e9db015a3242ce380c6f13b005a9be3bd1f82329b7c4c68245a32",
+      "defence": "",
+      "revision": "e3056619e033e58d8cf8d3dc488a44d4442687a7d140040395209d3b1e452283",
       "novice": "knowledge",
-      "rule": "Must know a special warranty covers only the grantor's own acts.",
+      "rule": "Needs to know that a special warranty deed covers only encumbrances arising through the seller; earlier liens look just as much like a breach to a beginner.",
       "pick": 3,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-TITLE-053": {
       "mistakes": {
-        "0": "The candidate believes the latest document controls, so a later will overrides an earlier recorded transfer on death deed.",
-        "1": "The candidate believes two valid but conflicting gifts of the same home are shared equally between the people named.",
-        "3": "The candidate believes the conflicting deed and will cancel each other, leaving the home to pass by intestacy."
+        "0": "Assumes the owner's latest wishes in a will override the earlier recorded deed.",
+        "1": "Assumes two conflicting gifts of one home are shared between the people named.",
+        "3": "Assumes the deed and the will cancel each other and leave the home to intestacy."
       },
-      "defence": "The natural lay rule that the last wish wins points to Kim. Choosing Ana needs the rule that a will cannot revoke a recorded transfer on death deed; the options-only reader marked its pick a guess.",
+      "defence": "",
       "revision": "51dd198a7226d113a9b67f2213848f785d28c6701428f9eb97d464c88d58290d",
       "novice": "knowledge",
-      "rule": "Must know a recorded transfer on death deed is not revoked by a later will, so Ana takes; the common 'latest document wins' instinct points to Kim.",
-      "pick": 2,
+      "rule": "That a recorded transfer on death deed prevails over a later will",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-PRACT-054": {
       "mistakes": {
-        "0": "The learner thinks calls may start only at nine.",
-        "2": "The learner thinks calls must stop at eight.",
-        "3": "The learner assumes ordinary office hours."
+        "0": "Has the right closing time but thinks calls may not start before nine.",
+        "2": "Gives Oregon's stricter state calling hours instead of the federal ones.",
+        "3": "Assumes sales calls are limited to ordinary office hours."
       },
-      "defence": "The options shift the start or end by an hour, so the exact window has to be known.",
+      "defence": "",
       "revision": "47a0be91be2149c3ee2a36a1b579085783ce253f2e94f20cdf5ef449c63d0723",
       "novice": "knowledge",
-      "rule": "Must know the 8 a.m. to 9 p.m. calling window.",
+      "rule": "The permitted calling hours in the Telemarketing Sales Rule",
       "pick": 1,
       "why": "K"
     },
     "REBROR-PRACT-055": {
       "mistakes": {
-        "1": "The learner thinks the list must be refreshed weekly.",
-        "2": "The learner thinks a two-month-old list is current enough.",
-        "3": "The learner recalls the older quarterly update rule."
+        "0": "Thinks the list has to be downloaded again every two weeks.",
+        "1": "Thinks a list may be used for two months before it goes stale.",
+        "3": "Recalls the older three-month update rule that the 31-day rule replaced."
       },
-      "defence": "Weekly, monthly, two-monthly and quarterly updates all sound workable, and quarterly was once the rule.",
-      "revision": "4e9c8079f1c77cc9fc1b15414625d3af22a68935ef645e3bf6e0918732abbd4d",
+      "defence": "The options are four bare day counts of the same form, roughly two weeks, one month, two months and three months, and each is a believable refresh period. Nothing in the set singles out 31, so the choice needs the federal rule's figure.",
+      "revision": "8a12ae18a76f55ee4bc711513a69ef5364d7a795168b3cf3ef5aba5437713293",
       "novice": "knowledge",
-      "rule": "Must know the registry copy must be no more than 31 days old.",
-      "pick": 0,
+      "rule": "Needs the specific federal 31-day limit on the age of the Do Not Call Registry copy; 14, 61 and 92 days are also believable and the stem gives no hint of the period.",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-PRACT-057": {
       "mistakes": {
-        "1": "The learner thinks the exemption covers only a duplex.",
-        "2": "The learner counts only the three rented units.",
-        "3": "The learner thinks small apartment buildings above four units still qualify."
+        "1": "Thinks the owner-occupied exemption stops at a duplex.",
+        "2": "Counts only the units rented to others and leaves out the owner's own unit.",
+        "3": "Thinks any small apartment house with a resident owner is exempt."
       },
-      "defence": "All four sizes are small rental buildings, so the statutory number of families must be known.",
+      "defence": "",
       "revision": "6807db0461a3cb8a3076243eae7b668d89c30d5f7713d8c957e6c76262936537",
       "novice": "knowledge",
-      "rule": "Must know the owner-occupant exemption reaches four units.",
+      "rule": "The unit limit of the federal owner-occupied rental exemption",
       "pick": 0,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-PRACT-059": {
       "mistakes": {
-        "0": "The learner uses the 180-day limit of employment complaints.",
-        "1": "The learner uses the two-year limit for a private federal lawsuit.",
-        "2": "The learner assumes a general three-year limit."
+        "0": "Borrows the 180-day limit used for job discrimination charges.",
+        "1": "Mixes up the HUD complaint with the two-year limit for a private lawsuit.",
+        "2": "Assumes a general three-year limit for civil claims."
       },
       "defence": "",
       "revision": "82a8d38c8350a7a51b4b48f21e393b4dc3f3e32e835242fa6e7d16664a6630c3",
       "novice": "knowledge",
-      "rule": "Must know the one-year HUD complaint period versus two years for a lawsuit.",
-      "pick": 2,
+      "rule": "The HUD administrative complaint filing deadline",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-PRACT-061": {
       "mistakes": {
-        "0": "The learner thinks a law on supervision requires a limit on competition.",
-        "1": "The learner thinks the agreement is about sharing pay.",
-        "3": "The learner thinks such agreements must expire after a fixed time, as a temporary authorization does."
+        "0": "Thinks sharing supervision requires the brokers to promise not to compete.",
+        "1": "Thinks an agreement between principal brokers must settle how they are paid.",
+        "3": "Confuses it with the 90-day limit on a temporary supervision authorization."
       },
-      "defence": "All four could appear in an agreement between brokers; the statutory content must be known.",
+      "defence": "",
       "revision": "c571a608927ca1c72fde104ff96fd90076fd8cb362b903e01df1682c27bcf11c",
       "novice": "knowledge",
-      "rule": "Must know a succession plan is a required term; a commission split is equally plausible.",
-      "pick": 2,
-      "why": "K"
+      "rule": "The required contents of a principal brokers' supervisory agreement",
+      "pick": 3,
+      "why": "G"
     },
     "REBROR-PRACT-062": {
       "mistakes": {
-        "0": "The learner thinks an inquiry keeps calls open for one month.",
-        "2": "The learner thinks an inquiry keeps calls open for half a year.",
-        "3": "The learner uses the longer period for a purchase or transaction."
+        "0": "Thinks an inquiry opens the door to calls for only one month.",
+        "2": "Thinks an inquiry keeps the relationship alive for half a year.",
+        "3": "Uses the 540-day period that applies after a purchase or financial transaction."
       },
       "defence": "",
-      "revision": "64954ca42226251993438bcb8541d5760cc38c695d35fb27711a80ec1e357989",
+      "revision": "5648952fdf1c2baa148d44df09f115c90a643bb2a844c6accececd3d45e70a67",
       "novice": "knowledge",
-      "rule": "Must know the three month inquiry exception to the Do Not Call Registry.",
+      "rule": "Needs the specific federal inquiry-based calling window; 30, 90, 180 and 540 days are all believable and the stem gives no hint.",
       "pick": 2,
       "why": "G"
     },
     "REBROR-PRACT-063": {
       "mistakes": {
-        "0": "The learner uses the maximum for an individual.",
-        "2": "The learner recalls the corporate maximum before it was raised in 2004.",
-        "3": "The learner knows the old maximum was raised but underestimates by how much."
+        "0": "Uses the maximum for an individual instead of a corporation.",
+        "2": "Remembers the corporate maximum that applied before the 2004 increase.",
+        "3": "Knows the old limit was raised but guesses too small an increase."
       },
       "defence": "",
       "revision": "9b3941320b616db0844af264aebbd5ee3c0067d85808fbd7e2e09454822a7d37",
       "novice": "knowledge",
-      "rule": "Must know the Sherman Act's statutory corporate maximum of $100 million; lower figures look just as plausible.",
-      "pick": 2,
-      "why": "G"
+      "rule": "The Sherman Act corporate fine cap",
+      "pick": 1,
+      "why": "K"
     },
     "REBROR-PRACT-064": {
       "mistakes": {
-        "1": "The candidate believes the buyer simply gets back what she paid for the title service.",
-        "2": "The candidate believes RESPA doubles the charge, as some other consumer laws do.",
-        "3": "The candidate believes the buyer recovers her $900 back plus three times that amount as a penalty."
+        "1": "Thinks the remedy is a refund of the title charge.",
+        "2": "Thinks the charge is doubled, as in some other consumer laws.",
+        "3": "Adds the $900 refund to a penalty of three times the charge."
       },
-      "defence": "The four amounts are one, two, three and four times the charge in the same format, and the options-only reader chose the double amount. The multiplier and its base must be known from 12 U.S.C. 2607(d)(2).",
+      "defence": "",
       "revision": "f92a4988a27bfb677dfac72ca2aef02d514858ea6f303e7a6ca7732848f65645",
       "novice": "knowledge",
-      "rule": "Must know RESPA referral-fee liability is three times the charge paid for the settlement service ($2,700); one, two and four times are equally formatted, though a general hunch about treble damages could help.",
+      "rule": "RESPA's triple damages applied to the whole service charge",
       "pick": 2,
-      "why": "S"
+      "why": "G"
     },
     "REBROR-PRACT-065": {
       "mistakes": {
-        "0": "The learner thinks an electronic request must be honored within a day.",
-        "1": "The learner assumes the three-business-day period common in consumer rules.",
-        "2": "The learner has the unit right but triples the period."
+        "0": "Thinks an online opt-out must take effect within a day because it is automatic.",
+        "1": "Borrows the three-business-day period from cancellation rules.",
+        "2": "Thinks senders have about a month and a half to clean up their lists."
       },
       "defence": "",
       "revision": "952af7c596bf65be97d5fb76af67f1be3c14c99853deaabcb659c91723748ef9",
       "novice": "knowledge",
-      "rule": "Must know CAN-SPAM's 10 business days.",
+      "rule": "The CAN-SPAM opt-out processing deadline",
       "pick": 1,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-MATH-015": {
       "mistakes": {
-        "0": "The learner has the right amount but treats the taxes as already paid.",
-        "1": "The learner charges the seller for the buyer's 265 days.",
-        "3": "The learner uses the buyer's days and also reverses the entry."
+        "0": "Gets the right amount but treats the taxes as already paid by the seller.",
+        "1": "Charges the seller for the buyer's 265 days of ownership.",
+        "3": "Uses the buyer's 265 days and also enters the taxes as if prepaid."
       },
       "defence": "",
       "revision": "dc5f801cbd579418c7ed10fd1156e96b8df5a9b462eb8b21624269cd39054a4f",
       "novice": "knowledge",
-      "rule": "Must prorate and know unpaid taxes are a seller debit and buyer credit.",
-      "pick": 0,
+      "rule": "Prorating unpaid taxes and choosing the debit and credit sides",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-MATH-051": {
       "mistakes": {
-        "0": "The learner adds the loan and the net and forgets the commission.",
-        "1": "The learner adds 5% to the needed amount instead of dividing by 95%.",
-        "3": "The learner takes the commission only on the seller's net."
+        "0": "Adds the loan and the desired net and leaves out the commission.",
+        "1": "Adds 5% to $380,000 instead of dividing by 95%.",
+        "3": "Grosses up only the seller's $95,000 for commission and then adds the loan."
       },
-      "defence": "",
+      "defence": "All four prices are whole thousands within $20,000 of each other, and $399,000 is what a near-right method gives. The solver still has to know that commission is taken on the full price.",
       "revision": "81095bd9d38bc166f7a249a99e21d3fb60f56af0d0357999c923d09185a1a716",
       "novice": "knowledge",
-      "rule": "Must know to add payoff and net, then divide by 95%.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Dividing the needed net by 95% rather than adding 5%",
+      "pick": 2,
+      "why": "S"
     },
     "REBROR-MATH-052": {
       "mistakes": {
-        "0": "The learner forgets to credit the deposit.",
-        "2": "The learner takes the point on the price instead of the loan.",
-        "3": "The learner leaves out the discount point."
+        "0": "Leaves out the $10,000 deposit the buyer has already paid.",
+        "2": "Takes the point on the $360,000 price instead of the $288,000 loan.",
+        "3": "Forgets to add the discount point."
       },
-      "defence": "Each total comes from one missed or misplaced item, so the base for a point and the deposit credit must be known.",
+      "defence": "The matching $880 endings of two options do not settle it, because choosing between them needs the deposit credit. Rejecting the $69,600 option needs the rule that a point is a share of the loan, not of the price.",
       "revision": "35bbed6aafe9a2212ecafb0f6b98102636fcfbc9577fa611a97d8464859fe5a7",
       "novice": "knowledge",
-      "rule": "Must know a point is 1% of the loan, not the price, and credit the deposit.",
+      "rule": "Points charged on the loan not the price, then crediting the deposit at closing",
       "pick": 1,
       "why": "G"
     },
     "REBROR-MATH-053": {
       "mistakes": {
-        "1": "The learner multiplies the first value by the two-point rate change.",
-        "2": "The learner cuts value by one third because the rate rose by one third.",
-        "3": "The learner thinks a higher rate means a higher value."
+        "1": "Takes the one-third rise in the rate as a one-third rise in the $1,200,000 value.",
+        "2": "Takes the one-third rise in the rate as a one-third fall in the $1,200,000 value.",
+        "3": "Finds the right difference but thinks value moves up with the capitalization rate."
       },
-      "defence": "Rises and falls of different sizes are offered; the value must be computed at both rates.",
-      "revision": "add3270efef006c36289af0e61853ba2d87dec2e5f5c587b0463164e6165d6ea",
+      "defence": "",
+      "revision": "f8e9baa2cdda8af37bfa6fde8612d61eaa4ff93a171bf15197ce904742f4ccb7",
       "novice": "knowledge",
-      "rule": "Must know value equals income divided by cap rate.",
-      "pick": 0,
+      "rule": "Needs the capitalization formula (income divided by rate) applied at 6% and 8%; the direction and the size of the change must both be worked out.",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-LIC-001": {
       "mistakes": {
-        "0": "The learner uses the late renewal that is open only for the first year.",
-        "1": "The learner thinks an examination alone restores the license.",
-        "2": "The learner thinks joining a new firm restores a lapsed license."
+        "0": "Runs a full 24 months from the day she renews, so the late months are not lost.",
+        "2": "Uses the right starting point but thinks a license renews for one year.",
+        "3": "Treats late renewal as a fresh one-year license starting on the renewal date."
       },
-      "defence": "Late renewal is the common remedy; one must know it stops at one year.",
-      "revision": "f248d232e4f8b38feac4f7a73e669b546a319adbff57d2801028f146192eb3d3",
+      "defence": "The options pair two lengths with two starting points evenly, so nothing in the set singles one out. The choice needs the rule that lateness shortens the term instead of moving its end date.",
+      "revision": "749c8a583e27455ad54b901f788a707d12e551a50aff672fdb7bf13a3d0d9139",
       "novice": "knowledge",
-      "rule": "Must know the lapse limit after which an expired license requires a new application.",
-      "pick": 3,
+      "rule": "Needs both the 24-month license term and the rule on whether a late renewal runs from the old expiration date or the renewal date.",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-LIC-002": {
       "mistakes": {
-        "0": "The learner thinks there is a one-month grace period.",
-        "1": "The learner confuses an inactive status with an expired license.",
-        "2": "The learner thinks licenses fall back to the firm's main office."
+        "0": "Misreads the 30-day transfer period after inactivation as 30 days of continued activity.",
+        "1": "Confuses the expiry of the business name with the expiry of each license.",
+        "2": "Thinks licenses fall back to another office without a transfer."
       },
-      "defence": "Expiry is tempting because the name expired; the rule's effect on licensees must be known.",
+      "defence": "",
       "revision": "161442a416c264d2652febac46021b7363c3e8a5ca7e6c6689e9d2538378c55e",
       "novice": "knowledge",
-      "rule": "Must know the effect of a lapsed firm name registration on affiliated licenses.",
+      "rule": "The license status brokers fall into when the firm's name registration lapses",
       "pick": 3,
       "why": "K"
     },
     "REBROR-LIC-003": {
       "mistakes": {
-        "0": "The learner assumes cover is limited to one month.",
-        "1": "The learner assumes cover is limited to two months.",
-        "3": "The learner assumes cover may last half a year."
+        "0": "Thinks cover for an absent broker is limited to a month, as with other 30-day periods in the rules.",
+        "1": "Thinks cover may run for two months at most.",
+        "3": "Thinks cover may last half a year, as with a long medical leave."
       },
       "defence": "",
       "revision": "9c30c09ee5503f6a1b08a2836d42bd1280713088b2e92284cb1f4935460a1e1b",
       "novice": "knowledge",
-      "rule": "Must know the maximum length of a fill-in for an absent managing principal broker.",
-      "pick": 1,
+      "rule": "The maximum fill-in period for an absent managing principal broker",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-LIC-004": {
       "mistakes": {
-        "0": "The learner thinks control requires a small ownership stake.",
-        "2": "The learner thinks control requires a quarter of the company.",
-        "3": "The learner thinks control requires a majority of the company."
+        "0": "Takes the $1,000 daily maximum as the limit on the whole penalty.",
+        "2": "Uses the top penalty for a first offense of unlicensed activity.",
+        "3": "Uses the top penalty for a repeat offense of unlicensed activity."
       },
       "defence": "",
-      "revision": "32c4b9a1738fde28d614ab4b86e88b80a766ebaa1a6f05cbb2dbe2077d4809ac",
+      "revision": "f5e15cc32b62c3222cb790518f56dc7c5db112ff5ced36ce2eae7e1bd676a5c2",
       "novice": "knowledge",
-      "rule": "Must know no ownership share is required of a managing principal broker.",
-      "pick": 2,
+      "rule": "Needs the specific Oregon cap on accumulated daily civil penalties for not producing records; all four round amounts are plausible and the stem gives no daily rate to work from.",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-LIC-005": {
       "mistakes": {
-        "1": "The learner picks the minimum of the first-offense range.",
-        "2": "The learner picks the maximum for a second offense.",
-        "3": "The learner assumes a larger round penalty than the law sets."
+        "1": "Picks the minimum of the first-offense range instead of the maximum.",
+        "2": "Uses the maximum for second and later offenses.",
+        "3": "Borrows the $10,000 cap on penalties for not producing property management records."
       },
       "defence": "",
       "revision": "ef1a890bb0a6087cdd147c2cf7217e43fe516e7b8ca6055be9a0cea452b9f2a2",
       "novice": "knowledge",
-      "rule": "Must know the maximum civil penalty figure for a first unlicensed activity offense.",
-      "pick": 2,
+      "rule": "The top civil penalty amount for a first unlicensed activity offense",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-LIC-006": {
       "mistakes": {
-        "1": "The learner thinks a harmless first violation allows only a non-disciplinary letter.",
-        "2": "The learner thinks any violation can bring a suspension.",
-        "3": "The learner thinks the Commissioner may always revoke."
+        "1": "Thinks a harmless first violation can bring only advice and no formal discipline.",
+        "2": "Thinks any ground for discipline is enough for a suspension.",
+        "3": "Thinks the Commissioner may revoke a license for any proven violation."
       },
-      "defence": "An educational letter also looks like the limit for a harmless first act; it must be known that it is not discipline.",
+      "defence": "",
       "revision": "eb4228f4b77e4f41bf5c23c27950f4fe522de330587f55855156de41d9c2a1c0",
       "novice": "knowledge",
-      "rule": "Must know which sanction level Oregon caps a harmless first violation at; letter of advice and reprimand both look mild.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Oregon's discipline tiers and that an advice letter is not the ceiling",
+      "pick": 1,
+      "why": "K"
     },
     "REBROR-LIC-007": {
       "mistakes": {
-        "0": "The learner applies the shorter ten-day period used for many other notices to the Agency.",
-        "1": "The learner assumes the notice period is a full month, like many court filing periods.",
-        "2": "The learner remembers a deadline of a few weeks but understates it as fifteen days."
+        "0": "Confuses it with the one-year window for renewing an expired license.",
+        "1": "Thinks the exam is tied to three years, like the broker experience requirement.",
+        "2": "Thinks only a long absence of five years calls for a new exam."
       },
       "defence": "",
-      "revision": "ee02bcd4eca7b6b04edc0c491d00d6fd96c601f5ee126e9e6ad13cf30c73914e",
+      "revision": "deef324f8f12a8fb2e3dbf3ca3a36c1056de649415af54056700eadae59fce3b",
       "novice": "knowledge",
-      "rule": "Must know the Oregon deadline for a licensee to notify the Commissioner of an adverse judgment after written notice (the keyed number of calendar days); 10, 15, 20 and 30 days are all plausible, and neither the stem nor the ordering of the values points to one.",
-      "pick": 0,
+      "rule": "The inactive period that triggers an Oregon reactivation exam",
+      "pick": 1,
       "why": "G"
     },
     "REBROR-FUND-001": {
       "mistakes": {
-        "0": "The learner assumes next-day deposit.",
-        "1": "The learner uses the five-day limit for funds other than earnest money.",
-        "3": "The learner assumes two banking weeks."
+        "0": "Thinks a held check must go to the bank on the next banking day.",
+        "1": "Uses the five-banking-day limit for funds that are not earnest money.",
+        "3": "Confuses it with the ten-day limit for paying out compensation."
       },
-      "defence": "Five banking days is in the same rule for other funds, so the earnest money period must be known.",
+      "defence": "",
       "revision": "5b03e2b6c3031d355a09a3aecc788426f1799759dbec338e5d052743c8d157a3",
       "novice": "knowledge",
-      "rule": "Must know Oregon's deposit deadline after acceptance.",
-      "pick": 2,
-      "why": "G"
+      "rule": "The deposit deadline after acceptance for a held earnest money check",
+      "pick": 1,
+      "why": "K"
     },
     "REBROR-FUND-002": {
       "mistakes": {
-        "0": "The learner mixes this up with the three-day deposit deadline.",
-        "2": "The learner assumes about a month of business days.",
-        "3": "The learner assumes a 30-day filing period in business days."
+        "0": "Carries over the three-day limit for depositing earnest money.",
+        "2": "Borrows the 20-day figure from the disputed funds procedure.",
+        "3": "Assumes a standard 30-day filing period."
       },
-      "defence": "Four usual filing periods are offered and none is hinted at by the stem.",
+      "defence": "The options are four plain business-day periods with nothing in the wording to separate them, and 3, 20 and 30 days all appear in other trust account rules. The notice period itself has to be known.",
       "revision": "cd4452804e1f130e11fedbf3774f1e8258b83c88d124831ccfcd340a23cbd128",
       "novice": "knowledge",
-      "rule": "Must know the Agency notice deadline for a new trust account.",
+      "rule": "The Agency notification deadline for a new clients' trust account",
       "pick": 1,
       "why": "G"
     },
     "REBROR-FUND-003": {
       "mistakes": {
-        "0": "The learner deducts the card fee without a signed agreement.",
-        "2": "The learner adds the card fee to the client money.",
-        "3": "The learner splits the card fee between buyer and broker."
+        "0": "Deducts the $150 card fee although no agreement allows it.",
+        "2": "Adds the $150 fee to the money held for the buyer.",
+        "3": "Splits the $150 fee evenly between the buyer and the broker."
       },
       "defence": "",
       "revision": "643f131b58081694266d0c4b06b78b047e1e907745ac868b2c7fc03898f396c2",
       "novice": "knowledge",
-      "rule": "Must know whether the card fee may reduce the trust balance absent agreement.",
+      "rule": "That the broker must cover card fees so the full deposit stays in trust",
       "pick": 0,
       "why": "G"
     },
     "REBROR-FUND-004": {
       "mistakes": {
-        "1": "The learner uses the earnest money deposit deadline.",
-        "2": "The learner uses the deposit deadline for other funds.",
-        "3": "The learner thinks payment can wait for the monthly reconciliation."
+        "1": "Uses the three-banking-day deadline for depositing a held earnest money check.",
+        "2": "Uses the five-banking-day deadline for depositing other funds.",
+        "3": "Thinks the commission may stay until the next monthly reconciliation."
       },
       "defence": "",
       "revision": "4b0dda6f42d2456717e95726561dff437f0a5b1d029a9b32b34cbc7d74dab2f6",
       "novice": "knowledge",
-      "rule": "Must know the Oregon deadline to disburse commission from trust after closing.",
-      "pick": 1,
+      "rule": "The time limit for disbursing a commission from trust after closing",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-FUND-005": {
       "mistakes": {
-        "0": "The learner compares the unadjusted bank balance with the ledgers.",
-        "1": "The learner adds the outstanding checks instead of subtracting them.",
-        "2": "The learner subtracts the outstanding checks twice, once for the bank and once for the ledgers."
+        "0": "Compares the raw bank balance with the ledgers and makes no adjustment.",
+        "1": "Adds the outstanding checks instead of subtracting them.",
+        "2": "Subtracts the $3,500 twice, once for the bank and once for the ledgers."
       },
-      "defence": "Adding the checks, ignoring them or taking them twice are all tempting, so the direction of the adjustment must be known.",
+      "defence": "",
       "revision": "b8fed3bea6308220e0734d8199e96dbfa4c720053be7c87c2bb4be2101727aec",
       "novice": "knowledge",
-      "rule": "Must know that in a trust reconciliation the ledger total equals the bank balance minus outstanding checks ($52,000 - $3,500), not the raw balance or the sum; the options give no other cue.",
+      "rule": "Subtracting outstanding checks from the bank balance to match ledgers",
       "pick": 0,
       "why": "G"
     },
     "REBROR-AGY-001": {
       "mistakes": {
-        "0": "The learner applies the team rule, or thinks sharing a firm puts both brokers on both sides.",
-        "1": "The learner thinks the supervising broker joins the two brokers in dual representation instead of taking it on alone.",
-        "3": "The learner looks only at the two brokers and forgets that their principal broker stands behind both."
+        "0": "Applies the team rule, or thinks sharing a firm puts both brokers on both sides.",
+        "1": "Thinks the two brokers join the principal broker in representing both parties.",
+        "3": "Overlooks that the principal broker stands behind both brokers and so has both clients."
       },
-      "defence": "Each option is a real reading of who is on both sides; the rule that only the principal broker is must be known.",
+      "defence": "",
       "revision": "b2ee2c55fe54a9355a85487d1289a6eb8f9cd165015a551112266a3ec8b4c8bf",
       "novice": "knowledge",
-      "rule": "Must know Oregon in-company rule: when two brokers in one firm (not a team) take opposite sides, by default only the principal broker is the disclosed limited agent and each broker keeps representing only their own client. All four options are plausible to a novice, who might well pick no one or all three.",
-      "pick": 2,
-      "why": "G"
+      "rule": "That in-house opposite-side brokers stay single agents and who becomes the limited agent",
+      "pick": 0,
+      "why": "S"
     },
     "REBROR-AGY-002": {
       "mistakes": {
-        "0": "The learner applies the ordinary rule that only the licensees involved are agents.",
-        "1": "The learner thinks a team is not itself treated as an agent.",
-        "3": "The learner thinks only the leader joins those two."
+        "0": "Applies the non-team rule that only licensees with their own clients are agents.",
+        "1": "Thinks each of the two keeps a single client, so no team member has both sides.",
+        "3": "Thinks the leader is added as supervisor but the other members stay out."
       },
-      "defence": "Limiting the role to the two who act is the natural view; the special team rule must be known.",
+      "defence": "'Only those two' is the natural answer from ordinary agency practice, and adding the leader is believable because leaders supervise. The set does not show that a team is treated as a unit, so the team rule must be known.",
       "revision": "1dc57d00eb6b7b984e6fc2bdd3f190c68c2bea737e824bd840a58a9dec503ca9",
       "novice": "knowledge",
-      "rule": "Must know the Oregon team rule on who becomes a disclosed limited agent; two, two plus leader, or all are each plausible.",
+      "rule": "Oregon's rule on how a team's in-house conflict affects its other members",
       "pick": 2,
-      "why": "S"
+      "why": "G"
     },
     "REBROR-AGY-003": {
       "mistakes": {
-        "0": "The learner thinks a signed contract makes later offers waivable.",
-        "2": "The learner thinks a seller can give up the duty to be told to seek experts.",
-        "3": "The learner thinks the seller can waive a duty owed to buyers."
+        "0": "Thinks a signed contract ends any need to pass on later offers, so the seller can waive it.",
+        "2": "Thinks advice meant to protect the seller is hers to give up.",
+        "3": "Thinks the seller may waive a duty that is also owed to buyers."
       },
       "defence": "",
       "revision": "e059f53ed0c4726326ffd0390fedbf9e855bbac77a1ced51907386783f6bb756",
       "novice": "knowledge",
-      "rule": "Must know which listing agent duties Oregon lets a seller waive; continuous effort, backup offers and expert advice are all plausible.",
-      "pick": 3,
+      "rule": "Which seller's agent duty Oregon law allows to be waived",
+      "pick": 1,
       "why": "K"
     },
     "REBROR-AGY-004": {
       "mistakes": {
-        "1": "The learner thinks only single homes are covered.",
-        "2": "The learner thinks coverage stops at duplexes.",
-        "3": "The learner puts the line one unit too high, where larger property begins."
+        "1": "Thinks the definition protects only sellers and buyers of single homes.",
+        "2": "Thinks the definition stops at duplexes.",
+        "3": "Uses five, the number at which Oregon law starts treating housing like commercial property."
       },
       "defence": "",
       "revision": "350e5b133e1cfff1b29a7143d047e1607e8ad3103a169698407a8ead534d4171",
       "novice": "knowledge",
-      "rule": "Must know the unit count in Oregon's confidential information definition; 1, 2, 4 and 5 are all plausible.",
-      "pick": 1,
+      "rule": "The residential unit ceiling in the confidential information definition",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-AGY-005": {
       "mistakes": {
-        "0": "The learner confuses this with the disclosure given when the agency starts.",
-        "1": "The learner thinks signing it goes with accepting the offer.",
-        "2": "The learner takes the word final to mean at closing."
+        "0": "Confuses the acknowledgment with the agency pamphlet given at the start.",
+        "1": "Thinks signing the acknowledgment is part of accepting the offer.",
+        "2": "Takes the word 'final' to mean the end of the transaction."
       },
       "defence": "",
       "revision": "ee971faed62d6f1587bf57e600b50879ec9eb4dfacb383c022e63daa6b32be08",
       "novice": "knowledge",
-      "rule": "Must know the Oregon rule on the point in the transaction when the seller signs the final agency acknowledgment; first offer, acceptance, listing and closing are all plausible.",
-      "pick": 1,
+      "rule": "The moment Oregon ties to the seller's final agency acknowledgment",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-ACT-001": {
       "mistakes": {
-        "0": "The learner takes a usual six-month listing as the legal limit.",
-        "1": "The learner assumes a one-year cap.",
-        "2": "The learner assumes a three-year cap."
+        "0": "Takes the common six-month listing term for the legal maximum.",
+        "1": "Thinks a listing is capped at one year.",
+        "2": "Thinks the cap is three years, renewals included."
       },
-      "defence": "Six, 12, 24 and 36 months are all listing lengths people have heard of; the statutory cap must be known.",
+      "defence": "All four are common round contract lengths, and six or 12 months match everyday listing practice better than the key does. The wording gives no hint of the 24-month cap, which has to be known.",
       "revision": "7e2d58e45f649edf86c1d6f27a23d1166c0b4b79fafb27e7f10e09f9b3538dad",
       "novice": "knowledge",
-      "rule": "Must know Oregon's 24-month cap on home listings including renewals.",
+      "rule": "The maximum total term of an Oregon residential listing with renewals",
       "pick": 3,
       "why": "G"
     },
     "REBROR-ACT-002": {
       "mistakes": {
-        "0": "The learner uses the federal residential appraisal threshold.",
-        "1": "The learner uses the federal commercial appraisal threshold.",
-        "3": "The learner uses the federal business loan threshold."
+        "0": "Thinks any written opinion of price by a professional is an appraisal report.",
+        "1": "Borrows the term lenders use for a value estimate that is not an appraisal.",
+        "2": "Thinks a shorter price opinion for one client is a restricted appraisal."
       },
       "defence": "",
-      "revision": "8be0e1ceeeea5cb45524552b1811b42d9880010f05ca3cae1d9dd2a39008aeff",
+      "revision": "1580fb8208d52d6b2d0dea31a0090de00f4314b0e436c9fc0475e05372486773",
       "novice": "knowledge",
-      "rule": "Must know Oregon's loan ceiling for a broker's collateral analysis.",
-      "pick": 1,
+      "rule": "The Oregon statutory name for a broker's written price opinion",
+      "pick": 0,
       "why": "G"
     },
     "REBROR-ACT-003": {
       "mistakes": {
-        "0": "The learner uses the ten percent line of securities rules.",
-        "2": "The learner thinks only a quarter share matters.",
-        "3": "The learner thinks only a controlling half matters."
+        "0": "Borrows the ten percent line used in securities and lending rules.",
+        "2": "Thinks only a holding of a quarter or more counts as ownership.",
+        "3": "Thinks disclosure is needed only if she controls the company."
       },
       "defence": "",
       "revision": "9bc34b99eef03d99f7c37544f59d3678febcfed4be85e5822485f002ef7112df",
       "novice": "knowledge",
-      "rule": "Must know the LLC ownership share that triggers license disclosure.",
-      "pick": 0,
+      "rule": "The ownership percentage that triggers license disclosure for an entity buyer",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-ACT-004": {
       "mistakes": {
-        "1": "The learner assumes only very recent tenants qualify.",
-        "2": "The learner assumes a three-month limit.",
-        "3": "The learner assumes a one-year limit."
+        "1": "Thinks only a tenant who has just moved out can be paid.",
+        "2": "Thinks the former tenant must have left within one quarter.",
+        "3": "Thinks a former tenant stays eligible for a full year."
       },
-      "defence": "Four believable periods are offered and nothing in the stem favors six months.",
+      "defence": "",
       "revision": "f311b2af8d44624a6ea8c74f24b1b832bc9014d3b5cdb58485a635a72b69d88c",
       "novice": "knowledge",
-      "rule": "Must know Oregon's lookback period for former tenant referral fees; the four periods are all plausible.",
-      "pick": 0,
+      "rule": "The residency look-back period for paying tenant referral fees",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-ACT-005": {
       "mistakes": {
-        "1": "The learner thinks the licensed name must stand next to the alternative one.",
-        "2": "The learner confuses the firm's registered name with the principal broker's own name.",
-        "3": "The learner thinks an ad must show the license is current."
+        "1": "Thinks the legal licensed name must always be shown beside an alternative one.",
+        "2": "Mixes up the firm's registered business name with the principal broker's personal name.",
+        "3": "Thinks an ad has to show that the license is still current."
       },
       "defence": "",
       "revision": "7e248569a584de2d255333bc2fc33aaa80ece088a731d4648bc937055c1e8114",
       "novice": "knowledge",
-      "rule": "Must know the Oregon advertising rule for alternative names; licensed name, license number and principal broker's name are all plausible.",
-      "pick": 2,
-      "why": "K"
+      "rule": "The item Oregon requires beside a registered alternative name in ads",
+      "pick": 3,
+      "why": "S"
     },
     "REBROR-ACT-006": {
       "mistakes": {
-        "0": "The candidate believes the duty to deliver offers promptly means signed copies are due by the next banking day.",
-        "1": "The candidate believes signed copies may follow within a normal business week, as with some deposit or paperwork deadlines.",
-        "2": "The candidate believes the rule allows a full week and a little more, mixing it with longer record or notice periods."
+        "0": "Thinks a legal married name may be used in ads before the Agency registers it.",
+        "2": "Thinks a website brand may stand in for the licensee name without registration.",
+        "3": "Thinks ads must use the exact name on the license, with no short form."
       },
-      "defence": "Every option is a count of banking days in the same form, and nothing in the stem hints at one. The options-only reader marked its pick a guess; the number comes only from OAR 863-015-0135(4).",
-      "revision": "7bf45e84752ecce5ebd9b025ef3801162b930ec3dc6254c0cb811182e61d8716",
+      "defence": "",
+      "revision": "406ba6e42eea70fd69d53ecd52b16b8c4c4f6b267222c4a664b6e39bd59157a5",
       "novice": "knowledge",
-      "rule": "Must know the Oregon deadline for delivering signed copies of an accepted offer is 3 banking days; 1, 5 and 7 are all plausible and nothing in the stem points to one.",
-      "pick": 3,
-      "why": "G"
+      "rule": "Needs the rule on using a common form of a licensed first name without registration; the stem's \"registered no other name\" pulls a beginner toward \"Only Katherine Lee\".",
+      "pick": 1,
+      "why": "K"
     },
     "REBROR-ACT-007": {
       "mistakes": {
-        "0": "The candidate believes a broker's pending commission claims move with her license to the new firm.",
-        "1": "The candidate believes the person who earned the commission owns the claim and can sue the client directly.",
-        "3": "The candidate believes any managing principal broker who has supervised the broker can bring the action."
+        "0": "Thinks unpaid commission claims move with the broker to her new firm.",
+        "1": "Thinks the broker who earned the commission can sue the seller herself.",
+        "3": "Thinks either supervising broker has standing once the license has moved."
       },
-      "defence": "Three options name a managing principal broker in the same form and the fourth, the broker herself, is the natural lay choice. Picking the old firm needs the rule that standing is fixed when the claim arose, under ORS 696.710(2).",
+      "defence": "",
       "revision": "8dff9df78d0e5a22932971cdc558def83a0b8c468858e32800e2305fa1989ae4",
       "novice": "knowledge",
-      "rule": "Must know the commission action is brought by the managing principal broker of the firm where the commission was earned, not the broker herself or the new firm; 'sue in her own name' is a natural lay guess.",
-      "pick": 2,
-      "why": "S"
+      "rule": "Which principal broker holds the right to sue for a commission earned before a move",
+      "pick": 0,
+      "why": "G"
     },
     "REBROR-ACT-008": {
       "mistakes": {
-        "0": "The learner assumes next-day review.",
-        "2": "The learner uses the deadline for delivering signed copies.",
-        "3": "The learner assumes a monthly review."
+        "0": "Thinks accepted offers must be reviewed by the next banking day.",
+        "2": "Uses the three-banking-day limit for transmitting or depositing earnest money.",
+        "3": "Thinks documents can be reviewed once a month with the trust account."
       },
-      "defence": "",
+      "defence": "Every option is stated in banking days, and three banking days is a familiar Oregon deadline for earnest money, so it draws learners as much as seven does. Nothing in the set identifies the review period.",
       "revision": "51cdeaa19c73744491dd159a6664f55c6da6eb88af047dfd9fba91d8f211515f",
       "novice": "knowledge",
-      "rule": "Must know Oregon's banking day deadline for principal broker review; the values are all plausible apart from common sense narrowing.",
-      "pick": 2,
-      "why": "K"
+      "rule": "The banking-day limit for principal broker review of an accepted offer",
+      "pick": 1,
+      "why": "G"
     },
     "REBROR-REC-001": {
       "mistakes": {
-        "0": "The learner uses the three-year period for education records.",
-        "2": "The learner assumes a five-year record period.",
-        "3": "The learner assumes a ten-year record period."
+        "0": "Uses the three-year period for continuing education records.",
+        "2": "Assumes a five-year period, as in many business record rules.",
+        "3": "Assumes a ten-year period for real estate files."
       },
       "defence": "",
       "revision": "5835ba034f67aa5afeb7cc083812b0f4bc89bb5dcd233b28e5e61ba54803d6aa",
       "novice": "knowledge",
-      "rule": "Must know Oregon's six-year record retention period for a failed sale.",
+      "rule": "Needs the six-year retention period and that it applies to failed sales, then a date calculation; the other years fit other plausible periods.",
       "pick": 2,
       "why": "G"
     },
     "REBROR-REC-002": {
       "mistakes": {
-        "1": "The learner assumes records can go after a year.",
-        "2": "The learner assumes records are needed only for one two-year license term.",
-        "3": "The learner applies the general six-year rule."
+        "1": "Thinks attendance records can go a year after the course.",
+        "2": "Thinks they are needed only for one two-year license term.",
+        "3": "Applies the six-year rule for transaction records."
       },
-      "defence": "Six years is the usual Oregon record rule and two years is the license term, so the exception must be known.",
+      "defence": "",
       "revision": "c991072ef09f100fd55c16a7146d063bd6f7da8a5c71c1a9147dd9e4567e7d7e",
       "novice": "knowledge",
-      "rule": "Must know how long a principal broker keeps her own education records.",
-      "pick": 0,
-      "why": "G"
+      "rule": "The retention period for the broker's own continuing education records",
+      "pick": 3,
+      "why": "K"
     },
     "REBROR-REC-003": {
       "mistakes": {
-        "0": "The learner assumes a short three-day notice.",
-        "1": "The learner uses the notice for a compliance review.",
-        "2": "The learner assumes a month or more to prepare."
+        "0": "Thinks the Agency need give only a few days so that records cannot be changed.",
+        "1": "Uses the five-business-day notice for a compliance review.",
+        "2": "Confuses it with the 30 days allowed to cure problems found."
       },
-      "defence": "",
-      "revision": "f6933a35c06a893f562ea51f77ffa4c7a1d7e73d5acafda24f0ef9a56ace45f1",
+      "defence": "All four are plain business-day periods, and five is the real notice for the other kind of Agency review. A reader has to know which review goes with ten days, which the options do not show.",
+      "revision": "ff6028338516e522bb8ba06de0b136487bf59eceec44de5d3c9bdb85402ceffd",
       "novice": "knowledge",
-      "rule": "Must know the Agency's notice period for reconciliation review records.",
-      "pick": 1,
+      "rule": "Needs the specific Agency notice period for reconciliation records; all four business-day counts are plausible.",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-REC-004": {
       "mistakes": {
-        "0": "The learner thinks the period runs from the opening of the account.",
-        "1": "The learner thinks filing with the Agency starts the period.",
-        "3": "The learner thinks the date on the document starts the period."
+        "0": "Thinks the period starts when the account the notice describes is opened.",
+        "1": "Thinks filing with the Agency starts the retention period.",
+        "3": "Counts from the date on the document, as for records with no special rule."
       },
       "defence": "",
-      "revision": "eac543cdd2065ea48816269811b90ae802d7419f25168178244f718bb132f7d8",
+      "revision": "0915dab7e85270422e5e94837774bec079348bb6bb070bb7842b0de76dd94b64",
       "novice": "knowledge",
-      "rule": "Must know the retention clock starts at account closing; opening and Agency receipt are plausible.",
-      "pick": 1,
-      "why": "S"
+      "rule": "Needs the rule that retention of the trust account notice runs from account closing; opening, signing and Agency receipt are all believable start dates.",
+      "pick": 0,
+      "why": "G"
     },
     "REBROR-MGT-001": {
       "mistakes": {
-        "0": "The learner assumes a one-month deadline.",
-        "1": "The learner uses the 31-day period for returning a tenant's deposit.",
-        "3": "The learner assumes a three-month deadline."
+        "0": "Uses the 24-hour notice Oregon keeps for serious acts such as threats or injury, not for unpaid rent.",
+        "1": "Uses the 48-hour notice Oregon has for a tenant in drug and alcohol free housing, not for unpaid rent.",
+        "3": "Applies the 10-day notice for month-to-month and fixed term tenancies to a weekly one."
       },
-      "defence": "",
-      "revision": "8547d8228450a12c9a835eaecc8dca736a4ec996a453859b53dbf812372fb332",
+      "defence": "Three hour periods and one day period are all plausible notices, and 24 hours and 10 days are both real Oregon notice periods. Nothing in the wording marks 72 hours; the reader must know the weekly tenancy rule.",
+      "revision": "b8cb3a12fce279b6b3e3bfdf43a8220e58a0b34f2de8d49e9a333d6b74a5f3e3",
       "novice": "knowledge",
-      "rule": "Must know the final accounting deadline after management ends.",
-      "pick": 0,
+      "rule": "Needs the specific Oregon nonpayment notice length for week-to-week tenancies; \"shortest\" tempts a beginner to 24 or 48 hours and nothing in the stem points to the right period.",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-MGT-002": {
       "mistakes": {
-        "0": "The learner assumes five days to notify tenants.",
-        "2": "The learner assumes ten days to notify tenants.",
-        "3": "The learner assumes a month to notify tenants."
+        "0": "Thinks sale duties can be added to the management agreement by a signed written addendum, as other changes can.",
+        "1": "Thinks the management agreement already makes the broker the owner's agent for everything, including a sale.",
+        "3": "Thinks managing and selling the same building is a conflict that bars one broker from doing both."
       },
       "defence": "",
-      "revision": "2f3cf2dd3c67346434613ad7d7eeade176d109f02ea480a6f16cde0b0b8e4833",
+      "revision": "d4240fb7844286f681049c6fb1655d63ef92a653558a824ea93dc22d2040edf7",
       "novice": "knowledge",
-      "rule": "Must know the deadline for telling tenants of a deposit transfer after management ends.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Needs the rule that sale work needs its own agreement apart from the management agreement; amending the existing agreement is an equally natural guess.",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-MGT-003": {
       "mistakes": {
-        "1": "The learner assumes the next banking day.",
-        "2": "The learner uses the general five-banking-day limit for receipts.",
-        "3": "The learner assumes two banking weeks."
+        "0": "Counts 14 days, the two-week deposit deadline used in some other states.",
+        "1": "Takes the accounting as due at the end of the month in which the tenant leaves.",
+        "3": "Counts 45 days, a longer deposit deadline used in some other states."
       },
-      "defence": "Five banking days is a real limit for other receipts, so the split-check rule must be known.",
-      "revision": "e5026bf7c40b9f09bbfa3effea86f459547f539a5943cbc622a184d7d5aa943c",
+      "defence": "All four options are ordinary calendar dates spread over six weeks, with no wording or format that singles one out. Choosing July 11 takes the 31-day rule and a correct count across the end of June.",
+      "revision": "a6e63daa33afa4b568a21a1b520f3d920bc2ae1aba0ef5ee9fa56732ea5a41d9",
       "novice": "knowledge",
-      "rule": "Must know Oregon's deadline for moving a security deposit out of a combined check.",
-      "pick": 0,
+      "rule": "Oregon's deposit accounting period, counted from the move-out date",
+      "pick": 2,
       "why": "G"
     },
     "REBROR-MGT-004": {
       "mistakes": {
-        "0": "The learner thinks rent may rise only by the index.",
-        "1": "The learner uses the fixed part and leaves out the index.",
-        "2": "The learner adds the two parts but forgets the ten percent ceiling."
+        "0": "Thinks rent may rise only by the index itself.",
+        "1": "Uses the fixed seven percent and leaves out the index.",
+        "2": "Adds seven percent and the index but forgets the ten percent ceiling."
       },
       "defence": "",
       "revision": "d4332d4e6d85098ecc436522b3f7d3a49457f3426bff008470bdab73d4c656ac",
       "novice": "knowledge",
-      "rule": "Must know the cap formula (7% plus CPI, limited to 10%).",
+      "rule": "Needs the cap formula of 7% plus the index, then the sum 7 + 3.6; using the index alone or a flat 10% is a plausible error.",
       "pick": 2,
-      "why": "G"
+      "why": "S"
     },
     "REBROR-MGT-005": {
       "mistakes": {
-        "0": "The learner thinks only a single-unit landlord is excused.",
-        "1": "The learner thinks the exemption stops at a duplex.",
-        "2": "The learner thinks the exemption reaches ten units."
+        "0": "Thinks only a landlord with a single rental is excused from paying.",
+        "1": "Mixes up the four-unit limit with the two-unit limit for landlords who live on the property.",
+        "2": "Thinks the small-landlord exemption reaches anyone with up to ten units."
       },
-      "defence": "",
-      "revision": "9dcb2608448797e39a10d8e4286654d0de7c8dd680dd303eada2ff3cee3ad1f2",
+      "defence": "All four options are bare numbers in a believable range for a small-landlord exemption, and two is a real limit elsewhere in the same section. The choice needs the Oregon four-unit figure.",
+      "revision": "2f9c9ab39c0cb767376f85df9e94c7225c5e7aec401aada0391d57a139499262",
       "novice": "knowledge",
-      "rule": "Must know the Oregon small landlord unit threshold for family move-in payments.",
-      "pick": 0,
+      "rule": "Needs the specific unit-count limit for the small-landlord exemption from the tenant payment; living elsewhere does not point to any of the four numbers.",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-MGT-006": {
       "mistakes": {
-        "0": "The candidate believes rent is late for fee purposes the day after it is due, with no statutory waiting days.",
-        "1": "The candidate remembers the fourth day but treats it as the first day a fee may be charged, when the tenant can still pay without a fee through that day.",
-        "3": "The candidate confuses the late-fee waiting period with a longer grace or nonpayment notice period of about ten days."
+        "0": "Believes a fee can start the day after rent is due, with no waiting days set by law.",
+        "1": "Remembers the fourth day but charges on it, when the tenant can still pay free of a fee through that day.",
+        "3": "Adds a ten-day grace period, mixing up late fees with the 10-day nonpayment notice."
       },
-      "defence": "All four options are bare July dates, and the first, fourth and tenth days after or from the due date are all common grace rules. Only knowing that ORS 90.260 protects payment through the fourth day, and that the charge starts the day after, separates July 5 from July 4.",
+      "defence": "All four options are July dates in the same format, and July 4 and July 5 sit side by side, so the choice turns on knowing whether the fourth day is the last free day or the first fee day.",
       "revision": "fbd0de30f3c89d3fc95c88ca43368eb79f289f1f926ec1d9305ce9804ad779c6",
       "novice": "knowledge",
-      "rule": "Must know Oregon allows a monthly late fee only after rent is unpaid through the fourth day of the rental period, so July 5; July 2, 4 and 11 are credible counts.",
+      "rule": "The Oregon grace period before a late fee may be charged",
       "pick": 2,
-      "why": "S"
+      "why": "G"
     },
     "REBROR-STAT-001": {
       "mistakes": {
-        "0": "The learner does not know of an early payment discount.",
-        "2": "The learner uses the 2% discount for paying two-thirds.",
-        "3": "The learner overstates the discount at 5%."
+        "0": "Does not know that early full payment earns a discount.",
+        "2": "Applies the 2% discount that belongs to a two-thirds payment.",
+        "3": "Overstates the full-payment discount as 5%."
       },
-      "defence": "Two percent is a real discount in the same law for a part payment, so the full payment rate must be known.",
+      "defence": "Each amount is the bill less a round discount (0, 3, 2 or 5 percent), so none looks out of place. The reader has to know which percentage goes with full payment.",
       "revision": "b1a06293748f1d143acb39aa15071b012d33f0e838f166595c038c6e0f1b2d08",
       "novice": "knowledge",
-      "rule": "Must know the 3% discount for paying in full by November.",
+      "rule": "Oregon's discount rate for paying property tax in full by mid-November",
       "pick": 1,
       "why": "G"
     },
     "REBROR-STAT-002": {
       "mistakes": {
-        "1": "The learner thinks filing the application is enough to start marketing.",
-        "2": "The learner thinks nothing may be marketed until the final plat is recorded.",
-        "3": "The learner thinks the improvements must be built first."
+        "1": "Thinks having the application on file is enough to start marketing.",
+        "2": "Mixes up advertising with closing sales, which does wait for the recorded plat.",
+        "3": "Thinks the improvements must be built before lots may be marketed."
       },
-      "defence": "The final plat is the cautious pick; the difference between negotiating and selling must be known.",
+      "defence": "",
       "revision": "76264ea62bfbcb9906b3a156b07b91476069c89e2168e1a6488b2f28ae5b9d9d",
       "novice": "knowledge",
-      "rule": "Must know the subdivision approval stage at which Oregon allows advertising; each milestone is plausible.",
-      "pick": 0,
-      "why": "S"
+      "rule": "The approval stage after which Oregon subdivision lots may be advertised",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-STAT-003": {
       "mistakes": {
-        "1": "The learner thinks two dry seasons without use are enough.",
-        "2": "The learner thinks three years without use are enough.",
-        "3": "The learner confuses this with the ten years for adverse possession."
+        "1": "Thinks two dry seasons without use are enough to lose the right.",
+        "2": "Thinks three years without use are enough to lose the right.",
+        "3": "Confuses nonuse of water with the ten-year period for adverse possession."
       },
-      "defence": "Four believable periods are offered; the statutory five must be known.",
+      "defence": "The options are four bare numbers of years, all believable as a forfeiture period. Ten is a well-known property law period and a strong rival, so the choice needs the water statute.",
       "revision": "1c18d209ecb040d39a762d4e16bd8fa53ad08ed9d182ff9339820ff01301284b",
       "novice": "knowledge",
-      "rule": "Must know the five-year forfeiture period for water rights.",
+      "rule": "The years of nonuse that presume an Oregon water right forfeited",
       "pick": 0,
       "why": "G"
     },
     "REBROR-STAT-004": {
       "mistakes": {
-        "0": "The learner thinks a bond equal to the claim is enough.",
-        "1": "The learner adds only a quarter for costs.",
-        "2": "The learner thinks the bond must be double the claim."
+        "0": "Thinks a bond equal to the lien claim is enough.",
+        "1": "Adds only a quarter on top of the claim for costs and fees.",
+        "2": "Thinks the bond must be double the claim."
       },
-      "defence": "",
+      "defence": "The amounts are 100, 125, 150 and 200 percent of the claim, each a natural bonding rule. None is worded differently, so the 150 percent rule has to be known.",
       "revision": "c5d6e85f79cb11a7ee3ae2f2faa0b09693c3d9ea1c921cef061ec44e1b31e114",
       "novice": "knowledge",
-      "rule": "Must know the bond must be 150% of the lien amount.",
-      "pick": 1,
+      "rule": "The bond percentage and minimum amount for releasing an Oregon construction lien",
+      "pick": 3,
       "why": "G"
     },
     "REBROR-STAT-005": {
       "mistakes": {
-        "0": "The learner thinks an owner sharing her home is exempt from every ban.",
-        "1": "The learner thinks marital status is treated like familial status here.",
-        "3": "The learner thinks an owner at home may refuse any payment source."
+        "0": "Thinks an owner sharing her own home is exempt from every fair housing ban.",
+        "1": "Treats marital status as part of familial status, which is a separate ground.",
+        "3": "Thinks an owner at home may turn down housing assistance as a way of paying."
       },
       "defence": "",
       "revision": "d510ec64f9ae28ffdecfd8772cbf12007fce3c8d57dd3fe8f7b3890518ed86be",
       "novice": "knowledge",
-      "rule": "Must know which protected classes the shared-housing exemption releases (familial status).",
-      "pick": 1,
-      "why": "S"
+      "rule": "Which protected classes Oregon's shared-home rental exemption covers",
+      "pick": 3,
+      "why": "K"
     },
     "REBROR-STAT-006": {
       "mistakes": {
-        "0": "The learner thinks the borrower always owes the rest of the note.",
-        "2": "The learner thinks a prompt lawsuit keeps the claim alive.",
-        "3": "The learner thinks only the trustee's costs reduce what is owed."
+        "0": "Thinks the borrower always owes the unpaid rest of the note.",
+        "2": "Thinks a prompt lawsuit keeps a deficiency claim alive, as some states allow.",
+        "3": "Thinks a deficiency is owed and only the sale costs are deducted from it."
       },
-      "defence": "The borrower signed a note for the full debt, so owing the shortfall seems normal; the bar must be known.",
+      "defence": "",
       "revision": "852c8225495e6dba18678eeb7bb683638f208b3d799866645da162de96a6d74a",
       "novice": "knowledge",
-      "rule": "Must know Oregon bars a deficiency after a trustee's sale of a home.",
+      "rule": "Oregon's bar on deficiency after a nonjudicial trustee's sale of a home",
       "pick": 1,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-STAT-007": {
       "mistakes": {
-        "0": "The learner uses the short period for many local appeals.",
-        "2": "The learner uses the usual 30-day court appeal period.",
-        "3": "The learner uses the 60-day period for review of agency orders."
+        "0": "Uses a short period typical of appeals within a city or county.",
+        "2": "Uses the usual 30-day period for appealing a court judgment.",
+        "3": "Uses the 60-day period for court review of state agency orders."
       },
       "defence": "",
       "revision": "d9dd7a2336b6ebdfdb208b02df349979f8a2144cea169ce54949a24db476b82e",
       "novice": "knowledge",
-      "rule": "Must know the 21-day LUBA appeal deadline.",
+      "rule": "The appeal deadline to the Land Use Board of Appeals",
       "pick": 2,
       "why": "G"
     },
     "REBROR-STAT-008": {
       "mistakes": {
-        "1": "The learner uses the five-day period that starts only when the statement is delivered.",
-        "2": "The learner thinks the right ends a month after acceptance.",
-        "3": "The learner thinks the right survives closing for a year."
+        "1": "Uses the five business days that run only from delivery of a disclosure statement, and counts them from acceptance.",
+        "2": "Thinks the right lapses a month after acceptance if nothing is delivered.",
+        "3": "Thinks the buyer can still revoke after closing because the seller broke the law."
       },
       "defence": "",
       "revision": "413d6c3f0babc4dc2b6b31eb976c2fc9deaff9c0db1504f7d2f3a70ec8e4f263",
       "novice": "knowledge",
-      "rule": "Must know the revocation right for a missing disclosure statement runs until closing.",
-      "pick": 3,
-      "why": "G"
+      "rule": "How long the revocation right lasts when no Oregon disclosure statement is delivered",
+      "pick": 0,
+      "why": "K"
     },
     "REBROR-STAT-009": {
       "mistakes": {
-        "0": "The candidate believes the look-back matches a short tax correction period of about three years.",
-        "1": "The candidate applies the five-year limit that covers nonexclusive farm land and land not remaining outside an urban growth boundary.",
-        "2": "The candidate believes the tax benefit is recaptured for every year the land was specially assessed, with no cap."
+        "0": "Assumes a short three-year look-back like an ordinary tax correction.",
+        "1": "Applies the five-year limit for land not in a farm zone or not staying outside the boundary.",
+        "2": "Thinks every specially assessed year is recaptured, with no cap."
       },
-      "defence": "The 18 years in the stem draw a reader without the rule toward 18, and five is a real limit for other land. Ten needs both the lesser-of rule and the boundary condition in ORS 308A.703(3); the options-only reader marked its pick a guess.",
+      "defence": "The options are four bare numbers. 18 repeats a figure in the stem and 5 is the real limit for other farm land, so picking 10 needs the statute's cap and its boundary condition.",
       "revision": "d70215bbb52a92887b22e01517d0fc8d39159ec2d98f9b4a2247b3906d13c0fe",
       "novice": "knowledge",
-      "rule": "Must know the cap on additional tax years for disqualified exclusive farm use land outside an urban growth boundary (10); the 18 years of history lures toward 18, and 5 is also believable.",
+      "rule": "The number of rollback years for farm land outside growth boundaries",
       "pick": 3,
       "why": "G"
     },
     "REBROR-STAT-010": {
       "mistakes": {
-        "0": "The learner thinks payment is possible until bidding starts.",
-        "1": "The learner thinks the right ends a month ahead of the sale.",
-        "3": "The learner thinks there is a redemption period after a trustee's sale."
+        "0": "Thinks paying the arrears works right up to the moment bidding starts.",
+        "1": "Thinks the right to cure ends a full month ahead of the sale.",
+        "3": "Thinks there is a redemption period after a trustee's sale."
       },
       "defence": "",
       "revision": "513e8e4ab0790975301a02081f6ade4e0faddd154d94d7fa6b846383b5f86b65",
       "novice": "knowledge",
-      "rule": "Must know Oregon's cure cutoff of five days before a trustee's sale.",
-      "pick": 0,
-      "why": "G"
+      "rule": "The last day to cure missed payments before an Oregon trustee's sale",
+      "pick": 2,
+      "why": "K"
     },
     "REBROR-STAT-011": {
       "mistakes": {
-        "0": "The learner uses the three-day federal cooling-off period.",
-        "1": "The learner assumes a seven-day period as in federal land sales.",
-        "3": "The learner recalls a 15-day condominium period used elsewhere."
+        "0": "Uses the three business days that apply to an Oregon subdivision lot.",
+        "1": "Borrows the seven-day period of federal interstate land sales law.",
+        "3": "Recalls a 15-day condominium rescission period used in other states."
       },
-      "defence": "Three and seven days are well-known cooling-off periods, so the Oregon condominium figure must be known.",
+      "defence": "",
       "revision": "0493e6a7c2f734d7ee1c11e6f9e4abd55f15bbcf9a30b70de5c50e46d1c0a737",
       "novice": "knowledge",
-      "rule": "Must know Oregon's condominium cancellation period in business days.",
+      "rule": "The Oregon new condominium buyer's cancellation period",
       "pick": 2,
-      "why": "G"
+      "why": "K"
     },
     "REBROR-STAT-012": {
       "mistakes": {
-        "0": "The learner gives an unmarried couple the form reserved for spouses.",
-        "2": "The learner thinks a couple's deed carries survivorship by itself.",
-        "3": "The learner thinks Oregon is a community property state and applies it to partners."
+        "0": "Gives an unmarried couple the form of title kept for spouses.",
+        "2": "Assumes that a couple's deed carries survivorship without saying so.",
+        "3": "Thinks Oregon is a community property state and extends that to partners."
       },
-      "defence": "Many people assume a couple owns with survivorship; the statutory default must be known.",
+      "defence": "The four options are parallel names of real forms of co-ownership in the same wording. Joint tenancy and entirety both tempt a reader thinking of couples, so the Oregon default rule has to be known.",
       "revision": "6dba97cb991e57a4afae359f6263a8fed2fbd0495f3612d358d2abcbdfbd2a44",
       "novice": "knowledge",
-      "rule": "Must know unmarried co-owners default to tenancy in common.",
+      "rule": "Oregon's default tenancy for unmarried co-owners",
       "pick": 1,
-      "why": "K"
+      "why": "G"
     },
     "REBROR-STAT-013": {
       "mistakes": {
-        "1": "The learner thinks a five-year lease is long enough.",
-        "2": "The learner thinks a ten-year lease is long enough.",
-        "3": "The learner thinks only a very long ground lease qualifies."
+        "1": "Thinks any multi-year recorded lease, such as five years, is enough.",
+        "2": "Thinks a ten-year lease is long enough to treat the home as real property.",
+        "3": "Thinks only a very long ground lease qualifies."
       },
       "defence": "",
       "revision": "a1614da84c3d91ec0c21b8578cbe157c44e3c27514b1eda3c5a57cd35a5679f3",
       "novice": "knowledge",
-      "rule": "Must know the minimum recorded lease term for manufactured home recording.",
+      "rule": "The minimum recorded lease term for a manufactured home in deed records",
       "pick": 2,
       "why": "G"
     },
     "REBROR-STAT-014": {
       "mistakes": {
-        "0": "The learner thinks of household plumbing and paint hazards.",
-        "1": "The learner extends the indoor air concern about radon to wells.",
-        "2": "The learner thinks of the additive in city water."
+        "0": "Thinks of lead pipes and lead paint hazards in older homes.",
+        "1": "Extends the concern about radon in indoor air to well water.",
+        "2": "Thinks of the additive measured in city water systems."
       },
       "defence": "",
       "revision": "fb3df0ae4d129d79486a2b43fe24bfff4b5935219fa032446d5dd334a6a7a253",
       "novice": "knowledge",
-      "rule": "Must know Oregon requires arsenic among the listed choices for well testing at sale.",
-      "pick": 0,
-      "why": "G"
+      "rule": "Which contaminants Oregon requires sellers to test for in well water",
+      "pick": 3,
+      "why": "K"
     },
     "REBROR-STAT-015": {
       "mistakes": {
-        "0": "The learner counts each township as one mile, like a section.",
-        "1": "The learner measures to the north edge of the township.",
-        "2": "The learner confuses the 36 square miles in a township with a distance."
+        "0": "Counts each township as one mile, which is the side of a section.",
+        "1": "Measures to the north edge of Township 3 South, not the south edge.",
+        "2": "Uses the 36 square miles in a township as if it were a distance."
       },
-      "defence": "Twelve miles is the near edge and 36 is the township's area, so both the size and the edge must be worked out.",
+      "defence": "Three of the numbers are multiples of six and the fourth repeats the 3 in the stem, so the set does not point to 18. The choice needs the six-mile township side and the sense that the south edge is the far one.",
       "revision": "32e960aa37cf45e59215c970e3e50b565b8ca8f752ec461d29c8894254be3dff",
       "novice": "knowledge",
-      "rule": "Must know townships are six miles and that the south edge of the third is 18 miles.",
+      "rule": "That each township is six miles, so the south edge of the third is computed",
+      "pick": 3,
+      "why": "S"
+    },
+    "REBROR-LIC-008": {
+      "mistakes": {
+        "1": "Thinks an exemption from licensing must be registered with the licensing agency.",
+        "2": "Confuses a power of attorney with a guardian's or conservator's court-approved sale.",
+        "3": "Thinks anyone paid to sell for another must at least be supervised by a principal broker."
+      },
+      "defence": "",
+      "revision": "994d0a48a9266c97906a21c7d04a8ea9108103f0de4ea4b469f0b5264b3af68c",
+      "novice": "knowledge",
+      "rule": "Needs the recording condition of the power of attorney license exemption; court approval or filing with the Agency sounds just as official.",
       "pick": 3,
       "why": "G"
+    },
+    "REBROR-LIC-009": {
+      "mistakes": {
+        "0": "Uses the 24-month term of a broker's own license renewal.",
+        "1": "Assumes a three-year business registration period.",
+        "3": "Assumes a long five-year term like some trade name or trademark filings."
+      },
+      "defence": "",
+      "revision": "37146bc50948fdda2b306977aa5ca9da8615bb26afe3f5caa6be164711ef9d77",
+      "novice": "knowledge",
+      "rule": "The renewal term of an Oregon registered business name",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROR-LIC-010": {
+      "mistakes": {
+        "0": "Turns the client's separate documented approval into a signature on the brokers' agreement.",
+        "1": "Sees it as a deal between the two firms and forgets the transferring broker signs too.",
+        "3": "Thinks the old firm has no say once she leaves and only the new firm and client matter."
+      },
+      "defence": "",
+      "revision": "7835751da8847673115e90a723ad744fbab3de10ff074db79b40c1d0bd01a882",
+      "novice": "knowledge",
+      "rule": "Needs the rule on who signs the agreement for finishing a pending sale after a transfer; including the client or only the two principal brokers is equally believable.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROR-LIC-011": {
+      "mistakes": {
+        "1": "Uses a ten-day notice period as the window for going active again.",
+        "2": "Assumes a two-month grace period for an inactive license.",
+        "3": "Assumes a three-month window before a reactivation fee is due."
+      },
+      "defence": "The options are four common day counts in the same format. All are ordinary licensing periods, and nothing in the wording points to 30, so the rule has to be known.",
+      "revision": "b8bf1e8f99e88247535e2f035b79636d9706eb3c498257ae4f5f53803d03a20b",
+      "novice": "knowledge",
+      "rule": "Needs the specific Oregon time limit for reactivating an inactive license by transfer; the day counts give no clue.",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROR-FUND-006": {
+      "mistakes": {
+        "0": "Thinks all client money must be deposited by the next banking day.",
+        "1": "Uses the three banking days that apply to an earnest money check after acceptance.",
+        "2": "Mixes this up with the ten calendar days for paying out earned compensation or interest."
+      },
+      "defence": "",
+      "revision": "0e1052b6f0999aa8f5b17162469fe51fda91a51b34cad39807f1ccab1bdedcd7",
+      "novice": "knowledge",
+      "rule": "The banking-day deposit limit for sale funds other than earnest money",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROR-FUND-007": {
+      "mistakes": {
+        "0": "Assumes earnest money goes to the seller whenever a sale falls apart.",
+        "2": "Thinks the broker may settle the dispute with an even split.",
+        "3": "Thinks every dispute has to go to court by interpleader, which the rule only permits."
+      },
+      "defence": "",
+      "revision": "f42c1602f3cb58aa99e73a03f68f8915602bfa707e041b1666d524cbe977dd1b",
+      "novice": "knowledge",
+      "rule": "The Agency rule naming who may be paid disputed earnest money",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROR-FUND-008": {
+      "mistakes": {
+        "0": "Compares the month's deposits with the bank statement instead of a running balance.",
+        "2": "Thinks the account holds only earnest money, so pending sales should match it.",
+        "3": "Uses the opening figure for the month as if it were the third check."
+      },
+      "defence": "",
+      "revision": "430f0c3e71530aea1d7417a33e3e3d9fc50c200727cfaaa0624715089c50f163",
+      "novice": "knowledge",
+      "rule": "Needs the three parts of a trust account reconciliation, including the receipts and disbursements journal; last month's closing balance is a credible guess.",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROR-AGY-006": {
+      "mistakes": {
+        "0": "Thinks the rule covers only single homes and duplexes.",
+        "1": "Counts four as the first exempt size, when it is the last size covered.",
+        "3": "Thinks only a larger apartment building counts as non-residential brokerage."
+      },
+      "defence": "The options are four bare numbers, with 4 and 5 side by side on either side of the legal line. The reader has to know which one starts the exemption.",
+      "revision": "e97f2c04e231697ba13c26a685eacece58abf3a0cf636ffdd085d2de4c71fa47",
+      "novice": "knowledge",
+      "rule": "The unit count where Oregon's written buyer agreement duty ends",
+      "pick": 2,
+      "why": "G"
+    },
+    "REBROR-AGY-007": {
+      "mistakes": {
+        "0": "Applies the common law rule that an agent's knowledge counts as the principal's.",
+        "1": "Thinks signing a sale contract makes the seller answer for everything her agent knows.",
+        "3": "Thinks paying the agent is what ties the agent's knowledge to the seller."
+      },
+      "defence": "",
+      "revision": "6674739a0fa8aca8e6db175e93166e1d7bdbc4fd3352064d7c734e0d791fd2e8",
+      "novice": "knowledge",
+      "rule": "Needs the Oregon rule on whether an agent's knowledge is imputed to the principal; both the agency-based yes and the no-actual-knowledge no are credible.",
+      "pick": 2,
+      "why": "K"
+    },
+    "REBROR-AGY-008": {
+      "mistakes": {
+        "0": "Thinks the second buyer is served through a subagent of the first.",
+        "1": "Uses a term from other states for separate agents in one firm, though only one broker acts here.",
+        "2": "Thinks working only with buyers makes it exclusive, even when the buyers compete."
+      },
+      "defence": "",
+      "revision": "a77e10cd6de0bfeff5fe84644d0be4e60909f329f85ea48f421d47536dcc8951",
+      "novice": "knowledge",
+      "rule": "That representing two competing buyers is called disclosed limited agency in Oregon",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-ACT-009": {
+      "mistakes": {
+        "1": "Thinks a broker's own company can be a party to listings in place of the firm.",
+        "2": "Thinks advertising is only promotion and not licensed activity.",
+        "3": "Thinks the company may take on work if other people do the showings."
+      },
+      "defence": "",
+      "revision": "4dcc946717fea958c84f18748d158cfbbe6c2124f2a5bc47c9378195dca3d01f",
+      "novice": "knowledge",
+      "rule": "Needs the rule that a broker's own entity may only receive compensation, not do licensed activity; advertising or holding listings is plausible to a beginner.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROR-ACT-010": {
+      "mistakes": {
+        "1": "Applies the rule that pay comes from the current managing principal broker and misses the exception for earlier earnings.",
+        "2": "Thinks the client who owes the commission may pay the individual broker.",
+        "3": "Thinks that because escrow disburses the commission it may pay her personally instead of the brokerage."
+      },
+      "defence": "",
+      "revision": "f78e8865106de8fdd5bd17f3055c2929cf63961b518b559b405dd5deaafc3bd3",
+      "novice": "knowledge",
+      "rule": "Needs the rule on who may pay a broker a commission earned before she changed firms; the new and the old managing principal broker are both credible payers.",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROR-ACT-011": {
+      "mistakes": {
+        "1": "Assumes escrow closes by law because it closes most sales in practice.",
+        "2": "Thinks the buyer's side runs the closing because the buyer brings the money.",
+        "3": "Thinks the lender controls closing because it funds the purchase."
+      },
+      "defence": "",
+      "revision": "f656b8126ae89edda7c60ee0da3ae1ce5fa9bce838cf7cf0b2c893db60ccc5ae",
+      "novice": "knowledge",
+      "rule": "Oregon's default rule assigning closing responsibility to a particular party",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROR-ACT-012": {
+      "mistakes": {
+        "0": "Thinks any showing in Oregon needs an Oregon license first, missing the nonresidential exception.",
+        "1": "Thinks sharing a commission needs the seller's approval before the work starts.",
+        "2": "Thinks the Agency approves each cross-border deal in advance."
+      },
+      "defence": "",
+      "revision": "2b918c1b0ee5ad969545fb4ecbc50cc2e345e77ecd36b53344a8bd9965c88832",
+      "novice": "knowledge",
+      "rule": "Needs the out-of-state commercial broker rule requiring a written cooperation agreement; a temporary license or Agency permit sounds just as likely.",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-ACT-013": {
+      "mistakes": {
+        "0": "Thinks handing over all supervision hands over the responsibility too.",
+        "1": "Confuses this with the default allocation for licensees who join later.",
+        "3": "Thinks only trust account duties are personal to the managing principal broker."
+      },
+      "defence": "'It ends' and 'It stays in full' are equally plain opposites, and the other two are believable partial answers. The stem's full hand-over points toward 'It ends', so the non-limitation rule has to be known.",
+      "revision": "3fd7323efc8e099a206c64bcfc4a24896e9168bcbdfa879f4e961bb02a229e35",
+      "novice": "knowledge",
+      "rule": "Needs the rule on whether a supervisory agreement relieves the managing principal broker; \"stays in full\" and \"ends\" are both credible.",
+      "pick": 2,
+      "why": "S"
+    },
+    "REBROR-REC-005": {
+      "mistakes": {
+        "0": "Thinks an offer must reach the principal broker by the next banking day.",
+        "1": "Uses the five banking days for depositing funds that are not earnest money.",
+        "3": "Assumes about a week is allowed for passing on paperwork."
+      },
+      "defence": "",
+      "revision": "5efcc35fdc78d6a2055494f98ff28625474cbd33e8e20ffce392cdfec81bc266",
+      "novice": "knowledge",
+      "rule": "The banking-day limit for passing a signed offer to the principal broker",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROR-REC-006": {
+      "mistakes": {
+        "0": "Counts from the date on the document, as the rule for other records counts from creation.",
+        "2": "Ties the owner's agreement to the tenancy and not to the agreement itself.",
+        "3": "Thinks the period starts when the last money is paid out."
+      },
+      "defence": "All four options are single events in the same form, and three of them happen near the end of the relationship. Signing is also a real trigger type for other records, so the rule for rental management has to be known.",
+      "revision": "a3291437d8622561d9ab2aa841120b5b53dfc330a51d093ae6d1de6aa8c1484e",
+      "novice": "knowledge",
+      "rule": "Needs the rule that retention runs from the end of the management agreement; the stem gives both dates, so signing in 2022 remains a real rival.",
+      "pick": 1,
+      "why": "G"
+    },
+    "REBROR-MGT-007": {
+      "mistakes": {
+        "0": "Uses the 30-day notice a month-to-month tenant gives to move out.",
+        "1": "Recalls a 45-day rent increase notice from another state or city.",
+        "3": "Uses a 60-day termination notice period for a rent increase."
+      },
+      "defence": "",
+      "revision": "3ab757b2eb9d97af22b54503d572d66a6efddc298a52a80eeab2e689bb1b97b6",
+      "novice": "knowledge",
+      "rule": "The Oregon rent increase notice length after the first year",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROR-MGT-008": {
+      "mistakes": {
+        "1": "Thinks the notice can go out the day after rent is missed.",
+        "2": "Uses the fifth-day start that belongs to the 13-day notice.",
+        "3": "Adds ten days to the due date, mixing the notice length with the waiting time."
+      },
+      "defence": "All options are July dates in one format, and July 5 is the true first day for the other notice. Picking July 8 takes the eighth-day rule and counting July 1 as day one.",
+      "revision": "ba6a146f3256d390a22d441f0572618bff80dc6fef1512bc249160059fbc0782",
+      "novice": "knowledge",
+      "rule": "How many days late rent must be for a 10-day notice in Oregon",
+      "pick": 0,
+      "why": "G"
+    },
+    "REBROR-MGT-009": {
+      "mistakes": {
+        "0": "Thinks same-day notice of half a day is enough for a quick inspection.",
+        "1": "Uses the two-day entry notice required in some other states.",
+        "2": "Mixes up entry notice with the 72-hour notice for unpaid weekly rent."
+      },
+      "defence": "",
+      "revision": "a1a74a6c7b8ec2d99de45aa9ce73eccc432533e4bd860c9a9c44c7a710ebd3be",
+      "novice": "knowledge",
+      "rule": "The Oregon landlord entry notice period in hours",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-MGT-010": {
+      "mistakes": {
+        "0": "Assumes a one-month notice period is enough for any change in terms.",
+        "2": "Assumes two rent periods are enough time to pay.",
+        "3": "Overstates the time as half a year because deposits are large."
+      },
+      "defence": "",
+      "revision": "600a463b55c234a2e62f76f51cbfc038585fd7c6545cc26a02cd3c38066683aa",
+      "novice": "knowledge",
+      "rule": "The time a tenant gets to pay an increased deposit",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROR-STAT-016": {
+      "mistakes": {
+        "1": "Uses January 1, the date as of which property is assessed.",
+        "2": "Uses the federal income tax filing date.",
+        "3": "Uses the date the first tax payment is due."
+      },
+      "defence": "",
+      "revision": "e6995bf6eb044fbdaf4431efdec7e1841630964d6e5693a6dc4f7db6027b1c93",
+      "novice": "knowledge",
+      "rule": "The Oregon property tax lien date, distinct from assessment and payment dates",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-STAT-017": {
+      "mistakes": {
+        "0": "Uses the five business days for a developer's condominium.",
+        "1": "Uses the seven-day period of federal interstate land sales law.",
+        "3": "Assumes a two-week cooling-off period for land purchases."
+      },
+      "defence": "",
+      "revision": "942d9e9fea26401b3192e21abaa8daf21c43aeccba2a105c11be04fed0d80f67",
+      "novice": "knowledge",
+      "rule": "The Oregon subdivision lot cancellation period in business days",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROR-STAT-018": {
+      "mistakes": {
+        "0": "Uses the daily limit for watering a lawn or garden.",
+        "2": "Uses the daily limit for a single commercial or industrial purpose.",
+        "3": "Uses the 12,000-gallon figure from the stock-watering exemption."
+      },
+      "defence": "",
+      "revision": "1c5e8eaa96eca53fe595ec307633c6efb7e21029169b32af3d8b2ebd38a0124e",
+      "novice": "knowledge",
+      "rule": "The daily domestic exemption volume for Oregon wells",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROR-STAT-019": {
+      "mistakes": {
+        "0": "Uses the 75-day deadline for filing the lien claim.",
+        "1": "Assumes a six-month life for a lien, as some states allow.",
+        "2": "Assumes a lien lasts a full year before suit is needed."
+      },
+      "defence": "",
+      "revision": "3e989887da55d10fe3ae89013b6b8f82aeff316331b534b71fef571260e2a3d7",
+      "novice": "knowledge",
+      "rule": "The suit deadline that keeps an Oregon construction lien alive",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-STAT-020": {
+      "mistakes": {
+        "0": "Applies another state's three-year rule on disclosing deaths.",
+        "1": "Thinks a death inside the home affects its condition and so becomes material.",
+        "2": "Thinks the law assumes disclosure is owed unless the buyer gives it up."
+      },
+      "defence": "",
+      "revision": "8a4b82cac7e1583c83174f224091fd8a19bf118cac012c44d6eade692d2e04a5",
+      "novice": "knowledge",
+      "rule": "That Oregon law excludes a suicide on the property from material facts regardless of time",
+      "pick": 3,
+      "why": "K"
+    },
+    "REBROR-STAT-021": {
+      "mistakes": {
+        "0": "Thinks one month's notice is enough, as for many public sales.",
+        "2": "Thinks two months' notice meets the statute.",
+        "3": "Uses a three-month foreclosure notice period from another state."
+      },
+      "defence": "",
+      "revision": "5c4cb8792afab6239d50c9a8b9c59d77312200b8b311acd62fb7e00b32e2ac8d",
+      "novice": "knowledge",
+      "rule": "The advance notice period for an Oregon trustee's sale",
+      "pick": 3,
+      "why": "G"
+    },
+    "REBROR-STAT-022": {
+      "mistakes": {
+        "0": "Uses the three-day period for subdivision lots or door-to-door sales.",
+        "1": "Recalls a ten-day timeshare rescission period from another state.",
+        "3": "Recalls a 15-day timeshare or condominium period from another state."
+      },
+      "defence": "",
+      "revision": "0aa64cdb0899050a658bb1b3fad423e20fab7d9977ec780ff6cd08fe93fd7cd6",
+      "novice": "knowledge",
+      "rule": "The Oregon timeshare cancellation period in calendar days",
+      "pick": 1,
+      "why": "K"
+    },
+    "REBROR-STAT-023": {
+      "mistakes": {
+        "1": "Thinks the form is a broker's duty, so a private seller can skip it.",
+        "2": "Thinks 'as is' wording replaces the disclosure statement.",
+        "3": "Thinks an owner who never lived there has nothing to disclose."
+      },
+      "defence": "",
+      "revision": "8cb05e8301f75cf60a1ba7f27a7bc8dead84ffffa9647449aed67785e5adf070",
+      "novice": "knowledge",
+      "rule": "Which sellers are exempt from Oregon's disclosure statement; the other three are plausible misconceptions",
+      "pick": 0,
+      "why": "K"
+    },
+    "REBROR-STAT-024": {
+      "mistakes": {
+        "1": "Mixes up familial status, which is federal and about children, with marital status.",
+        "2": "Forgets that national origin is in the federal act.",
+        "3": "Thinks religion is protected only by state law or the Constitution."
+      },
+      "defence": "",
+      "revision": "89ecf0ae77120237b2720bcfb15a3d16b0f672cb120426d469fcc5842a071abe",
+      "novice": "knowledge",
+      "rule": "Which Oregon protected class is missing from the federal list",
+      "pick": 0,
+      "why": "K"
     }
   }
 }

@@ -166,3 +166,12 @@ commercial practice site. Checked 2026-11-06 unless noted.
 ## Official recheck for 2027
 
 - 31/1992. (XII. 19.) NM decree (net.jogtar.hu docid=99200031.nm, text of 2024-09-01) and Magyar Vöröskereszt exam rules (voroskereszthajdu.hu copy and the 2022 extract on voroskereszt.hu), fetched 2027-01-01: 2 to 4 candidates, one-rescuer CPR, patient check, recovery position, A and B tasks from one drawn card, megfelelt or nem felelt meg, no question count or pass mark. Unchanged.
+
+## Question audit, 2027-01-02
+
+- European Resuscitation Council Guidelines 2025, Paediatric Life Support (Resuscitation 2025;215:110767), read 2027-01-02:
+  https://www.erc.edu/media/03xnpjmj/gl2025-09-pls-e.pdf
+  Pages 11 to 13: a child who is unresponsive with absent or abnormal breathing gets five initial rescue breaths,
+  then chest compressions at once (15:2 if trained in paediatric BLS, otherwise 30:2). Page 12: bystanders who are
+  not willing or able to give rescue breaths do compression-only CPR, in all children. So "always 5 breaths" was
+  too strong in the explanation of the child CPR start item; the key (5 breaths) is unchanged.

@@ -88,3 +88,15 @@ coastline (SSC CGL), smallest state by area (RRB Group D, SSC MTS), Pongal as Ta
 (RRB Group D), vitamin D from sunlight (SSC CHSL, SSC MTS), clock angle at 3 o'clock (SSC MTS), monsoon first
 reaching Kerala (RRB NTPC), wheat as the winter crop (a rabi-crop item elsewhere). The coastline replacement also
 avoids the east-coast ranking, which changed with the 2025 coastline re-measurement.
+
+## Question audit, 2027-01-02
+
+- Navodaya Vidyalaya Samiti, Prospectus 2027, page 21, Part IV (Mirror and Water Imaging), re-read 2027-01-02:
+  https://cbseitms.rcil.gov.in/nvs/assets/pdf/Final_Prospectus_2027.pdf
+  The candidate picks "exactly the mirror image of the problem figure". In the sample, TBAT beside an upright
+  mirror comes out with the letters in reverse order and each one flipped.
+- NASA Goddard, "Digression on Right and Left" (E22), read 2027-01-02:
+  https://pwg.gsfc.nasa.gov/Electric/-ElecAll5.htm
+  Mirrored writing looks as it would on a clear surface seen from the rear, and a see-through clock seen from the
+  rear has its hands turning counterclockwise. So 4:30 on a clock with hands looks like 7:30 (the two add up to
+  12 hours). The 4:30 item now says the clock has hands, since a digital clock would show flipped digits instead.

@@ -6,11 +6,11 @@ State version `titleagent-oh` of `titleagent`. The form follows Ohio's own PSI o
 
 | Fact | Value | Source |
 |---|---|---|
-| Regulator | Ohio Department of Insurance. The outline says Director; the code says superintendent of insurance | https://codes.ohio.gov/ohio-revised-code/section-3953.21 |
+| Regulator | Ohio Department of Insurance | https://codes.ohio.gov/ohio-revised-code/section-3953.21 |
 | Vendor | PSI | https://test-takers.psiexams.com/api/content/bulletin/5493 |
 | Exam | Ohio Title Insurance Agent, Series 11-37 | https://test-takers.psiexams.com/api/content/bulletin/5493 |
 | Bulletin | Ohio Insurance License Examination Candidate Information Bulletin, PDF created August 20, 2026 | https://test-takers.psiexams.com/api/content/bulletin/5493 |
-| Questions | 100. The bulletin says a small number of unscored experimental items may be added | https://test-takers.psiexams.com/api/content/bulletin/5493 |
+| Questions | 100, plus a small number of unscored experimental items | https://test-takers.psiexams.com/api/content/bulletin/5493 |
 | Time | 2 hours | https://test-takers.psiexams.com/api/content/bulletin/5493 |
 | Passing score | 70% | https://test-takers.psiexams.com/api/content/bulletin/5493 |
 | Prelicensing study | None required for title | https://codes.ohio.gov/ohio-administrative-code/rule-3901-5-09 |

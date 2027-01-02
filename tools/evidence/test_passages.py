@@ -193,7 +193,7 @@ class PassagesTest(unittest.TestCase):
     def test_site_failures_are_unreachable_and_citation_faults_are_not(self, _):
         for reply in [TimeoutError, ConnectionResetError, lambda: response(status=403),
                       lambda: response(status=429), lambda: response(status=503)]:
-            self.get.side_effect = [reply() for _ in range(3)]
+            self.get.side_effect = [reply() for _ in range(4)]
             src = passages.Sources()
             for _ in range(2):  # the remembered failure keeps its kind
                 with self.assertRaises(passages.Unreachable):
@@ -212,7 +212,7 @@ class PassagesTest(unittest.TestCase):
         return result
 
     def waits(self, sleep):
-        return [round(c.args[0], 1) for c in sleep.call_args_list if c.args[0] > 0]
+        return [round(c.args[0], 1) for c in sleep.call_args_list]
 
     @patch("time.monotonic", return_value=1000)
     @patch("time.sleep")

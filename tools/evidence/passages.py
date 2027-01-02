@@ -333,7 +333,9 @@ class Sources:
             waited, ready = self.limited.get(host, (0, 0))
             if ready is None:
                 raise RateLimited(None)  # out of time, so stop asking this site
-            time.sleep(max(0, ready - time.monotonic()))
+            pause = ready - time.monotonic()
+            if pause > 0:
+                time.sleep(pause)
             try:
                 result = _download(url)
             except RateLimited as error:

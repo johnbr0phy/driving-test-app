@@ -120,15 +120,18 @@ The Agency's [rulemaking page](https://www.oregon.gov/rea/Pages/Rulemaking.aspx)
   fetched 2027-01-02. Supports AGENCY-069, AGENCY-070, AGY-003, ACT-001, AGY-006.
 - [Oregon Revised Statutes, 2023 edition, chapter 696; passage unchanged in the 2025
   edition as read
-  2027-01-02](https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf),
-  fetched 2027-01-02. Supports AGENCY-070, AGENCY-072, AGENCY-073, LIC-004, LIC-005,
-  LIC-006, AGY-004, ACT-002, ACT-004, REC-001, REC-002, REC-004, LIC-008, AGY-007,
-  AGY-008, REC-006.
+  2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors696.pdf),
+  fetched 2027-01-02. Supports AGENCY-072, AGENCY-073, LIC-004, LIC-005, LIC-006,
+  AGY-004, ACT-002, ACT-004, REC-001, REC-002, REC-004, LIC-008, AGY-007, AGY-008,
+  REC-006.
 - [Oregon Revised Statutes, 2023 edition, chapter 90; passage unchanged in the 2025
   edition as read
   2026-12-22](https://www.oregonlegislature.gov/bills_laws/archive/2023ors090.pdf),
-  fetched 2027-01-02. Supports PRACT-052, PRACT-053, MGT-003, MGT-006, MGT-007, MGT-008,
-  MGT-009, MGT-010.
+  fetched 2027-01-02. Supports PRACT-052, PRACT-053, MGT-001, MGT-003, MGT-006, MGT-007,
+  MGT-008, MGT-009, MGT-010.
+- [Oregon Laws 2025, chapter 580, effective January 1,
+  2026](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0580.pdf),
+  fetched 2027-01-02. Supports PRACT-054.
 - [Oregon Laws 2025, chapter 389; passage unchanged in the 2025 edition of the Oregon
   Revised Statutes as read
   2026-12-22](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0389.pdf),
@@ -139,8 +142,8 @@ The Agency's [rulemaking page](https://www.oregon.gov/rea/Pages/Rulemaking.aspx)
   2026](https://www.oregon.gov/rea/Documents/2025-10-09-Permanent-Administrative-Rules-HB-3137.pdf),
   fetched 2027-01-02. Supports LIC-001, LIC-002, LIC-003, LIC-007, FUND-001, FUND-002,
   FUND-003, FUND-004, FUND-005, AGY-002, AGY-005, ACT-003, ACT-005, ACT-006, ACT-008,
-  REC-003, MGT-001, MGT-002, LIC-009, LIC-010, LIC-011, FUND-006, FUND-007, FUND-008,
-  ACT-011, REC-005.
+  REC-003, MGT-002, LIC-009, LIC-010, LIC-011, FUND-006, FUND-007, FUND-008, ACT-011,
+  REC-005.
 - [Oregon Laws 2025, chapter
   387](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0387.pdf),
   fetched 2027-01-02. Supports MGT-004.
@@ -309,6 +312,9 @@ text itself. No question relies on that book for a rule of Oregon law.
 - [CFPB web page, read
   2026-12-22](https://www.consumerfinance.gov/ask-cfpb/how-should-i-use-lender-credits-and-points-also-called-discount-points-en-136/),
   fetched 2027-01-02. Supports MATH-052.
+- [United States Code, title 43, 2024
+  edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title43/pdf/USCODE-2024-title43-chap18-sec751.pdf),
+  fetched 2027-01-02. Supports STAT-015.
 - [United States Code, title 42, 2024
   edition](https://www.govinfo.gov/content/pkg/USCODE-2024-title42/pdf/USCODE-2024-title42-chap45-subchapI-sec3604.pdf),
   fetched 2027-01-02. Supports STAT-024.
@@ -363,7 +369,7 @@ text itself. No question relies on that book for a rule of Oregon law.
 | AGENCY-064 | Compensation - Performance Required |
 | AGENCY-066 | Exclusive Right to Sell; Exclusive Agency Listing |
 | AGENCY-069 | ORS 696.805(7) |
-| AGENCY-070 | ORS 696.805(9); ORS 696.805(5)(c) |
+| AGENCY-070 | ORS 696.805(9); ORS 696.805(5)(b); ORS 696.805(6)(d); ORS 696.805(6)(e) |
 | AGENCY-072 | ORS 696.820(2) |
 | AGENCY-073 | ORS 696.822(1) |
 | ENV-003 | 40 CFR 745.110(a) |
@@ -379,7 +385,7 @@ text itself. No question relies on that book for a rule of Oregon law.
 | TITLE-051 | ORS 93.860(3); ORS 93.860(2)(b); ORS 93.865(2) |
 | TITLE-052 | ORS 93.855(2) |
 | TITLE-053 | ORS 93.965(1); ORS 93.965(1)(b)-(c); ORS 93.965(1)(c)(A)-(C) |
-| PRACT-054 | 16 CFR 310.4(c) |
+| PRACT-054 | 16 CFR 310.4(c); ORS 646.563(1)(b) |
 | PRACT-055 | 16 CFR 310.4(b)(3)(iv) |
 | PRACT-057 | 42 U.S.C. 3603(b)(2) |
 | PRACT-059 | 42 U.S.C. 3610(a)(1)(A)(i) |
@@ -414,14 +420,14 @@ text itself. No question relies on that book for a rule of Oregon law.
 | ACT-003 | OAR 863-015-0145(6) |
 | ACT-004 | ORS 696.290(6) |
 | ACT-005 | OAR 863-015-0125(3)(c); OAR 863-015-0125(4) |
-| ACT-006 | OAR 863-015-0145(2); OAR 863-015-0145(1) |
+| ACT-006 | OAR 863-015-0125(3)(b); OAR 863-015-0125(3); OAR 863-015-0125(3)(c) |
 | ACT-007 | ORS 696.710(2) |
 | ACT-008 | OAR 863-015-0140(4) |
 | REC-001 | ORS 696.280(4); ORS 696.280(4)(b) |
 | REC-002 | ORS 696.280(2); ORS 696.280(4) |
 | REC-003 | OAR 863-015-0092(2); OAR 863-015-0081(1) |
 | REC-004 | ORS 696.245(5) |
-| MGT-001 | OAR 863-025-0020(6) |
+| MGT-001 | ORS 90.394(1); ORS 90.394(2)(a); ORS 90.394(2)(b) |
 | MGT-002 | OAR 863-025-0020(5) |
 | MGT-003 | ORS 90.300(12) |
 | MGT-004 | ORS 90.324(1)(b) |
@@ -441,7 +447,7 @@ text itself. No question relies on that book for a rule of Oregon law.
 | STAT-012 | ORS 93.180(1)(a); ORS 93.180(1)(b) |
 | STAT-013 | ORS 446.626(1)(b) |
 | STAT-014 | ORS 448.271(1) |
-| STAT-015 | Section and township measurements; Description by Township and Section |
+| STAT-015 | 43 U.S.C. 751; Description by Township and Section |
 | LIC-008 | ORS 696.030(3) |
 | LIC-009 | OAR 863-014-0097(7); OAR 863-014-0030(6) |
 | LIC-010 | OAR 863-014-0063(6)(c)(F); OAR 863-014-0063(6)(b) |
@@ -481,7 +487,9 @@ left out because its text changes in September 2027, and so are landlord rules f
 testing that start on January 1, 2027. Unscored questions and two-point scoring are not
 modelled. Rules found only in the Secretary of State's database are left out, such as the
 20-day notice of an adverse judgment and the steps for ending a property management
-agreement. The bulletin was last reissued on 1/1/2026 and was still served on 2027-01-02.
+agreement. The bulletin was last reissued on 1/1/2026 and was still served on 2027-01-02. A federal
+mortgage servicing rule published in December 2026 starts March 1, 2027. It does not change
+the 120-day rule in FIN-057.
 
 ```source-review
 [

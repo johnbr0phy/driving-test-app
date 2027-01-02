@@ -222,9 +222,7 @@ export default function RedSealElectricianLandingPage() {
             Spotted a question that could be clearer, or a code rule your province handles differently? Tell us. We read every message and use it to improve the bank.
           </p>
           <a
-            href="https://johnbrophy.net/#contact"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:john@tigertest.io"
             className="inline-flex items-center gap-2 bg-brand text-white px-6 py-3 rounded-xl font-medium hover:bg-brand-hover transition-colors"
           >
             Share Feedback

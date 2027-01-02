@@ -11,7 +11,7 @@ import { usPremiumPriceText } from "@/lib/pricing";
 // the version for people; this one is for reviewers and builders.
 
 const SITE = SITE_URL;
-const SUPPORT_EMAIL = "john@johnbrophy.net";
+const SUPPORT_EMAIL = "john@tigertest.io";
 
 export const metadata: Metadata = {
   title: { absolute: "Tigertest for agents and developers" },

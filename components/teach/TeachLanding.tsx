@@ -163,9 +163,7 @@ export function TeachLanding({ signedIn }: { signedIn: boolean }) {
             {c.buildBody}
           </p>
           <a
-            href="https://johnbrophy.net/#contact"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:john@tigertest.io"
             className={ctaClass}
           >
             {c.getInTouch}

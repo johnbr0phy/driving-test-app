@@ -40,4 +40,12 @@ export const TRANSLATED_RELEASES: readonly { date: string; paths: readonly strin
       "/jp/pl-300",
     ],
   },
+  {
+    date: "2027-01-02",
+    paths: [
+      "/fr/examen-classe-5-manitoba",
+      "/ar/alberta-class-7-practice-test",
+      "/de/alberta-klasse-7-uebungstest",
+    ],
+  },
 ];

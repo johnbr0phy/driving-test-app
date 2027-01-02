@@ -7743,6 +7743,101 @@
       "testsHeading": "Full practice exam with 60 questions",
       "passLine": "You need 45 of 60 correct (75%) to pass.",
       "note": "Nevada CMS (business and law), PSI bulletin updated 3/25/2026: 60 scored questions, 120 minutes, 75%, open book. Nevada's own outline (10/7/3/12/5/5/3/6/4/5). Three unscored questions (6 more minutes) and the separate trade exams are not modelled. The bank holds 200 questions close to the outline's proportions: the form (15 adapted national items and 45 new ones), 62 more questions on Nevada law in the state's own file and 78 general questions of other contractor banks, listed by ID in data/universal/contractorlaw-nv.json. Dashboard: four training sets (45, 55, 56 and 44 questions), three short tests that split the bank and the full exam."
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "idBase": 14003000,
+      "examLabel": "Oregon Construction Contractors exam",
+      "fullName": "Oregon Construction Contractors examination",
+      "total": 80,
+      "general": 10,
+      "passPct": 70,
+      "blueprint": {
+        "cblORLaw": 18,
+        "cblORStructure": 4,
+        "cblORHiring": 7,
+        "cblORSubs": 2,
+        "cblORContracts": 9,
+        "cblORLien": 5,
+        "cblOREstimate": 6,
+        "cblORSchedule": 5,
+        "cblORCodes": 4,
+        "cblORSafety": 4,
+        "cblOREnvironment": 4,
+        "cblORShell": 4,
+        "cblORFinance": 4,
+        "cblORTax": 4
+      },
+      "bank": {
+        "cblORLaw": 45,
+        "cblORStructure": 10,
+        "cblORHiring": 17,
+        "cblORSubs": 5,
+        "cblORContracts": 22,
+        "cblORLien": 13,
+        "cblOREstimate": 15,
+        "cblORSchedule": 12,
+        "cblORCodes": 10,
+        "cblORSafety": 10,
+        "cblOREnvironment": 10,
+        "cblORShell": 10,
+        "cblORFinance": 10,
+        "cblORTax": 11
+      },
+      "categoryLabels": {
+        "cblORLaw": "Oregon: Contractor Laws & Regulations",
+        "cblORStructure": "Choosing Your Business Structure",
+        "cblORHiring": "Hiring & Managing Employees",
+        "cblORSubs": "Working with Subcontractors",
+        "cblORContracts": "Contracts",
+        "cblORLien": "Oregon: Lien Law",
+        "cblOREstimate": "Bidding & Estimating",
+        "cblORSchedule": "Scheduling & Project Management",
+        "cblORCodes": "Oregon: Building Codes",
+        "cblORSafety": "Jobsite Safety",
+        "cblOREnvironment": "Environmental Factors",
+        "cblORShell": "Building Exterior Shell",
+        "cblORFinance": "Financial Management",
+        "cblORTax": "Tax Basics"
+      },
+      "vendor": "PSI",
+      "sourceLine": "Based on the PSI Oregon contractor bulletin (effective August 5, 2025), Oregon statutes and agency documents, and open federal and textbook sources. Independent practice, unaffiliated with the board or PSI.",
+      "trainingCovers": "from Oregon license, lien and code law to contracts, employees, estimating, safety, finance and taxes",
+      "setNames": {
+        "1": "Oregon License, Lien & Code Law",
+        "2": "Contracts, Employees & Structure",
+        "3": "Bids, Schedules, Finance & Tax",
+        "4": "Safety, Environment & Exterior Shell"
+      },
+      "setCategories": {
+        "1": [
+          "cblORLaw",
+          "cblORLien",
+          "cblORCodes"
+        ],
+        "2": [
+          "cblORContracts",
+          "cblORSubs",
+          "cblORHiring",
+          "cblORStructure"
+        ],
+        "3": [
+          "cblOREstimate",
+          "cblORSchedule",
+          "cblORFinance",
+          "cblORTax"
+        ],
+        "4": [
+          "cblORSafety",
+          "cblOREnvironment",
+          "cblORShell"
+        ]
+      },
+      "heroLead": "Practice the 80-question Oregon Construction Contractors exam. The real exam is open book and allows 3 hours.",
+      "testsHeading": "Full practice exam with 80 questions",
+      "passLine": "You need 56 of 80 correct (70%) to pass.",
+      "note": "Oregon Construction Contractors exam, PSI bulletin 4132 effective 8/5/2025: 80 scored questions, 180 minutes, 70%, open book. Counts are the bulletin's own 14 topics (18/4/7/2/9/5/6/5/4/4/4/4/4/4). The 5 to 8 unscored questions (20 more minutes) are not modelled. The bank holds 200 questions close to the outline's proportions: the form (10 adapted national items and 70 new ones), 65 more questions on Oregon rules in the state's own file and 55 general questions of other contractor banks, listed by ID in data/universal/contractorlaw-or.json. Dashboard: four training sets (68, 54, 48 and 30 questions), three short tests that split the bank and the full exam. Recheck ORS chapter 701 for changes operative July 1, 2027."
     }
   ],
   "adjuster": [

@@ -71,14 +71,14 @@
    "explanation": "Power Pages es la plataforma de poco código para sitios web empresariales orientados a usuarios externos. Sus sitios utilizan los mismos datos de Dataverse que el resto de Power Platform."
   },
   "PL900-T1-008": {
-   "stem": "¿Dónde ve un administrador una lista de los agentes de la organización, de Microsoft, partners y equipos internos, con el propietario, uso y riesgos de cada agente?",
+   "stem": "Un agente no logra encontrar la dirección de un cliente tras varios intentos, así que el límite de reintentos que fijó su creador pasa la sesión a una persona. ¿Qué etiqueta recibe la sesión en los análisis?",
    "options": [
-    "Página Temas en Copilot Studio",
-    "Página Entornos del centro de administración de Power Platform",
-    "Área de soluciones de Power Apps",
-    "Registro de agentes del centro de administración de Microsoft 365"
+    "No prevista por el sistema (System unintended)",
+    "Prevista por el sistema (System intended)",
+    "Solicitada por el usuario (User requested)",
+    "Abandonada (Abandoned)"
    ],
-   "explanation": "El registro de agentes de Microsoft Agent 365 se encuentra en el centro de administración de Microsoft 365 y enumera agentes con sus propietarios, uso y riesgos."
+   "explanation": "Superar un umbral fijado por el creador, como varios fallos repetidos, es una escalación no prevista por el sistema (System unintended), porque suele indicar que el usuario está atascado. La prevista por el sistema (System intended) corresponde a reglas de negocio, como derivar a una persona las transferencias de importe elevado."
   },
   "PL900-T1-009": {
    "stem": "¿Qué plataforma de datos requiere una aplicación basada en modelos?",
@@ -606,14 +606,14 @@
    "explanation": "Copilot Studio crea agentes que pueden usar SharePoint como origen de conocimiento y publicarse en Teams y Microsoft 365 Copilot."
   },
   "PL900-T2-008": {
-   "stem": "¿En qué cuatro pilares está construido Microsoft Agent 365?",
+   "stem": "Priya y Omar son creadores del mismo agente. Priya ejecuta un conjunto de pruebas que creó Omar. ¿Quién puede ver las respuestas del agente en esa ejecución?",
    "options": [
-    "Plan, datos, aplicaciones y flujo",
-    "Temas, conocimientos, herramientas y canales para cada agente",
-    "Diseño, construcción, ensayo y publicación",
-    "Gestión, gobernanza, seguridad y valor empresarial"
+    "Ninguno, porque solo se guardan las puntuaciones",
+    "Solo Priya",
+    "Solo Omar",
+    "Tanto Priya como Omar"
    ],
-   "explanation": "El agente 365 se basa en la gestión, la gobernanza, la seguridad y el valor empresarial, dando a los equipos de TI, seguridad y negocios una visión de los agentes."
+   "explanation": "Los creadores pueden ejecutar los conjuntos de pruebas de los demás y ver el estado y las métricas de cualquier ejecución, pero solo quien inició la ejecución puede ver las respuestas del agente y las explicaciones de los resultados."
   },
   "PL900-T2-009": {
    "stem": "Además de la aplicación en sí, una aplicación basada en modelos necesita al menos una tabla y ¿qué otro elemento?",
@@ -656,12 +656,12 @@
    "explanation": "La propiedad de usuario o equipo permite controlar las acciones sobre filas a nivel de usuario. Los datos propiedad de la organización se controlan para toda la organización. Unidad de negocio y ninguna solo se aplican a algunas tablas del sistema."
   },
   "PL900-T2-013": {
-   "stem": "Un informe de gastos debe ser aprobado primero por un jefe de equipo y luego por finanzas, uno tras otro. ¿Qué tipo de aprobación cabe?",
+   "stem": "Un informe de gastos debe ser aprobado primero por un jefe de equipo y luego por finanzas, uno tras otro. ¿Qué tipo de aprobación es adecuado?",
    "options": [
     "Aprobación secuencial",
     "Respuestas personalizadas - Esperar una respuesta",
     "Aprobar/Rechazar - Todos deben aprobar",
-    "Aprobar/Rechazar - Primero para responder"
+    "Aprobar/Rechazar - El primero en responder"
    ],
    "explanation": "Las aprobaciones secuenciales solicitan aprobación a cada aprobador en un orden establecido y la solicitud avanza únicamente después de que cada uno responde."
   },
@@ -1107,7 +1107,7 @@
    "explanation": "Desde noviembre de 2020, Dataverse usa tabla, columna, fila y opción en lugar de entidad, campo, registro y conjunto de opciones."
   },
   "PL900-D-004": {
-   "stem": "¿Cuántas bases de datos Dataverse pueden tener un entorno de Power Platform?",
+   "stem": "¿Cuántas bases de datos Dataverse puede tener un entorno de Power Platform?",
    "options": [
     "Una para cada aplicación",
     "Exactamente dos",
@@ -1147,14 +1147,14 @@
    "explanation": "Con orquestación clásica, cada tema tiene frases desencadenadoras y la comprensión del lenguaje natural encuentra la mejor coincidencia; las palabras no tienen que coincidir exactamente."
   },
   "PL900-D-008": {
-   "stem": "Si un agente se ve arriesgado, ¿qué puede hacer un administrador en el Agente 365 mientras la seguridad investiga?",
+   "stem": "Un agente con orquestación generativa responde a una pregunta a partir de su fuente de conocimiento y el usuario se va. La sesión caduca por inactividad sin que quede ningún plan activo. ¿Qué resultado se registra?",
    "options": [
-    "Bloquear el agente de inmediato",
-    "Quitar sus temas",
-    "Moverlo a un entorno de espacio aislado",
-    "Convertirlo en un flujo de agente"
+    "Resuelta confirmada (Resolved confirmed)",
+    "Abandonada (Abandoned)",
+    "Resuelta implícita (Resolved implied)",
+    "Sin interacción (Unengaged)"
    ],
-   "explanation": "El agente 365 permite que los administradores bloqueen un agente arriesgado inmediatamente mientras el equipo de seguridad investiga."
+   "explanation": "Con la orquestación generativa, una sesión que caduca por inactividad sin que quede ningún plan activo (un plan que espera una respuesta del usuario) cuenta como resuelta implícita (Resolved implied). Abandonada se aplica a las sesiones con interacción que caducan sin haberse resuelto ni escalado."
   },
   "PL900-D-009": {
    "stem": "¿Por qué Microsoft recomienda construir una aplicación basada en modelos dentro de una solución?",
@@ -1227,14 +1227,14 @@
    "explanation": "Redirigir a Fin de conversación, Éxito confirmado, Error confirmado, Despedida, Escalar o Empezar de nuevo termina la conversación."
   },
   "PL900-D-016": {
-   "stem": "¿Qué vista de Agent 365 muestra los agentes en un mapa visual agrupados por la plataforma en que se crearon?",
+   "stem": "La mayoría de las respuestas de un agente recibieron un pulgar hacia arriba, pero su página Monitor no muestra ninguna puntuación de satisfacción. ¿Cuál es el motivo más probable?",
    "options": [
-    "Explorador de soluciones",
-    "Página Monitor",
-    "Agent Map",
-    "Espacio de trabajo de datos"
+    "El agente no exige que los usuarios inicien sesión",
+    "Hasta ahora se han valorado muy pocas respuestas",
+    "Las transcripciones de las sesiones tienen más de 28 días",
+    "Ningún usuario respondió a una encuesta de fin de sesión"
    ],
-   "explanation": "Agent Map muestra los agentes de la organización en un mapa visual agrupados por plataforma para identificar los que necesitan atención."
+   "explanation": "La puntuación de satisfacción es el promedio de las puntuaciones de las encuestas de fin de sesión. Los pulgares hacia arriba y hacia abajo se cuentan aparte, en Reacciones, y el requisito de iniciar sesión se aplica a las métricas de usuarios activos."
   },
   "PL900-D-017": {
    "stem": "¿Qué capacidad permite a la gente utilizar una aplicación basada en modelos en un teléfono mientras no tiene conexión de red?",
@@ -1307,14 +1307,14 @@
    "explanation": "Microsoft indica que no se puede exportar una solución que contenga un agente cuyos nombres de temas incluyan puntos."
   },
   "PL900-D-024": {
-   "stem": "¿Qué servicio de Microsoft mantiene un registro de actividad de agente en el Agente 365, así que la organización está lista para auditorías?",
+   "stem": "Un creador cambia la evaluación de un agente de respuestas individuales a conversaciones completas. ¿Qué método de prueba deja de estar disponible?",
    "options": [
-    "Power BI",
-    "Microsoft Purview",
-    "Microsoft Defender",
-    "Microsoft Entra"
+    "Coincidencia de significado (Meaning match)",
+    "Personalizado (Custom)",
+    "Calidad de la respuesta (Answer quality)",
+    "Coincidencia de palabras clave (Keyword match)"
    ],
-   "explanation": "Purview registra la actividad de agentes para auditorías y ayuda a impedir el uso compartido excesivo. Entra controla el acceso y Defender vigila las amenazas."
+   "explanation": "La coincidencia de significado (Meaning match) solo funciona con conjuntos de pruebas de respuesta individual. Los métodos de coincidencia de palabras clave, calidad de la respuesta y personalizado funcionan tanto con respuestas individuales como con conversaciones."
   },
   "PL900-D-025": {
    "stem": "Plans de Power Apps está disponible de forma general y habilitado de manera predeterminada. ¿Cómo puede desactivarlo una organización?",
@@ -1387,14 +1387,14 @@
    "explanation": "Los agentes nuevos incluyen un tema del sistema llamado Conversational boosting, que contiene un nodo de respuestas generativas que usa el conocimiento a nivel de agente."
   },
   "PL900-D-032": {
-   "stem": "¿En qué unidad muestra la administración de costos de Agent 365 el uso de IA que se factura a las organizaciones?",
+   "stem": "¿Qué método de prueba de la evaluación de agentes puntúa cada respuesta sobre un 100 % y la compara con una puntuación de aprobación fijada por el creador?",
    "options": [
-    "Capacidad de Dataverse",
-    "Solicitudes de Power Automate",
-    "Minutos de Azure DevOps",
-    "Copilot Credits"
+    "Coincidencia de texto (Text match)",
+    "Coincidencia de palabras clave (Keyword match)",
+    "Uso de herramientas (Tool use)",
+    "Coincidencia exacta (Exact match)"
    ],
-   "explanation": "La administración de costos muestra el uso de Copilot Credits por usuario, grupo, agente y servicio, y permite que los administradores establezcan límites de gasto."
+   "explanation": "La coincidencia de texto (Text match) puntúa sobre un 100 % en qué medida el texto de la respuesta coincide con la respuesta esperada, y el creador fija la puntuación de aprobación. La coincidencia exacta, la de palabras clave y el uso de herramientas solo indican si se aprueba o no."
   },
   "PL900-D-033": {
    "stem": "Además de una descripción en lenguaje natural, ¿qué puede agregar un creador a un plan para guiar a Copilot?",
@@ -1843,14 +1843,14 @@
    "explanation": "Los flujos de agente con el desencadenador Cuando un agente llama al flujo se pueden agregar como herramientas de agentes."
   },
   "PL900-D-073": {
-   "stem": "¿Qué dos son evaluadores de seguridad en la evaluación de agentes de Copilot Studio? (Elige dos).",
+   "stem": "¿Para qué dos métodos de prueba de la evaluación de agentes debe el creador introducir una respuesta esperada en cada caso de prueba? (Elige dos.)",
    "options": [
-    "Comparar significado",
-    "Autolesiones",
-    "Similitud de texto",
-    "Violencia"
+    "Coincidencia de significado (Meaning match)",
+    "Coincidencia de palabras clave (Keyword match)",
+    "Coincidencia exacta (Exact match)",
+    "Calidad de la respuesta (Answer quality)"
    ],
-   "explanation": "Los cuatro evaluadores de seguridad son odio e injusticia, contenido sexual, violencia y autolesiones. Comparar significado y similitud puntúan la calidad de las respuestas."
+   "explanation": "La coincidencia de significado y la coincidencia exacta comparan la respuesta del agente con una respuesta esperada. La coincidencia de palabras clave busca las palabras clave o frases indicadas, y la calidad de la respuesta no necesita ninguna de las dos cosas."
   },
   "PL900-D-074": {
    "stem": "¿Qué rol de seguridad debe tener un creador en el entorno para crear una aplicación mediante una conversación con Copilot?",
@@ -2117,7 +2117,7 @@
    "explanation": "Las métricas generales se actualizan en un plazo de dos horas; las métricas de IA, como sentimiento, se actualizan a diario; el costo, cada pocas horas; y la lista de temas generados, semanalmente."
   },
   "PL900-D-098": {
-   "stem": "¿Qué característica puede generar una aplicación basada en modelos junto con tablas Dataverse de una descripción de un problema de negocio?",
+   "stem": "¿Qué característica puede generar una aplicación basada en modelos junto con tablas de Dataverse a partir de una descripción de un problema de negocio?",
    "options": [
     "Formularios de creación rápida",
     "Planes (Plans) en Power Apps",

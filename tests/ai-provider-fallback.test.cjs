@@ -274,3 +274,41 @@ test('a Claude reservation covers the dearest charge and no more', () => configu
   const dearest = ((inputTokenBound(big).tokens + 8192) * p.input * 2 + 16000 * p.output) / 1e6;
   assert.ok(Math.abs(reserved - dearest) < 1e-3, `${reserved} against ${dearest}`);
 }));
+
+test('a long conversation is held at its real token count, not its bytes, when bytes would stop the run', () => configured(async () => {
+  // 400,000 bytes would hold $3.20 or more at Opus prices; 100,000 real tokens hold about $0.95.
+  const long = { ...ask, model: 'claude-opus-test', max_tokens: 16000, messages: [{ role: 'user', content: 'a'.repeat(400_000) }] };
+  const run = async (count, extra = {}, limits) => {
+    const urls = [], held = []; let counted;
+    const l = ledger(limits);
+    const reserve = l.reserve;
+    l.reserve = (p, n) => { held.push(n); return reserve(p, n); };
+    const ai = new AiSession(l, 'question-audit', 2, async (url, init) => {
+      urls.push(url);
+      if (/count_tokens|input_tokens/.test(url)) { counted = JSON.parse(init.body); return count(); }
+      return Response.json(url.includes('anthropic') ? reply : openaiReply);
+    });
+    const result = await ai.create({ ...long, ...extra }).catch((e) => e);
+    return { urls, held, counted, result };
+  };
+  const ok = () => Response.json({ input_tokens: 100_000 });
+  const claude = await run(ok);
+  assert.equal(claude.result.content[0].text, 'Hello');
+  assert.deepEqual(claude.urls, ['https://api.anthropic.com/v1/messages/count_tokens', 'https://api.anthropic.com/v1/messages']);
+  assert.ok(Math.abs(claude.held[0] - ((110_000 + 8192) * 8 + 16000 * 20) / 1e6) < 1e-5, String(claude.held[0]));
+  assert.ok(!('max_tokens' in claude.counted) && !('stream' in claude.counted), 'only fields the count accepts are sent');
+  // No count, or one that is still too dear: the cap holds and nothing billable is sent.
+  for (const bad of [() => new Response('{}', { status: 400 }), () => { throw new Error('offline'); }, () => Response.json({ input_tokens: 390_000 })]) {
+    const r = await run(bad);
+    assert.ok(r.result instanceof AiUnavailable);
+    assert.ok(r.urls.every((u) => /count_tokens|input_tokens/.test(u)));
+    assert.equal(r.held.length, 0);
+  }
+  // A short request needs no count.
+  assert.equal((await run(ok, { messages: ask.messages })).urls.length, 1);
+  // ChatGPT takes over when Claude has no key, and is counted the same way.
+  delete process.env.ANTHROPIC_API_KEY;
+  const openai = await run(ok);
+  assert.deepEqual(openai.urls, ['https://api.openai.com/v1/responses/input_tokens', 'https://api.openai.com/v1/responses']);
+  assert.ok(!('max_output_tokens' in openai.counted) && !('store' in openai.counted));
+}));

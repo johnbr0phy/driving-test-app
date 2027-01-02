@@ -37,6 +37,22 @@ class Unreachable(ValueError):
     """The source could not be fetched. Nothing about the quote was checked."""
 
 
+class RateLimited(ValueError):
+    """HTTP 429. The site answered and asked this client to slow down."""
+
+    def __init__(self, retry_after):
+        super().__init__("source returned HTTP 429")
+        text = (retry_after or "").strip()
+        self.delay = int(text) if re.fullmatch(r"[0-9]{1,6}", text) else 60
+
+
+# After a 429, wait as long as the site asks, then keep to a slower pace for the
+# rest of the run. codes.ohio.gov asks for 60 seconds and allows about one page a
+# second (measured Jan 2 2027). A bank can cite 70 of its pages.
+SLOW_PACE = 1.5
+MAX_RATE_WAIT = 180  # seconds per host and run, then the source counts as unreachable
+
+
 # Bot-check pages that some sites serve to CI runners in place of the document.
 # A short page with one of these phrases is the site's gate, not the source.
 _CHALLENGE = re.compile(r"request is being verified|checking your browser|verify you are human"
@@ -262,6 +278,8 @@ def _download(url):
                         retries += 1
                         time.sleep(int(delay))
                         continue
+                if response.status == 429:
+                    raise RateLimited(response.getheader("Retry-After"))
                 if response.status != 200:
                     raise ValueError(f"source returned HTTP {response.status}")
                 if response.getheader("Content-Encoding", "identity").lower() != "identity":
@@ -307,6 +325,27 @@ class Sources:
         self.cache_lock = threading.Lock()
         self.host_locks = {}
         self.failures = {}
+        self.limited = {}  # host: (seconds waited after 429s, time of the next request or None)
+
+    def _fetch(self, url, host):
+        """Download at the pace the site asks for. The caller holds the host's lock."""
+        while True:
+            waited, ready = self.limited.get(host, (0, 0))
+            if ready is None:
+                raise RateLimited(None)  # out of time, so stop asking this site
+            time.sleep(max(0, ready - time.monotonic()))
+            try:
+                result = _download(url)
+            except RateLimited as error:
+                delay = max(error.delay, SLOW_PACE)
+                if waited + delay > MAX_RATE_WAIT:
+                    self.limited[host] = (waited, None)
+                    raise
+                self.limited[host] = (waited + delay, time.monotonic() + delay)
+                continue
+            if host in self.limited:
+                self.limited[host] = (waited, time.monotonic() + SLOW_PACE)
+            return result
 
     def document(self, url: str) -> tuple[str, str]:
         _target(url)
@@ -325,7 +364,7 @@ class Sources:
                     return self.docs[url]
             fetching = True
             try:
-                body, kind, charset = _download(url)
+                body, kind, charset = self._fetch(url, host)
                 fetching = False
                 if kind in {"application/xml", "text/xml"}:
                     parts = _target(url)

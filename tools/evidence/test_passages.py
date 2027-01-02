@@ -189,7 +189,8 @@ class PassagesTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             passages.Sources().verify(URL, QUOTE)
 
-    def test_site_failures_are_unreachable_and_citation_faults_are_not(self):
+    @patch("time.sleep")
+    def test_site_failures_are_unreachable_and_citation_faults_are_not(self, _):
         for reply in [TimeoutError, ConnectionResetError, lambda: response(status=403),
                       lambda: response(status=429), lambda: response(status=503)]:
             self.get.side_effect = [reply() for _ in range(3)]
@@ -203,6 +204,43 @@ class PassagesTest(unittest.TestCase):
             with self.assertRaises(ValueError) as caught:
                 passages.Sources().verify(URL, QUOTE)
             self.assertNotIsInstance(caught.exception, passages.Unreachable)
+
+    def limited(self, retry_after):
+        result = response(status=429)
+        if retry_after:
+            result.headers["Retry-After"] = retry_after
+        return result
+
+    def waits(self, sleep):
+        return [round(c.args[0], 1) for c in sleep.call_args_list if c.args[0] > 0]
+
+    @patch("time.monotonic", return_value=1000)
+    @patch("time.sleep")
+    def test_rate_limit_waits_as_asked_then_slows_down(self, sleep, _):
+        page = lambda: response(QUOTE.encode(), "text/plain")
+        self.get.side_effect = [self.limited("60"), page(), page()]
+        self.assertTrue(self.sources.verify(URL, QUOTE))
+        self.assertTrue(self.sources.verify(URL + "/2", QUOTE))
+        self.assertEqual(self.waits(sleep), [60, passages.SLOW_PACE])
+
+    @patch("time.sleep")
+    def test_rate_limited_page_still_needs_the_quote(self, _):
+        self.get.side_effect = [self.limited("1"), response(b"The maximum distance is 40 metres.", "text/plain")]
+        with self.assertRaisesRegex(ValueError, "quotation absent") as caught:
+            self.sources.verify(URL, QUOTE)
+        self.assertNotIsInstance(caught.exception, passages.Unreachable)
+
+    @patch("time.sleep")
+    def test_rate_limit_that_never_lifts_stays_unreachable_and_stops_asking(self, sleep):
+        for header, asked in (("60", 4), (None, 4), ("3600", 1)):
+            with self.subTest(header):
+                self.sources = passages.Sources()
+                self.get.reset_mock()
+                self.get.side_effect = lambda header=header: self.limited(header)
+                for url in (URL, URL + "/2"):
+                    with self.assertRaisesRegex(passages.Unreachable, "HTTP 429"):
+                        self.sources.verify(url, QUOTE)
+                self.assertEqual(self.get.call_count, asked)
 
     def test_wiki_view_counter_does_not_change_the_fingerprint(self):
         page = "<html><body><p>" + QUOTE + "</p><footer>This page has been accessed {} times.</footer></body></html>"

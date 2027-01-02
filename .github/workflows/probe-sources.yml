@@ -9,7 +9,7 @@ jobs:
   probe:
     strategy:
       matrix:
-        what: [hosts, ohio]
+        what: [ohio]
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:

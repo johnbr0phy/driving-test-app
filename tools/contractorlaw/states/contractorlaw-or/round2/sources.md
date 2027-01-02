@@ -29,12 +29,12 @@ All questions are original Tigertest practice material. This list backs the 65 q
 ## Documents cited
 
 - [Oregon Revised Statutes, 2023 Edition, chapter 701](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf), fetched 2027-01-02
+- [Oregon Laws 2024, chapter 2, effective March 7, 2024](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 87](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 656](https://www.oregonlegislature.gov/bills_laws/archive/2023ors656.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 657B](https://www.oregonlegislature.gov/bills_laws/archive/2023ors657B.pdf), fetched 2027-01-02
 - [Oregon Laws 2024, chapter 20](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0020.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 653](https://www.oregonlegislature.gov/bills_laws/archive/2023ors653.pdf), fetched 2027-01-02
-- [Oregon Laws 2024, chapter 2, effective March 7, 2024](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 279C](https://www.oregonlegislature.gov/bills_laws/archive/2023ors279C.pdf), fetched 2027-01-02
 - [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf), fetched 2027-01-02
 - [Oregon Revised Statutes, 2023 Edition, chapter 455](https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf), fetched 2027-01-02
@@ -191,7 +191,7 @@ How the law was checked on 2027-01-02:
 | CBLOR-VLAW-041 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(2)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.081(1)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-042 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(2)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(4)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.084(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLAW-043 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.992(4)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.117(2)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
-| CBLOR-VLAW-044 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.315](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
+| CBLOR-VLAW-044 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.315](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf); [Oregon Laws 2024, chapter 2, effective March 7, 2024, Section 3, ORS 701.420(1), as amended](https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2024orlaw0002.pdf) |
 | CBLOR-VLAW-045 | [Oregon Revised Statutes, 2023 Edition, chapter 701, ORS 701.131(2)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors701.pdf) |
 | CBLOR-VLIE-006 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.021(3)(b)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
 | CBLOR-VLIE-007 | [Oregon Revised Statutes, 2023 Edition, chapter 87, ORS 87.010(3)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors087.pdf) |
@@ -215,7 +215,7 @@ How the law was checked on 2027-01-02:
 | CBLOR-VCOD-005 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2.1](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
 | CBLOR-VCOD-006 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R109.1.4.1](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
 | CBLOR-VCOD-007 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R109.1.4](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf); [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R109.1.5.2](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
-| CBLOR-VCOD-008 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, item 8](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf); [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, item 3](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf); [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, items 12 and 13](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
+| CBLOR-VCOD-008 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, item 8](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf); [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, items 2 to 4](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf); [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R105.2, Building, item 12](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
 | CBLOR-VCOD-009 | [2026 Oregon Residential Specialty Code, Chapter 1, effective October 1, 2026, Section R109.1.1](https://www.oregon.gov/bcd/codes-stand/Documents/26orsc-ch01.pdf) |
 | CBLOR-VCOD-010 | [Oregon Revised Statutes, 2023 Edition, chapter 455, ORS 455.475(1)(a)](https://www.oregonlegislature.gov/bills_laws/archive/2023ors455.pdf) |
 | CBLOR-VSAF-044 | [Oregon OSHA Division 3, Subdivision M (Fall Protection), OAR 437-003-1501(1)](https://osha.oregon.gov/OSHARules/div3/div3M.pdf) |

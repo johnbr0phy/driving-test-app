@@ -79,14 +79,18 @@
     ],
     "cblORTax": [
       "CBL-TAX-004",
-      "CBL-TAX-010",
       "CBL-TAX-012",
       "CBL-TAX-015",
       "CBL-TAX-017",
-      "CBLFL-TAX-002"
+      "CBLFL-TAX-002",
+      "CBLFL-TAX-003"
     ]
   },
-  "left_out": {},
+  "left_out": {
+    "gives January 31 as the W-2 date with no word on weekends, and January 31, 2027 is a Sunday": [
+      "CBL-TAX-010"
+    ]
+  },
   "review": {
     "reader": "",
     "date": "2027-01-02",

@@ -14587,6 +14587,79 @@
         "taSCPolicy": "Title and General Insurance Principles",
         "taSCClearing": "Title Exceptions and Clearing Title"
       }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "idBase": 11865300,
+      "examLabel": "Ohio Title Insurance Agent",
+      "fullName": "Ohio title insurance agent exam",
+      "total": 100,
+      "general": 29,
+      "passPct": 70,
+      "blueprint": {
+        "ohTitleLaw": 10,
+        "ohTitleGeneral": 10,
+        "ohTitleProperty": 18,
+        "ohTitleTransfer": 17,
+        "ohTitlePolicy": 20,
+        "ohTitleLiens": 17,
+        "ohTitleClosing": 8
+      },
+      "bank": {
+        "ohTitleLaw": 20,
+        "ohTitleGeneral": 20,
+        "ohTitleProperty": 36,
+        "ohTitleTransfer": 34,
+        "ohTitlePolicy": 40,
+        "ohTitleLiens": 34,
+        "ohTitleClosing": 16
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI Ohio title insurance agent outline (Series 11-37, bulletin of August 2026) and current Ohio law. Not affiliated with the Ohio Department of Insurance or PSI; confirm rules in official Department materials.",
+      "passLine": "The real exam needs 70% to pass.",
+      "setNames": {
+        "1": "Ohio Insurance Law & Insurance Basics",
+        "2": "Real Property, Transfers & Recording",
+        "3": "Title Policies & Searching",
+        "4": "Liens, Clearing Title & Closing"
+      },
+      "partNames": {
+        "2": [
+          "Ownership, Descriptions & Recording",
+          "Deeds, Estates & Other Transfers"
+        ]
+      },
+      "trainingCovers": "Ohio insurance law, real property, title policies and clearing title",
+      "setCategories": {
+        "1": [
+          "ohTitleLaw",
+          "ohTitleGeneral"
+        ],
+        "2": [
+          "ohTitleProperty",
+          "ohTitleTransfer"
+        ],
+        "3": [
+          "ohTitlePolicy"
+        ],
+        "4": [
+          "ohTitleLiens",
+          "ohTitleClosing"
+        ]
+      },
+      "heroLead": "Ohio title law, real property, policies and closing.",
+      "testsHeading": "Full-length practice exam · 100 questions at the PSI outline weights",
+      "note": "PSI Series 11-37 (bulletin PDF created 8/20/2026, checked 1/2/2027): 100 questions, 2 hours, 70% to pass. The full-length exam has the outline percentages as item counts: regulation 10, general insurance 10, real property 35 (split 18 and 17), title insurance 20, exceptions and clearing title 25 (split 17 and 8). The bank holds 200 questions, all in its own file and twice those counts: 15 adapted national items and 185 written for Ohio. 4 sets, 3 short tests and the full exam, plus one more step for each set that splits into parts.",
+      "categoryLabels": {
+        "ohTitleLaw": "Ohio Insurance Regulation",
+        "ohTitleGeneral": "General Insurance",
+        "ohTitleProperty": "Ownership, Descriptions & Recording",
+        "ohTitleTransfer": "Acquisition & Transfer of Property",
+        "ohTitlePolicy": "Title Insurance Policies & Searching",
+        "ohTitleLiens": "Exceptions, Liens & Clearing Title",
+        "ohTitleClosing": "Settlement & Closing"
+      }
     }
   ],
   "pesticide": [

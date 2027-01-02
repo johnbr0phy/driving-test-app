@@ -1,0 +1,1750 @@
+{
+  "author": "builder-pesticide-fl-2",
+  "novice": "novice-pesticide-fl-2",
+  "choices": "choices-pesticide-fl-2",
+  "reviewer": "reader-pesticide-fl-2",
+  "items": {
+    "PESTFL-LIC-001": {
+      "mistakes": {
+        "0": "Anyone who is paid to spray is thought to be a commercial applicator, even when the land is farmed by the employer.",
+        "1": "Working for someone else, not for oneself, is confused with working for a public agency.",
+        "2": "A dealer license is thought to cover anyone who handles restricted-use products, not only people who sell them."
+      },
+      "defence": "A paid worker spraying land he does not own looks like a commercial applicator, and only the statutory definition shows that the employer's owned or rented farm keeps the work private.",
+      "revision": "a7761f9212901c065cba3089722100d17658df20fbc2a1a76f67218125e9bcf6",
+      "novice": "knowledge",
+      "rule": "One has to know that applying on land the farm employer rents still falls under a private applicator license.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-LIC-002": {
+      "mistakes": {
+        "0": "Covering costs is thought not to count as pay, so fuel money seems allowed.",
+        "2": "Payment in kind is believed to fall outside compensation because no cash changes hands.",
+        "3": "A private license is thought to allow ordinary custom spraying for neighbors."
+      },
+      "defence": "",
+      "revision": "acec1c23ec77fac2fe9c73c0737340dd221a1c4be5b29b4fc8cce2367ad7ba2c",
+      "novice": "knowledge",
+      "rule": "One has to know that a private applicator may be repaid only by traded personal services, not cash or crop.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-LIC-003": {
+      "mistakes": {
+        "0": "The 2-year record retention period is mistaken for the license term.",
+        "1": "A 3-year certification cycle, common for pesticide licenses elsewhere, is assumed to apply in Florida.",
+        "2": "The federal limit of 5 years on a certification period is taken as the Florida term."
+      },
+      "defence": "",
+      "revision": "41b49fc8aec1c7a6f3ce3b19682b9177401ef4d5ea35f41fbfcae3cc3ea41a81",
+      "novice": "knowledge",
+      "rule": "One has to know that the Florida applicator license runs 4 years.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-LIC-004": {
+      "mistakes": {
+        "1": "A one-month grace period is assumed, as with many bills and permits.",
+        "2": "The 90-day grace period for a mosquito control license is applied to a restricted-use applicator license.",
+        "3": "The fee is thought to start only halfway through the year in which an expired license can still be renewed."
+      },
+      "defence": "",
+      "revision": "da11ea7219c5488841115f2e5c32287898b801998f941eb629161214a80d80db",
+      "novice": "knowledge",
+      "rule": "One has to know the length of Florida's late-fee-free renewal window for an expired license, and 30, 60, 90 and 180 days are all usual grace periods.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-LIC-005": {
+      "mistakes": {
+        "1": "Farmers who fly their own aircraft are thought to add the category to a private license, and public agencies are overlooked.",
+        "2": "Aerial work is linked with one's own farm and government spraying, and commercial operators are left out.",
+        "3": "A category is assumed to be open to every license type once its exam is passed."
+      },
+      "defence": "",
+      "revision": "5f510b99941d6b4f050e8d4ad74692e80efdf7b04fa7ed32e8176cf7d6c99202",
+      "novice": "knowledge",
+      "rule": "One has to know which Florida license types offer the aerial category.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-LIC-006": {
+      "mistakes": {
+        "0": "The head of the department that issues the license is thought to receive legal papers for its licensees.",
+        "2": "The state's chief lawyer is thought to accept lawsuits aimed at people from other states.",
+        "3": "A local license holder is thought to have to vouch for the nonresident and stand in for them."
+      },
+      "defence": "",
+      "revision": "0fd4847ed95c4b22c1ea19990157fd918b568025c703253370787bffb5611096",
+      "novice": "knowledge",
+      "rule": "One has to know which official Florida names for service of process, since the Secretary of State (the usual civic default) and the Commissioner of Agriculture (the pesticide regulator) are both tempting.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-LIC-007": {
+      "mistakes": {
+        "0": "The older rule of 2 core units for each category, used until January 1, 2005, is thought to be still in force.",
+        "1": "Core units are thought to equal half of a 12-unit category, as if the old split between core and category units still applied.",
+        "2": "The core and category units are thought to form one combined total of about 10."
+      },
+      "defence": "All four numbers are believable, since the older 2-unit core rule and category totals of 4 to 16 units are both real, so the current figure has to be known.",
+      "revision": "140d9550f6816855a47379c84dd283dfa4fd9d59b6634aae19bf47f80118b8f2",
+      "novice": "knowledge",
+      "rule": "One has to know how many core units Florida requires for recertification.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-USE-001": {
+      "mistakes": {
+        "1": "Direct supervision is thought to mean a small crew that one person can watch closely.",
+        "2": "A round limit of 10 per supervisor is assumed.",
+        "3": "Supervision by phone is thought to allow a much larger crew than the statute does."
+      },
+      "defence": "",
+      "revision": "b227aae44a72c07c96ad5eb2b829f4d382c5c5098aa7ae7f00ae091627e966ac",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's cap on unlicensed workers under one licensee's direct supervision.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-USE-002": {
+      "mistakes": {
+        "0": "The shortest common restricted-entry interval, 12 hours, is taken as the look-back period.",
+        "2": "One day is assumed because a warning about yesterday's spraying feels sufficient.",
+        "3": "The longer 72-hour restricted-entry interval used for some products in dry areas is mistaken for the Florida look-back."
+      },
+      "defence": "",
+      "revision": "e8408a4d0fb90bee22ca5094eca186f1c949990a9843aee227ad92dd295c2c97",
+      "novice": "knowledge",
+      "rule": "One has to know how far back Florida's label-warning briefing for field workers reaches.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-USE-003": {
+      "mistakes": {
+        "0": "Direct supervision is read literally as watching the applicator work.",
+        "2": "Being on the same property is thought to be the least that direct supervision can mean.",
+        "3": "Mixing is known to be the riskiest step, so the licensee is thought to have to attend it."
+      },
+      "defence": "Everyday meaning points to watching or being on the property, and only the Florida rule and definition show that instant contact is enough when the label is silent.",
+      "revision": "601f8c791b6eac72d410877bfc1eeddddbce4f24deb6a60d2e083b5107503b25",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's default meaning of supervision when the label is silent.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-USE-004": {
+      "mistakes": {
+        "0": "Control of a related pest is thought to extend the label to the whole family.",
+        "1": "Listing the pest anywhere on the label is thought to matter more than listing the crop being treated.",
+        "3": "Any use not printed on the main label is thought to need a special local need registration."
+      },
+      "defence": "Many growers think the pest must be on the label, so choosing the site over the same pest on another crop depends on knowing the statutory exception.",
+      "revision": "0311eee6e910dfb65b1e7277f628ffdf0dd4d9d4ab880319a1a66718a003cfa6",
+      "novice": "knowledge",
+      "rule": "One has to know that an unlisted pest may be treated if the label lists the crop or site.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-USE-005": {
+      "mistakes": {
+        "0": "The company that wrote the label is thought to control any change from its rates.",
+        "1": "A local extension agent's advice is mistaken for a legal approval.",
+        "2": "Any departure from the label is thought to need the regulator's permission."
+      },
+      "defence": "The manufacturer and the state both seem to have more authority over a label rate, so the customer's consent is not the natural choice without knowing the proviso.",
+      "revision": "4a158b2c11fe80936bbc8a1f15ee903024586803353756fac233802aba28cc0b",
+      "novice": "knowledge",
+      "rule": "One has to know that Florida requires the consent of the person buying the service for a below-label dosage.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-USE-006": {
+      "mistakes": {
+        "1": "Work on one's own farm is thought always to need the private license, whatever else is held.",
+        "2": "A public license is thought to be needed for any work outside the paid commercial business.",
+        "3": "Buying the restricted-use product for one's own farm is thought to require a dealer license."
+      },
+      "defence": "",
+      "revision": "d289529e228feeeba8d2b7ed6755b997eab40075b44792a50565c247d8450589",
+      "novice": "knowledge",
+      "rule": "One has to know that a commercial license in the right category already covers the applicator's own farm.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-USE-007": {
+      "mistakes": {
+        "0": "Refusing to cooperate is thought to reduce the award, as shared fault might.",
+        "2": "The agriculture department is thought to decide private damage claims.",
+        "3": "Photographs are thought to be an acceptable substitute for letting the licensee look."
+      },
+      "defence": "",
+      "revision": "82372c00cdb7109efe46dc6ebc7d284984c0ea1bf1e7422e52858daa2ad91ba6",
+      "novice": "knowledge",
+      "rule": "One has to know that refusing the licensee access bars the Florida damage claim outright.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-REC-001": {
+      "mistakes": {
+        "0": "Records are thought to be due the same day, because that is good practice.",
+        "1": "A weekly paperwork deadline is assumed.",
+        "3": "The former federal 14-day limit for restricted-use records, rescinded in July 2025, is thought to apply in place of Florida's shorter one."
+      },
+      "defence": "The former federal 14-day limit and the good practice of same-day entry are both strong rivals, so the learner needs Florida's own deadline.",
+      "revision": "882df234a068211751c4900414b44da617181c841fdd219ba293d9997295256d",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's deadline for recording a restricted-use application.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-REC-002": {
+      "mistakes": {
+        "0": "Records are thought to matter only until the next season.",
+        "1": "A 3-year retention period, used for some other pesticide records, is assumed.",
+        "2": "The federal five-year certification limit is confused with record retention."
+      },
+      "defence": "",
+      "revision": "bdcb05d731b0c714723e7f11fd4c1d2fd53700324642d3b6777f787b3d50a755",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's 2-year retention period for restricted-use records.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-REC-003": {
+      "mistakes": {
+        "1": "The customer copy is thought to be due soon after the job, with the invoice.",
+        "2": "The 60-day renewal limit for an expired license is mixed up with the record copy.",
+        "3": "A quarterly report to customers is thought to satisfy the rule."
+      },
+      "defence": "Nothing in the stem hints at a length of time, and the other periods all resemble real paperwork deadlines, so the 30 days must be known.",
+      "revision": "79f9e8756eb4e2ace042304ee8c49e2cc4f008a0075d41392528641dc74e9269",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's 30-day deadline for giving the customer the restricted-use application record.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-REC-004": {
+      "mistakes": {
+        "0": "Tracing a bad batch is thought to be a purpose of the record, so the lot number seems required.",
+        "2": "The signal word is thought to be recorded because it shows how hazardous the product was.",
+        "3": "The entry interval, which federal worker rules require in displayed application information, is thought to be part of this record too."
+      },
+      "defence": "",
+      "revision": "ecb5a8f4382276625445a63f9b5048521b0f45c5c84f9038fbab53447212743b",
+      "novice": "knowledge",
+      "rule": "One has to know which of these details Florida's restricted-use record rule lists.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-REC-005": {
+      "mistakes": {
+        "0": "The urgency of a medical request is applied to an ordinary one.",
+        "1": "A working week is assumed to be the usual time for answering an employee's paperwork request.",
+        "3": "A two-week response time, close to the longer federal period, is thought to apply."
+      },
+      "defence": "",
+      "revision": "a3c559bb9ee58ebe90595929f6c90b1a9d824e02eb3a93217ede78ec1187c51c",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's 2-working-day deadline for a written non-emergency information request.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-DRF-001": {
+      "mistakes": {
+        "0": "Any noticeable breeze is thought to stop these herbicides, though the rule only sets distances at 5 mph.",
+        "1": "The 15 mph limit printed on many herbicide labels is taken as the Florida limit.",
+        "2": "Ground booms are thought to be allowed in much stronger wind because they spray close to the ground."
+      },
+      "defence": "",
+      "revision": "36f14fff34b437ae145b819b54129f6a5a8a56cf5c28bfde8dc904b0958cb6a0",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's wind ceiling for boom spraying 2,4-D near susceptible crops.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-DRF-002": {
+      "mistakes": {
+        "1": "The ground figure for 0 to 3 mph, 1/8 mile, is used without moving to the next wind band.",
+        "2": "The ground figure for 6 to 10 mph, 1/2 mile, is used for a 5 mph wind.",
+        "3": "The aerial column of the table is read in place of the ground column."
+      },
+      "defence": "Three of the four distances are real entries in the table, so the learner must match the ground column, the downwind direction and the 3 to 6 mph row.",
+      "revision": "8346735ab8a9ce352ce8556901682a913336ff3a72eed41fcb6b72afd386c0be",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's dicamba downwind buffer from tomatoes at 5 mph.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-DRF-003": {
+      "mistakes": {
+        "0": "Quarter-hour checks are assumed because wind can shift quickly.",
+        "2": "Half-hourly checks are assumed as a cautious middle interval.",
+        "3": "A reading now and then is thought to be enough once the first one was acceptable."
+      },
+      "defence": "",
+      "revision": "2dd252f7c337a5011d5d0c2fe383fd6fd6e72318ca45c522dcf2e3c5dc63dda3",
+      "novice": "knowledge",
+      "rule": "One has to know how often Florida requires wind readings to be recorded during organo-auxin spraying.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-DRF-004": {
+      "mistakes": {
+        "0": "The six-foot height for aerial and airblast work is applied to ground rigs.",
+        "1": "Wind is thought to matter where the spray lands, at the top of the crop.",
+        "3": "The raised mast of a weather station is thought to set the height for field wind readings too."
+      },
+      "defence": "Six feet is the rule's real height for aerial and airblast work, so the learner has to know which height belongs to ground application.",
+      "revision": "c3c901ed06645dfa0683a03a7f5e5c466742b153166eaf88fce1d989e483d560",
+      "novice": "knowledge",
+      "rule": "One has to know where Florida's triclopyr rule says to measure wind speed.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-DRF-005": {
+      "mistakes": {
+        "0": "Nearly every spray job is thought to need these records.",
+        "1": "The 10 of the 10 mph wind limit is carried over to the acreage.",
+        "2": "Only a full field-sized block is thought to be large enough to need records."
+      },
+      "defence": "",
+      "revision": "0985e885253bd0be3256a580b0815a24062b13ba563a20ca053efc95f2dac2fa",
+      "novice": "knowledge",
+      "rule": "One has to know the 24-hour acreage that triggers Florida's organo-auxin records.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-LAW-001": {
+      "mistakes": {
+        "0": "The ordinary registration section is thought to include a fast track for emergencies.",
+        "1": "A state's special local need is taken to be the same thing as a state's emergency.",
+        "3": "Section 25(b) is recalled as the section about exemptions, without its limit to minimum-risk products."
+      },
+      "defence": "",
+      "revision": "753f9c7b27117ac571dacb960890067b224472fc072c7da6169333bed4754840",
+      "novice": "knowledge",
+      "rule": "One has to know that emergency exemptions are FIFRA Section 18, not 24(c).",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-LAW-002": {
+      "mistakes": {
+        "0": "The 25-foot zone for medium or coarser sprays is applied to every ground sprayer.",
+        "2": "A middle distance is assumed because air blast is stronger than a boom but is not aerial.",
+        "3": "The zone is thought to grow with the throwing distance of the fan, past the rule's largest figure."
+      },
+      "defence": "Choosing 100 feet takes knowing that air blast is grouped with aerial and fine sprays, because the 25 feet offered is a real zone in the same rule for coarser sprays.",
+      "revision": "4a320b5ce013fd9ec76ecd7785336654089292d5cdfa274f570a9fe4ebceaa3b",
+      "novice": "knowledge",
+      "rule": "One has to know the application exclusion zone distance for air blast sprayers.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-LAW-003": {
+      "mistakes": {
+        "0": "The learner knows the certified applicator exemption but not the second one, for crop advisors whose program training covers the handler topics.",
+        "1": "Working under a certified applicator, which allows restricted use pesticides to be applied, is thought to replace handler training as well.",
+        "3": "A dealer's license is thought to prove the same safety training that a crop advisor's program gives."
+      },
+      "defence": "",
+      "revision": "29519c37af92bd9e16e048faef96a65ffaf665a3fceab33b71b9983508adfdef",
+      "novice": "knowledge",
+      "rule": "One has to know which groups the Worker Protection Standard exempts from handler training.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-LBL-001": {
+      "mistakes": {
+        "0": "WARNING is thought to be the strongest signal word.",
+        "1": "The order of WARNING and CAUTION is reversed.",
+        "3": "The category scale is read backwards, with higher numbers as more toxic."
+      },
+      "defence": "",
+      "revision": "49c56fec9b5a0981cda82926705f963698bc945439dcafddaa98cc8e139e5551",
+      "novice": "knowledge",
+      "rule": "One has to know that WARNING corresponds to Toxicity Category II.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-LBL-002": {
+      "mistakes": {
+        "0": "WARNING is thought to be the mildest signal word.",
+        "2": "Any signal word shown is thought to be the strongest one, for safety.",
+        "3": "The workplace sign word NOTICE is thought to serve for the least toxic pesticides."
+      },
+      "defence": "",
+      "revision": "de73bfdda9edbadc691eacfac824dd1cf30237ea8e9cc1ded79b5ee8502e4694",
+      "novice": "knowledge",
+      "rule": "One has to know that CAUTION is the only signal word allowed on a Category IV label.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-LBL-003": {
+      "mistakes": {
+        "0": "The boundary for Category I is thought to be lower than 30 mg/kg.",
+        "1": "30 is read as a fairly small hazard number, so a mild category is chosen.",
+        "3": "A low LD50 is thought to mean low toxicity."
+      },
+      "defence": "The stem gives only a number, so the learner must know that a lower LD50 is more toxic and that Category I runs up to 50 mg/kg, not a smaller cutoff.",
+      "revision": "a6714b7110e95c6fe59dfc8ffbffa635ae783f5ed06b5a200efa43ba07e1480e",
+      "novice": "knowledge",
+      "rule": "One has to know that an oral LD50 of 50 mg/kg or less is Category I.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-LBL-004": {
+      "mistakes": {
+        "0": "The four-hour interval allowed for some low-risk products is applied to a Category II ingredient.",
+        "1": "The interval for Categories III and IV is assigned one step too high.",
+        "3": "The Category I interval is assigned to Category II because WARNING sounds severe."
+      },
+      "defence": "",
+      "revision": "b3961252d0cd9c0f50d124fa04f110e6c300f81dcdf22e5e45bfc099b88cfe01",
+      "novice": "knowledge",
+      "rule": "One has to know that EPA's general restricted-entry interval for Category II is 24 hours.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-LBL-005": {
+      "mistakes": {
+        "1": "The company that made the product is thought to come last, when it is the first group.",
+        "2": "The last group is read as the most specific one, so it seems to name the product.",
+        "3": "The registration number is confused with the EPA establishment number."
+      },
+      "defence": "",
+      "revision": "a2e474051a5ce6f36fdbfb2560617e57428c8ddf66d8d4efde0fee30f8ecfa32",
+      "novice": "knowledge",
+      "rule": "One has to know that a third number group in an EPA registration number identifies the distributor.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-LBL-006": {
+      "mistakes": {
+        "1": "The word is thought to describe what the applicator sprays, which is the dilution.",
+        "2": "The active ingredient is thought to be the only toxic part, so solvents are ignored.",
+        "3": "The word is thought to warn people who touch the treated surface later."
+      },
+      "defence": "",
+      "revision": "de03c7f282e2c193ac3a768dce93503153062f196f22e0248235f0d58553f7e8",
+      "novice": "knowledge",
+      "rule": "One must know that the signal word reflects the formulated product as sold and not the active ingredient alone, which is an equally tempting choice.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-LBL-007": {
+      "mistakes": {
+        "0": "Products marked DANGER and WARNING are thought to be treated alike.",
+        "2": "Every product that needs a first aid statement is thought to need it in front.",
+        "3": "First aid is thought too important ever to be placed off the front panel."
+      },
+      "defence": "",
+      "revision": "d202e818e3353ea713998bfc51fd513d3d286110c69e5283d6e07ebab5307f60",
+      "novice": "knowledge",
+      "rule": "One has to know which toxicity categories need first aid on the front panel.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-LBL-008": {
+      "mistakes": {
+        "0": "The chemical name rule for active ingredients is applied to inert ingredients as well.",
+        "1": "Inert ingredients are thought to be listed one by one by common name, as on a food label.",
+        "3": "Inert ingredients are thought to be rated for toxicity separately, when the category belongs to the whole product."
+      },
+      "defence": "Chemical and common names are real parts of an ingredient statement, so the learner must know that those go with active ingredients while inerts are given as a total.",
+      "revision": "d9e3944048ca86f4de93cb2d1b831e8b45558fa716bfa5d1b372442981eb0862",
+      "novice": "knowledge",
+      "rule": "One has to know that inert ingredients need only a total percentage on the label.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-LBL-009": {
+      "mistakes": {
+        "0": "The shortest common entry interval is thought to trigger posting.",
+        "1": "Any interval longer than one day is thought to need signs.",
+        "2": "Only the longest intervals, such as 72 hours in dry areas, are thought to need signs."
+      },
+      "defence": "",
+      "revision": "fabd0d4f49ab0e4fe17f738525eb86a7d4a8090d5c40d0bc08e0fec7ce5e4896",
+      "novice": "knowledge",
+      "rule": "One has to know that outdoor posting is required when the restricted-entry interval exceeds 48 hours.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-LBL-010": {
+      "mistakes": {
+        "0": "AVISO is read as a mild notice or piece of advice, so it is matched with CAUTION.",
+        "1": "AVISO is confused with PELIGRO, the Spanish word that goes with DANGER.",
+        "2": "AVISO is thought to be a general notice printed on products that need no signal word."
+      },
+      "defence": "",
+      "revision": "32733a1df474ae31de78f647a101b9c636a4db14dc8a7b04ef189e8552df256e",
+      "novice": "knowledge",
+      "rule": "One must know that AVISO is the Spanish signal word paired with WARNING and that this signal word marks moderate toxicity.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-LBL-011": {
+      "mistakes": {
+        "0": "800 mg/kg is placed in Category II because the 500 mg/kg cutoff is not known.",
+        "2": "A large LD50 is read as great toxicity.",
+        "3": "Any measured lethal dose is thought to call for the word poison."
+      },
+      "defence": "",
+      "revision": "69d78b469cf70302e63012c271d03cadc16f32ce1283f4aca5ba3a7dc0deecc9",
+      "novice": "knowledge",
+      "rule": "One has to know that an oral LD50 of 800 mg/kg falls in Category III, which is CAUTION.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-MGT-001": {
+      "mistakes": {
+        "0": "The economic threshold is given the definition of the economic injury level.",
+        "1": "The threshold is thought to mark the point where damage can no longer be stopped.",
+        "3": "The threshold is thought to be a level at which the whole population can be wiped out."
+      },
+      "defence": "The first option is the textbook definition of the economic injury level, so the learner must know which of the two paired terms triggers action and which marks break-even loss.",
+      "revision": "761e7eb90a5305d1e6a6d7d8bcad4fd71399ea9d4fc3e5256ed7cd3baec78963",
+      "novice": "knowledge",
+      "rule": "One has to know that the economic threshold is the action point, not the break-even economic injury level.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-MGT-002": {
+      "mistakes": {
+        "0": "Most well-known old pesticides were insecticides, so a historic spray on grapevines is assumed to have been used for insects.",
+        "2": "Copper sulfate is known for killing algae and water plants, so the mixture is taken for a weed killer.",
+        "3": "Copper is known to repel snails, so a copper mixture is thought to be mainly a snail product."
+      },
+      "defence": "",
+      "revision": "2be0448148be4ae0e6f526e5e736a920c9280f004ab0c9c1bd8ac80fc0554841",
+      "novice": "knowledge",
+      "rule": "One has to know that Bordeaux mixture (copper sulfate and lime) is a fungicide, since nothing in the stem or the four pest groups points to fungi.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-MGT-003": {
+      "mistakes": {
+        "0": "Insects with incomplete metamorphosis are thought to bear live young, so an egg stage seems special.",
+        "1": "The nymph is assigned to the wrong type of metamorphosis.",
+        "3": "Insects with incomplete metamorphosis are thought never to reach a true adult form."
+      },
+      "defence": "",
+      "revision": "4b11279be7f91a143f8d2ad481a24edd8a820676a39ee9e07063d372a2ba1bbe",
+      "novice": "knowledge",
+      "rule": "One has to know that only complete metamorphosis includes a pupal stage.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-MGT-004": {
+      "mistakes": {
+        "0": "Soft legless maggots in soil are thought to be the same as grubs.",
+        "1": "Cutworms and other moth caterpillars found in soil are taken for grubs.",
+        "2": "Grasshoppers lay eggs in soil, so their young are thought to live there as grubs."
+      },
+      "defence": "",
+      "revision": "c71f0d0814837df58d2f23cd41d93a8cc7483f9ab2cf41c4709eee8563f1f94c",
+      "novice": "knowledge",
+      "rule": "One has to know that soil grubs are beetle (scarab) larvae rather than fly, moth or grasshopper young.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-MGT-005": {
+      "mistakes": {
+        "0": "Using a living plant against a pest is thought to make the method biological.",
+        "2": "Choosing a particular plant is thought to be the same as using a resistant variety.",
+        "3": "The word trap suggests a physical device."
+      },
+      "defence": "",
+      "revision": "7fab4faacf12d7d14f89b1057c2654ffe320ec8e6831077a4a150429dcb79c49",
+      "novice": "knowledge",
+      "rule": "One has to know that trap cropping is classed as cultural control.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-MGT-006": {
+      "mistakes": {
+        "0": "Fleas are a familiar and regular nuisance on pets, so they are classed with the pests that cause major damage all the time.",
+        "2": "Bites on people happen only now and then, so the timing is used to classify the pest and not the loss of its usual host.",
+        "3": "Pets carry the fleas into the home, so being brought indoors is confused with being a species from another region."
+      },
+      "defence": "",
+      "revision": "dab51ca2ab4032599c1323c5c29464b096158798a6782842e1e056ee0b743d4a",
+      "novice": "knowledge",
+      "rule": "One has to know the manual's definitions that separate an occasional pest (troublesome now and then, including after human activity such as removing pets) from a secondary pest (one that rises after a key pest is controlled), since 'after their usual hosts are gone' pulls a beginner toward Secondary.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-MGT-007": {
+      "mistakes": {
+        "0": "Spraying is thought to be mainly a protective step before pests appear.",
+        "2": "A pesticide is thought to be meant to kill every pest present.",
+        "3": "Keeping pests out is thought to be what a treated barrier is usually for."
+      },
+      "defence": "",
+      "revision": "ee6401c33c940867121ecad93fc0fd6641c6f8316cf6edf37bfcff5fc40c0054",
+      "novice": "knowledge",
+      "rule": "One has to know that most applications aim to suppress pests rather than prevent or eradicate them.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-MGT-008": {
+      "mistakes": {
+        "0": "The unfamiliar prefix avi- is not recognized as meaning birds.",
+        "1": "Molluscicide is thought to cover small soft-bodied plant pests of all kinds.",
+        "3": "Nematodes and mites are both tiny plant pests, so a nematicide is thought to control either."
+      },
+      "defence": "",
+      "revision": "9311d0b449ba7455de38676e840baea1b889f2f1cc93712cef4b9b5b5c06c879",
+      "novice": "knowledge",
+      "rule": "One has to know that mite killers are called acaricides, mites being neither nematodes, birds nor molluscs.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-FRM-001": {
+      "mistakes": {
+        "0": "Fine powder is thought to work into the skin because it clings.",
+        "2": "Dissolving in water is thought to mean dissolving through moist skin.",
+        "3": "Rough particles are thought to scratch the skin and pass through it."
+      },
+      "defence": "",
+      "revision": "7b7e1548f76d26ac2b0b4790adfb5ce84f7ec901f5c7be147ca7f4653d6a09c8",
+      "novice": "knowledge",
+      "rule": "One has to know that emulsifiable concentrates penetrate skin more readily than dry formulations.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-FRM-002": {
+      "mistakes": {
+        "0": "Incompatible products are thought to curdle almost at once, so a brief look after shaking seems enough.",
+        "1": "The jar is thought to need to stand for about as long as a full tank takes to spray out.",
+        "2": "The learner recalls that the jar must stand for a while but overestimates how long solids and layers take to show."
+      },
+      "defence": "",
+      "revision": "749ee10bf97a96168ab54b2757ae59b06d52648114f472c0b256af901e2a02d2",
+      "novice": "knowledge",
+      "rule": "One has to know the standing time the core manual gives for the jar test.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-FRM-003": {
+      "mistakes": {
+        "1": "All powders are thought to leave the same dry deposit, though a soluble powder dissolves.",
+        "2": "The oil in an emulsifiable concentrate is thought to form a film on top of the concrete.",
+        "3": "The strength of a concentrate is thought to leave more on the surface."
+      },
+      "defence": "",
+      "revision": "93f40be378838d4a230acae042f044153e84e229d6b3b802a5cc5db2341ba92c",
+      "novice": "knowledge",
+      "rule": "One has to know that wettable powder particles stay on porous surfaces while liquids soak in.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-FRM-004": {
+      "mistakes": {
+        "0": "The product that dissolves most easily is thought to go in first, as some other mixing guides teach.",
+        "1": "Liquids are thought to go in before powders so that the powders have something to mix into.",
+        "3": "The powder that settles is thought to be best added last, just before spraying."
+      },
+      "defence": "",
+      "revision": "3becaede2c863a00ecc4167266aaa7c7388dcabf7c442caa1a017626f33d41fa",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's tank-mixing sequence for wettable powders, soluble powders and emulsifiable concentrates, since all four options are equally plausible orders.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-FRM-005": {
+      "mistakes": {
+        "1": "Only a splash of water is thought to be needed so the products mix at full strength first.",
+        "2": "The tank is thought to need to be mostly full so that products are diluted at once.",
+        "3": "The final volume is thought to be measured first and the products added on top."
+      },
+      "defence": "",
+      "revision": "03807d22f8e59fe55378e5b6330dd38aa48a6b5867aa921a7aabfb9f7646bd63",
+      "novice": "knowledge",
+      "rule": "One has to know how full of carrier the core manual says the tank is before products go in.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-FRM-006": {
+      "mistakes": {
+        "0": "The names anionic and cationic are swapped, so the harmful type is thought to be negative.",
+        "2": "A surfactant with no charge is thought to be the odd one that plants cannot tolerate.",
+        "3": "Carrying both charges is thought to make a surfactant most reactive on leaves."
+      },
+      "defence": "",
+      "revision": "4757fa9addd3e34fb338bfcdad7434a91ceee9b5d0379ab2e47a60cd6830d505",
+      "novice": "knowledge",
+      "rule": "One has to know which ionic type of surfactant tends to injure plants when used alone.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-FRM-007": {
+      "mistakes": {
+        "0": "Any mixture of oil and water is thought to be an emulsifiable concentrate.",
+        "1": "A thick flowable liquid is thought to owe its thickness to oil.",
+        "3": "The words water-soluble in the question are matched to the soluble powder."
+      },
+      "defence": "The stem's water-soluble and oil wording points equally to a soluble powder or an emulsifiable concentrate, so the learner must know that an invert emulsion has oil on the outside.",
+      "revision": "5945ab834505b72a453b83c7e211665a67ae0831b38d7aa720da8b4e388117bf",
+      "novice": "knowledge",
+      "rule": "One has to know that water-in-oil is called an invert emulsion, not an emulsifiable concentrate.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-FRM-008": {
+      "mistakes": {
+        "0": "More acid is thought always to protect a pesticide better.",
+        "1": "The slightly alkaline pH of many wells is thought to be ideal because it is common.",
+        "2": "Strongly alkaline water is thought to keep pesticides from breaking down."
+      },
+      "defence": "",
+      "revision": "86696fcf42b4e20dcae0dc9dfe687ee5338712f8832f1a80c688cd2e9eb3843e",
+      "novice": "knowledge",
+      "rule": "One has to know that most spray mixtures are stable in slightly acid water, pH 5.5 to 7.0.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-FRM-009": {
+      "mistakes": {
+        "1": "The rodent picks the dust up on its feet and fur, so the poison is thought to act through the skin, without the grooming step.",
+        "2": "The fine dust is thought to poison the rodent when it breathes the powder in.",
+        "3": "Tracking powder is confused with the drying dusts, such as silica products, that kill insects by removing body moisture."
+      },
+      "defence": "Picking the dust up on feet and fur points to a contact poison, so the learner must know that the dose is swallowed during grooming.",
+      "revision": "964c55e16975414d548157cb60592f84e7edcf898b9f8d728cbbde2ca2463ac6",
+      "novice": "knowledge",
+      "rule": "One has to know that tracking powder is swallowed during grooming and so can act as a stomach poison.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-FRM-010": {
+      "mistakes": {
+        "0": "Positively charged surfactants are thought to stick best to the pest on contact.",
+        "1": "Nonionic is known as the general-purpose type, so it is thought to lead for contact products as well.",
+        "3": "A type with both charges is thought to be the most versatile and so the most used."
+      },
+      "defence": "",
+      "revision": "8726f6a9308b32eb4d606d189213d5dd1bee6e63588b243a46c807d9f9be7c65",
+      "novice": "knowledge",
+      "rule": "One has to know that the core manual pairs anionic surfactants with contact pesticides, against the tempting nonionic.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-HAZ-001": {
+      "mistakes": {
+        "0": "The hands get the most exposure, so the palm is thought to absorb the most.",
+        "1": "Forearms are often splashed, so they are thought to absorb the most.",
+        "3": "The abdomen is thought to absorb most because it is a large area of thin skin."
+      },
+      "defence": "",
+      "revision": "f8fdd9cc92913ae6d28c487deb6275452b8e0eb09fb7d881de1a86988ce0d700",
+      "novice": "knowledge",
+      "rule": "One has to know that the groin absorbs far more than the forearm, palm or abdomen.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-HAZ-002": {
+      "mistakes": {
+        "1": "The effect of anticoagulant rodenticides is given to insecticides.",
+        "2": "The way anticoagulants work through vitamin K is given to nerve poisons.",
+        "3": "Breathing failure in severe poisoning is thought to come from the pesticide pushing oxygen out of the blood."
+      },
+      "defence": "",
+      "revision": "c2c0c9636e3c946394e348d6d4687db6e5e7bb4fa756d914242bc65f8d15754e",
+      "novice": "knowledge",
+      "rule": "One has to know that organophosphates and carbamates inhibit cholinesterase.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-HAZ-003": {
+      "mistakes": {
+        "0": "A test on the next day is thought to be enough to confirm the first one.",
+        "2": "The longest gap allowed is given as the shortest.",
+        "3": "The 30-day wait after exposure is mistaken for the gap between the tests."
+      },
+      "defence": "The 14 days offered is the real upper limit for the same pair of tests and 30 days is a real wait after exposure, so the learner must know which figure is the minimum gap.",
+      "revision": "275d47f2a16dd4d00159658e5ebe8a1ac9f4972d320dfd98e572e0081ead6015",
+      "novice": "knowledge",
+      "rule": "One has to know the minimum 72-hour spacing between cholinesterase baseline tests.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-HAZ-004": {
+      "mistakes": {
+        "0": "Anything not felt during the same work shift is thought to be delayed.",
+        "1": "Three days is thought to separate immediate from delayed illness.",
+        "2": "Only long-term illness, a month or more later, is thought to be a delayed effect."
+      },
+      "defence": "All four options are plausible time limits and the stem gives no clue to the cutoff, so the learner must know that immediate effects are those within 24 hours.",
+      "revision": "457319e3470c415fd656e7ad66e1341506a835bb4a9e816d1f05bf390fd4c69c",
+      "novice": "knowledge",
+      "rule": "One has to know the 24-hour cutoff that separates delayed from acute effects.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-HAZ-005": {
+      "mistakes": {
+        "0": "The enzyme is thought to recover within a week.",
+        "2": "The longest gap between the two baseline tests is used as the wait after exposure.",
+        "3": "A whole season away from insecticides is thought to be necessary."
+      },
+      "defence": "Fourteen days is a real figure from the same monitoring schedule, so the learner must know that the wait after exposure is 30 days and not the gap between tests.",
+      "revision": "ec996b834d6a68bc9fe449f1316597aa199671301fb35a96863fda9d7ecc0800",
+      "novice": "knowledge",
+      "rule": "One has to know the waiting period after exposure before a baseline cholinesterase test.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-HAZ-006": {
+      "mistakes": {
+        "0": "A quick flush until the stinging stops is thought to be enough.",
+        "1": "The five-minute point for removing contact lenses is mistaken for the whole rinse.",
+        "3": "Rinsing for as long as possible is thought to be the rule, even if it delays medical care."
+      },
+      "defence": "",
+      "revision": "a1fc26659cd875e00f0cbd04ce5ddaf1f337489c4506370c52f66141c72544ec",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's 15-minute eye rinse time.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-HAZ-007": {
+      "mistakes": {
+        "1": "The known danger of breathing in fine powder is carried over to powder that has been swallowed.",
+        "2": "A product that dissolves fully is thought to pass into the lungs most easily, without regard to the solvent.",
+        "3": "A thick liquid is thought to block the airway, so the thickness and not the petroleum solvent is blamed."
+      },
+      "defence": "",
+      "revision": "ab8547a911c6dd1bee959f3bbd6799e7b6e85152a885d9f5ec72362a77263dd9",
+      "novice": "knowledge",
+      "rule": "One has to know that emulsifiable concentrates carry petroleum solvents that cause aspiration injury, because flowables are also liquids and nothing in the stem separates them.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-HAZ-008": {
+      "mistakes": {
+        "0": "CHEMTREC, the spill and transport line, is thought to handle poisoned people.",
+        "1": "The pesticide information center is thought to be the poisoning emergency line.",
+        "3": "The animal poison center is mistaken for the human one."
+      },
+      "defence": "",
+      "revision": "7402f2cf0667e9552b090d2728f1cd521de99c3d0947f385082a15735cc75ae7",
+      "novice": "knowledge",
+      "rule": "One has to know the Poison Help number, 1-800-222-1222.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-HAZ-009": {
+      "mistakes": {
+        "0": "Pyrethroids are common, so an antidote is thought to have been developed for them.",
+        "1": "The older and more notorious organochlorines are thought to have a known antidote.",
+        "3": "Neonicotinoids also act on the insect nervous system, so the antidote for the nerve poisons in the organophosphate group is thought to cover them."
+      },
+      "defence": "",
+      "revision": "76467a4c01a401585ce70730fa2dcdbfd0e21a5b5621d2d3b2aa6958d8a4d36f",
+      "novice": "knowledge",
+      "rule": "One has to know that carbamates, unlike the other three classes listed, have an antidote.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-PPE-001": {
+      "mistakes": {
+        "0": "A dye that stains the hands is thought to show what gets through a glove.",
+        "1": "The toxic part of the product is thought to decide the glove.",
+        "2": "Surfactants spread and wet surfaces, so they are thought to carry pesticide through gloves."
+      },
+      "defence": "",
+      "revision": "9af43915b56ae1a7ee1e0f1615f03675925e0fca065d328704398e5ec9d38845",
+      "novice": "knowledge",
+      "rule": "One has to know that the solvent, not the active ingredient, sets the glove material.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-PPE-002": {
+      "mistakes": {
+        "0": "The rule for spraying overhead is applied to every job, without thinking that liquid runs down a lowered arm into the glove.",
+        "1": "The folded cuff that catches drips when the arms are raised is thought to be needed when the arms hang down too.",
+        "2": "Cloth sleeves soak up spray, so keeping them clear of the gloves is thought to be cleaner than covering the forearm."
+      },
+      "defence": "",
+      "revision": "f4f3ee8c140f8f491bd32f990845a1345aab3d5e4db42acedadf7abad647670d",
+      "novice": "knowledge",
+      "rule": "One must know to put sleeves outside gloves when hands are lowered so runoff does not enter the glove, as the everyday instinct and the detailed cuffed option both point to gloves over sleeves.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-PPE-003": {
+      "mistakes": {
+        "0": "Dry granules are thought not to soak into cloth, so cloth gloves seem fine.",
+        "1": "A dry powder is thought to be safe with cloth gloves until it is mixed.",
+        "2": "Rubber is thought to dissolve in solvents, so cloth seems the safer choice."
+      },
+      "defence": "",
+      "revision": "6178ad01b9fedd08a46452cf5bd18d5e04d11898769efea275a7243cb822fffa",
+      "novice": "knowledge",
+      "rule": "One has to know that fumigants are the case where chemical-resistant gloves are replaced by cloth.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-PPE-004": {
+      "mistakes": {
+        "0": "The letter P is taken to mean partial, not oil-proof.",
+        "1": "The R-series time limit with oil is remembered as a ban.",
+        "2": "High-efficiency filters are thought to clog and fail when oil is present."
+      },
+      "defence": "",
+      "revision": "5c492e972ee2e41e285c8bcbe75837b78e2ce17eeab35eaecb78bd74fe3e5e82",
+      "novice": "knowledge",
+      "rule": "One has to know that N-series filters are not oil resistant.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-PPE-005": {
+      "mistakes": {
+        "1": "The thickness of disposable exam gloves is thought to be the standard.",
+        "2": "A medium-weight disposable glove is thought to meet the label's basis.",
+        "3": "The thickest glove is thought to be the basis because thicker gloves last longer."
+      },
+      "defence": "",
+      "revision": "2b0ca9a5f2d45216bc37ceaffc500dfc4d129ca833d72a6c7ad121ae472fbf40",
+      "novice": "knowledge",
+      "rule": "One has to know that label glove materials assume 14 mils.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-PPE-006": {
+      "mistakes": {
+        "0": "Covering the shoe and ankle is thought to be enough in a treated area.",
+        "2": "Boots are thought to have to cover the whole lower leg.",
+        "3": "Wading boots are thought to be needed because wet foliage reaches the thighs."
+      },
+      "defence": "",
+      "revision": "0d7de05cca95c0437fd41d66053787e6be4536cdb2e03f87294b1d1d96684034",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's minimum boot height relative to the knee.",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-STO-001": {
+      "mistakes": {
+        "0": "A few steps from the well is thought to be enough if nothing is spilled.",
+        "2": "The 25-foot worker exclusion zone is applied to wells.",
+        "3": "The 100-foot exclusion zone or setback is applied to mixing and loading."
+      },
+      "defence": "",
+      "revision": "50d67316360af2cce19125f4d5f437058fbc0194c0fd2b91c393da5b3fce7f37",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's minimum mixing distance from a well.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-STO-002": {
+      "mistakes": {
+        "0": "Any visible gap is thought to stop back-siphoning.",
+        "1": "The gap is thought to need only match the width of the pipe.",
+        "3": "A very large gap is thought to be required to keep splashes off the pipe."
+      },
+      "defence": "",
+      "revision": "0e16e1e5fbcf371fe07cbf4ff080369458c8a914fd4c1d088a7b4897289d0f71",
+      "novice": "knowledge",
+      "rule": "One has to know that the minimum air gap is twice the fill pipe's diameter.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-STO-003": {
+      "mistakes": {
+        "0": "A quarter extra is assumed as a common engineering margin.",
+        "1": "Half as much again is thought to be needed for rain and hoses.",
+        "2": "The dike is thought to have to hold twice the tank."
+      },
+      "defence": "",
+      "revision": "ff4fa12749c68a5c0b8cb991a335fa2c2a9ddabee1c993f218e5578efc535212",
+      "novice": "knowledge",
+      "rule": "One has to know the extra capacity the core manual requires of a bulk tank dike.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-STO-004": {
+      "mistakes": {
+        "1": "A small splash of water is thought to rinse well if shaken hard.",
+        "2": "Half full is thought to give the best balance of water and shaking room.",
+        "3": "More water is thought always to clean better."
+      },
+      "defence": "",
+      "revision": "636029f6920ee3bed60a052a20e81b989a9628fbbef0ad8c7d8d08f8a335e3e3",
+      "novice": "knowledge",
+      "rule": "One has to know that each triple-rinse fill is about one quarter of the container.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-STO-005": {
+      "mistakes": {
+        "1": "The 10-second draining time is taken as the rinsing time.",
+        "2": "A full minute is assumed because it is easy to remember.",
+        "3": "The three rinses of a triple rinse are turned into three minutes."
+      },
+      "defence": "",
+      "revision": "91d487f9ebbc7c014980791325986603b5272f9598f6807a332d9fd903651ff6",
+      "novice": "knowledge",
+      "rule": "One has to know the 30-second minimum for pressure rinsing.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-STO-006": {
+      "mistakes": {
+        "0": "Stopping the spread is thought to come before stopping the leak.",
+        "1": "Containing and cleaning up are thought to bring the spill under control at the end.",
+        "2": "Removing the spilled product quickly is thought to be the first duty."
+      },
+      "defence": "",
+      "revision": "4d8a63e4cbc4ff22f64b2569d1c1c0dbc8308b358f6e845071fb5b5353f369a4",
+      "novice": "knowledge",
+      "rule": "One has to know that the three Cs run control, then contain, then clean up.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-STO-007": {
+      "mistakes": {
+        "0": "Red is thought to mark the greatest danger to people.",
+        "2": "White is linked with medicine and first aid.",
+        "3": "Yellow, which marks the instability section, is thought to be a general warning color and so the one for health."
+      },
+      "defence": "",
+      "revision": "62ac85617d0c96f39ef570fbbcd0d079a4a1e1c3dbdc16775f70ca6e92c54aae",
+      "novice": "knowledge",
+      "rule": "One has to know that blue is the health section of the NFPA diamond.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-ENV-001": {
+      "mistakes": {
+        "1": "Normal daytime conditions, warm below and cool above, are taken for the inversion.",
+        "2": "Drift during an inversion is thought to come from air rising off the field.",
+        "3": "An inversion is thought to stir the layers together."
+      },
+      "defence": "",
+      "revision": "395da91479bb381e6275a1f67a3d586241cda2058cd5b23ac7974f62032b6d12",
+      "novice": "knowledge",
+      "rule": "One has to know that an inversion puts cooler air under warmer air.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-ENV-002": {
+      "mistakes": {
+        "1": "The time when inversions usually break up is taken as the time they start.",
+        "2": "The strongest sun is thought to trap air near the ground.",
+        "3": "The hottest part of the day is thought to start the inversion."
+      },
+      "defence": "The options are four plain times of day and nothing in the stem points to one; the heat of midafternoon or the still air of midmorning looks just as likely unless the reader knows that inversions start when the ground cools.",
+      "revision": "cf2776d41476113551ca086d3d92796bb01f6a329ddb82256c096318d66b4631",
+      "novice": "knowledge",
+      "rule": "One has to know that inversions usually begin to form in the early evening.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-ENV-003": {
+      "mistakes": {
+        "1": "Calm air is thought to be the safest time to spray.",
+        "2": "A steady stronger wind is thought to be fine because its direction is predictable.",
+        "3": "Strong wind is thought to break up the spray cloud before it can do harm."
+      },
+      "defence": "",
+      "revision": "71cf6a6eccac8151bf5b0f2bf20203afdf90613123c1f1530ef778d04102a27e",
+      "novice": "knowledge",
+      "rule": "One has to know that the core manual's range is 3 to 10 mph and that near-calm air is not the safe answer.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-ENV-004": {
+      "mistakes": {
+        "0": "The boom is thought to need to be as close as possible, without regard to spray pattern.",
+        "2": "Waist height is thought to be a normal boom setting.",
+        "3": "A high boom is thought to be needed for the fans to overlap evenly."
+      },
+      "defence": "",
+      "revision": "7f8fe6f0b087cae0e852577544eb06511d7383ee1cd498363cc3f6995dddb067",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's maximum boom height for limiting drift.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-ENV-005": {
+      "mistakes": {
+        "0": "Red is thought to mark the biggest droplets, when it marks very fine ones.",
+        "1": "The order is reversed, so orange is placed on the coarse side.",
+        "3": "Medium and coarse are confused, so yellow is chosen."
+      },
+      "defence": "",
+      "revision": "f792a4697988240425c12159f64939ade6f37c540e270b59bbf38336ffb0d2fd",
+      "novice": "knowledge",
+      "rule": "One has to know that blue marks coarse droplets in the standard nozzle color code.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-ENV-006": {
+      "mistakes": {
+        "0": "Bees are thought to stay in fields next to the hive.",
+        "1": "One mile is assumed because it is a common notification distance.",
+        "2": "The rare longest flights reported for bees are taken as the manual's figure."
+      },
+      "defence": "",
+      "revision": "8de3414c3af5689befdce2bbdd80939dad9566626201264783060c4116dda00c",
+      "novice": "knowledge",
+      "rule": "One has to know the core manual's bee foraging distance.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-ENV-007": {
+      "mistakes": {
+        "1": "Any mild warmth is thought to vaporize the product.",
+        "2": "Room temperature is thought to be the point where vapor becomes a problem.",
+        "3": "Only extreme heat is thought to cause vapor drift."
+      },
+      "defence": "",
+      "revision": "be188f8db48d08d4624b53a7a43daf71354e2758a5f0507073cde5a320aebfe1",
+      "novice": "knowledge",
+      "rule": "One has to know the label temperature, 85 degrees F, for vapor drift cautions.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-ENV-008": {
+      "mistakes": {
+        "0": "The water table is thought to be the whole body of water underground.",
+        "2": "The water table is used as another name for the aquifer.",
+        "3": "Moist soil near the surface is thought to be the water table."
+      },
+      "defence": "",
+      "revision": "cb04485f356744cabbdc8073ac0884426417c9d94099ef79c2d0f7e2547fad94",
+      "novice": "knowledge",
+      "rule": "One has to know that the water table is the upper surface of the saturated zone, not the zone or aquifer itself.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-ENV-009": {
+      "mistakes": {
+        "0": "The egg is thought to be the most delicate stage and so the one affected.",
+        "1": "The pupa is thought to be harmed because the body is being rebuilt then.",
+        "3": "Foraging adults meet the spray, so they are thought to be the ones affected."
+      },
+      "defence": "",
+      "revision": "0e634907b06867272c1a9576250926919bdfb5632e544435be0483c120a0e58e",
+      "novice": "knowledge",
+      "rule": "One has to know that the core manual names the larval stage for fungicide effects on bees.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-ENV-010": {
+      "mistakes": {
+        "0": "Clay is thought to be positively charged, so a negative molecule seems to stick.",
+        "1": "A pesticide that dissolves in soil water is thought to soak into the clay and stay.",
+        "2": "Lasting a long time in soil is thought to be the same as being bound to it."
+      },
+      "defence": "",
+      "revision": "41e8eadbfa37978f7527535678e48a2b1d1f5652d268cbe3997cf7e5f98eada3",
+      "novice": "knowledge",
+      "rule": "One has to know that clay particles are negatively charged and so bind positively charged molecules.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-APP-001": {
+      "mistakes": {
+        "1": "Doubling the speed is thought to cut the rate by the square, to one quarter.",
+        "2": "The rate is thought to depend only on nozzles and pressure.",
+        "3": "Going faster is thought to put out more spray, so the rate is doubled."
+      },
+      "defence": "",
+      "revision": "d14dad897ba67c9cdf9eff662e2566497912941bc9c765e25129f3848a0b0341",
+      "novice": "knowledge",
+      "rule": "One has to work out that doubling speed halves the gallons per acre.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-APP-002": {
+      "mistakes": {
+        "1": "The square relation is applied backwards, so a rise of about 1.4 to 1.5 times seems enough.",
+        "2": "Flow is thought to rise in direct proportion to pressure.",
+        "3": "More than double is known to be needed, but the size of the increase is underestimated."
+      },
+      "defence": "",
+      "revision": "39f3fbd2f14067edc0bc4977e317deb6fb69a6e91bb58d27998e6fd3b55a2e71",
+      "novice": "knowledge",
+      "rule": "One has to know that flow follows the square root of pressure, so doubling flow takes four times the pressure.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-APP-003": {
+      "mistakes": {
+        "0": "The band is compared with the 30 untreated inches, giving 10/30 x 24 = 8.",
+        "1": "The untreated share, 30/40 x 24 = 18, is calculated in place of the treated share.",
+        "3": "The broadcast rate on the band is thought to be the amount for the whole field acre."
+      },
+      "defence": "All four options are whole-gallon results that real band-spraying slips produce, so the reader must know that the band gets the full rate and compare the band with the 40-inch row, not the 30 untreated inches.",
+      "revision": "b5d42276d17b5b590e622a26140de508f8e5d275e386ac74fbbb226f5b208969",
+      "novice": "knowledge",
+      "rule": "One has to scale 24 gallons by the 10/40 band fraction to get 6 gallons.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-APP-004": {
+      "mistakes": {
+        "0": "Ceramic is thought to be brittle and to chip when particles hit it.",
+        "2": "Plastic is thought to be softer than metal and so to wear fastest.",
+        "3": "Steel is thought to be scratched or corroded by the powder."
+      },
+      "defence": "",
+      "revision": "b6bb0e4e7ed35dfd714cb6af14f006ad098856ab07cd7f007d1772861d6be0a6",
+      "novice": "knowledge",
+      "rule": "One has to know that abrasive wettable powders wear out soft brass quickly.",
+      "pick": 3,
+      "why": "K"
+    },
+    "PESTFL-APP-005": {
+      "mistakes": {
+        "0": "The rate is multiplied by 50% in place of being divided by it.",
+        "1": "The 0.5 is added to the 1.5 pounds.",
+        "3": "Half again is added to the rate, 1.5 x 1.5, because half the product is inert."
+      },
+      "defence": "",
+      "revision": "a424e7e131e0c3c3d561d7d1cb7962f9edf0bf695ef9845165267b87de71ebc7",
+      "novice": "knowledge",
+      "rule": "One has to divide 1.5 pounds by 0.50 to get 3 pounds of product.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-APP-006": {
+      "mistakes": {
+        "0": "The result, 1/8, is thought to be a cup, or the conversion is halved.",
+        "1": "1/8 gallon is converted as a quart, forgetting that a quart is 1/4 gallon.",
+        "3": "The 0.5 pound is read as 0.5 gallon."
+      },
+      "defence": "",
+      "revision": "dbfc596cbc0b16cabf3f82a3ccd1226b4087ef143f54a2a4dbe276e667924cd3",
+      "novice": "knowledge",
+      "rule": "One has to work out that 0.5 of 4 pounds is one eighth of a gallon, which is a pint.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-APP-007": {
+      "mistakes": {
+        "1": "The division is set up correctly but a zero is dropped, so 300 / 12 is read as 2.5.",
+        "2": "The tank size is multiplied by the rate in place of being divided by it.",
+        "3": "The 12 gallons are multiplied by the 3 of 300 in place of dividing 300 by 12."
+      },
+      "defence": "",
+      "revision": "82c41bd9aaae961e2106e312c0089efafcb3cb069c793faec8dbe1e5d60ccea0",
+      "novice": "knowledge",
+      "rule": "One has to divide 300 gallons by 12 gallons per acre to get 25 acres.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-APP-008": {
+      "mistakes": {
+        "0": "The part-unit of 500 square feet is dropped, so only 8 full units are charged at 3 ounces each.",
+        "1": "The area is divided by 300, because 3 ounces per 1,000 square feet is misread as one ounce for each 300 square feet or so.",
+        "2": "The 8.5 units are rounded up to 9 before multiplying, as if a part-unit needed a full dose."
+      },
+      "defence": "24, 27 and 28.3 are close neighbors of 25.5 reached by dropping, rounding up or misdividing the part-unit, so only carrying the 1,000-square-foot rate through 8.5 units settles it.",
+      "revision": "ecea6095e36eac0823d735cf60274a2cbd4f722428fe5da7d77d2f50b1206253",
+      "novice": "knowledge",
+      "rule": "One has to multiply 3 ounces by 8.5 to get 25.5 ounces.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-APP-009": {
+      "mistakes": {
+        "1": "The 0.75 gallon is treated as the rate for 1,000 square feet, giving 6 x 0.75.",
+        "2": "One gallon for each 1,000 square feet is assumed, ignoring the test result.",
+        "3": "The number of test areas, 12, is reported as gallons."
+      },
+      "defence": "The options give no cue to the unit of the test area, and 4.5 is what results from treating 500 square feet as the usual 1,000, so the reader must know to scale by the ratio of the two areas.",
+      "revision": "626fc7cb57d3909a04d15440c0e0620c3f9f2d8c77c293327da838abc11d1eb9",
+      "novice": "knowledge",
+      "rule": "One has to multiply 0.75 gallon by 12 to get 9 gallons.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-APP-010": {
+      "mistakes": {
+        "0": "The product is halved twice, once for the base and once for the height.",
+        "1": "The product is divided by 3 because a triangle has three sides.",
+        "3": "Base times height is used without halving, which gives a rectangle."
+      },
+      "defence": "Each option is a tidy multiple or fraction of 60 x 30, so the reader must know the triangle formula used in calibration to choose the product halved once over the full product or a third of it.",
+      "revision": "f56110c935e79bbb63ee6e07251b0d4fb4d3529caaf391d529ab7f266338163b",
+      "novice": "knowledge",
+      "rule": "One has to take half of 60 times 30 to get 900 square feet.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-APP-011": {
+      "mistakes": {
+        "0": "Large droplets and low drift are thought to come from very low pressure.",
+        "2": "The low range suited to ordinary drift-reducing flat-fan tips is applied to venturi tips.",
+        "3": "Drawing in air is thought to need the pressures of an air blast or high-pressure sprayer."
+      },
+      "defence": "",
+      "revision": "6ed37c69f299e7e9e230b8ba76c8f15b3dc6dfa8669ce551ccd95978e1561436",
+      "novice": "knowledge",
+      "rule": "One has to know the working pressure the core manual gives for venturi nozzles, since a vague idea that they need more pressure does not choose among the ranges.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-APP-012": {
+      "mistakes": {
+        "1": "A wick is thought to be useful for reaching under leaves where spray cannot go.",
+        "2": "Weeds are known to be easiest to kill when small, so the wick is thought to be for seedlings.",
+        "3": "The wick is thought to wet the soil surface like a preemergence treatment."
+      },
+      "defence": "Each option names a believable group of weeds and the stem does not say how the device works, so the reader must know that a wick is passed above the crop to wipe what stands over it.",
+      "revision": "cf7b8bd3adc4c46d43b370cc14083da6c237530ac8b7c0697cd2068dcc7491a6",
+      "novice": "knowledge",
+      "rule": "One has to know that a rope wick wipes herbicide onto weeds standing above the crop.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-LIC-101": {
+      "mistakes": {
+        "0": "The 2-year period for keeping dealer sales records is mistaken for the license term.",
+        "1": "A 3-year cycle used for other trade licenses is assumed for dealers.",
+        "2": "The 4-year applicator renewal interval is applied to the dealer license."
+      },
+      "defence": "",
+      "revision": "85a8ca08b905d6d6bdb2ffa5ce74fcf7affca1a53420b09cba0a1ac0db2233c6",
+      "novice": "knowledge",
+      "rule": "One has to know how often a Florida dealer license renews.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-LIC-102": {
+      "mistakes": {
+        "0": "The 6-month suspension that triggers reexamination is mixed up with the life of a score.",
+        "1": "The 2-year period for keeping application records is applied to exam scores.",
+        "3": "The term of the license is taken as the life of the score that earned it."
+      },
+      "defence": "",
+      "revision": "3308f7a4e93f9e4e3ad57d59e2052b911f5b30e9bde7ad9a1e71b0a91d4a3ac3",
+      "novice": "knowledge",
+      "rule": "One has to know how long Florida exam scores stay valid.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-LIC-103": {
+      "mistakes": {
+        "0": "The ban is confused with the 6-month suspension that forces a licensee to retest.",
+        "2": "The penalty for a second cheating finding is applied to the first.",
+        "3": "A first offense is thought to draw a heavier ban than even the repeat penalty in the rule."
+      },
+      "defence": "",
+      "revision": "06d7c035917d15d1c25ffe47cc6b0e8bc8521f4e685359dc5ec976c1a887f9ff",
+      "novice": "knowledge",
+      "rule": "One has to know the length of Florida's testing ban for a first cheating offense.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-LIC-104": {
+      "mistakes": {
+        "1": "A single broken rule is thought to end remote testing, as if it carried the cheating penalty.",
+        "2": "A second voided exam is thought to be the last chance, on the pattern of two suspensions leading to revocation.",
+        "3": "The department is thought to tolerate repeated violations longer than it does."
+      },
+      "defence": "The cheating rule acts on the first instance, so one or two voided exams are reasonable answers unless the learner knows the separate three-exam rule for remote testing.",
+      "revision": "0a1ec6a33f2b8d7200738bbcd077eb79fcc90cbf4f4c992d85c7412e10438b91",
+      "novice": "knowledge",
+      "rule": "One has to know how many voided remote exams force in-person testing.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-LIC-105": {
+      "mistakes": {
+        "0": "The half-unit rate is read as the value of the whole session, without counting the second 50 minutes.",
+        "1": "The lecture rate of 1 unit for each 50 minutes is applied to a field demonstration.",
+        "2": "The field rate is divided into the periods instead of multiplied, so 2 / 0.5 gives 4."
+      },
+      "defence": "The stem does not say that field time earns less than lecture time, so a learner who knows only the usual 50-minute unit would choose 2 units.",
+      "revision": "9c8a4d9c7c5ea3500409f9b440f3537db9f170f1469ec5008707957922757d2b",
+      "novice": "knowledge",
+      "rule": "One has to know how many minutes make one unit and whether a field demonstration counts at the classroom rate, since 0.5, 1 and 2 are all arithmetically plausible for 100 minutes.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-LIC-106": {
+      "mistakes": {
+        "0": "The category figure is taken as the total and the separate core units are forgotten.",
+        "1": "Only 2 core units are added, which was the minimum before January 1, 2005.",
+        "3": "The 4 core units are added twice, once as core and once as part of the category."
+      },
+      "defence": "The stem does not mention core units, so the learner must recall that 4 more are required and not stop at 12 or add the former 2.",
+      "revision": "74b7a0b58565af06a67309a5d79f3df34a2817d1ffdc0a1e4cebb77041deda45",
+      "novice": "knowledge",
+      "rule": "One has to know the renewal unit total when core units are added to the category units.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-LIC-107": {
+      "mistakes": {
+        "1": "The 30-minute length below which segments are not credited on their own is taken as the value of a unit.",
+        "2": "A contact hour is assumed to be a full clock hour.",
+        "3": "A standard long conference session is thought to equal one unit."
+      },
+      "defence": "",
+      "revision": "0e4277a72b5db33219ad4b4f6da7dbc676024213d0540c1be2378d1a44651d90",
+      "novice": "knowledge",
+      "rule": "One has to know how many minutes of lecture Florida counts as one continuing education unit.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-LIC-108": {
+      "mistakes": {
+        "0": "Any suspension of a month or more is thought to cancel the earlier exam results.",
+        "2": "A quarter-year suspension is thought to be long enough to put competence in doubt.",
+        "3": "The 12-month life of an exam score is applied to the length of a suspension."
+      },
+      "defence": "",
+      "revision": "43aff55b75efb272ad43f8b19cdaf4d621b3ca3f606e33d59f1e34b474d03d4a",
+      "novice": "knowledge",
+      "rule": "One has to know the suspension length that forces reexamination.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-LIC-109": {
+      "mistakes": {
+        "0": "The exemption for categories added in the last 12 months is applied to one added 18 months before expiration.",
+        "2": "The units are prorated by months held over the 4-year term and rounded down, instead of using the fixed half.",
+        "3": "A new category is thought to need its full units whenever it was added."
+      },
+      "defence": "",
+      "revision": "ddcbd7819214bcceaef901d2ad1e8466824b3d139fd146a114e4f1cc4e77dc65",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's rule for units when a category is added partway through a license term.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-LIC-110": {
+      "mistakes": {
+        "0": "The ground rule, where a license is tied to restricted-use products, is carried over to aircraft.",
+        "1": "Special drift limits on aerial herbicide spraying are mistaken for the source of the license duty.",
+        "3": "Growers flying over their own crops are thought to be free of the license because they are not paid."
+      },
+      "defence": "",
+      "revision": "ea155c7f90e0549e4ac5cbb97fc0520c33c572463f20c6fc9f2d4bf6d30e321c",
+      "novice": "knowledge",
+      "rule": "One has to know which class of pesticide Florida reserves to licensed applicators when applied by aircraft.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-LIC-111": {
+      "mistakes": {
+        "0": "The one-year testing ban for a first cheating finding is applied to a false application.",
+        "1": "Work under another licensee, a possible probation term, is thought to be the set result of a false statement.",
+        "2": "A license already issued is thought to stand until the department reviews it at renewal."
+      },
+      "defence": "Suspension is a penalty the same section also provides, so the learner must know that a false statement voids the license by law without a set suspension period.",
+      "revision": "5c42b867baee7595d7968142edf738e3c2d1469c1e99c8f28a721018da115d41",
+      "novice": "knowledge",
+      "rule": "One has to know that Florida law makes a license obtained by false statement void, not merely suspended or limited.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-LIC-112": {
+      "mistakes": {
+        "1": "The one-year dealer license term is taken as the time the sale records must be kept.",
+        "2": "A general business retention habit is thought to set the period for pesticide sale records.",
+        "3": "Restricted-use sales are thought to need much longer records than applications because the products are more hazardous."
+      },
+      "defence": "",
+      "revision": "e6d20a1ad2b658a73c8626be83570916e8f71bf502ed4dbfc7b5a826fb1e6ee9",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's retention period for dealer sales records, as 1, 2, 3 and 5 years are all ordinary record-keeping periods.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-USE-101": {
+      "mistakes": {
+        "0": "Protecting water is thought to make the environment department the one that sets backflow device standards.",
+        "2": "EPA registers pesticides, so its rules are thought to control the irrigation equipment too.",
+        "3": "An agency with power to require a device is thought to be free to write its own specification."
+      },
+      "defence": "",
+      "revision": "7a4e5a6b4624f4b276894535739e3c34acfd3e22979c3c7a93efc7ed2d4e89b1",
+      "novice": "knowledge",
+      "rule": "One has to know which body's antisiphon requirements Florida binds water agencies to, as its own, the EPA's and both state departments' are all believable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-USE-102": {
+      "mistakes": {
+        "1": "The 30-day limit for giving customers record copies is applied to a product recall.",
+        "2": "The 60-day window tied to late license renewal is carried over to reclaiming stock.",
+        "3": "A half-year phase-out of existing stock is assumed after a cancellation."
+      },
+      "defence": "",
+      "revision": "baec62e2e460250edaab011b4376328cd538f32ea5f08924c8ce42e3f6add6d8",
+      "novice": "knowledge",
+      "rule": "One has to know the repurchase deadline after Florida cancels a pesticide.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-USE-103": {
+      "mistakes": {
+        "0": "The agency that regulates pesticides is thought to receive the physician's report directly, not through the county.",
+        "1": "Calling poison control for treatment advice is thought to meet the duty to report.",
+        "2": "The federal agency that registers pesticides is thought to collect illness reports from physicians."
+      },
+      "defence": "",
+      "revision": "8f7fd67465715bbfec58c035c070cc54e1054db42d71d7924d6be4ff7c13dd82",
+      "novice": "knowledge",
+      "rule": "One has to know that Florida physicians report pesticide illness to the county health department rather than a poison center or state agency.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-USE-104": {
+      "mistakes": {
+        "0": "Warning residents is thought to be an ordinary local health power that state law leaves alone.",
+        "1": "Protecting children is thought to let a county restrict pesticide use around schools.",
+        "3": "Local control over business permits is thought to extend to which pesticides a shop may sell."
+      },
+      "defence": "",
+      "revision": "28d601a707ee8a5704278ee2ee6c90a98957b5b34f23b43adf67e7712ee38183",
+      "novice": "knowledge",
+      "rule": "One must know the specific carve-out in Florida's preemption law, since neighbor notice and lawns near schools sound like more natural local matters than any other option.",
+      "pick": 3,
+      "why": "G"
+    },
+    "PESTFL-USE-105": {
+      "mistakes": {
+        "0": "The class for a repeat violation is applied to the first one.",
+        "1": "Pesticide offenses are thought to be felonies because they can harm people and water.",
+        "3": "The department's administrative fines are thought to be the only consequence of a first violation."
+      },
+      "defence": "",
+      "revision": "106d4e21a30f4b28d51f220e4a2e37586c255b24c669fc62e1941ce5c12691d9",
+      "novice": "knowledge",
+      "rule": "One has to know the misdemeanor degree Florida assigns to a first criminal violation.",
+      "pick": 2,
+      "why": "K"
+    },
+    "PESTFL-USE-106": {
+      "mistakes": {
+        "1": "Any mixture not described on the label is thought to need a permit from the department.",
+        "2": "The registrant is thought to control every mixture made with its product.",
+        "3": "A label's silence is read as a prohibition, so any unlisted mixture seems illegal."
+      },
+      "defence": "",
+      "revision": "00540af4448f5f928d779ae8af69a980e3757352d3c0c20feaf7509f10c93197",
+      "novice": "knowledge",
+      "rule": "One has to know that Florida law permits mixing with fertilizer when the label does not prohibit it.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-USE-107": {
+      "mistakes": {
+        "0": "Any departure from the printed rate is thought to be illegal use, because the label is the law and overdosing is banned.",
+        "1": "The duty to keep application records is mistaken for a duty to report a reduced rate to the state.",
+        "2": "The company that set the label rate is thought to have to approve any lower one."
+      },
+      "defence": "Training stresses that the label is the law, so many learners would call a half rate a violation unless they know Florida's exception for lower rates that still work.",
+      "revision": "d1a6ab28a97b6a92dc46e096f5995b91985ec260849f4412bedd96cedfb17da2",
+      "novice": "knowledge",
+      "rule": "One has to know that applying a pesticide at less than the labeled rate is not use inconsistent with the label (unless the label specifically prohibits it), which runs against the beginner's instinct that any departure from the label is a violation.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-REC-101": {
+      "mistakes": {
+        "0": "The deadline for writing up each application is applied to handing over records after leaving.",
+        "2": "The records are thought to be due with the final paycheck or soon after.",
+        "3": "The 60-day license renewal window is mixed up with the deadline for handing over records."
+      },
+      "defence": "The same rule has a two-working-day deadline for entries, so the learner must tell that duty apart from the 30 days allowed after leaving a job.",
+      "revision": "d6c75174603499f1f73ddd4666a43c2bd68f60c3c9f416a718aa5e282a8d820b",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's deadline for giving a former employer copies of records.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-REC-102": {
+      "mistakes": {
+        "1": "Ordinary restricted-use records are thought to need only the date, so the time seems special to drift-prone herbicides.",
+        "2": "The treated site is thought to matter only where nearby susceptible crops are a concern.",
+        "3": "The ordinary record is thought to identify the product without stating how much was used."
+      },
+      "defence": "",
+      "revision": "03bd0983bf7785bccfe0c283716dc0dedb454ed5d9c1553b0fb930b83d46eb69",
+      "novice": "knowledge",
+      "rule": "One has to know which fields Florida's ordinary restricted-use record already requires (notably whether it includes start time) versus what the organo-auxin rule adds, because common sense removes amount and crop/site but leaves start time and mixing/loading location both plausible.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-REC-103": {
+      "mistakes": {
+        "0": "The method is thought to be obvious from the product and so not needed in the record.",
+        "1": "The date and start time are thought to be enough to fix when the treatment took place.",
+        "3": "Recording the location and total product is thought to make the area treated unnecessary."
+      },
+      "defence": "Wind is the detail most people link with careful spraying, so dropping it in favor of the end time or method requires knowing the actual list in the restricted-use record rule.",
+      "revision": "0f3da57fdf0f88a1206435976066f257f4db91b7571f0c61ce8837cff56c381f",
+      "novice": "knowledge",
+      "rule": "One has to know which items Florida's restricted-use record rule lists, because wind speed, method, site size and end time all sound like normal record entries (wind speed matters for drift).",
+      "pick": 2,
+      "why": "S"
+    },
+    "PESTFL-REC-104": {
+      "mistakes": {
+        "0": "The right is thought to end about when most restricted-entry intervals have run out.",
+        "2": "A two-week look-back is assumed to cover any residue that could still matter.",
+        "3": "The look-back is thought to run two months to cover a whole stretch of the growing season."
+      },
+      "defence": "Shorter periods seem more natural because restricted-entry intervals last hours or days, so the 30-day right has to be learned.",
+      "revision": "dd25970dd9bfbac1972d0026971be9e1cdc9cd6e9c4af82c49112d26e589c0fd",
+      "novice": "knowledge",
+      "rule": "One has to know the 30-day look-back for worker information rights under Florida law.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-REC-105": {
+      "mistakes": {
+        "0": "Florida prescribes its own forms for license applications and training attendance, so a prescribed application record form is assumed too.",
+        "1": "The former federal record rule for restricted-use pesticides is thought still to apply and to come with a required form.",
+        "2": "Records are thought to need fixed pages so that entries cannot be added or removed later."
+      },
+      "defence": "FDACS does prescribe forms for license applications and training attendance, so the learner must know that the record rule lists details and lets them sit in ordinary business records.",
+      "revision": "4684049ce5f0dbabfa963924ae32d204e88eb71eb8e35b5c64b45c0c93422c1f",
+      "novice": "knowledge",
+      "rule": "One has to know that Florida prescribes what information a restricted-use pesticide application record must contain but not a particular form to record it on, since the plausible guess is the FDACS form.",
+      "pick": 3,
+      "why": "S"
+    },
+    "PESTFL-REC-106": {
+      "mistakes": {
+        "0": "The ordinary retention period for a licensee's application records is applied to the landowner.",
+        "1": "A general business record period is assumed to cover environmental claims.",
+        "2": "Cleanup claims are thought to expire after a long fixed period, so the records could then be discarded."
+      },
+      "defence": "",
+      "revision": "4189eae7b53f1d84af7f2d1bf8ea77ed3cb9b960ec0f81369a9eeca5f873526c",
+      "novice": "knowledge",
+      "rule": "One has to know the record retention period tied to Florida's cleanup-cost liability shield.",
+      "pick": 0,
+      "why": "S"
+    },
+    "PESTFL-DRF-101": {
+      "mistakes": {
+        "0": "The ground equipment column is read for an aerial application.",
+        "1": "The aerial downwind figure for 0 to 3 mph, or the crosswind figure, is used.",
+        "3": "The aerial downwind figure for 6 to 10 mph is used for a 5 mph wind."
+      },
+      "defence": "",
+      "revision": "549162f6fd874eef22ee897a4ef9cb4d0dc135bc72d7a2cd114d07047c9a24fc",
+      "novice": "knowledge",
+      "rule": "One has to know the Florida downwind buffer for aircraft applying 2,4-D at 5 mph, as the four evenly stepped distances give no cue.",
+      "pick": 1,
+      "why": "S"
+    },
+    "PESTFL-DRF-102": {
+      "mistakes": {
+        "1": "The ground crosswind figure for winds up to 6 mph is used at 8 mph.",
+        "2": "The ground downwind figure is read in place of the crosswind one.",
+        "3": "The aerial downwind figure from the 3 to 6 mph row is used for a ground rig."
+      },
+      "defence": "Every distance offered is a real figure in the table, so the learner must pick the right wind row, equipment column and wind direction together.",
+      "revision": "61bc5233df1569bdfdf412a345c887076f60e0eb27235fb85731c0aca42b9e2f",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's dicamba crosswind buffer for ground rigs at 8 mph.",
+      "pick": 0,
+      "why": "G"
+    },
+    "PESTFL-DRF-103": {
+      "mistakes": {
+        "0": "The ground equipment figure for winds above 3 mph is applied to aircraft.",
+        "2": "The ground equipment figure for 0 to 3 mph is applied to aircraft.",
+        "3": "The ground distance is thought to be multiplied five times for aircraft, or a round safety margin is assumed."
+      },
+      "defence": "The 5 and 20 foot options are the rule's real ground figures, so the learner must know that aircraft have their own upwind distance.",
+      "revision": "f70ae617d9405c6d2daf91392ff638505f8eb9e36f1fb0432cc2223b809cf355",
+      "novice": "knowledge",
+      "rule": "One has to know Florida's specific upwind buffer for aerial organo-auxin spraying near susceptible crops, although a cautious guesser would lean to the largest value, 100 feet.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-DRF-104": {
+      "mistakes": {
+        "1": "Averaging a first and a last measurement is thought to be enough.",
+        "2": "The five-minute period is mistaken for the number of measurements.",
+        "3": "The 10 of the 10 mph limit is carried over to the number of measurements."
+      },
+      "defence": "",
+      "revision": "86fca097050a042402a362a8f85c1cd6b9d27c917303751cd641552f90628d62",
+      "novice": "knowledge",
+      "rule": "One has to know how many wind measurements Florida averages for one reading.",
+      "pick": 2,
+      "why": "G"
+    },
+    "PESTFL-DRF-105": {
+      "mistakes": {
+        "0": "The ban is thought to follow the spring and early summer planting period common farther north.",
+        "1": "The ban is thought to follow the rainy and hurricane season.",
+        "3": "The fall planting of south Florida vegetables is thought to mark the whole protected period."
+      },
+      "defence": "",
+      "revision": "42479a3a8a27345f2ab773274abb1d3a0028bd5c19dad2c44d2fb631dfca7438",
+      "novice": "knowledge",
+      "rule": "One has to know which months Florida closes the four southern counties to fixed-wing organo-auxin spraying, since all four date ranges are plausible seasons.",
+      "pick": 1,
+      "why": "G"
+    },
+    "PESTFL-DRF-106": {
+      "mistakes": {
+        "0": "The 10 from the 10 mph wind limit is attached to the sampling period.",
+        "1": "A standard weather averaging period is assumed for field readings.",
+        "2": "The measurements are thought to be spread over half of each hour between readings."
+      },
+      "defence": "",
+      "revision": "0087a015cd37eaebd97527eba530f4c7c2d85f313d59ac7c9841d36f36a1ff31",
+      "novice": "knowledge",
+      "rule": "The averaging window for Florida organo-auxin wind readings is an arbitrary figure, and nothing in the four values or the stem favors one.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-DRF-107": {
+      "mistakes": {
+        "0": "Amine salts are thought to be as volatile as the short-chain esters.",
+        "2": "A newer form of 2,4-D is thought to be restricted because it is used on tolerant crops.",
+        "3": "The parent acid is thought to be the most active and volatile form."
+      },
+      "defence": "",
+      "revision": "2b3736e159d633c172ea6a8f96251b4429604616a40374e07173a69dd9ba1a1d",
+      "novice": "knowledge",
+      "rule": "One has to know which 2,4-D form Florida bans from sale apart from the citrus growth regulator exception.",
+      "pick": 1,
+      "why": "K"
+    },
+    "PESTFL-DRF-108": {
+      "mistakes": {
+        "1": "Only mist-sized droplets are thought to drift, so the cutoff is set far too low.",
+        "2": "The coarse droplet size often recommended for systemic herbicides is taken as the size to stay above.",
+        "3": "Only extremely coarse, rain-like droplets are thought to be safe from drift."
+      },
+      "defence": "",
+      "revision": "004aedf54393782184ecb94de3c9cd40f99672ae0d8e8560756550b51ab8dfe7",
+      "novice": "knowledge",
+      "rule": "One has to know the droplet size threshold in Florida's organo-auxin rule.",
+      "pick": 0,
+      "why": "K"
+    },
+    "PESTFL-DRF-109": {
+      "mistakes": {
+        "0": "The ground downwind figure for 3 to 6 mph is used at 2 mph.",
+        "1": "The aerial downwind figure is read in place of the ground one.",
+        "2": "The aerial upwind figure is used for a downwind distance."
+      },
+      "defence": "",
+      "revision": "09a4ccf23751d9553d26220593595190910fd04e45dbd6700d23d78d299a8207",
+      "novice": "knowledge",
+      "rule": "One has to know the Florida downwind buffer for ground equipment applying 2,4-D at 2 mph, since 50 feet through 1/2 mile could each be a rule.",
+      "pick": 0,
+      "why": "S"
+    }
+  }
+}

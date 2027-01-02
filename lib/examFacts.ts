@@ -13507,7 +13507,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
   },
   hklesfi1: {
     answer:
-      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.5, used from 30 June 2026 to 14 February 2027, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct.",
+      "LE Paper 1, Fundamentals of Securities and Futures Regulation, is the local regulatory framework paper of the Licensing Examination for Securities and Futures Intermediaries, run by the HKSI Institute to meet the competence requirements the SFC recognises for representatives and responsible officers. It is 60 multiple-choice questions in 90 minutes with a 70% pass mark, taken as a computer-based exam in English or Traditional Chinese. Syllabus Version 3.6, used for exams from 15 February 2027, has nine topics, from Hong Kong's regulators and the Securities and Futures Ordinance to business conduct, anti-money laundering, listing and market misconduct. It adds the uncertificated securities market and approved securities registrars. Version 3.5 applies through 14 February 2027.",
     rows: [
       { label: "Questions", value: "60 multiple choice" },
       { label: "Time", value: "90 minutes" },
@@ -13517,7 +13517,7 @@ export const EXAM_FACTS: Record<string, ExamFacts> = {
       { label: "Syllabus", value: "Version 3.5 through 14 February 2027. Version 3.6 from 15 February 2027." },
       { label: "Run by", value: "HKSI Institute, for SFC licensing" },
     ],
-    basedOn: "HKSI Institute LE overview page and the Paper 1 syllabus Version 3.5, checked November 2026",
+    basedOn: "HKSI Institute LE overview page and the Paper 1 syllabuses Version 3.5 and Version 3.6, checked January 2027",
     source: { name: "HKSI Institute: Licensing Examination for Securities and Futures Intermediaries", url: "https://www.hksi.org/en/qualification/practising-qualifications/licensing-examination-for-securities-and-futures-intermediaries/overview/" },
   },
   nzfirearms: {

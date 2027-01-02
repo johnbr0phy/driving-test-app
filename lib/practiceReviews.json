@@ -9187,7 +9187,7 @@
     "checkedFiles": {
       "data/r410a-questions.json": "c4e743ffbb48f04484d16a06c1d60bda9c4f1772d3284dcfa67245b3a4e601aa",
       "app/r410a-certification-practice-test/page.tsx": "1850be9f5b0fb03ec16accb3944421ea2c004d8d6e26ecc2b7755c451eeca591",
-      "lib/examFacts.ts": "e87e84a39a32a33b18847d0c916da2065f9b6d1c87536c52d676b0327c5e10ed"
+      "lib/examFacts.ts": "054bb0b6216d674584eb29394b7bdc50cdbf796268dd0187cbf039ab6f8688c3"
     }
   },
   {
@@ -9202,7 +9202,7 @@
     "checkedFiles": {
       "data/uk-car-theory-questions.json": "bc640f193aaca8b8c3ce1cf90f231291fbaf5b3d5982b7753e990de027f1eb0c",
       "app/uk-driving-theory-test/page.tsx": "30046151b3d5aecfc7037151e2968e28e9729f8cf5f8d424687aa8bfa5cea8bd",
-      "lib/examFacts.ts": "e87e84a39a32a33b18847d0c916da2065f9b6d1c87536c52d676b0327c5e10ed"
+      "lib/examFacts.ts": "054bb0b6216d674584eb29394b7bdc50cdbf796268dd0187cbf039ab6f8688c3"
     }
   },
   {
@@ -9217,7 +9217,7 @@
     "checkedFiles": {
       "data/uk-motorcycle-theory-questions.json": "be697fde3d502d58e86575326b825e4c1b2d372db7fdb28bfac924bf7efd85ba",
       "app/uk-motorcycle-theory-test/page.tsx": "14e3b1b980fea6dd87289ce7a4fadcc79983b087cd4c309ae247fa02dea2f4b4",
-      "lib/examFacts.ts": "e87e84a39a32a33b18847d0c916da2065f9b6d1c87536c52d676b0327c5e10ed"
+      "lib/examFacts.ts": "054bb0b6216d674584eb29394b7bdc50cdbf796268dd0187cbf039ab6f8688c3"
     }
   },
   {
@@ -11824,7 +11824,7 @@
     "checkedFiles": {
       "data/personal-lines-insurance-questions.json": "19f0d6b4d441c3f08c437c8df318413742a32d5f163da7fe841b97546d0855b7",
       "app/personal-lines-insurance-practice-test/page.tsx": "6b57cf6b5a468f1e3d86b2382b5010ed305dd680bdd0c2d86be9bc26e3515cbe",
-      "lib/examFacts.ts": "e87e84a39a32a33b18847d0c916da2065f9b6d1c87536c52d676b0327c5e10ed"
+      "lib/examFacts.ts": "054bb0b6216d674584eb29394b7bdc50cdbf796268dd0187cbf039ab6f8688c3"
     }
   },
   {
@@ -12080,7 +12080,7 @@
     "checkedFiles": {
       "data/hvac-journeyman-questions.json": "1fc3f0b2da23db7945d8421259fc0f5d430d9ed19233cae42e133108547622f5",
       "app/hvac-journeyman-practice-test/page.tsx": "2358513d78030b1c933823b838227376c4100df2517dca35b3ecd103aa87babb",
-      "lib/examFacts.ts": "e87e84a39a32a33b18847d0c916da2065f9b6d1c87536c52d676b0327c5e10ed"
+      "lib/examFacts.ts": "054bb0b6216d674584eb29394b7bdc50cdbf796268dd0187cbf039ab6f8688c3"
     }
   },
   {
@@ -14830,12 +14830,13 @@
     "lang": "en",
     "path": "/le-paper-1-practice-test",
     "reviewed": "2027-01-01",
-    "effective": "",
+    "effective": "2027-02-15",
     "source": "https://www.hksi.org/en/qualification/practising-qualifications/licensing-examination-for-securities-and-futures-intermediaries/overview/",
-    "outcome": "verified unchanged",
+    "outcome": "verified repair",
+    "repair": "HKLE1-SFO-031 to 033, LIC-031 to 039, CND-026 and CND-031 to 033 cover the uncertificated securities market and approved securities registrars added by syllabus Version 3.6. Guessable older items were rewritten.",
     "checkedFiles": {
-      "data/hk-le-paper-1-questions.json": "16d6ff3b6a844c42454d5726d97472597cff8a8cb6e892c7ab7ee1eac210bb1b",
-      "app/le-paper-1-practice-test/page.tsx": "3b99e9de29da421f2c43bd89ea8af69c802ea4070ccffde7431c9ae78be6387c"
+      "data/hk-le-paper-1-questions.json": "f0616ff19fea1f478f2f4d7512cad9954282b2ab3d12838ae85bb4b6fe2b0f9e",
+      "app/le-paper-1-practice-test/page.tsx": "273906f008c4ccb0d4200a241e513a67cca496e76a2c81ea89f7a0b8a0c000c4"
     }
   },
   {

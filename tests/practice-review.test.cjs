@@ -2,7 +2,7 @@ require("tsx/cjs");
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const { renderToStaticMarkup } = require("react-dom/server");
-const { allTestsReviewed, practiceReviews, reviewAudit } = require("../lib/practiceReviewBuild");
+const { allTestsReviewed, checkedText, practiceReviews, reviewAudit } = require("../lib/practiceReviewBuild");
 const reviews = require("../lib/practiceReviews.json");
 const { EXAMS_V2 } = require("../lib/v2/registry");
 const { stateLandingPath } = require("../lib/stateLandings");
@@ -44,6 +44,19 @@ test("a date or a notice alone cannot grant a label", () => {
     { outcome: "verified repair" }, { checkedFiles: {} }, { path: HELD_FROM_INDEX[0] ?? "" },
     { checkedFiles: { ...row.checkedFiles, ["data/" + row.exam + "-questions.json"]: "stale" } },
   ]) assert.equal(practiceReviews([{ ...row, ...change }]), "{}");
+});
+
+test("a label on a shared file covers only that exam's own entry", () => {
+  const entry = checkedText("lib/examFacts.ts#ukcar");
+  assert.match(entry, /^\n {2}ukcar: \{/);
+  assert.equal(entry.match(/\n {2}\w+: \{/g).length, 1, "stops before the next exam");
+  assert.equal(checkedText("lib/examFacts.ts#nosuchexam"), undefined);
+  assert.equal(reviews.filter((r) => "lib/examFacts.ts" in r.checkedFiles).length, 0, "use lib/examFacts.ts#<exam>");
+  const sha = (text) => require("node:crypto").createHash("sha256").update(text).digest("hex");
+  const row = reviews.find((r) => r.exam === "ukcar");
+  const files = { "package.json": sha(checkedText("package.json")), "lib/examFacts.ts#ukcar": sha(entry) };
+  assert.notEqual(practiceReviews([{ ...row, checkedFiles: files }]), "{}");
+  assert.equal(practiceReviews([{ ...row, checkedFiles: { ...files, "lib/examFacts.ts#ukcar": "stale" } }]), "{}");
 });
 
 test("translated and state reviews do not inherit the English or family label", () => {

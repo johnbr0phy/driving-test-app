@@ -9,6 +9,25 @@ type Review = {
   source: string; outcome: string; repair?: string; checkedFiles: Partial<Record<string, string>>;
 };
 
+/**
+ * What a label vouches for: a whole file, or "file.ts#exam" for that exam's own
+ * entry in a shared file, so adding another exam there does not retire the label.
+ */
+export function checkedText(key: string): string | undefined {
+  const [file, exam] = key.split("#");
+  if (!existsSync(file)) return undefined;
+  const text = readFileSync(file, "utf8");
+  if (!exam) return text;
+  const start = text.indexOf(`\n  ${exam}: {\n`);
+  const end = text.indexOf("\n  },\n", start);
+  return start < 0 || end < 0 ? undefined : text.slice(start, end);
+}
+
+const matches = (key: string, digest?: string) => {
+  const text = checkedText(key);
+  return text !== undefined && createHash("sha256").update(text).digest("hex") === digest;
+};
+
 export function practiceReviews(rows: Review[] = reviews) {
   const labels: Record<string, string> = {};
   for (const row of rows) {
@@ -17,8 +36,7 @@ export function practiceReviews(rows: Review[] = reviews) {
     if (key in labels) throw new Error("Duplicate practice review: " + key);
     if (!row.source.startsWith("https://") || !row.reviewed) continue;
     const files = Object.entries(row.checkedFiles);
-    if (files.length < 2 || !files.every(([file, digest]) =>
-      existsSync(file) && createHash("sha256").update(readFileSync(file)).digest("hex") === digest)) continue;
+    if (files.length < 2 || !files.every(([key, digest]) => matches(key, digest))) continue;
     if (row.outcome === "verified unchanged") labels[key] = "reviewed";
     if (row.outcome === "verified repair" && row.repair?.trim()) labels[key] = "updated";
   }

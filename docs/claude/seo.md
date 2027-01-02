@@ -102,3 +102,5 @@ URLs. The server uses the exact exam and language, without family fallback.
 Use `verified unchanged` for matching requirements and `verified repair`
 with a repair reference only after checking a substantive fix. A notice or
 new year in the title alone never grants a label.
+In `checkedFiles`, name a shared facts file as `lib/examFacts.ts#<exam>`: it
+vouches for that exam's entry only, so adding another exam keeps the label.

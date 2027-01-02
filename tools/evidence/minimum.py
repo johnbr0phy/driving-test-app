@@ -2,6 +2,7 @@
 from collections import defaultdict
 from pathlib import Path
 import json
+import re
 import subprocess
 
 import banks
@@ -31,6 +32,19 @@ def identity(row):
     return (clean(stem), tuple(sorted(map(clean, options))),
             tuple(clean(row.get(field)) for field in context),
             clean(stimulus.get("text")), clean(stimulus.get("figure")))
+
+
+def state_bank(root, book):
+    """The state's own bank file for a list, by family stem: realestatebroker-nd lists for
+    data/realestatebroker-nd-questions.json. None when the list names no family bank for it."""
+    state = book.get("exam", "").rpartition("-")[2]
+    sources = book["bank"] if isinstance(book["bank"], list) else [book["bank"]]
+    for source in sources:
+        stem = re.sub(r"(-[a-z]{2})?-questions\.json$", "", source)
+        own = f"{stem}-{state}-questions.json"
+        if state and (Path(root) / own).is_file():
+            return own
+    return None
 
 
 def check_new_banks(root, base):
@@ -63,5 +77,11 @@ def check_new_banks(root, base):
                                         lambda src: json.loads((root / src).read_text(encoding="utf-8")))
         for src, ids in by_bank.items():
             pools[path].update(identity(q) for qid, q in banks.items(root, src) if qid in ids)
+    # A new state version is its own file plus the rows it lists from other banks, so count them
+    # together once. A list added to a live state is still counted alone, as before.
+    for path in [p for p in pools if Path(p).parent == Path("data/universal")]:
+        own = state_bank(root, json.loads((root / path).read_text(encoding="utf-8")))
+        if own in pools:
+            pools[own] |= pools.pop(path)
     for name, questions in pools.items():
         require_size(name, len(questions))

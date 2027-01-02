@@ -1,0 +1,301 @@
+{
+  "exam": "contractorlaw-al",
+  "bank": [
+    "data/contractor-business-law-fl-questions.json",
+    "data/contractor-business-law-ga-questions.json",
+    "data/contractor-business-law-ms-questions.json",
+    "data/contractor-business-law-questions.json",
+    "data/contractor-business-law-ut-questions.json",
+    "data/contractor-business-law-va-questions.json"
+  ],
+  "categories": {
+    "alCblOrg": [
+      "CBL-ORG-001",
+      "CBL-ORG-002",
+      "CBL-ORG-005",
+      "CBL-ORG-009",
+      "CBL-ORG-010",
+      "CBL-ORG-011",
+      "CBL-ORG-012",
+      "CBLGA-ORG-003"
+    ],
+    "alCblContract": [
+      "CBL-CON-001",
+      "CBL-CON-005",
+      "CBL-CON-006",
+      "CBL-CON-008",
+      "CBL-CON-009",
+      "CBL-CON-011",
+      "CBL-CON-013",
+      "CBL-CON-016",
+      "CBL-CON-017",
+      "CBL-CON-018",
+      "CBL-CON-021",
+      "CBL-CON-023",
+      "CBL-CON-024",
+      "CBLVA-CON-019",
+      "CBLVA-CON-046",
+      "CBLVA-CON-047",
+      "CBLVA-CON-049",
+      "CBLVA-CON-051"
+    ],
+    "alCblEstimate": [
+      "CBL-EST-002",
+      "CBL-EST-003",
+      "CBL-EST-004",
+      "CBL-EST-005",
+      "CBL-EST-007",
+      "CBL-EST-008",
+      "CBL-EST-009",
+      "CBL-EST-010",
+      "CBL-EST-012",
+      "CBL-EST-013",
+      "CBL-EST-014",
+      "CBL-EST-015",
+      "CBL-EST-016",
+      "CBL-EST-017",
+      "CBL-EST-018",
+      "CBL-EST-019",
+      "CBL-EST-021",
+      "CBL-EST-023",
+      "CBL-EST-024",
+      "CBL-EST-025",
+      "CBL-EST-027",
+      "CBLVA-EST-044",
+      "CBLVA-EST-045",
+      "CBLVA-EST-046",
+      "CBLVA-EST-050"
+    ],
+    "alCblFinance": [
+      "CBL-FIN-006",
+      "CBL-FIN-017",
+      "CBL-FIN-018",
+      "CBL-FIN-019",
+      "CBL-FIN-021",
+      "CBL-FIN-022",
+      "CBL-FIN-025",
+      "CBL-FIN-026",
+      "CBL-FIN-027",
+      "CBL-FIN-028",
+      "CBLFL-ACC-004",
+      "CBLFL-ACC-009",
+      "CBLFL-ACC-010",
+      "CBLFL-ACC-012",
+      "CBLFL-ACC-013",
+      "CBLFL-ACC-018",
+      "CBLFL-ACC-020",
+      "CBLFL-ACC-021",
+      "CBLFL-ACC-022",
+      "CBLFL-ACC-023",
+      "CBLFL-BID-011",
+      "CBLFL-BID-012",
+      "CBLFL-TRD-007",
+      "CBLFL-TRD-008",
+      "CBLFL-TRD-011",
+      "CBLFL-TRD-012",
+      "CBLMS-FIN-005",
+      "CBLUT-UTFIN-001",
+      "CBLVA-FIN-004",
+      "CBLVA-FIN-012"
+    ],
+    "alCblLabor": [
+      "CBL-LAB-004",
+      "CBL-LAB-005",
+      "CBL-LAB-012",
+      "CBL-LAB-015",
+      "CBLFL-STF-007",
+      "CBLGA-LAB-010",
+      "CBLMS-LAB-017",
+      "CBLUT-LAB-009",
+      "CBLVA-LAB-002",
+      "CBLVA-LAB-042"
+    ],
+    "alCblProject": [
+      "CBL-PRJ-005",
+      "CBL-PRJ-007",
+      "CBL-PRJ-008",
+      "CBL-PRJ-009",
+      "CBL-PRJ-010",
+      "CBL-PRJ-012",
+      "CBL-PRJ-018",
+      "CBL-PRJ-019",
+      "CBLFL-CON-001",
+      "CBLUT-UTPRJ-003",
+      "CBLVA-PRJ-041",
+      "CBLVA-PRJ-043",
+      "CBLVA-PRJ-046"
+    ],
+    "alCblRisk": [
+      "CBL-RSK-003",
+      "CBL-RSK-008",
+      "CBL-RSK-012",
+      "CBL-RSK-013",
+      "CBL-RSK-014",
+      "CBL-RSK-015",
+      "CBLMS-RSK-002",
+      "CBLVA-RSK-043"
+    ],
+    "alCblSafety": [
+      "CBL-SAF-009",
+      "CBL-SAF-010",
+      "CBL-SAF-011",
+      "CBL-SAF-012",
+      "CBL-SAF-014",
+      "CBLFL-TRD-003",
+      "CBLFL-TRD-006",
+      "CBLVA-SAF-043"
+    ],
+    "alCblTax": [
+      "CBL-TAX-003",
+      "CBL-TAX-004",
+      "CBL-TAX-010",
+      "CBL-TAX-012",
+      "CBL-TAX-015",
+      "CBL-TAX-017",
+      "CBLFL-TAX-002",
+      "CBLFL-TAX-003",
+      "CBLFL-TAX-016",
+      "CBLUT-TAX-006"
+    ]
+  },
+  "left_out": {
+    "Alabama law differs: Act 2023-492 reworded Code 7-2-201 to ask for a record, not a signed writing": [
+      "CBLMS-CON-004"
+    ],
+    "Alabama has no state minimum wage, so the premise does not fit an Alabama job": [
+      "CBL-LAB-021"
+    ],
+    "repeats own CBLAL-EST-042 (4 in. slab to cubic yards)": [
+      "CBL-EST-001"
+    ],
+    "repeats own CBLAL-EST-041 (board feet)": [
+      "CBL-EST-026"
+    ],
+    "repeats own CBLAL-EST-046 (FICA on wages; its explanation gives the combined share)": [
+      "CBLFL-TAX-007"
+    ],
+    "gives away own CBLAL-ORG-006, whose explanation also gives this answer (Forms 2553 and 8832)": [
+      "CBLVA-ORG-004"
+    ],
+    "own CBLAL-LIEN-041 explains that federal property cannot be liened": [
+      "CBL-PRJ-014"
+    ],
+    "own CBLAL-EST-044 explains promissory estoppel, naming the answer": [
+      "CBL-CON-002"
+    ],
+    "explanations of accepted CBL-EST-012 and CBL-PRJ-007 name the change order": [
+      "CBL-PRJ-006"
+    ],
+    "gives away accepted CBL-ORG-010 (explanation names Form W-9), which gives this one away too (Form W-4)": [
+      "CBL-TAX-009"
+    ],
+    "sound, not needed: lead paint, silica, stormwater and oil spill rules sit outside the bulletin's Safety (Reporting) topic; Alabama also runs its own lead renovation and stormwater permit programs": [
+      "CBL-SAF-007",
+      "CBL-SAF-019",
+      "CBLGA-SAF-018",
+      "CBL-SAF-016",
+      "CBLSC-SAF-004",
+      "CBLNC-SAF-020"
+    ],
+    "sound, not needed: physical jobsite safety rules, further from Safety (Reporting) than the ones kept": [
+      "CBL-SAF-008",
+      "CBLVA-SAF-041",
+      "CBLVA-SAF-042",
+      "CBLVA-SAF-045",
+      "CBLUT-SAF-005",
+      "CBL-SAF-015"
+    ],
+    "sound, not needed: topic has only 2 of 40 real questions and is already full": [
+      "CBL-LAB-019",
+      "CBL-LAB-020",
+      "CBL-LAB-022",
+      "CBL-LAB-023",
+      "CBLFL-STF-001",
+      "CBLMS-LAB-014",
+      "CBL-RSK-016",
+      "CBL-ORG-016",
+      "CBLFL-TAX-015",
+      "CBLVA-TAX-044",
+      "CBLGA-TAX-005",
+      "CBL-TAX-020",
+      "CBL-TAX-023"
+    ],
+    "reserve, repeats or is given away by an Alabama own question": [
+      "CBL-ORG-007",
+      "CBL-ORG-008",
+      "CBL-FIN-003",
+      "CBL-FIN-008",
+      "CBL-FIN-015",
+      "CBL-EST-028",
+      "CBL-PRJ-001",
+      "CBL-PRJ-002",
+      "CBL-PRJ-011",
+      "CBL-CON-007",
+      "CBL-RSK-004",
+      "CBL-RSK-010",
+      "CBL-TAX-001",
+      "CBL-TAX-013",
+      "CBL-LAB-006"
+    ],
+    "reserve, repeats, gives away or is given away by an accepted question": [
+      "CBL-ORG-013",
+      "CBL-ORG-014",
+      "CBL-FIN-001",
+      "CBL-FIN-002",
+      "CBL-FIN-004",
+      "CBL-FIN-012",
+      "CBL-FIN-023",
+      "CBL-EST-020",
+      "CBL-EST-022",
+      "CBL-PRJ-020",
+      "CBL-CON-014",
+      "CBL-CON-015",
+      "CBL-RSK-005",
+      "CBL-RSK-009",
+      "CBL-TAX-006",
+      "CBL-TAX-008",
+      "CBL-TAX-016",
+      "CBL-TAX-019",
+      "CBL-LAB-001",
+      "CBL-LAB-003",
+      "CBL-LAB-009",
+      "CBL-LAB-011",
+      "CBL-LAB-013",
+      "CBL-LAB-016",
+      "CBL-LAB-018",
+      "CBL-SAF-017"
+    ],
+    "reserve, not needed: 130 came from the candidates": [
+      "CBL-ORG-015",
+      "CBL-FIN-007",
+      "CBL-FIN-010",
+      "CBL-FIN-011",
+      "CBL-FIN-016",
+      "CBL-FIN-020",
+      "CBL-FIN-024",
+      "CBL-EST-006",
+      "CBL-PRJ-013",
+      "CBL-PRJ-015",
+      "CBL-PRJ-016",
+      "CBL-PRJ-017",
+      "CBL-CON-010",
+      "CBL-CON-012",
+      "CBL-CON-020",
+      "CBL-RSK-001",
+      "CBL-RSK-006",
+      "CBL-RSK-007",
+      "CBL-TAX-021",
+      "CBL-TAX-022",
+      "CBL-TAX-024",
+      "CBL-LAB-002",
+      "CBL-LAB-008",
+      "CBL-SAF-003",
+      "CBL-SAF-013"
+    ]
+  },
+  "review": {
+    "reader": "statefit-reader-al-2027",
+    "date": "2027-01-02",
+    "list": "de121063a3171a7eb67660c54efb172668182f144da381742e75aec85362e68c"
+  }
+}

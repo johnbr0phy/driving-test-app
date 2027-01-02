@@ -7563,6 +7563,93 @@
       "testsHeading": "Full practice exam with 60 questions",
       "passLine": "You need 42 of 60 correct (70%) to pass.",
       "note": "Utah Contractors Business and Law, Prov bulletin version 1.25, revised 12/17/2026: 60 questions, 120 minutes, 70%, open book. Utah's outline (4/10/6/6/5/6/3/6/5/5/4). 17 adapted national items and 43 new items. H.B. 40 (2026) rewrites Title 58, Chapter 55 on January 1, 2027; every licensing item holds in both texts. Recheck the bulletin and R156-55a in January 2027. The bank holds 200 questions since Dec 24 2026: the form plus 29 new state-law questions in the state's own file, 53 general questions of other state banks of the family and 58 of the national bank, the last two listed by ID in data/universal/contractorlaw-ut.json. Dashboard: four training sets (42, 58, 54 and 46 questions), three short tests that split the bank and the full exam."
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "idBase": 18375600,
+      "examLabel": "Alabama Home Builder Business and Law",
+      "fullName": "Alabama home builder license Business and Law exam",
+      "total": 40,
+      "general": 15,
+      "passPct": 70,
+      "blueprint": {
+        "alCblOrg": 2,
+        "alCblContract": 5,
+        "alCblEstimate": 8,
+        "alCblFinance": 5,
+        "alCblLabor": 2,
+        "alCblLicense": 4,
+        "alCblLien": 1,
+        "alCblProject": 5,
+        "alCblRisk": 2,
+        "alCblSafety": 2,
+        "alCblBoard": 2,
+        "alCblTax": 2
+      },
+      "bank": {
+        "alCblOrg": 10,
+        "alCblContract": 23,
+        "alCblEstimate": 33,
+        "alCblFinance": 35,
+        "alCblLabor": 12,
+        "alCblLicense": 21,
+        "alCblLien": 1,
+        "alCblProject": 18,
+        "alCblRisk": 12,
+        "alCblSafety": 10,
+        "alCblBoard": 13,
+        "alCblTax": 12
+      },
+      "categoryLabels": {
+        "alCblOrg": "Business Organization",
+        "alCblContract": "Contract Management",
+        "alCblEstimate": "Estimating & Bidding",
+        "alCblFinance": "Financial Management",
+        "alCblLabor": "Labor Laws",
+        "alCblLicense": "Licensing Laws",
+        "alCblLien": "Lien Laws",
+        "alCblProject": "Project Management",
+        "alCblRisk": "Risk Management",
+        "alCblSafety": "Safety (Reporting)",
+        "alCblBoard": "Board Rules",
+        "alCblTax": "Tax Laws"
+      },
+      "vendor": "Prov",
+      "sourceLine": "Based on the Prov bulletin for the Alabama Home Builders Licensure Board (revised January 2, 2027), the Board's December 2026 law and rules, and open federal and textbook sources. For the home builder license, not the general contractor license. Independent practice, unaffiliated with the Board or Prov.",
+      "trainingCovers": "Alabama home builder licensing law and Board rules, bidding, contracts, finance, taxes, project work, labor, risk and safety reporting",
+      "setNames": {
+        "1": "Alabama License Law & Board Rules",
+        "2": "Bidding & Contracts",
+        "3": "Business, Finance & Tax",
+        "4": "Projects, Labor, Risk & Safety"
+      },
+      "setCategories": {
+        "1": [
+          "alCblLicense",
+          "alCblBoard",
+          "alCblLien"
+        ],
+        "2": [
+          "alCblEstimate",
+          "alCblContract"
+        ],
+        "3": [
+          "alCblFinance",
+          "alCblOrg",
+          "alCblTax"
+        ],
+        "4": [
+          "alCblProject",
+          "alCblRisk",
+          "alCblSafety",
+          "alCblLabor"
+        ]
+      },
+      "heroLead": "Practice the 40-question Business and Law exam for the Alabama home builder license. The real exam is open book and allows 2 hours.",
+      "testsHeading": "Full practice exam with 40 questions",
+      "passLine": "You need 28 of 40 correct (70%) to pass.",
+      "note": "Alabama HBLB Business and Law, Prov bulletin AL CIB 2027.01.02 (version 1.23, effective October 31, 2026): 40 questions, 120 minutes, 70%, open book, twelve topics. The separate Skill exam and the Alabama Licensing Board for General Contractors exam are not modelled. The bank holds 200 questions: the form (15 adapted national items and 25 new ones), 30 more questions on Alabama law in the state's own file and 130 general questions of other contractor banks, listed by ID in data/universal/contractorlaw-al.json. No official Alabama lien statute text was open, so the one lien item is on federal payment bond claims. Dashboard: four training sets (35, 56, 57 and 52 questions), three short tests that split the bank and the full exam, 8 steps."
     }
   ],
   "adjuster": [
@@ -14130,6 +14217,91 @@
         "rebLABroker": "Louisiana: Broker Duties, Escrow and Records",
         "rebLACivil": "Louisiana: Civil Law",
         "rebLAAgency": "Louisiana: Law of Agency"
+      }
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "idBase": 16738050,
+      "examLabel": "North Dakota Broker",
+      "fullName": "North Dakota real estate broker exam",
+      "total": 130,
+      "general": 90,
+      "passPct": 75,
+      "blueprint": {
+        "rebProperty": 14,
+        "rebTitle": 5,
+        "rebValue": 7,
+        "rebAgency": 29,
+        "rebPractice": 16,
+        "rebEnvironment": 6,
+        "rebFinance": 8,
+        "rebMath": 5,
+        "rebNDCommission": 6,
+        "rebNDLicensing": 8,
+        "rebNDPractice": 20,
+        "rebNDTopics": 6
+      },
+      "bank": {
+        "rebProperty": 23,
+        "rebTitle": 12,
+        "rebValue": 14,
+        "rebAgency": 49,
+        "rebPractice": 28,
+        "rebEnvironment": 10,
+        "rebFinance": 15,
+        "rebMath": 9,
+        "rebNDCommission": 6,
+        "rebNDLicensing": 8,
+        "rebNDPractice": 20,
+        "rebNDTopics": 6
+      },
+      "vendor": "PSI",
+      "sourceLine": "Source-checked practice on the PSI North Dakota broker outlines (bulletin dated October 1, 2025) and current North Dakota law. Not affiliated with the North Dakota Real Estate Commission or PSI; confirm rules in official Commission materials.",
+      "passLine": "The real exam needs 75 of 100 national points and 30 of 40 North Dakota points, each portion passed on its own.",
+      "trainingCovers": "North Dakota law and national broker topics",
+      "setNames": {
+        "1": "North Dakota License Law & Brokerage",
+        "2": "Contracts & Agency",
+        "3": "Property, Title, Value & Math",
+        "4": "Practice, Disclosures & Finance"
+      },
+      "setCategories": {
+        "1": [
+          "rebNDCommission",
+          "rebNDLicensing",
+          "rebNDPractice",
+          "rebNDTopics"
+        ],
+        "2": [
+          "rebAgency"
+        ],
+        "3": [
+          "rebProperty",
+          "rebTitle",
+          "rebValue",
+          "rebMath"
+        ],
+        "4": [
+          "rebPractice",
+          "rebEnvironment",
+          "rebFinance"
+        ]
+      },
+      "note": "90 national and 40 North Dakota items, the counts in the PSI bulletin dated 10/1/2025. The national outline's broker percentages are rounded to 90; the state outline prints no counts, so its split of 40 is ours. Some real national questions score up to two points, which is not modelled. 26 adapted national items and 104 new items. The bank holds 200 questions: the form plus 70 from sibling state banks, listed by ID in data/universal/realestatebroker-nd.json. Dashboard: four training sets (40, 49, 58 and 53 questions), three short tests that split the bank and the full exam, 8 steps. Recheck the bulletin and North Dakota law after the 2027 legislative session.",
+      "categoryLabels": {
+        "rebProperty": "Real Property Characteristics",
+        "rebTitle": "Ownership, Title & Conveyance",
+        "rebValue": "Valuation & Appraisal",
+        "rebAgency": "Contracts & Agency",
+        "rebPractice": "Real Estate Practice",
+        "rebEnvironment": "Disclosures & Environmental Issues",
+        "rebFinance": "Financing & Settlement",
+        "rebMath": "Real Estate Calculations",
+        "rebNDCommission": "North Dakota: Commission Duties and Powers",
+        "rebNDLicensing": "North Dakota: Licensing Requirements",
+        "rebNDPractice": "North Dakota: Rules for Licensees",
+        "rebNDTopics": "North Dakota: Land Sales, Closings and Recovery Fund"
       }
     }
   ],

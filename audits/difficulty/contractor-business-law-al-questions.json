@@ -1,0 +1,918 @@
+{
+  "author": "builder-contractorlaw-al",
+  "novice": "novice-contractorlaw-al",
+  "choices": "choices-contractorlaw-al",
+  "reviewer": "reader-contractorlaw-al",
+  "items": {
+    "CBLAL-LIC-041": {
+      "mistakes": {
+        "0": "The candidate leaves profit out, sees $9,400 and thinks the job is under the $10,000 line.",
+        "2": "The candidate believes every job over $10,000 needs the unlimited license, whatever the number of trades.",
+        "3": "The candidate reads siding as an external covering of the house and so puts it under the roofing license."
+      },
+      "defence": "The four are the full set of license outcomes, so the reader must know that profit counts toward the cost, where the $10,000 line is, and that one non-structural trade needs only the limited license.",
+      "revision": "4a88d087b04ab0c77cbd3d76cfe62002404344fda27485ae120a93ec2bbe60a3",
+      "novice": "knowledge",
+      "rule": "One must know Alabama's home builder license threshold (residential work over $10,000, counting profit, so $10,500 qualifies) and that siding alone does not fall under the roofers license; the license names give no clue.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-LIC-042": {
+      "mistakes": {
+        "0": "The candidate remembers the four-unit limit but thinks the height limit is also four floors.",
+        "1": "The candidate thinks any low-rise building is residential and forgets the unit limit.",
+        "3": "The candidate thinks a two-family building is always residential, however tall it is."
+      },
+      "defence": "Every option mixes a small number with a larger one, so both limits, three floors and four units, must be known to find the only fit.",
+      "revision": "b7ba7bc1cf4a026e18a64c908ef32fd449ac94e26ca8a3c4a1da7872df22a67b",
+      "novice": "knowledge",
+      "rule": "Must know the law's residential definition limits on floors and units.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-LIC-043": {
+      "mistakes": {
+        "0": "The candidate assumes only a quick resale just after completion raises the presumption.",
+        "1": "The candidate borrows the two-year ownership test used for the home sale tax exclusion.",
+        "2": "The candidate confuses the presumption with a long limitation period for claims on construction."
+      },
+      "defence": "",
+      "revision": "dd1f20e4fa0ab0afa5622aca023a5fe1618c7941c10d4019cfd0e2acb1d8846c",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama presumption period after completion.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-LIC-044": {
+      "mistakes": {
+        "1": "The candidate believes a criminal charge must be reported within one working week.",
+        "2": "The candidate applies the ordinary 30-day period for reporting changes to a licensing agency.",
+        "3": "The candidate carries over the 45 days allowed for naming a new qualifying representative."
+      },
+      "defence": "5, 10, 30 and 45 days are all believable reporting periods and nothing in the stem hints at one, so the statute's 10 days must be known.",
+      "revision": "4e494a574032e1beab217eb375693acca7c8fe269c22049f393c98d2f894f2c0",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama felony notice deadline.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-BRD-041": {
+      "mistakes": {
+        "0": "The candidate assumes the usual one-month period for reporting a change also applies to replacing the representative.",
+        "2": "The candidate assumes the company has a full quarter to find a replacement.",
+        "3": "The candidate applies the maximum length of a hardship waiver, which is only for death or incapacity, to a resignation."
+      },
+      "defence": "",
+      "revision": "69c33eb2379831093871f5f6aec94a1db89d733cdcd1cd37a899db4ba44d54b3",
+      "novice": "knowledge",
+      "rule": "Must know the Board's time limit for replacing a qualifying representative.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-BRD-042": {
+      "mistakes": {
+        "0": "The candidate confuses the fund cap with the $10,000 cost line for licensing repair work.",
+        "1": "The candidate remembers the figure 60 from the $60 annual fund fee, or doubles the cap for two owners on one contract.",
+        "2": "The candidate takes the total cap per licensee for the cap per transaction."
+      },
+      "defence": "",
+      "revision": "636118c62a9a967be508db98424ceb976f37afdd4f214ae2c27b51425598932b",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama fund's per-transaction cap figure.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-LIEN-041": {
+      "mistakes": {
+        "0": "The candidate thinks an unpaid supplier must give notice within one monthly billing cycle.",
+        "1": "The candidate thinks a shorter two-month notice period, as used in some private lien notices, applies to the federal bond.",
+        "3": "The candidate confuses the notice to the prime with the one-year limit for suing on the bond."
+      },
+      "defence": "",
+      "revision": "e4f0d2a833a4a8a9b36254a6cc5552663b0af937ad2345cd3be539a956b39fe4",
+      "novice": "knowledge",
+      "rule": "Must know the Miller Act 90-day notice; 30, 60 days and one year are plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLAL-ORG-041": {
+      "mistakes": {
+        "1": "The candidate believes ownership, not office, gives a person authority to qualify the corporation.",
+        "2": "The candidate confuses the person who accepts legal papers with the person who qualifies the license.",
+        "3": "The candidate believes that any experienced employee who runs the work can qualify the company."
+      },
+      "defence": "",
+      "revision": "ebecb267aa5edca2eb3159be13db7c1f6c8920301ec37a6c38b3c1cc282c9d3e",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's rule on who may qualify a corporation; officer, superintendent and shareholder all seem reasonable.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-ORG-006": {
+      "mistakes": {
+        "0": "The candidate thinks the S corporation election form is used for any corporate tax status.",
+        "2": "The candidate thinks a multi-member LLC changes its status on the partnership return it already files.",
+        "3": "The candidate thinks a withholding certificate that states tax status also sets the status of a business."
+      },
+      "defence": "",
+      "revision": "2f1cc661283eb445415f0d0f72c03ab1ae49d9fe207addc0bd720689f0bd2ca9",
+      "novice": "knowledge",
+      "rule": "Must know the entity classification form is 8832, not 2553 (S election).",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLAL-CON-003": {
+      "mistakes": {
+        "1": "The candidate confuses payment for a benefit given with enforcement of a promise that someone relied on.",
+        "2": "The candidate thinks making the owner pay for the work is an order to perform the contract.",
+        "3": "The candidate thinks that undoing an unenforceable deal is itself the claim for the value of the work."
+      },
+      "defence": "All four are real legal doctrines or remedies, and promissory estoppel also works without a contract, so the reader must know which one pays reasonable value.",
+      "revision": "ec4ba3259be202adb9087ac457757c2d0b549a00cae84ecb384c211162525e6a",
+      "novice": "knowledge",
+      "rule": "Must know the legal term quantum meruit.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLAL-CON-022": {
+      "mistakes": {
+        "0": "The candidate thinks that transferring a contract to someone else automatically frees the original party.",
+        "1": "The candidate sees that the original subcontractor is let off and calls giving up that claim the whole transaction.",
+        "3": "The candidate thinks everybody's approval of the replacement is what ratification means."
+      },
+      "defence": "All four are contract terms of the same kind, and assignment is the common wrong choice, so the reader must know that release of the first party makes it a novation.",
+      "revision": "7957487cc78a69cdda5946c9eb83f19d99abfe0e18705efa6feb9675750fd6e5",
+      "novice": "knowledge",
+      "rule": "Must know the term novation as opposed to assignment.",
+      "pick": 2,
+      "why": "K"
+    },
+    "CBLAL-CON-041": {
+      "mistakes": {
+        "0": "The candidate counts the day of sale, Thursday, as the first of the three days.",
+        "1": "The candidate counts three calendar days and does not exclude Sunday.",
+        "2": "The candidate treats Saturday as a weekend day that is not a business day."
+      },
+      "defence": "",
+      "revision": "05a3abeb599e4ac9a790a56823e26b780d4cd695f6ea4c2bb917ff315910e0e1",
+      "novice": "knowledge",
+      "rule": "Must know the three business day cooling-off period and that Saturday counts while Sunday does not.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-CON-042": {
+      "mistakes": {
+        "1": "The candidate believes liquidated damages need proof of loss like ordinary damages.",
+        "2": "The candidate believes a rate that was not negotiated does not bind the contractor.",
+        "3": "The candidate believes delay by a subcontractor is outside the prime contractor's control and so excuses it."
+      },
+      "defence": "Lack of proven loss is the usual reason to resist damages and is wrong here, so the reader must know that the test is the forecast made at signing.",
+      "revision": "70f3f988df08ec7bc7dc0a857165412d928993dd83a9109f1b7134fd339ae827",
+      "novice": "knowledge",
+      "rule": "Must know that liquidated damages fail when the daily rate was not a reasonable forecast of loss, while lack of proven actual loss (C) is not itself the test; a lay beginner is as likely to pick C, and the stem gives no paraphrase of B.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLAL-CON-043": {
+      "mistakes": {
+        "0": "The candidate thinks the owner's protection on a disputed change is a price ceiling, a term for a whole contract.",
+        "2": "The candidate thinks the parties fall back on an estimated cost with shared savings.",
+        "3": "The candidate thinks the contractor gets a set fee for the change instead of recorded costs plus set percentages."
+      },
+      "defence": "All four are real pricing terms, and only someone who knows what force account means can link it to a change with no agreed price.",
+      "revision": "35a6213d2a6c811c4b302f4c610ef9866e99a613fb2f1473d1a0cfd7e8876151",
+      "novice": "knowledge",
+      "rule": "Must know force account is the time-and-materials fallback for unpriced changes.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-EST-011": {
+      "mistakes": {
+        "0": "The candidate adds the 14% and 10% together and marks up direct cost by 24%.",
+        "1": "The candidate takes the 10% profit on cost plus overhead instead of on the bid.",
+        "3": "The candidate treats both overhead and profit as shares of the bid and divides direct cost by 0.76."
+      },
+      "defence": "All four are within $12,000 of each other and each follows from a different base for profit, so the reader must know to divide by 0.90.",
+      "revision": "df2c8f1678515fb48516dffcea7604da2269d96e3fd77eafc9fea5390ba578c8",
+      "novice": "knowledge",
+      "rule": "Must know overhead is applied to cost ($171,000) and a profit stated as a share of the bid means dividing by 0.90 to get $190,000; the natural beginner move of adding 10% gives $188,100.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-EST-041": {
+      "mistakes": {
+        "0": "The candidate leaves out the two-inch thickness and counts each board as one inch thick.",
+        "1": "The candidate counts linear feet, 60 boards of 12 feet, as board feet.",
+        "3": "The candidate multiplies thickness by total length and leaves out the width."
+      },
+      "defence": "Each count is a clean result of leaving out one dimension, so the board foot definition must be known before any of them can be rejected.",
+      "revision": "ce79a58b399cbddd2d49d661e93415f3e099ab5e36bc4a83cbd06e7479781cfd",
+      "novice": "knowledge",
+      "rule": "Must know the board-foot formula (thickness x width x length / 12).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-EST-042": {
+      "mistakes": {
+        "0": "The candidate subtracts the 10% waste from the slab volume.",
+        "2": "The candidate stops at the net volume and forgets the waste.",
+        "3": "The candidate divides 297 cubic feet by 9, the factor for square feet to square yards."
+      },
+      "defence": "All four are ordinary slab quantities, and 10 is the correct net volume, so only the conversion by 27 and the waste step separate 11 from 9, 10 and 33.",
+      "revision": "8100aaa741268cd111594fd1d382755c13494e8d518be924c1c43c035b812065",
+      "novice": "knowledge",
+      "rule": "Must know the volume conversion (inches to feet, 27 cubic feet per yard) before adding waste.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-EST-043": {
+      "mistakes": {
+        "0": "The candidate takes 15% off the cost instead of building a price above it.",
+        "1": "The candidate adds 15% to cost, confusing markup with margin.",
+        "2": "The candidate reads the 15% margin as $15,000 of profit and adds that sum to the cost."
+      },
+      "defence": "",
+      "revision": "8cbc5ac9e6b1c975ec474404d475ca4ee9d019b1053f1ea06b9c3cb44aec4381",
+      "novice": "knowledge",
+      "rule": "One must know that margin is profit as a share of price (68,000 / 0.85 = $80,000), not markup on cost (68,000 x 1.15 = $78,200, a plausible trap).",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-EST-044": {
+      "mistakes": {
+        "1": "The candidate believes no claim exists without a signed subcontract.",
+        "2": "The candidate applies ordinary offer and acceptance, the argument that failed in the cited case.",
+        "3": "The candidate believes a changed schedule excuses a quote."
+      },
+      "defence": "Lack of a signed subcontract is the usual guess and is wrong, so the reasonable reliance element must be known.",
+      "revision": "4093d8bc114fef49e3ee45efb7fc66b212b9bc595dcd399a04f371d76fa4c14c",
+      "novice": "knowledge",
+      "rule": "One must know that a prime can enforce a quote it reasonably relied on without a signed subcontract or formal acceptance (promissory estoppel), and that a quote far below the others can make reliance unreasonable. A beginner is drawn to B or D (no contract formed); C is weak, but the B/D overlap alone does not reliably point to A.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLAL-EST-045": {
+      "mistakes": {
+        "0": "The candidate believes a proved mistake always gives the bidder the right to its intended price.",
+        "2": "The candidate believes the price may be raised up to the second-lowest bid to keep the job.",
+        "3": "The candidate believes a public owner may bargain with the low bidder as a private owner can."
+      },
+      "defence": "Correction, which common sense favors after proof of a mistake, is a real remedy in other cases; the rule on passing the second-lowest bid must be known to reject it.",
+      "revision": "484ad208462e1de0877f422de461e510786d2b44edd7008c63b4a6f2eee56742",
+      "novice": "knowledge",
+      "rule": "Must know the public bid mistake remedy is withdrawal and not correction once correction would displace the low bid; correct-the-price remains tempting.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLAL-EST-046": {
+      "mistakes": {
+        "0": "Applies only the 1.45% Medicare rate and forgets that the employer also owes Social Security tax.",
+        "1": "Applies only the 6.2% Social Security rate and forgets the employer's Medicare share.",
+        "2": "Believes the employer itself owes the full 15.3%, when half of that is withheld from the workers."
+      },
+      "defence": "The reader must know both rates and that the employer's own cost is one matching half. Each of the other totals is the exact result of one payroll tax error.",
+      "revision": "6cc71f224ed5fb017c67cec0413d06ffd3dfae7e19c613c96ce7419c0c5db374",
+      "novice": "knowledge",
+      "rule": "Must know the employer share is 7.65% (6.2% plus 1.45%), not the combined 15.3% or one component.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-EST-047": {
+      "mistakes": {
+        "0": "The candidate believes the estimate caps the cost that the owner reimburses.",
+        "1": "The candidate believes the contractor loses its fee when cost passes the estimate.",
+        "3": "The candidate reads the fee as 8% of actual cost and lets it grow with the overrun."
+      },
+      "defence": "",
+      "revision": "7081736d6cf093d29d26ea54000c7432a56cecd442a3c38497751719410b1889",
+      "novice": "knowledge",
+      "rule": "Must know the fee stays fixed on cost overrun: 230,000 + 16,000.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-FIN-009": {
+      "mistakes": {
+        "1": "The candidate leaves salvage out and depreciates the full $90,000 over 8 years.",
+        "2": "The candidate gives the accumulated depreciation instead of the remaining value.",
+        "3": "The candidate gives the depreciable base, cost less salvage, as the book value."
+      },
+      "defence": "$30,000 and $60,000 mirror each other in the working, so the reader must know that book value is what is left and that salvage comes off first.",
+      "revision": "9b42343a15af626b3b4580b7647755a6c6f54dcc7c946813a99a11a984b2d7f8",
+      "novice": "knowledge",
+      "rule": "Must know straight-line book value: cost less three years of (cost minus salvage)/8; 56,250 is the ignore-salvage trap.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-FIN-013": {
+      "mistakes": {
+        "0": "The candidate divides fixed costs by the 70% variable cost share.",
+        "1": "The candidate adds 30% to the fixed costs instead of dividing by the margin.",
+        "2": "The candidate rounds 30% to about a third and simply triples the fixed costs."
+      },
+      "defence": "",
+      "revision": "063b9ca3713cc894e1595a067c3d0f27b73d21627c03f5994e91a1e34a0a1e40",
+      "novice": "knowledge",
+      "rule": "Must know break-even revenue is fixed costs divided by contribution margin ratio (180,000/0.30), not divided by 0.70 or marked up by 1.3.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLAL-FIN-014": {
+      "mistakes": {
+        "0": "The candidate turns the ratio over and divides equity by liabilities.",
+        "1": "The candidate divides liabilities by total assets, which is the debt-to-assets ratio.",
+        "3": "The candidate divides total assets by equity, which is the equity multiplier."
+      },
+      "defence": "",
+      "revision": "b4452d3a10aed3822f6d7a037b5657501d987467d8bdfd6a6ea4c7c1482d46ce",
+      "novice": "knowledge",
+      "rule": "Must know debt-to-equity is liabilities divided by equity (0.8), not the inverse 1.25 or a share of total 0.44.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-FIN-041": {
+      "mistakes": {
+        "1": "The candidate takes the payment off current assets only and leaves the liability in place.",
+        "2": "The candidate believes that paying a bill changes both sides equally and so leaves the ratio alone.",
+        "3": "The candidate takes the bill off liabilities only and forgets the cash that left."
+      },
+      "defence": "",
+      "revision": "f5aaaf2e8df367769d9365cae6174f0e6d2eb3bff656d36f62024dbf59c1cab2",
+      "novice": "knowledge",
+      "rule": "Must know current ratio is assets over liabilities and that paying cash reduces both (180/80 = 2.25).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-FIN-042": {
+      "mistakes": {
+        "0": "The candidate subtracts cost to date from billings instead of comparing billings with earned revenue.",
+        "2": "The candidate gives earned revenue less cost, the profit to date, instead of the unbilled part.",
+        "3": "The candidate subtracts billings from the whole contract price, as if all revenue were earned."
+      },
+      "defence": "",
+      "revision": "cd816a56619b126a9c5055c3d711b103598bf161ce61e3d1c1f58be0c6be16a8",
+      "novice": "knowledge",
+      "rule": "Must compute percent complete (40%) times price for earned revenue $300,000, less billings $260,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-LAB-007": {
+      "mistakes": {
+        "0": "The candidate assumes a stricter limit for minors than the one in the order.",
+        "2": "The candidate applies the depth at which trench protection is generally required for all workers.",
+        "3": "The candidate applies the six-foot height known from construction fall protection."
+      },
+      "defence": "",
+      "revision": "e90b9bb199683274b136e2311370986b3172627514d84d07beedc6ad080dd805",
+      "novice": "knowledge",
+      "rule": "Must know the youth trenching depth limit of 4 feet; 5 feet is a tempting protective-system figure.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLAL-LAB-041": {
+      "mistakes": {
+        "0": "Believes paid time starts on arrival at the work site, so the 45 minute drive from the shop is unpaid commuting.",
+        "1": "Believes the drive from the shop is commuting and also leaves the lunch half hour in as paid time.",
+        "3": "Counts the required shop pickup correctly but believes every minute between start and finish is paid, including a duty-free lunch."
+      },
+      "defence": "The worker must know that travel after a required tool pickup is work time while a duty-free meal is not. Each single error produces one of the printed totals, so arithmetic alone does not choose between them.",
+      "revision": "3d3630450e7b967b85fa95bb54527c3dd1a41b1d3ee0760d96dc5ca1d014e61f",
+      "novice": "knowledge",
+      "rule": "Must apply two FLSA rules: time from a required tool pickup at the shop, including travel to the site, counts as work, and a 30-minute duty-free meal does not (6:30 to 3:45 less 0.5 = 8.75).",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-PRJ-003": {
+      "mistakes": {
+        "0": "The candidate passes the whole delay to the finish and ignores B's float.",
+        "2": "The candidate reports B's float as the delay.",
+        "3": "The candidate believes a task off the critical path can never delay the finish."
+      },
+      "defence": "One, two and three days all follow from the network, so the options give nothing away: the reader has to find the critical path and use up B's float.",
+      "revision": "e9f85bd042843190d5524f3b4f66eb3c0d6925316832bdc1044807a834ed8321",
+      "novice": "knowledge",
+      "rule": "Must compare both paths into E: A-C-D finishes at day 12 and delayed A-B at day 13, so only 1 day late after B's 2 days of float; a beginner unaware of float would tend to pick 3 days.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-PRJ-004": {
+      "mistakes": {
+        "1": "The candidate gives W's own duration as its float.",
+        "2": "The candidate gives the length of the parallel task Y as W's float.",
+        "3": "The candidate believes that every task leading to Z is critical."
+      },
+      "defence": "",
+      "revision": "abc6d2fd3a838e7c8a654cbd3688b75f732b733470cbfde0a3529fd1db8af9af",
+      "novice": "knowledge",
+      "rule": "Must understand float: path difference 9 minus 4 is 5 days. Needs the concept that both must finish before Z, a scheduling idea to apply.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-PRJ-041": {
+      "mistakes": {
+        "0": "The candidate believes the city allows two working weeks for updates.",
+        "1": "The candidate applies the period for the first subcontractor list, which runs from the permit.",
+        "3": "The candidate believes a monthly update to the city is soon enough."
+      },
+      "defence": "",
+      "revision": "7814e804e702147fae495800ad68107517b6ab7e5c610a7a5d62befdada6ff5d",
+      "novice": "knowledge",
+      "rule": "Must know the city notice deadline for added subcontractors.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-PRJ-042": {
+      "mistakes": {
+        "1": "The candidate applies 10% to the $150,000 done after the midpoint instead of to the first half.",
+        "2": "The candidate keeps retaining 10% on all work done to date.",
+        "3": "The candidate takes 10% of the whole contract price."
+      },
+      "defence": "Each amount is 10% of a different base in the stem, so the reader must know that retainage held on the first half is kept and stops growing.",
+      "revision": "72cc4ef00ee7033d9a109b963e1833d9f54483e493b9f57398cdfdd52860ba71",
+      "novice": "knowledge",
+      "rule": "Must apply retainage only to the first $300,000 (half of contract), giving $30,000, not 10% of $450,000.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-PRJ-043": {
+      "mistakes": {
+        "0": "The candidate treats the owner's silence as an order to hold the old date.",
+        "1": "The candidate believes that without an owner's order the speed-up is the contractor's free choice.",
+        "2": "The candidate thinks any serious owner breach on a change is a cardinal change."
+      },
+      "defence": "Three of the options are linked terms, and without an order from the owner 'voluntary' looks natural, so the reader must know what an ignored time claim creates.",
+      "revision": "764e68adc820cd6c0766ee01e2cc56902cb622b2feaef4bfe8e5bcacc095583f",
+      "novice": "knowledge",
+      "rule": "Must distinguish constructive acceleration from directed or voluntary; a beginner may well pick voluntary since the contractor chose to speed up.",
+      "pick": 3,
+      "why": "K"
+    },
+    "CBLAL-RSK-011": {
+      "mistakes": {
+        "1": "The candidate thinks an umbrella policy covers whatever other policies leave out, including the firm's own tools.",
+        "2": "The candidate thinks the contractor's main policy also pays for loss of its own equipment.",
+        "3": "The candidate thinks the policy on the project covers all equipment brought to the site."
+      },
+      "defence": "",
+      "revision": "78b91b3c6eccfd79170fff87b81fcca1e60ecb453b5c12d774adfb87ec6e4529",
+      "novice": "knowledge",
+      "rule": "Must know inland marine covers movable equipment; the name does not suggest it.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLAL-RSK-041": {
+      "mistakes": {
+        "0": "The candidate carries over the two-witness rule known from wills.",
+        "1": "The candidate believes a legal disclosure about a home must be notarized like a deed.",
+        "3": "The candidate believes the disclosure must be filed with the licensing board."
+      },
+      "defence": "",
+      "revision": "eb3f22832f8b28f2b2b326f7d9775ada9903d2bc1814e19c767bb7d822e4893e",
+      "novice": "knowledge",
+      "rule": "Must know which attestation Alabama requires on the no-insurance disclosure; witnesses, a Board stamp and a notary seal are all plausible.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-SAF-002": {
+      "mistakes": {
+        "1": "The candidate confuses the record request with the eight hours for reporting a death.",
+        "2": "The candidate confuses it with the 24 hours for reporting a hospitalization or amputation.",
+        "3": "The candidate applies the seven days allowed for entering a case in the log."
+      },
+      "defence": "",
+      "revision": "983a8ce11e720a49dc6a6b3404c0990d820125e4bfaac942a09efe15afe1f4b8",
+      "novice": "knowledge",
+      "rule": "Must know OSHA's 4 business hour deadline for producing records; 8 hours and 24 hours compete.",
+      "pick": 1,
+      "why": "K"
+    },
+    "CBLAL-SAF-006": {
+      "mistakes": {
+        "0": "The candidate knows the eight-hour rule for deaths but not the 30-day limit.",
+        "1": "The candidate applies the hospitalization deadline to a later death.",
+        "2": "The candidate believes only a death on the jobsite itself is reportable."
+      },
+      "defence": "",
+      "revision": "1fed3e4584949ec2f8e200f30e9996a663f625e51ea7e61ecd43b987d9c89af1",
+      "novice": "knowledge",
+      "rule": "Must know the 30-day window for reporting fatalities.",
+      "pick": 0,
+      "why": "K"
+    },
+    "CBLAL-TAX-014": {
+      "mistakes": {
+        "0": "The candidate confuses it with the flat rate for supplemental wages.",
+        "2": "The candidate remembers the backup withholding rate from before the 2018 tax changes.",
+        "3": "The candidate confuses it with withholding on payments to foreign persons."
+      },
+      "defence": "All four are real federal withholding rates, and 28% was the backup rate until 2018, so the current rate must be known.",
+      "revision": "2347b3cfe266d5c723e64034cd17a7fc253b2a7b9e7506791f60330dd7517be7",
+      "novice": "knowledge",
+      "rule": "Must know the 24% backup withholding rate.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-TAX-018": {
+      "mistakes": {
+        "0": "The candidate applies the monthly depositor rule whatever the amount.",
+        "1": "The candidate applies the semiweekly rule for paydays from Wednesday to Friday.",
+        "3": "The candidate remembers the three business days that semiweekly depositors get and applies it to the large amount."
+      },
+      "defence": "",
+      "revision": "e6952378e74beff35e78832be93ec6866980d6c28d890d54aaa7ae687bf5aba7",
+      "novice": "knowledge",
+      "rule": "Must know the $100,000 next-day deposit rule; the other timings are all plausible.",
+      "pick": 3,
+      "why": "G"
+    },
+    "CBLAL-LIC-045": {
+      "mistakes": {
+        "0": "Believes the largest and most structural job must be licensed, without seeing that the licensed builder is the one hiring.",
+        "1": "Believes any firm whose price passes $10,000 needs a license, even as a subcontractor of a licensed builder.",
+        "2": "Believes every firm the homeowner hires directly needs a license whatever the price of its work."
+      },
+      "defence": "Two tests have to be joined: who hired the firm and whether the price passes $10,000. Price alone points to the framer and direct hire alone leaves the painter open.",
+      "revision": "1040b4eca2a73b044d5c2cff88f5d62d9360f46d7bcd92e1f6e036cad4559b3b",
+      "novice": "knowledge",
+      "rule": "Must know who needs their own license: firms contracting directly with the owner, by work type and dollar threshold, versus subcontractors under the licensee.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-LIC-046": {
+      "mistakes": {
+        "0": "Believes truss repair is part of roofing because the truss holds up the roof.",
+        "1": "Believes repairing an existing house is always limited work and that unlimited is for new homes.",
+        "3": "Believes two narrower licenses can be added together to cover a structural job."
+      },
+      "defence": "The job sounds like roofing from start to finish. The reader must know that the roofers license stops at the external covering and that a truss brings in framing and structure.",
+      "revision": "036b6aeee66eb82a2c5fec88890887905b3b6878da219a647666319c935e9804",
+      "novice": "knowledge",
+      "rule": "Must know that a truss repair is structural, so a roofers license is not enough, and where the limited and unlimited dollar thresholds fall.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-LIC-047": {
+      "mistakes": {
+        "0": "Applies the general $10,000 line to roofing, which has its own $2,500 line.",
+        "2": "Believes replacing fascia is separate carpentry work that takes the job out of the roofing trade.",
+        "3": "Believes replacing roof decking always affects the structure and so requires an unlimited license."
+      },
+      "defence": "It needs two Alabama facts: the lower roofing threshold and the Board's example that damaged decking and fascia are part of a reroof. Construction sense alone points to the structural answer.",
+      "revision": "3b9ee1d3921ae5ce540fb9be19f2c1a61a8fbe26f5e9df4d3bf16d0bff5f9398",
+      "novice": "knowledge",
+      "rule": "Must know the Alabama roofers license dollar threshold ($2,500 as offered) and that decking and fascia replacement stays within roofing work instead of requiring a builder license.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-LIC-048": {
+      "mistakes": {
+        "0": "Believes cosmetic work is outside the licensing law whatever it costs.",
+        "1": "Believes only structural work requires the unlimited license and overlooks the rule on more than one trade.",
+        "2": "Believes each trade is licensed separately, so that one limited license for each would do."
+      },
+      "defence": "The stem stresses that nothing is structural, which points to the limited license. The answer depends on the separate rule that more than one trade also requires the unlimited license.",
+      "revision": "c7e8ebf4fb7fcfffcfb41d8e7b269b47643c90fc2296f0edec14805467da8333",
+      "novice": "knowledge",
+      "rule": "Must know the dollar threshold for nonstructural remodeling that requires an Alabama home builder license.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-LIC-049": {
+      "mistakes": {
+        "0": "Believes an owner exemption can cover only the single house the owner lives in.",
+        "2": "Believes a small multi-unit building with the owner in one unit is covered up to three units.",
+        "3": "Confuses the exemption with the four-unit limit in the definition of a residence under this law."
+      },
+      "defence": "The four-unit figure is a real limit elsewhere in the same law, so a partly prepared reader picks it. Only the text of the owner exemption gives two families.",
+      "revision": "d6b79592ea2c22fad6432194fc8c36ea104e6485f5351f0c7dd54888b8a39ac0",
+      "novice": "knowledge",
+      "rule": "Must know the maximum number of family units in Alabama's owner-builder exemption.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-LIC-050": {
+      "mistakes": {
+        "1": "Believes the exemption rewards long experience, as with a rolling number of years in business.",
+        "2": "Believes a general contractor license is the higher license and so includes house building.",
+        "3": "Believes the two Boards are fully separate and that no general contractor license ever counts."
+      },
+      "defence": "Common sense supports either extreme, that the bigger license covers houses or that it never does. The cutoff date is a grandfather rule that has to be known.",
+      "revision": "52fbdca3ecce43500031cd044b9a0fa961de66fe2f6eb7c8e60b64e930b46bfa",
+      "novice": "knowledge",
+      "rule": "Must know whether a grandfather clause lets some Alabama general contractors build one-family houses, and its cutoff.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-LIC-051": {
+      "mistakes": {
+        "0": "Believes that being the qualifying representative is as good as having an individual license.",
+        "2": "Believes the Board already accepted his experience, so telling it about the work is enough.",
+        "3": "Believes that once approved as a qualifying representative he may act for any company that has a license."
+      },
+      "defence": "He is the person whose experience supports the corporation's license, so he seems fully authorized. The reader must know that the role permits building only through the entity he qualifies.",
+      "revision": "54a6df0235541d8da679114e41ed1ef858658c575a732652dd306a2279fa1788",
+      "novice": "knowledge",
+      "rule": "Must know that a qualifying representative without a personal license may build only through the entity he qualifies.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-LIC-052": {
+      "mistakes": {
+        "0": "Believes a passing score lasts one year, like an annual license.",
+        "1": "Believes a passing score lasts two years, as some other licensing boards provide.",
+        "3": "Confuses this with the six years a homeowner has to file a complaint."
+      },
+      "defence": "All the periods are ordinary in licensing, and the longest is a real figure in the same law. Only the rule on exam scores gives three years.",
+      "revision": "875185a011a9026e3e5655f6f61a46efdd4b52c9934e6916bf84b1f112bb7278",
+      "novice": "knowledge",
+      "rule": "Must know how long a passing Alabama home builder exam result supports a license application.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-LIC-053": {
+      "mistakes": {
+        "0": "Believes an expired license is treated as if it had never been issued, so everything starts over.",
+        "1": "Believes the law part must be taken again because the rules change over time.",
+        "2": "Believes practical skill has to be proved again after time away from licensed work."
+      },
+      "defence": "Thirty months is long enough that a retest seems reasonable. The reader must know that the rule protects applicants for three years after expiration.",
+      "revision": "2d2cee02b6f33d7e81821fedb1714bcabbcb62cff6121914dd7a52851ae4ee67",
+      "novice": "knowledge",
+      "rule": "Must know which exam parts must be retaken after an unlimited license has been expired 30 months.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLAL-LIC-054": {
+      "mistakes": {
+        "0": "Believes the exemption from education during inactive status also covers the return to active status.",
+        "2": "Believes two years of hours are owed, as if hours could be made up only for a limited past period.",
+        "3": "Believes the yearly six hours build up for each of the four inactive years."
+      },
+      "defence": "Multiplying six hours by four years is the natural calculation for someone who knows the yearly rule. The rule on return asks for a single six hours.",
+      "revision": "82acfd6947e76e8f80e59fb9cbffa0fb173c6f7466014f08a510b8a0f29cf878",
+      "novice": "knowledge",
+      "rule": "Must know the continuing education needed to reactivate an Alabama builder license after inactivity.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-LIC-055": {
+      "mistakes": {
+        "0": "Treats the November 30 filing deadline as the day the license expires.",
+        "2": "Believes there is a one month grace period after the end of the year.",
+        "3": "Believes a late renewal suspends the license until the Board acts."
+      },
+      "defence": "The reader must keep the filing deadline apart from the end of the license year. Choosing by the nearest date leads to the wrong option.",
+      "revision": "bac792d655be38e44f9bd79257537e183f48cd7ff7303a6052170019513817ec",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's renewal calendar: the license expiry date and whether a complete renewal filed after November 30 leaves it valid through December 31 as late, expired, or in a grace period.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-LIC-056": {
+      "mistakes": {
+        "0": "Relies on the older $500 limit that applied before the October 2026 amendment.",
+        "2": "Confuses the limit with the $2,500 price at which roofing work needs a license.",
+        "3": "Confuses the limit with the $10,000 price at which home building work needs a license."
+      },
+      "defence": "Every other figure is or was a real threshold in the same rules, so a reader who only recognizes numbers cannot choose. The current financial rule has to be known.",
+      "revision": "211d974c58bccab4007b4adca2bf2507c7a1f402865d1c9500e697aeb7181e5f",
+      "novice": "knowledge",
+      "rule": "Must know the dollar total of collection and foreclosure accounts allowed for an unlimited applicant.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-LIC-057": {
+      "mistakes": {
+        "0": "Believes a license in the wrong name is void at once because the named company no longer exists.",
+        "2": "Believes the license lasts until the Board can vote on the change.",
+        "3": "Believes a name change has no effect on a license before its normal yearly renewal."
+      },
+      "defence": "Immediate lapse and normal year-end expiry are both reasonable guesses about a name change. The 60 day grace period is a specific rule.",
+      "revision": "cdcf83269fd8d5ac090c153320c82feeb4f6680cc39a3e493c4a43ded567e5a3",
+      "novice": "knowledge",
+      "rule": "Must know that a license lapses a set time after a name change with no replacement license.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-LIC-058": {
+      "mistakes": {
+        "0": "Believes the public must be told whether the license is limited, unlimited or roofing.",
+        "1": "Believes the expiration date must be shown because licenses are renewed every year.",
+        "3": "Believes the person responsible for a firm's license must be named in its advertising."
+      },
+      "defence": "Each extra item would help a homeowner check the license, and it is natural to expect a rule to ask for more than a number. The reader must know that the Board calls the number in that form sufficient.",
+      "revision": "f5c04bbb8b1d4d768ce713c1d92163008db4745da5d0ab7028444115da673d66",
+      "novice": "knowledge",
+      "rule": "Must know what the Alabama Board's vehicle-marking rule requires besides HBLB # and the license number; name, expiration, type and nothing else are all believable.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLAL-LIC-059": {
+      "mistakes": {
+        "0": "Believes only full 60-minute hours earn credit, so the last half hour is dropped.",
+        "1": "Believes a credit hour is 60 minutes and divides 150 by 60.",
+        "3": "Uses a 45-minute class period and rounds the result up to the next half hour."
+      },
+      "defence": "The sum is easy only for someone who knows the Board's 50-minute credit hour. An ordinary 60-minute hour gives a clean total that is also printed.",
+      "revision": "f9f7af5271a49b256d655b407e8dfc6c6ccca8fec7e9b2739960735f6f57992a",
+      "novice": "knowledge",
+      "rule": "The rule sets a credit hour at 50 minutes (150/50 = 3). A beginner divides by 60 and gets 2.5.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-LIC-060": {
+      "mistakes": {
+        "0": "Believes finished work must be paid for and that lack of a license brings only a fine.",
+        "1": "Believes a court would allow cost recovery but take away the profit.",
+        "3": "Believes the unlicensed builder can recover up to the $10,000 line where licensing begins."
+      },
+      "defence": "Fairness suggests some payment for finished work. The reader has to know that the statute bars the contract action completely.",
+      "revision": "3f9ada80c9b7a8f014f884b121df59d815863192bb3e96a2023834be8e8207c4",
+      "novice": "knowledge",
+      "rule": "Must know whether Alabama bars an unlicensed builder from any recovery on the contract, including costs, as opposed to allowing quantum-style or capped recovery.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-LIC-061": {
+      "mistakes": {
+        "0": "Believes a resolution takes effect when passed, which is true only for insurance claim work.",
+        "1": "Believes the wait is a shorter notice period of 60 days, like the one after a licensee's name change.",
+        "3": "Believes builders are given a half year to adjust to a new code."
+      },
+      "defence": "Immediate effect is the usual result of a resolution and is even correct for one exception here. The 120 day wait has to be known from the statute.",
+      "revision": "3688376e7d61f649dede731746a2d086f74c0a1a2e0206dbf015b3e63927713e",
+      "novice": "knowledge",
+      "rule": "Must know the waiting period before a county building code adopted by resolution takes effect.",
+      "pick": 0,
+      "why": "G"
+    },
+    "CBLAL-BRD-043": {
+      "mistakes": {
+        "0": "Confuses the complaint period with a one year workmanship warranty.",
+        "1": "Assumes a two year limit like the one for many injury claims.",
+        "2": "Believes complaints to a licensing board have no deadline."
+      },
+      "defence": "The yes or no and the period both have to be right. Common warranty and lawsuit periods lead to no, and only the Board's six year period supports the keyed answer.",
+      "revision": "efe5701db2f5852c72ad742ddb9f2970bab5ecd1a029e2199a91233c097a58d5",
+      "novice": "knowledge",
+      "rule": "Must know the time limit for filing a Board complaint and that it runs from completion or occupancy.",
+      "pick": 2,
+      "why": "G"
+    },
+    "CBLAL-BRD-044": {
+      "mistakes": {
+        "1": "Believes a default judgment does not count because the builder never contested the facts.",
+        "2": "Believes a jury verdict has to be confirmed in some further way before the fund will pay.",
+        "3": "Believes only a jury can establish gross negligence for the fund."
+      },
+      "defence": "A consent judgment looks the safest because the builder agreed to it. The reader must know that the fund excludes it, since it is not a contested finding.",
+      "revision": "feee8b02ee6587a83ec132d36a6b7b67cf7bdfe5912269f2e5e5ffbefbd6774d",
+      "novice": "knowledge",
+      "rule": "Must know which kind of judgment the Recovery Fund excludes; contested judge and jury judgments drop out, but consent versus default is a real choice.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-BRD-045": {
+      "mistakes": {
+        "0": "Believes a limited license gives the customer limited protection and no access to the fund.",
+        "1": "Believes the fund backs companies and not individually licensed builders.",
+        "3": "Believes corporate licensees answer with their own assets and are outside the fund."
+      },
+      "defence": "Limited sounds like the excluded class. Choosing correctly requires knowing that roofers post a bond instead and do not support the fund.",
+      "revision": "4c21e9586483365e143331933378fbd737df44c7f90e8809b92c98a95bf79c94",
+      "novice": "knowledge",
+      "rule": "Must know which license class is outside the Homeowners' Recovery Fund (roofers versus limited); the two unlimited options can be dropped but those two remain plausible.",
+      "pick": 0,
+      "why": "S"
+    },
+    "CBLAL-BRD-046": {
+      "mistakes": {
+        "0": "Believes a bankruptcy discharge wipes out the licensing consequence together with the debt.",
+        "1": "Believes only the amount paid out has to be returned.",
+        "2": "Knows that interest is owed but assumes a more usual legal rate of 6%."
+      },
+      "defence": "Bankruptcy normally ends a debt, so general knowledge favours no repayment. The statute overrides that for licensing and sets a specific interest rate.",
+      "revision": "3a0c1e7163bb5a770e259c44157125f01276974d498af72373aa691356e80c4d",
+      "novice": "knowledge",
+      "rule": "Must know the repayment Alabama requires after a Recovery Fund payout despite bankruptcy, including whether interest applies and at what rate.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-BRD-047": {
+      "mistakes": {
+        "0": "Believes only the firm that caused the loss can lose its license.",
+        "1": "Believes personal responsibility reaches Ortiz but not a separate company that did nothing wrong.",
+        "2": "Believes the rule works between firms only and leaves an individual license untouched."
+      },
+      "defence": "Companies are normally separate, so general legal sense protects Firm B and perhaps Ortiz. The reader must know that the rule follows the shared qualifying representative both ways.",
+      "revision": "fe73a238c4fb94ff379780f6e21cd647d02dafe8b327bbf9280a3fe8f2376a56",
+      "novice": "knowledge",
+      "rule": "Must know how far revocation reaches to a qualifier's own license and other firms after a Recovery Fund payment.",
+      "pick": 3,
+      "why": "S"
+    },
+    "CBLAL-BRD-048": {
+      "mistakes": {
+        "0": "Believes the appeal is heard where the work was done, as a construction lawsuit would be.",
+        "1": "Believes an appellant from another state goes to federal court on diversity grounds.",
+        "3": "Believes agency orders are appealed straight to an appellate court."
+      },
+      "defence": "Every court named is plausible for an out-of-state party. The special venue for nonresidents is stated only in the licensing law and the matching rule.",
+      "revision": "3dd3ccacebba467333c4ebf6c870729806f37504c67743f9d18d3a3c5961b37b",
+      "novice": "knowledge",
+      "rule": "Must know that a nonresident's appeal from the Board goes to the Montgomery County Circuit Court and not to the county of the job or an appellate court.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-BRD-049": {
+      "mistakes": {
+        "1": "Believes a year with no building work excuses the education requirement.",
+        "2": "Believes the limited license carries a lighter education duty.",
+        "3": "Believes passing another exam counts in place of education hours."
+      },
+      "defence": "All four people have a fair sounding reason. The reader must know the listed exemptions and that limited licensees are expressly included.",
+      "revision": "67fb2edec42304976f623e9d6ef3c49ad22e8810eb4f4a4eaa60ec663b5481b1",
+      "novice": "knowledge",
+      "rule": "Must know who Alabama exempts from continuing education at renewal (first renewal), as against limited license holders, inactive builders or recent trade-exam passers.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-BRD-050": {
+      "mistakes": {
+        "0": "Finds the two hours over the cap and mistakes the lost hours for the hours carried.",
+        "2": "Subtracts this year's six hours but does not know that carryover is capped.",
+        "3": "Believes all hours taken carry over, including those used this year."
+      },
+      "defence": "Plain subtraction gives 8, which is offered. The right answer needs the separate six hour cap on carryover.",
+      "revision": "9df5aa3e789f539ae133b93d4b4770f21633ed25a0060a4fbc2d8a1ffa7829fa",
+      "novice": "knowledge",
+      "rule": "Must know the annual required education hours and the cap on hours that can carry over; 14 minus the requirement alone does not settle it.",
+      "pick": 1,
+      "why": "G"
+    },
+    "CBLAL-BRD-051": {
+      "mistakes": {
+        "1": "Believes any serious failure to supervise is gross negligence, although nothing shows reckless disregard.",
+        "2": "Believes misconduct is the general word for any breach of a licensee's duties, without intent or deceit.",
+        "3": "Believes leaving subcontractors unsupervised amounts to walking away from the job."
+      },
+      "defence": "In ordinary speech several labels fit poor supervision. The Board gives each term its own definition, and only incompetence turns on the community standard and names subcontractors.",
+      "revision": "893dc0db66bf29255808cfa70584d34e03e5dee338665697a32897131cdbd38d",
+      "novice": "knowledge",
+      "rule": "Must know which defined term the Board's rules use for failure to supervise subcontractors.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-BRD-052": {
+      "mistakes": {
+        "1": "Believes a state board always enforces the state code, over any local one.",
+        "2": "Believes that where two codes exist the more protective one controls.",
+        "3": "Believes the parties can fix by contract the standard the Board will use."
+      },
+      "defence": "A state agency applying a city's code is not what most people expect. The reader must know that the state code is used only where there is no local code.",
+      "revision": "50a066fdf72d52d0659f17c28a8c408ed4d8a0244a2f07923d8d32399a9d8048",
+      "novice": "knowledge",
+      "rule": "Must know that the Board applies the locally adopted code, not the state code or the stricter of the two.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-BRD-053": {
+      "mistakes": {
+        "1": "Believes placing the license on inactive status holds it open while a successor is found.",
+        "2": "Believes the Board issues temporary licenses to cover a vacancy.",
+        "3": "Believes the entity must wait for revocation and then ask that it be stayed."
+      },
+      "defence": "Each option is a believable way to gain time. The reader has to know the special waiver that applies to death or incapacity and not to a resignation.",
+      "revision": "02d77a74938ab51cfc802c1ba5e32727049d4d3ca449fc0fde446b5e86abed5a",
+      "novice": "knowledge",
+      "rule": "Must know the specific relief Alabama rules name for an LLC that loses its qualifying representative, among waiver, stay, inactive and temporary license.",
+      "pick": 1,
+      "why": "S"
+    },
+    "CBLAL-RSK-042": {
+      "mistakes": {
+        "0": "Believes the cure period is 30 days, like the time to appeal a Board decision.",
+        "1": "Believes the cure period is 60 days, like the grace period after a licensee's name change.",
+        "3": "Believes the cure period is 120 days, like the wait before a county code takes effect."
+      },
+      "defence": "All four are ordinary notice periods and the three wrong ones are real periods elsewhere in the same law and rules. Only the bond rule gives 90 days.",
+      "revision": "e41d4943e9c8a30ed91c7225c3cc865e7fb868c87175c0e2156ccab08130b254",
+      "novice": "knowledge",
+      "rule": "Must know Alabama's deadline to restore a roofer license bond after a claim is paid.",
+      "pick": 2,
+      "why": "S"
+    },
+    "CBLAL-RSK-043": {
+      "mistakes": {
+        "1": "Applies the rule for an uninsured builder, or the older rule under which every disclosure needed one witness.",
+        "2": "Believes the disclosure is witnessed like a will, by two people.",
+        "3": "Believes the builder, the homeowner and the insurer each bring a witness."
+      },
+      "defence": "One witness is right for an uninsured builder and was right for everyone before October 2026. The reader must know that current law drops the witness when there is insurance.",
+      "revision": "7c475fe0ffeaf8b393885bcbca59f2a82ce26fc5997606cc722bf3c67c2d1a05",
+      "novice": "knowledge",
+      "rule": "Must know how many witnesses, if any, Alabama requires to attest the insurance disclosure; all four counts are believable.",
+      "pick": 0,
+      "why": "G"
+    }
+  }
+}

@@ -1,0 +1,2881 @@
+{
+  "bank": "data/contractor-business-law-al-questions.json",
+  "sources": "tools/contractorlaw/states/contractorlaw-al/sources.md",
+  "items": {
+    "CBLAL-LIC-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The cost of the undertaking includes profit.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(5), page 1",
+          "quote": "The total cost of the materials, labor, supervision, overhead, and profit."
+        },
+        {
+          "claim": "Repair or improvement work over $10,000 is covered.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(9)",
+          "quote": "when the cost of the undertaking exceeds $10,000 for repair, improvement, or reimprovement"
+        },
+        {
+          "claim": "A siding job over $10,000 may be done with a limited license because it is one trade and not structural.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (v)",
+          "quote": "construction activity involves only one trade (siding installation) and it does not affect the structural integrity of the existing residence, Best Siding, LLC, may hold a residential home builders license with limitation"
+        },
+        {
+          "claim": "One-trade, non-structural work takes a limited license; only roofing takes a license limited to roofing.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(9)",
+          "quote": "or does not involve more than one trade, a limited license is required, except that residential roofing requires a license limited to roofing"
+        },
+        {
+          "claim": "A license without limitation also covers the job, so the limited license is the least needed.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2)(b)1",
+          "quote": "license without limitation may engage in the business of residential home building, as referred to in Ala. Code § 34-14A-2(12) (1975), regardless of the scope of the construction"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9400+1100",
+          "result": "10,500",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "e3cef715188eac6d3f0d94867e36f8cb089cc963e37eb83d6b0147029ae77671",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Cost includes profit (34-14A-2(5)), so $9,400 + $1,100 = $10,500 passes the $10,000 line in rule 1-.01(9) and a license is needed. Example (v) of 3-.04(2) treats siding as one non-structural trade that a limited license covers. Unlimited would also be lawful but is not the minimum, and the roofers license covers only the roof covering.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A covered building has at most three floors and four units.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "residence or structure that is not over three floors in height and that does not have more than four residential units"
+        },
+        {
+          "claim": "Building for sale is covered.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "A person who constructs a residence or structure for sale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "6168414af2c3b19d45513281be75903780e75e73a2287de629480337a1d79491",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-2(16) covers a building for sale not over three floors and not over four units. C meets both limits exactly; A has four floors, B six units and D five floors.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A sale or offer within one year is presumptive evidence of building for sale.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-6(5)b, page 5",
+          "quote": "within one year after completion of same is presumptive evidence that the construction was undertaken for the purpose of sale"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "fa6038ff674155702b46af9c411db3ddd305fad6e41f04c8277eb80159927360",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-6(5)b sets the presumption at a sale or offer within one year after completion; rule 3-.03(5)(c) repeats it. The stem asks for that statutory window, so 90 days is too short a limit and 2 or 6 years are not in the text.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-044": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Notice is due within 10 days.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-7(e)(1), page 6",
+          "quote": "Each licensee shall notify the board within 10 days after notice of the institution of any felony criminal prosecution against him or her."
+        },
+        {
+          "claim": "The notice is in writing by certified mail.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-7(e)(1), page 6",
+          "quote": "The notification shall be in writing, by certified mail"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f20c431c480d1500641f4adec13a1c737b9ea6d2383706a8ae1dd415b19cba4b",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-7(e)(1) gives 10 days after notice of a felony prosecution, in writing by certified mail. 5, 30 and 45 days belong to no felony-notice rule; 45 days is the qualifying representative period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A new qualifying representative is designated within 45 days or the license is revoked.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)2",
+          "quote": "new qualifying representative within 45 days after the previous designated qualifying representative ceases to hold that position, the license for that partnership, corporation, or limited liability company automatically shall be revoked, subject to a show cause hearing before the Board"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b94ed65ed10f142cfbab470f93ae74a29a9482f242c346457387754236a2bf39",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Resignation falls under rule 3-.04(1)(b)2, which gives 45 days before automatic revocation subject to a show cause hearing. 135 days is the maximum life of a hardship waiver after death or incapacity under (b)3(iv), which a resignation does not open. 30 and 90 days are unsupported.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The cap per transaction is $30,000.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.02(2)(b)",
+          "quote": "Payments for claims arising out of the same transaction shall not exceed $30,000 in the"
+        },
+        {
+          "claim": "The cap per licensee is $90,000.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.02(2)(a)",
+          "quote": "Payments for claims based on judgments or settlements against any one licensee shall not exceed $90,000 in the aggregate"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "51b9a6be35df299ffd3de2e9541c321de53a7101ff2d06ed0af8eb389fa1c4a1",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 7-.02(2)(b) caps one transaction at $30,000 in the aggregate and (2)(a) caps one licensee at $90,000. $90,000 is therefore the other cap, and $10,000 and $60,000 are not in the rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIEN-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Public property cannot be liened, so payment bonds are required on public work.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 9, Labor and Material Payment Bonds",
+          "quote": "A mechanic’s lien cannot be placed against federal government or other public property. However, at the federal level, and in most states, public policy demands that subcontractors and suppliers on public projects be paid for their work. Thus, Congress has enacted the Miller Act"
+        },
+        {
+          "claim": "A supplier to a subcontractor gives the contractor written notice within 90 days of the last supply.",
+          "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIII-sec3133.pdf",
+          "edition": "United States Code, 2023 edition",
+          "locator": "40 U.S.C. 3133(b)(2)",
+          "quote": "A person having a direct contractual relationship with a subcontractor but no contractual relationship, express or implied, with the contractor furnishing the payment bond may bring a civil action on the payment bond on giving written notice to the contractor within 90 days from the date on which the person did or performed the last of the labor or furnished or supplied the last of the material for which the claim is made"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "396b25e4f00a3fcbe528ee32e846bcf444affbb6dd62f5aa8807181bf17151c0",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "40 U.S.C. 3133(b)(2) requires a person who contracted only with a subcontractor to give the contractor written notice within 90 days of last supplying material. I checked the current Code text, which is unchanged. The one-year option is the suit period, not the notice period; 30 and 60 days are not in the Act. The textbook supports the remark that federal property cannot be liened.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc",
+        "https://www.govinfo.gov/content/pkg/USCODE-2023-title40/pdf/USCODE-2023-title40-subtitleII-partA-chap31-subchapIII-sec3133.pdf": "84d9d861c39ae86580c95983dbdfc9915da2b2660d07f2593b01e500f8085f0d"
+      }
+    },
+    "CBLAL-ORG-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The qualifying representative is a general partner of a partnership or an officer of a corporation.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)1",
+          "quote": "an individual who is either a general partner (in the case of any partnership) or an officer (in the case of a corporation)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3e166925d922c9c64a65535b97ba8123347250f40043c7ed45a655b2debe53d7",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.04(1)(b)1 and 34-14A-2(14)b let a corporation name only an officer. Share ownership, registered agency and employment as superintendent do not qualify someone, whatever their experience.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-ORG-006": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "An LLC elects C corporation status on Form 8832 and S status on Form 2553.",
+          "url": "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf",
+          "edition": "IRS Publication 3402 (Rev. March 2020)",
+          "locator": "LLCs Classified as Corporations",
+          "quote": "File Form 8832 to elect classification as a C corporation. File Form 2553 to elect classification as an S corporation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8527642075547558d39890dcf068a4c8df65d1a1a2fdca5a46bf410d765784b6",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Publication 3402 says Form 8832 elects C corporation classification and Form 2553 S classification. Form 1065 is a partnership return and W-4 an employee withholding certificate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p3402--2020.pdf": "ba39598b20b9e6be43ff9783792007f11b3af54bd3284edbe422d4a968d02c36"
+      }
+    },
+    "CBLAL-CON-003": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Quantum meruit awards the reasonable value of services to prevent unjust enrichment.",
+          "url": "https://www.law.cornell.edu/wex/quantum_meruit",
+          "edition": "Wex, Legal Information Institute",
+          "locator": "Quantum meruit",
+          "quote": "Quantum meruit is Latin for \"as much as one has deserved.\" Quantum meruit is an equitable remedy that provides restitution for unjust enrichment, often employed in contract law. Quantum meruit damages are awarded in an amount considered reasonable to compensate a person who has provided services in a quasi-contractual relationship. This amount may also be described as the reasonable value of services rendered by one party to another."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "52bc21becebc03fca990a0166dcd60ad9ff97f950f4aa283b9cf2c7bf8b19544",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "The Wex entry defines quantum meruit as the reasonable value of services in a quasi-contractual relationship, which matches work done with no enforceable contract. Estoppel enforces a relied-on promise, specific performance orders an existing contract performed, and rescission undoes one.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.law.cornell.edu/wex/quantum_meruit": "267ff5eb5a5fd6256b7d20e3dc800aefa98b1b9971c6e6bbf50150bc636487a4"
+      }
+    },
+    "CBLAL-CON-022": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A new person can be substituted for the original obligor, who is then discharged.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Substituted Agreement",
+          "quote": "either a new contract or one whereby a new person is substituted for the original obligor, and the latter is discharged."
+        },
+        {
+          "claim": "A novation is a contract among all three persons that accepts the new party and discharges the original one.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Of course, the obligee may subsequently agree to accept the delegatee and discharge the obligor from any further responsibility for performing the duty. A contract among three persons having this effect is called a novation"
+        },
+        {
+          "claim": "Without a novation, the party who hands over a duty stays liable.",
+          "url": "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html",
+          "edition": "Saylor Academy, Business Law and the Legal Environment, v. 1.0 (open textbook)",
+          "locator": "Delegation of Duties",
+          "quote": "Such delegation, however, does not discharge the delegator, who remains liable on the contract absent a novation."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "038cc0b846549f0d655c0732e27ce622b52ccd991c736ece4bb27ac571318952",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Saylor 18.1 and 17.2 describe a contract among all three parties that substitutes a new obligor and discharges the old one as a novation. Assignment or delegation alone leaves the delegator liable; waiver and ratification substitute nobody.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s18-01-discharge-of-contract-duties.html": "7cf3c4c035e57aaec3a4ede73b0c2e36bc60b31531db0e6b7ecdabbf76185f95",
+        "https://saylordotorg.github.io/text_business-law-and-the-legal-environment-v1.0-a/s17-02-delegation-of-duties.html": "89f3c0a72b9ae093267269c5438ebbde6a7be35dc9251e32a928afd7ddfc4efd"
+      }
+    },
+    "CBLAL-CON-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The right lasts until midnight of the third business day after the transaction.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-1.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.1(a)",
+          "quote": "may cancel this transaction at any time prior to midnight of the third business day after the date of this transaction"
+        },
+        {
+          "claim": "Saturday counts as a business day; Sunday and federal holidays do not.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.0(f)",
+          "quote": "Any calendar day except Sunday or any federal holiday"
+        },
+        {
+          "claim": "The rule covers sales of $25 or more at the buyer's residence.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf",
+          "edition": "16 CFR, revised as of January 1, 2025",
+          "locator": "16 CFR 429.0(a)",
+          "quote": "which has a purchase price of $25 or more if the sale is made at the buyer’s residence"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a64f1ad24de16b336799b8c06e8c1af9f8d83b0a610d259c98094691adad80f6",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "429.1(a) runs to midnight of the third business day after the sale and 429.0(f) excludes only Sundays and federal holidays. From Thursday the days are Friday, Saturday and Monday. The cash term, the house and the $9,000 price keep it outside the 429.0(a) exclusions. Saturday and Sunday are too early and Tuesday wrongly skips Saturday.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-1.pdf": "9d1ac3d7337ecb300726a5df26c3caac4b7192dffa74dbb771290d04818c412a",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title16-vol1/pdf/CFR-2025-title16-vol1-sec429-0.pdf": "5c2a21deae372cec1fc53addee85d1f555521c5706372a97a785f60714b2edae"
+      }
+    },
+    "CBLAL-CON-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Courts may refuse a rate with no reasonable relationship to the expected loss.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 281",
+          "quote": "may overturn liquidated damages assessments if the daily amount stated in the contract does not bear a reasonable relationship to the amount that the owner could be thought to be damaged"
+        },
+        {
+          "claim": "The owner need not prove damages.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 281",
+          "quote": "The owner does not have to prove the amount of damages or that any damages resulted as a consequence of late completion"
+        },
+        {
+          "claim": "The contractor usually has no input into the rate.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 279",
+          "quote": "In practice, the contractor usually has no input into the determination of the daily dollar amount(s)"
+        },
+        {
+          "claim": "A subcontractor failure seldom excuses the prime contractor.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 17, page 282",
+          "quote": "seldom constitutes a condition of force majeure, since both are under the control of the prime contractor"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "92a00f680b4aa989dac26b1b2684d628b1dd498efd210c0ccf1b61eeabe79732",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 281 says courts may overturn a daily rate with no reasonable relationship to the expected loss judged at signing. The same page says the owner need not prove damage, page 279 says contractors usually have no say in the rate, and page 282 says subcontractor failure seldom excuses the prime, so B, C and D do not defeat the claim.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-CON-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Without agreement on price, the clause usually prescribes force account.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, page 223",
+          "quote": "the changes clause usually prescribes that payment will be made by the force account method"
+        },
+        {
+          "claim": "Records give the direct costs and fixed percentages cover overhead and profit.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, page 230",
+          "quote": "the records are used as the basis for computing the direct costs associated with the change. The force account provisions then state fixed percentages of labor, materials, equipment operation, and subcontract costs that are allowed for overhead and profit markups"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c038a4827714abf57fc2f9292213b0ceb4911b481cf767b5e7959fad2be5d0b6",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 223 says that failing agreement on price the clause usually prescribes force account, and page 230 describes the records and fixed markups. Guaranteed maximum, target estimate and fixed fee are pricing terms for a whole contract, not the fallback for changed work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-011": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A percentage markup is applied to the cost it is based on: price = cost x (1 + percent markup).",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 6.2, Markups",
+          "quote": "The formula for a markup based on a percentage is markup=percent markup×costmarkup=percent markup×cost, with the percent markup expressed as a decimal. The price of the item after the markup is retail price=cost+ markup"
+        },
+        {
+          "claim": "A profit margin is a share of the sales price, so it is divided by sales, not cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150000*1.14",
+          "result": "171,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100-10",
+          "result": "90",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "150000*1.14/0.90",
+          "result": "190,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.14/0.90",
+          "result": "190,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "150000*1.14*1.10",
+          "result": "188,100",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "ff0a44bd04d1ca9f04dab3d4a8c21341f34fd2f5f0675d9acb12023f61f4a8a5",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "150,000 x 1.14 = 171,000, and 171,000 / 0.90 = 190,000, whose 10% is 19,000. 186,000 adds both percentages to direct cost, 188,100 marks up cost by 10%, and 197,368 divides 150,000 by 0.76.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/contemporary-mathematics/pages/6-2-discounts-markups-and-sales-tax": "9c3f6aaa11abc5b51d5cf2642e0e1443deac9d492adff4700b2e508803cd22f5",
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLAL-EST-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A board foot is measured on a board 12 inches long.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "a unit of measurement of softwood lumber represented by a board 12-inches long"
+        },
+        {
+          "claim": "The board is 1 inch thick.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "wide, and 1-inch thick or its cubic equivalent"
+        },
+        {
+          "claim": "Nominal thickness and width and actual length are used.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf",
+          "edition": "7 CFR, revised as of January 1, 2025",
+          "locator": "7 CFR 1217.4",
+          "quote": "is based on its nominal thickness and width and the actual length"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "2*8*12/12",
+          "result": "16",
+          "unit": "board feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "60*2*8*12/12",
+          "result": "960",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "60*2*8*12/12",
+          "result": "960",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "160bf3f5f534efe2d0572f64185c3d881aa9a32c5baa9041a7ff4a0d59d9c08f",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "7 CFR 1217.4 uses nominal thickness and width and actual length. 2 x 8 x 12 / 12 = 16 board feet, times 60 = 960. 720 is only the running feet of lumber (60 x 12), 480 is 60 x 8 with the length and thickness lost, and 1,440 is not reached by the definition.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title7-vol10/pdf/CFR-2025-title7-vol10-sec1217-4.pdf": "be3c0165640090664160027671c322b45587064b32c31d754552a995ac5e99b9"
+      }
+    },
+    "CBLAL-EST-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A yard is 3 feet, so a cubic yard is 27 cubic feet.",
+          "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-10-systems-of-measurement",
+          "edition": "OpenStax, Elementary Algebra 2e",
+          "locator": "Section 1.10, U.S. System of Measurement",
+          "quote": "1yard(yd.)=3feet(ft.)"
+        },
+        {
+          "claim": "The volume of a prism is base area times height.",
+          "url": "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area",
+          "edition": "OpenStax, Contemporary Mathematics",
+          "locator": "Section 10.7",
+          "quote": "the volume of a rectangular prism, given in cubic units, is equal to the area of the base times the height"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "30*27*4/12",
+          "result": "270",
+          "unit": "cubic feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "3*3*3",
+          "result": "27",
+          "unit": "cubic feet",
+          "target": "explanation"
+        },
+        {
+          "expression": "30*27*4/12/27",
+          "result": "10",
+          "unit": "cubic yards",
+          "target": "explanation"
+        },
+        {
+          "expression": "30*27*4/12/27*1.10",
+          "result": "11",
+          "unit": "cubic yards",
+          "target": "answer"
+        },
+        {
+          "expression": "30*27*4/12/27*1.10",
+          "result": "11",
+          "unit": "cubic yards",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "014fc399e1145cb74cb6bd141df10da4bda27e76009f95681f5bc672c003df64",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "30 x 27 x 1/3 = 270 cubic feet, or 10 cubic yards at 27 cubic feet each; adding 10% gives 11. 10 leaves waste out, 9 takes it off and 33 comes from dividing by 9.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/elementary-algebra-2e/pages/1-10-systems-of-measurement": "1b37a488c69763ad3cb76f7f4021ad699a56b1a5a72cd8a2da7dab7449dcae9f",
+        "https://openstax.org/books/contemporary-mathematics/pages/10-7-volume-and-surface-area": "0dd8d5199cf6729ac93cb15dc1628273d2f06ec8f11696501d2856ead973c913"
+      }
+    },
+    "CBLAL-EST-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Gross margin is revenue above cost.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "The gross profit margin ratio shows the margin of revenue above the cost of goods sold that can be used to cover operating expenses and profit."
+        },
+        {
+          "claim": "The ratio divides by sales.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 6.6, Gross Profit Margin Ratio",
+          "quote": "net sales equaled $293,500 and cost of goods sold equaled $180,000. Therefore, the Gross Profit Margin Ratio is computed as 0.39"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "100-15",
+          "result": "85",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "68000/0.85",
+          "result": "80,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "68000/0.85",
+          "result": "80,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "68000*1.15",
+          "result": "78,200",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "d87930900f69c6d1f5e2e4a88d0ed502710fbe5787bbe70c2a2e1df1779b6b45",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Margin is measured on sales, so 68,000 / 0.85 = 80,000, and 12,000 is 15% of it. 78,200 is a 15% markup on cost, 57,800 takes 15% off cost and 83,000 adds $15,000 as if the percentage were a dollar amount.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/6-6-describe-and-prepare-multi-step-and-simple-income-statements-for-merchandising-companies": "59f77372c1b258c4fb4f815de1177b8ecaf884745acb812fdf095dd0bb8621ca"
+      }
+    },
+    "CBLAL-EST-044": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Reliance must be reasonable; a quote far below the others should make the prime suspect a mistake.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 195",
+          "quote": "the price quotation must not be so much lower than others received that the general contractor would have reason to suspect a mistake in the quotation"
+        },
+        {
+          "claim": "A court refused recovery where the bids for the same work differed greatly.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "there was such a great disparity in bids received from subcontractors for the same work that the prime contractor should not have relied on the low bid without verification"
+        },
+        {
+          "claim": "No contract between the two is needed.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 195",
+          "quote": "promissory estoppel does not depend on the existence of a contract between the general contractor and the subcontractor or material supplier"
+        },
+        {
+          "claim": "The subcontractor argued that its offer was never formally accepted, and was still held liable.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "no binding subcontract was formed since the prime had never formally accepted the offer"
+        },
+        {
+          "claim": "A subcontractor that refused because of its workload was still held liable.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 196",
+          "quote": "changes in our workload and other developments"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "f5e10ffa142387ba950d7ac66b158e087f5a5847b9e5475bd37e1c133d6ac53b",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 195 makes reasonable reliance an element and says a quote must not be so much lower than the others that a mistake should be suspected; page 196 reports a claim refused for that reason. The same pages say no subcontract is needed and report subcontractors held liable despite no formal acceptance and despite changed workload.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-045": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The only remedy is withdrawal when correction would pass the second-lowest bid.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 12, page 194",
+          "quote": "if the correction of a mistake would result in the contract price increasing to a figure higher than that of the second lowest bid, the only remedy available to the bidder is the withdrawal of the mistaken bid"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "145b9176a90f620e16c2e73b002cc32771d5df0fd7896d4801a2c0c6d35a4334",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 194 says that when correction would lift the price above the second-lowest bid the only remedy is withdrawal. Correction is therefore excluded, and matching or negotiating a price is not offered to the mistaken bidder.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-EST-046": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The employer and the employee each pay 6.2% for social security.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2027.pdf",
+          "edition": "IRS Publication 15 (2027), (Circular E), Employer's Tax Guide",
+          "locator": "Section 9",
+          "quote": "For 2027, the social security tax rate is 6.2% (amount withheld) each for the employer and employee"
+        },
+        {
+          "claim": "The employer and the employee each pay 1.45% for Medicare.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2027.pdf",
+          "edition": "IRS Publication 15 (2027), (Circular E), Employer's Tax Guide",
+          "locator": "Section 9",
+          "quote": "The tax rate for Medicare is 1.45% (amount withheld) each for the employee and employer (2.9% total)."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "6.2+1.45",
+          "result": "7.65",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "20000*0.0765",
+          "result": "1,530",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "20000*0.0765",
+          "result": "1,530",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "2*20000*0.0765",
+          "result": "3,060",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "41423f42a38ea3c49ce51fd38d42e79ae1ef2a520c96fad5e9d65f4bdc327dc1",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Recomputed: 6.2% + 1.45% = 7.65% and $20,000 x 0.0765 = $1,530. Pub 15 (2027) gives the same rates for 2027 and a $192,300 wage base, and the stem puts all wages under it. $290 is Medicare alone, $1,240 is Social Security alone and $3,060 adds the employees' half, which the stem excludes by asking for the employer's own tax.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2027.pdf": "e7c28836faf33d732b88f5467ac689d9a3dbf0a14f75c7470c6d96902e7c6ff8"
+      }
+    },
+    "CBLAL-EST-047": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The owner reimburses all costs and pays a fee fixed at the start.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, page 34",
+          "quote": "the owner reimburses all of the service provider’s costs and pays a fee that is fixed at the beginning of the contract"
+        },
+        {
+          "claim": "The fee does not rise with a cost overrun unless scope changes.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 3, page 34",
+          "quote": "if the costs overrun the original estimate without a change in scope, the provider of the services will not benefit by an increased fee"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "230000+16000",
+          "result": "246,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "230000+16000",
+          "result": "246,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "1a7f15c7ca771fbbcb8ba36ff182f50aa0bde60697d73ba5876e51aab5af00c3",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 34 has the owner reimburse all costs plus a fee that does not rise with an overrun when scope is unchanged: 230,000 + 16,000 = 246,000. 216,000 stops at the estimate, 230,000 omits the fee and 248,400 scales the fee at 8%.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-FIN-009": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Straight-line depreciation is cost less salvage value over useful life.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Straight-line method",
+          "quote": "Straight-line method: ($10,000 – $1,000)/5 = $1,800 per year for both years."
+        },
+        {
+          "claim": "Book value is historical cost less accumulated depreciation.",
+          "url": "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs",
+          "edition": "OpenStax, Principles of Accounting, Volume 1",
+          "locator": "Section 11.3, Accumulated depreciation",
+          "quote": "Accumulated depreciation is subtracted from the historical cost of the asset on the balance sheet to show the asset at book value."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "(90000-10000)/8",
+          "result": "10,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "90000-3*(90000-10000)/8",
+          "result": "60,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "3*(90000-10000)/8",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "e37e7cf7cfb0c789ac33a90bea9e05690da2cff43e84534c4ee805aaaa680825",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "(90,000 - 10,000) / 8 = 10,000 a year, so book value after three years is 90,000 - 30,000 = 60,000. 56,250 ignores salvage, 30,000 is accumulated depreciation and 80,000 is the depreciable base.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/principles-financial-accounting/pages/11-3-explain-and-apply-depreciation-methods-to-allocate-capitalized-costs": "8b6fc3ac6ada4193b10e8560d9f1645a756f9949e3dff1f243398e76aa0d34d9"
+      }
+    },
+    "CBLAL-FIN-013": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Break-even sales are fixed costs divided by the contribution margin ratio.",
+          "url": "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars",
+          "edition": "OpenStax, Principles of Accounting, Volume 2",
+          "locator": "Section 3.2, break-even point in dollars",
+          "quote": "we know that Hicks had $18,000 in fixed costs and a contribution margin ratio of 80% for the Blue Jay model. We will use this ratio (Figure 3.9) to calculate the break-even point in dollars. Figure 3.9 Break-Even Point in Dollars. (attribution: Copyright Rice University, OpenStax, under CC BY-NC-SA 4.0 license) Applying the formula to Hicks gives this calculation: $18,0000.80=$22,500"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.30",
+          "result": "600,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "180000/0.70",
+          "result": "257,143",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en",
+          "places": 0
+        }
+      ],
+      "review": {
+        "revision": "3f4f5bdc193b48146f4f02eafc092730bc1b2472b9a9a9313179fd722dfa1ce8",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "OpenStax divides fixed costs by the contribution margin ratio: 180,000 / 0.30 = 600,000. 257,143 uses 0.70, 234,000 marks fixed cost up by 30% and 540,000 triples it.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/principles-managerial-accounting/pages/3-2-calculate-a-break-even-point-in-units-and-dollars": "424a0e277f5c1c12a934004a9cb0be3ba4fd3d6aa101021820b3646446205f53"
+      }
+    },
+    "CBLAL-FIN-014": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The debt-to-equity ratio is total liabilities over total equity.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.4, Debt-to-Equity Ratio",
+          "quote": "Both the debt-to-assets and debt-to-equity ratio have total liabilities in the numerator. The difference in the two ratios is the denominator. The denominator for the debt-to-equity ratio is total stockholder equity."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "200000/250000",
+          "result": "0.8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "250000/200000",
+          "result": "1.25",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "68f9650fd72a24b035c5e2e253d99c9f23be105bbf0d212c9a0759f76808ec4c",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Section 6.4 puts total liabilities over equity: 200,000 / 250,000 = 0.8. 1.25 inverts it, 0.44 is debt to assets and 1.8 is assets to equity.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-4-solvency-ratios": "47eabc95693341b9aaeec8a3c8c654e09f5183ae77a61488d8978d9635bf4c75"
+      }
+    },
+    "CBLAL-FIN-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The current ratio is current assets divided by current liabilities; working capital is a dollar amount.",
+          "url": "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios",
+          "edition": "OpenStax, Principles of Finance",
+          "locator": "Section 6.3, Liquidity Ratios",
+          "quote": "The current ratio is closely related to working capital; it represents the current assets divided by current liabilities. The current ratio utilizes the same amounts as working capital (current assets and current liabilities) but presents the amount in ratio, rather than dollar, form."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "200000-20000",
+          "result": "180,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "100000-20000",
+          "result": "80,000",
+          "unit": "",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "(200000-20000)/(100000-20000)",
+          "result": "2.25",
+          "unit": "",
+          "target": "answer"
+        },
+        {
+          "expression": "(200000-20000)/(100000-20000)",
+          "result": "2.25",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "097899e6eef5096367b8f3bd412c9c9400e1fbcc225856b4c0128e583b5aed2b",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Paying a payable in cash lowers current assets to 180,000 and current liabilities to 80,000, which gives 2.25 by the section 6.3 ratio. 1.8 cuts only the assets, 2.0 assumes no change and 2.5 cuts only the liabilities.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://openstax.org/books/principles-finance/pages/6-3-liquidity-ratios": "b84eaca7c0f50ef735c39697b75d57d710c8add4d3ff738a8e5d220502149a24"
+      }
+    },
+    "CBLAL-FIN-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Percentage-of-completion revenue is the contract price times cost incurred over estimated total cost.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf",
+          "edition": "26 CFR, revised as of April 1, 2025",
+          "locator": "26 CFR 1.460-4(b)(2)",
+          "quote": "Computes the completion factor for the contract, which is the ratio of the cumulative allocable contract costs that the taxpayer has incurred through the end of the taxable year to the estimated total allocable contract costs that the taxpayer reasonably expects to incur under the contract; (ii) Computes the amount of cumulative gross receipts from the contract by multiplying the completion factor by the total contract price"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "240000/600000*100",
+          "result": "40",
+          "unit": "%",
+          "target": "explanation"
+        },
+        {
+          "expression": "750000*240000/600000",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "750000*240000/600000-260000",
+          "result": "40,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "750000*240000/600000-260000",
+          "result": "40,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "e4ab23699f487aadc98af5bb23efdd1208774d78b5c111989b86596cdf405ad4",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "1.460-4(b)(2) multiplies the cost completion ratio by the contract price: 240/600 = 40%, and 40% of 750,000 is 300,000. Less 260,000 billed, 40,000 is unbilled. 20,000 is billings less cost, 60,000 revenue less cost and 490,000 the unbilled contract balance.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title26-vol8/pdf/CFR-2025-title26-vol8-sec1-460-4.pdf": "8d0c3eeb473113f273fbe11246263f60f402f23d693ad68ab5a0d89ece861789"
+      }
+    },
+    "CBLAL-LAB-007": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Minors of 16 and 17 may only work in trenches of four feet or less.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a)(1), Order 17",
+          "quote": "Excavating, working in, or backfilling (refilling) trenches, except (i) manually excavating or manually backfilling trenches that do not exceed four feet in depth at any point, or (ii) working in trenches that do not exceed four feet in depth at any point."
+        },
+        {
+          "claim": "The order covers 16- and 17-year-olds.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(a), Order 17",
+          "quote": "The following occupations in excavation operations are particularly hazardous for the employment of persons between 16 and 18 years of age"
+        },
+        {
+          "claim": "The trench limit does not apply to apprentices or student-learners who meet the exemption conditions.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 570.68(b), Order 17",
+          "quote": "(b) Exemptions. This section shall not apply to the employment of apprentices or student-learners under the conditions prescribed in § 570.50 (b) and (c)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0017f0bb52ea1fa6cea4f71bcbc1cea698befbbf33a45383652b69f879f860e0",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "29 CFR 570.68(a)(1) excepts only trenches that do not exceed four feet, and (b) exempts apprentices and student-learners, whom the stem rules out. 3 feet is allowed; 5 and 6 feet are beyond the limit.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec570-68.pdf": "31f649414619949044fdbd0555a1532ddbefdc5dcb628c1ea1348971ed796127"
+      }
+    },
+    "CBLAL-LAB-041": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Travel from a required tool pickup point to the work site counts as hours worked.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec785-38.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 785.38",
+          "quote": "Where an employee is required to report at a meeting place to receive instructions or to perform other work there, or to pick up and to carry tools, the travel from the designated place to the work place is part of the day’s work, and must be counted as hours worked regardless"
+        },
+        {
+          "claim": "A meal period free of all duty is not work time.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec785-19.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 785.19(a)",
+          "quote": "Bona fide meal periods are not worktime."
+        },
+        {
+          "claim": "The worker must be fully relieved, and 30 minutes is ordinarily long enough.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec785-19.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 785.19(a)",
+          "quote": "The employee must be completely relieved from duty for the purposes of eating regular meals. Ordinarily 30 minutes or more is long enough for a bona fide meal period"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "15.75-6.5-0.5",
+          "result": "8.75",
+          "unit": "hours",
+          "target": "answer"
+        },
+        {
+          "expression": "15.75-6.5",
+          "result": "9.25",
+          "unit": "hours",
+          "target": "explanation"
+        },
+        {
+          "expression": "15.75-7.25-0.5",
+          "result": "8",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "4d8baa6d221d04548e2f5f175c03fe3adccab4ab4412145a569d69bd90447d67",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "I opened both sections. 785.38 counts travel from a required tool pickup point to the site, and 785.19(a) leaves out a fully duty-free 30 minute meal. 6:30 to 3:45 is 9.25 hours less 0.5 = 8.75. 8 starts at 7:15, 8.5 starts at 7:15 and keeps lunch, 9.25 keeps lunch. eCFR shows no amendment since 2016.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec785-38.pdf": "1a3cdec87e39a1d52b4fcdba5f78de75cac291e1fdb842e0a5a85e2c895153fb",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol3/pdf/CFR-2025-title29-vol3-sec785-19.pdf": "71a7630bd701345028e8cc22d09c141c50b1a21a94ef34f4cc1e2e8cd8d090d5"
+      }
+    },
+    "CBLAL-PRJ-003": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The path with the longest total duration sets the project duration.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The critical path is the path through the network that has the longest duration and therefore determines the duration of the project. The sums of the durations along all other paths through the network are shorter than the critical path"
+        },
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "4+3+5+2",
+          "result": "14",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "14-(4+6+2)",
+          "result": "2",
+          "unit": "days",
+          "target": "explanation"
+        },
+        {
+          "expression": "(4+9+2)-(4+3+5+2)",
+          "result": "1",
+          "unit": "day",
+          "target": "answer"
+        },
+        {
+          "expression": "(4+9+2)-(4+3+5+2)",
+          "result": "1",
+          "unit": "day",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "58467eaddd4e18e2c06c9231ff6129eb82a15c0468a8adc51f5f92dbaed4ea22",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "A-C-D-E is 14 days and A-B-E is 12, so B has 2 days of float. Three extra days make that path 15, one day past 14. The handbook passage defines critical path and float. 3 ignores the float, 2 is the float itself and no delay would need 3 days of float.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLAL-PRJ-004": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Float is how many days an activity can be delayed before it becomes critical; critical activities have none.",
+          "url": "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf",
+          "edition": "Federal Transit Administration, Construction Project Management Handbook, December 2006",
+          "locator": "Section 3, Schedule baseline",
+          "quote": "The float is the number of days the activity can be delayed before it becomes critical. Activities with little float are near critical (and by definition activities on the critical path have zero float"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "9-4",
+          "result": "5",
+          "unit": "days",
+          "target": "answer"
+        },
+        {
+          "expression": "9-4",
+          "result": "5",
+          "unit": "days",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "46bdff4d4813f4f5ef8d98d15e56ff2916d6ea029ded22fc26c932e8d30f7623",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "W and Y share the start X and the finish Z, so W can slip 9 - 4 = 5 days before its path equals Y's. 4 and 9 are the durations, and zero float belongs to Y.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://libraryarchives.metro.net/DPGTL/usdot/2006-construction-project-management-handbook-december.pdf": "7182d8e69bdf9aa4e83788a43c253e61539e204a743a717e6625fa0b86229597"
+      }
+    },
+    "CBLAL-PRJ-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "An added subcontractor is reported within three working days.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-13, page 12",
+          "quote": "the builder will submit the subcontractor's name, address and phone number to the municipality within three working days of hiring"
+        },
+        {
+          "claim": "The list, if requested, is due within 15 days of the permit.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-13, page 12",
+          "quote": "if requested, a list of the subcontractors with correct physical addresses and phone numbers involved in the construction project within 15 days of the issuance of the building permit"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "eb47bc5ad76eacd2f28cf2a7c7ec2877cbbc38fabef8186ebe1cc28dc84fa6f8",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-13 has the builder submit an added subcontractor's name, address and phone number within three working days of hiring. 15 days is the separate period for the first list if requested; 10 working days and 30 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-PRJ-042": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Some owners retain 10% on the first half and then stop.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 5, page 66",
+          "quote": "for the owner to retain 10% for the first 50% of the contract, then cease further retention"
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "600000*0.5",
+          "result": "300,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000*0.5*0.10",
+          "result": "30,000",
+          "unit": "$",
+          "target": "answer",
+          "format": "grouped-en"
+        },
+        {
+          "expression": "600000*0.5*0.10",
+          "result": "30,000",
+          "unit": "$",
+          "target": "explanation",
+          "format": "grouped-en"
+        }
+      ],
+      "review": {
+        "revision": "4f7f5b340230c6b494f664af0ca7af4d5cc3c256c6c8eda0dde2745174980272",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "The stem states the term, which page 66 describes: 10% is held on the first 50% and then stops. Half of 600,000 is 300,000, so 30,000 is held. 15,000 applies 10% to the second part, 45,000 to all work done and 60,000 to the whole contract.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-PRJ-043": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The term means forced completion in less time than proper extensions allow.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "Constructive acceleration is a forced completion of the contract work in a shorter period than should have been allowed by the issue of proper contract time extensions."
+        },
+        {
+          "claim": "An owner who fails to act on a valid claim creates it.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "If the owner either denies the claims or simply fails to act, the contractor must conclude that the contract time remains unchanged"
+        },
+        {
+          "claim": "Directed acceleration needs a directive from the owner, which is missing here.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 19, page 317",
+          "quote": "Completion of contract work at a pace that is faster than would ordinarily be required pursuant to a directive from the owner is called directed acceleration."
+        },
+        {
+          "claim": "A cardinal change is a change beyond the scope of the contract, not a lost time extension.",
+          "url": "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content",
+          "edition": "Bartholomew, Construction Contracting: Business and Legal Principles, 2nd edition, Virginia Tech, 2022 (open textbook)",
+          "locator": "Chapter 14, Cardinal Changes",
+          "quote": "because of its size or the nature of the changed work, is clearly beyond the general scope of the contract"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "61f4bac6c23ea0dc5b616f2f5b6d47df6dfd10a21e508457a25230088693b99f",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Page 317 says an owner who denies or fails to act on a valid time claim leaves the contractor to meet the unextended date, which is constructive acceleration. Directed acceleration needs an owner directive, voluntary acceleration is the contractor's own choice or fault, and a cardinal change is work beyond scope.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://vtechworks.lib.vt.edu/server/api/core/bitstreams/5e013897-8071-474d-92e3-c109cb942662/content": "78f26c193edb6634ac0b10bdbcfea4f064b77d904bf7de593885d0244d2f06fc"
+      }
+    },
+    "CBLAL-RSK-011": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Property that moves between locations is insured under inland marine.",
+          "url": "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html",
+          "edition": "Saylor Academy, Risk Management for Enterprises and Individuals, v. 1.0 (open textbook)",
+          "locator": "Inland Marine",
+          "quote": "Many businesses, however, move property from one location to another or have specialized personal property that requires insurance coverage not intended by the BPP. These needs are often met by inland marine (IM) insurance."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "0319c1486e14e5369bb6168951eea063f9262e78bca009d994c2b9125810afe3",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "The Saylor text says property that moves from one location to another is often insured under inland marine. Umbrella and general liability answer claims by others, and builder's risk covers the project under construction.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s19-02-other-property-coverages.html": "40caa42d9d7acadf6c06a164bb3b5d88e99c74f1add17619c2d0265f9a668f77"
+      }
+    },
+    "CBLAL-RSK-041": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Both parties sign and one witness chosen by the homeowner attests.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-19(b)(2), page 16",
+          "quote": "the written disclosure shall be signed by the residential home builder and the homeowner, and attested by one witness selected by the homeowner"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "2f37204e9f1227d676ece0b8009126f57f22ab2f4f5459d624ae122fbbf05bda",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-19(b)(2) requires both signatures and attestation by one witness chosen by the homeowner when the builder has no liability insurance. It asks for no second witness, notary or Board stamp. The 2025 text had the same witness rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-SAF-002": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Records go to an authorized government representative within four business hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-40.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.40(a)",
+          "quote": "When an authorized government representative asks for the records you keep under part 1904, you must provide copies of the records within four (4) business hours."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "ec555ac6b04e8649b2034ad196b8ab1175d4a9ed7cba8605706c34ecafb86079",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "1904.40(a) requires copies within four business hours of a request by an authorized representative, and (b) lists a representative of the Secretary of Labor conducting an inspection as one. 8 and 24 hours are event reporting periods under 1904.39 and seven days is for other record requests.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-40.pdf": "34db07b1a92742515f372264c008cf2bb4e2b460cb0a426918f06f42240e8aba"
+      }
+    },
+    "CBLAL-SAF-006": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "A death is reported only if it occurs within 30 days of the incident.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.39(b)(6)",
+          "quote": "You must only report a fatality to OSHA if the fatality occurs within thirty (30) days of the work-related incident."
+        },
+        {
+          "claim": "A reportable death is reported within eight hours.",
+          "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf",
+          "edition": "29 CFR, revised as of July 1, 2025",
+          "locator": "29 CFR 1904.39(a)(1)",
+          "quote": "Within eight (8) hours after the death of any employee as a result of a work-related incident"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b4649aee81bacc5725ea4589c4751e3a3268fc1b4d30acabfa3790a8dedde89f",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "1904.39(b)(6) limits reporting to deaths within 30 days of the incident, so a death at 45 days is not reported. The 8 hour period in (a)(1) applies only to a reportable death, 24 hours is for hospitalizations and similar events, and no rule limits reports to deaths at the site.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title29-vol5/pdf/CFR-2025-title29-vol5-sec1904-39.pdf": "ea661a3cbf89c77a64907d33ea8e14b89bfc35af9926cccb3d240d98db0ac3c5"
+      }
+    },
+    "CBLAL-TAX-014": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "Backup withholding is 24% when the payee gives no correct TIN.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2027.pdf",
+          "edition": "IRS Publication 15 (2027), (Circular E), Employer's Tax Guide",
+          "locator": "Backup withholding",
+          "quote": "You must generally withhold 24% of certain taxable payments if the payee fails to furnish you with their correct TIN."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "c5f694b8a9ce5db1e9953cb7267f713525dcd5fdbc2a717c44e38de30a08fcca",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "The 2027 Pub 15 states that payers generally withhold 24% when the payee fails to furnish a correct TIN. 22% is the supplemental wage rate, 28% the old backup rate and 30% the rate on nonresident payments. None applies to a subcontractor's reportable payment.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2027.pdf": "e7c28836faf33d732b88f5467ac689d9a3dbf0a14f75c7470c6d96902e7c6ff8"
+      }
+    },
+    "CBLAL-TAX-018": {
+      "author": "builder-contractorlaw-al",
+      "citations": [
+        {
+          "claim": "The rule starts at $100,000 of tax on any one day.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2027.pdf",
+          "edition": "IRS Publication 15 (2027), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "If you accumulate $100,000 or more in taxes on any day during a monthly or semiweekly deposit period"
+        },
+        {
+          "claim": "$100,000 of tax on one day is deposited by the next business day by either kind of depositor.",
+          "url": "https://www.irs.gov/pub/irs-prior/p15--2027.pdf",
+          "edition": "IRS Publication 15 (2027), (Circular E), Employer's Tax Guide",
+          "locator": "Section 11, $100,000 Next-Day Deposit Rule",
+          "quote": "you must deposit the tax by the next business day, whether you’re a monthly or semiweekly schedule depositor."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "db133872de38acb30a58a210ccb722c5d47dda0b2079cb70bf07b222152fef19",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Section 11 of the 2027 Pub 15 makes $100,000 on any one day due the next business day for both monthly and semiweekly depositors. The 15th is the ordinary monthly date, Wednesday an ordinary semiweekly date, and three business days is not a deposit rule.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://www.irs.gov/pub/irs-prior/p15--2027.pdf": "e7c28836faf33d732b88f5467ac689d9a3dbf0a14f75c7470c6d96902e7c6ff8"
+      }
+    },
+    "CBLAL-LIC-045": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A firm working for the licensed builder needs no license whatever its price.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (ii)",
+          "quote": "Framer is not required to hold a license issued by the Board because he did not contract directly with the homeowner to perform the construction activity, but instead is working directly for a residential home builder who holds a license without limitation and who contracted directly with the homeowner."
+        },
+        {
+          "claim": "A $15,000 foundation contract made directly with the homeowner needs a license.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (iv)",
+          "quote": "Foundation contractor enters into a contract directly with Homeowner to construct a foundation for a residence. The cost of the undertaking is $15,000. Though only one trade is being performed (foundation construction), Foundation contractor must hold a current and valid residential home builder’s license without limitation"
+        },
+        {
+          "claim": "A direct contract that does not exceed $10,000 needs no license.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (viii)",
+          "quote": "Builder is not required to hold a license issued by the Board because the cost of the undertaking does not exceed $10,000."
+        },
+        {
+          "claim": "The cost line for a roofer is $2,500.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "Notwithstanding the foregoing, the term includes a residential roofer when the cost of the undertaking exceeds two thousand five hundred dollars ($2,500)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d287760f87f82b2a622a2ce8edcdc5ee8e2f63862f173aadb2974b6c3662aff7",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "The foundation firm contracts directly with the homeowner for $15,000, the case in example (iv), so it needs its own license. The framer and the siding installer were hired by the licensed builder, which example (ii) clears whatever the price, and the $9,000 painter is under the $10,000 line of example (viii). The explanation now states the separate $2,500 line for roofers, as 34-14A-2(16) does.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-046": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Truss repair plus a reroof over $10,000 needs a license without limitation.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (vi)",
+          "quote": "Roofer is required to hold a residential home builder’s license without limitation because more than one trade is involved, and the work affects the structural integrity of the residence."
+        },
+        {
+          "claim": "The truss repair requires a framer.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (vi)",
+          "quote": "to repair storm damage to at least one roof truss, which will require a framer, and to re-roof a residence."
+        },
+        {
+          "claim": "A roofers license covers only the external covering.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2)(b)3",
+          "quote": "may only engage in residential roofing when the scope of the roofing is limited to the installation or repair of the external covering of a residence or structure."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "a294215460c0abc73ae79ba5e16401bd74e66d0fcb472197aaaea4e23e07c526",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Example (vi) is this job: truss repair needs a framer, adding a second trade and touching structure, so the license is unlimited at $12,000. Roofers covers only the external covering under (2)(b)3, limited excludes structural and multi-trade work, and holding both adds no authority over the truss.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-047": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Replacing damaged decking and fascia with a new roof is one trade and not structural, so a roofers license covers it.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (vii)",
+          "quote": "Because the construction activity involves only one trade (roof installation, including replacing damaged decking and fascia) and it does not affect the structural integrity of the residence, Roofer may hold a residential home builders license with limitation, limited to roofing."
+        },
+        {
+          "claim": "The cost line for a roofer is $2,500.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-2(16), page 2",
+          "quote": "Notwithstanding the foregoing, the term includes a residential roofer when the cost of the undertaking exceeds two thousand five hundred dollars ($2,500)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8f917d743921e285eea421c8e70f2ae728cd701e26c512b96d804560e8ea5a08",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-2(16) sets the roofer line at $2,500, and example (vii) treats replacing damaged decking and fascia as part of one roofing trade with no structural effect. So $7,500 needs a license and the roofers license is enough; A uses the wrong threshold, C and D misclassify the fascia and decking.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-048": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Painting plus sheetrock over $10,000 needs a license without limitation.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (viii)",
+          "quote": "If the cost of the undertaking had exceeded $10,000, Builder would be required to hold a residential home builder’s license without limitation because more than one trade is involved."
+        },
+        {
+          "claim": "Painting and sheetrock replacement count as separate trades.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(2), example (viii)",
+          "quote": "Though the construction activity involves more than one trade (painting, and sheetrock replacement)"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "98b74a051b60e12fd397f472fea48479789de6ebbe976156adf521ed910ffba0",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Example (viii) treats painting and sheetrock replacement as two trades and says that above $10,000 an unlimited license is needed. $11,500 passes the line, so none fails. Limited is for one trade, and the rule looks at the whole undertaking, so a limited license for each trade does not work.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-049": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The exemption covers one-family or two-family residences for own use and not for sale.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-6(5)a, page 5",
+          "quote": "when building or improving one-family or two-family residences on such property for the occupancy or use of such owners and not offered for sale."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3ff7158b0d66b9925b8ad8adfaf8ce4cd50b4433c70c6820124e1ed272fbeba4",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-6(5)a exempts owners building one-family or two-family residences for their own occupancy and not for sale. Two-family is the largest named. One-family is covered but is not the largest, and three or four families exceed the exemption although still inside the definition of a structure.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-050": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Only general contractor licenses issued before January 1, 1992 are exempt.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-6(3), page 5",
+          "quote": "General contractors holding a current and valid license, issued prior to January 1, 1992, under Chapter 8 of this title."
+        },
+        {
+          "claim": "The license must have been kept up.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.03(3)",
+          "quote": "and who continue to maintain that license in good standing;"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "944fcfcbe591bc20a89bd1f59639392465f8981cbf3a00b8f4a7216e83a71a02",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-6(3) exempts holders of a current license issued before January 1, 1992, and rule 3-.03(3) requires holding one on that date and keeping it in good standing. 'Licensed since before 1992' carries both conditions. Ten years of licensure or any current license would admit later licensees, and 'none' ignores the exemption.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-051": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A qualifying representative is limited to the entity.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(c)2",
+          "quote": "who is the designated qualifying representative of an entity may engage in the residential home building business only through that entity;"
+        },
+        {
+          "claim": "The officer with an individual license may build alone.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(c), example (i)",
+          "quote": "Adams and Carter may engage in the residential home building only through ABC Builders, Inc., but Brown may do so either individually or through ABC Builders, Inc."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1b10859ad53e9aca764779b2c20f9bbab158881ab97cd74a264ad303f5810af8",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.04(1)(c)2 limits a qualifying representative to that entity, and the stem now says Adams has no license of his own. Building alone requires an individual license, not notice to the Board, so A and C fail. D fails because neither (c)1 nor (c)2 opens every licensed entity to him, and (c)2 names only the one he qualifies.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-052": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "There are three years to apply after passing.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.09",
+          "quote": "An applicant has three (3) years from the year he or she receives a passing score on any written examination"
+        },
+        {
+          "claim": "After that the exam must be retaken.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.09",
+          "quote": "At the expiration of the three (3) year period, if an applicant has not filed an application for and obtained a license, the applicant shall be required to retake and receive a passing score on any written examination"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4cdb2f8ebec2d743085375f96f46d97867d917eff1fa2aa7bf3cac7edf109e8",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.09 gives three years from the year of the passing score to file for and obtain the license, then requires a retake. One and two years have no basis in the rule, and six years is the complaint period. The explanation keeps the rule's 'from the year' wording and the retake.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-053": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "An applicant within three years of expiration is deemed to meet experience and ability.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(12)(a)",
+          "quote": "An applicant holding an expired license who files such an application within three years from the date of expiration of the license shall be deemed to have satisfied the experience and ability requirements for licensure provided there are no pending disciplinary problems with the applicant and all other licensing requirements have been met."
+        },
+        {
+          "claim": "The exam is how experience and ability are shown.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(3)(d)",
+          "quote": "Satisfy the Board that the applicant possesses such experience and ability as to be entitled to a license as a residential home builder by successfully completing the examination"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "70aecfad3ce561f2c88860627f106edcc7a199a9028e85079aab3f020cf002c7",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Thirty months is within three years of expiration, so rule 3-.04(12)(a) deems experience and ability satisfied, and (3)(d) makes the exam the proof of exactly those. The stem supplies an individual license and no pending discipline. Neither part nor the whole exam is therefore required, and the explanation keeps the other requirements alive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-054": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Six hours are needed before returning to active status.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(11)(c)",
+          "quote": "A person holding an inactive license must show proof of having completed six (6) hours of continuing education prior to returning to active status."
+        },
+        {
+          "claim": "Inactive licenses are exempt from the yearly requirement.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-8-.04",
+          "quote": "The continuing education requirement of the Act shall not apply to: (1) All active licensees or DQRs age 60 and over, on or before October 1, at the start of the license renewal period. (2) Licensees possessing an inactive license, including building officials."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7b5541029e9f98a40d8f3d113c06ac9c3b181ed43b74423d67911d4450b6e2e3",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.04(11)(c) asks for six hours before return to active status, with no multiplier for time inactive. None ignores the rule, 24 multiplies six by four years, and 12 assumes two years' worth. Rule 8-.04(2) supports the exemption while inactive.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-055": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Renewals are due November 30.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.06(2)",
+          "quote": "Annual license renewal applications must be filed by November 30 of the year preceding the year for which the license is to be renewed. Any renewal applications postmarked on December 1 or thereafter will be considered late."
+        },
+        {
+          "claim": "A license runs for the calendar year.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.06(1)",
+          "quote": "A license is valid only during the calendar year indicated on the license. At the end of that calendar year, the license expires unless it is timely renewed by the licensee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "8cbbf1a3f28ca5c98e0933c0e4e28dd3232eb63f150e53e17c8d14e26d96cbad",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.06(2) treats a renewal postmarked December 1 or later as late, while (1) and (4) keep the license valid to the end of the calendar year. It did not lapse on November 30, no January grace period exists, and a late filing does not suspend it.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-056": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Collection accounts up to $1,000 in total are allowed.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(3)(c)2(i)",
+          "quote": "does not exceed $1,000 in the aggregate. (Example: (A) one $1,000 business-related collection account"
+        },
+        {
+          "claim": "Above $1,000 the applicant must document payment or arrangements.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(3)(c)2(ii)",
+          "quote": "which exceeds $1,000 in the aggregate must provide documentation to show that the collection account(s), or foreclosure account(s) has been paid, or must show to the Board's reasonable satisfaction that arrangements have been made to pay the account(s)"
+        },
+        {
+          "claim": "A written explanation is the third route.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(3)(c)2(ii)",
+          "quote": "or provide the Board with a written explanation of the circumstances surrounding the"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "31bdaa60dd4abdadaca021f2e058444e3cc78a88a7bb7e3bd9c9bd77f22ce9af",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.04(3)(c)2(i), as amended October 15, 2026, allows up to $1,000 in the aggregate; (ii) requires payment proof, an arrangement or an explanation above it. $500 is the superseded 2025 figure, $2,500 is the roofing line and $10,000 the general job line.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-057": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The old-name license expires 60 days after the change unless replaced.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.08(2)",
+          "quote": "Where such a name change occurs, the license issued under the licensee's former name shall expire 60 days after the name change occurs, unless within that 60-day period the licensee obtains a replacement license bearing the licensee's correct name."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "dd189badcc3857f5132758d155f27e991106079f4e3514480827f280a1bae2f0",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.08(2) ends the old-name license 60 days after the name change unless a replacement is obtained in that time, and the stem says none was. It does not lapse the same day, does not wait for a Board meeting, and does not run to the year's end because the 60 days from March end first.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-058": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The number in the form HBLB # is enough.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(18)(a)",
+          "quote": "display of the license number as “HBLB #: (the valid, active license number issued by the Board)” or “Alabama HBLB #: (the valid, active license number issued by the Board)” or some equivalent thereof is sufficient."
+        },
+        {
+          "claim": "Vehicle signs follow the same rule.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(18)(e)",
+          "quote": "For vehicle decals, signage and wraps, follow (a)."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d4edbbade504080d4eb63f9e6316b321f0600a02b97bbdee336c8d2cd14c2ea1",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 1-.01(18)(a) calls 'HBLB #' with the valid, active number sufficient, and (18)(e) applies that to vehicle signs. The license type, the expiration date and the qualifying representative's name are nowhere required by the advertising rule. The stem asks about the Board's rule, so local ordinances under (18)(f) do not disturb the answer.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-059": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "One credit hour is 50 minutes of instruction.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(14)",
+          "quote": "The term continuing education credit shall mean 50-minute credit hour of instruction."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "150/50",
+          "result": "3",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "150/50",
+          "result": "3",
+          "unit": "",
+          "target": "answer"
+        }
+      ],
+      "review": {
+        "revision": "1b4fbca3d396d1c52ddfd2ab1ae3362e066ce86cde3c3caa51ae09667eb96e37",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Recomputed: 150 / 50 = 3. Rule 1-.01(14) defines a credit as a 50-minute credit hour of instruction, and the stem gives Board approval and instruction time only. 2.5 comes from a 60-minute hour; 2 and 3.5 match no reading of the rule.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-060": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "An unlicensed builder cannot sue to enforce the contract.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-14(d), page 13",
+          "quote": "A residential home builder, who does not have the license required, shall not bring or maintain any action to enforce the provisions of any contract for residential home building which he or she entered into in violation of this chapter."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "3215f01d581c0c09865b199838a14b536aac61018da36a31e1219736517f2cfd",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-14(d) bars a builder without the required license from bringing or maintaining an action to enforce the contract. The stem limits recovery to a suit on the contract, so the full price, costs or a $10,000 part cannot be won that way.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-LIC-061": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "A county code waits 120 days, except for insurance claim work.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-12(c)(2), page 11",
+          "quote": "may not take effect until 120 days after the resolution was adopted; provided, in the case of an insurance claim requiring work and activities for which a license is required by this chapter, the effective date for the building law or code shall be the date of adoption by the local jurisdiction."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "10590018d7d2c5c6d1959f10b0450abe2b2c105a0d12620c212b727f678e2abc",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-12(c)(2) bars a county code from taking effect until 120 days after the resolution. 'Ordinary new jobs' sets aside the insurance claim exception, for which immediate effect would be right. Sixty and 180 days are not in the section.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-043": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Complaints must be filed within six years.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-8(b), page 8",
+          "quote": "within six years of the date of substantial completion of construction or within six years of the date the original homeowner took possession of the residence."
+        },
+        {
+          "claim": "Late complaints are not investigated, and complaints are sworn.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-5-.02(4)",
+          "quote": "took possession of the residence, shall not be investigated by the Board."
+        },
+        {
+          "claim": "The complaint is written and sworn.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-8(b), page 8",
+          "quote": "Consumer complaints shall be made in writing and sworn to by the person making the consumer complaint"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cc1fbe54081a4e974c6d6e69900f5a6a7d9be4c3405b9489e8f3ca69e3b5949c",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-8(b) and rule 5-.02(4) give the original homeowner six years from substantial completion or from possession. Both happened five years ago, so she is in time. One and two years are not in the rule and a limit does exist.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-044": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The fund does not pay on consent judgments.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-15(a)(2), page 13",
+          "quote": "The Homeowners' Recovery Fund shall not make payments based on consent judgments."
+        },
+        {
+          "claim": "Any other valid judgment from a competent court may support a claim.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.02(1)(e)",
+          "quote": "the homeowner shall first obtain a valid judgment, excluding a consent judgment, from a court of competent jurisdiction against the licensed home builder"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "27b592597254fcce2eace5c7993d02f43d7e4c51d8afbaa5798ca991a8cb0031",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-15(a)(2) and rule 7-.02(1)(e) exclude consent judgments and otherwise require a valid judgment of a competent court. A default, a jury or a bench judgment is not excluded.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-045": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The fund excludes licenses limited to roofing.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.01",
+          "quote": "holding a license without limitation or with limitation, excluding a license with limitation limited to roofing, may recover"
+        },
+        {
+          "claim": "A roofer posts a bond instead.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(5)(a)",
+          "quote": "Demonstrate proof of financial responsibility by submitting to the Board, at the applicant's expense, a bond issued by a licensed bonding or surety company."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "b16e0fd4919073e115cf26bbcd39fe62f265c2f921c454e2cbfa5e4dac96d9f7",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 7-.01 lets customers of unlimited and limited licensees recover but excludes licenses limited to roofing. Limited holders are expressly included, and whether the unlimited license is held by an individual or a corporation makes no difference. 3-.04(5)(a) supports the bond remark.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-046": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Full repayment plus 12 percent interest may be required.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-15(e), page 14",
+          "quote": "has repaid in full, plus interest at the rate of 12 percent per annum, the amount paid from the Homeowners' Recovery Fund."
+        },
+        {
+          "claim": "Bankruptcy does not lift the consequence.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-15(e), page 14",
+          "quote": "A discharge in bankruptcy shall not relieve a person from the penalties and disabilities provided in this section."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "9ecde3f8b12b89158d3a1514ecc3bb7a2e343e0ba5085f7367202d3b5ba99958",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-15(e) lets the Board refuse a license until the $20,000 is repaid in full plus 12% a year, and bankruptcy gives no relief. Nothing fails on the bankruptcy sentence, no interest omits a stated element, and 6% is the wrong rate.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-047": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The qualifying representative's individual license may be revoked.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.04(1)(b)",
+          "quote": "(b) Any individual license held by the licensee’s qualifying representative,"
+        },
+        {
+          "claim": "Licenses of entities sharing the qualifying representative may be revoked.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-7-.04(1)(c)",
+          "quote": "The licenses of any entities with the same qualifying representative as the licensee."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "d776a8a038add37991652bfe71a27036c0537677ffdd6dbd7b63b69068056e11",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 7-.04(1)(b) reaches the qualifying representative's individual license and (c) the licenses of entities with the same representative. The stem gives Ortiz both an individual license and both firms, and 'other' sets aside Firm A's own. Options A, B and C each omit at least one license that the rule reaches.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-048": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "An out-of-state licensee appeals to the Circuit Court of Montgomery County.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-8(i), page 9",
+          "quote": "Appeals from orders of the board shall be to the circuit court with jurisdiction of licensee's residence, or if the licensee is out of state, then to the Circuit Court of Montgomery County"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "1d81f2594d8c922c7eff205469eab481fe9ea3540013cb3ca6f1d92f82b354a4",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-8(i) and rule 5-.09 send an out-of-state licensee's appeal to the Circuit Court of Montgomery County. The location of the job is irrelevant, and neither the federal court nor the Court of Civil Appeals takes the first appeal.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-049": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The first renewal is exempt.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-8-.04(5)",
+          "quote": "Licensees and designated qualifying representative (DQR) submitting renewal application for the first renewal year after receiving initial license."
+        },
+        {
+          "claim": "The requirement covers all active licensees.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-8-.03(1)",
+          "quote": "all active individual licensees and/or the designated qualifying representative (DQR) for an active corporation, limited liability company, or partnership licensee shall obtain six (6) credit hours of continuing education"
+        },
+        {
+          "claim": "Limited licensees need the hours too.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.06(2)",
+          "quote": "To renew a license with limitation, including limited to residential roofing, the licensee must timely file a complete and accurate annual license renewal application with the Executive Director, satisfy the criteria set forth in reg. 465-X-3-.04(4) as applicable and beginning October 1, 2021, obtain six (6) credit hours of continuing education"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "cd264fa71077f8e48e53ae723d971a6ccb55e7342f3f3074476116660014438e",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 8-.04(5) exempts the first renewal after the initial license. I read all five exemptions: none covers a year without projects, a limited license or a trade exam, and 3-.06(2) expressly requires hours of limited licensees.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-050": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Carryover is capped at six hours.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-8-.03(2)",
+          "quote": "may carry over up to six (6) hours of continuing education hours from one licensure period to the following licensure period."
+        },
+        {
+          "claim": "The yearly requirement is six hours.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-8-.03(1)",
+          "quote": "shall obtain six (6) credit hours of continuing education taught by a Board approved provider or instructor each year in order to maintain an active license."
+        }
+      ],
+      "calculations": [
+        {
+          "expression": "14-6",
+          "result": "8",
+          "unit": "",
+          "target": "explanation"
+        },
+        {
+          "expression": "8-6",
+          "result": "2",
+          "unit": "",
+          "target": "explanation"
+        }
+      ],
+      "review": {
+        "revision": "0170232246f54a2816f9e309e20b2e30c0a349b4cb7ef4748803ea5be9909c43",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Recomputed: 14 - 6 = 8 extra and 8 - 6 = 2 lost. Rule 8-.03(1) uses six for the year and (2) caps carryover at six. Two is the part lost, eight ignores the cap and 14 ignores both rules. The stem excludes earlier carried-in hours.",
+        "math": "checked",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-051": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Incompetence is measured by the community standard and includes supervising subcontractors.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(7)",
+          "quote": "who fails to perform in a reasonable manner under the standard used in that community for residential home building, including but not limited to the proper supervision of subcontractors."
+        },
+        {
+          "claim": "Gross negligence is reckless disregard.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(5)",
+          "quote": "characterized by that licensee’s reckless disregard for the rights, safety, or welfare of homeowners"
+        },
+        {
+          "claim": "Misconduct is intentional or knowing deceit.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-1-.01(8)",
+          "quote": "who intentionally makes any assertions or representations which are fraudulent, deceitful, or misleading to a homeowner or otherwise knowingly or intentionally engages in conduct which is fraudulent, deceitful or misleading to a homeowner."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "581078c1e5249177ceae0ef87fbf93d66a1fbc58ac0e868d329ed800ba5b8b38",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 1-.01(7) defines incompetence by the community home building standard and names supervision of subcontractors. The stem gives no reckless disregard for (5) and no intent or deceit for (8), and abandonment is not a term in the Board's rules.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-052": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "With a local code the Board applies that code.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-5-.03(1)(a)1",
+          "quote": "with an adopted building law or code, the Board shall apply the adopted building law or code for determining probable cause"
+        },
+        {
+          "claim": "The state code is applied where there is no local code.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-5-.03(1)(a)2",
+          "quote": "that has not adopted a local building law or code, the Board shall apply The Alabama Residential Building Code"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "4cd3b63a5178de04893be3ded6a7ff34245c80c179863881a717a66ca2c33c5d",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 5-.03(1)(a)1 applies the adopted local code for probable cause, and (a)2 uses the state code only where no local code exists. A 2022 city code is unaffected by the state code starting in 2027. The rule has no stricter-of-two test and does not refer to the contract.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-BRD-053": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "Death or incapacity allows a hardship waiver.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)3",
+          "quote": "may claim a waiver of hardship for reasonable time to allow a person meeting the experience and ability requirements to become the new designated qualifying representative of the entity."
+        },
+        {
+          "claim": "The waiver is for death or incapacity.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-3-.04(1)(b)3",
+          "quote": "ceases by death, mental or physical incapacitation to be a partner or officer or member"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "e5a428a3f035925f455524c907ea26320449cc1891df1f4a14ac8b17a681badf",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 3-.04(1)(b)3 lets the entity claim a hardship waiver for a reasonable time when the representative dies or is incapacitated, and (b)2 keeps other departures on the 45 day rule. Inactive status, a temporary license or a stay is not the route given for naming a successor.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-RSK-042": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "The roofer has 90 days to make the bond whole.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-5-.03(3)(c)",
+          "quote": "the Board shall also issue a complaint against the licensee, allowing the licensee 90 days in which to make the bond whole."
+        },
+        {
+          "claim": "Otherwise the matter goes to a hearing.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Rule 465-X-5-.03(3)(c)",
+          "quote": "If the bond is not made whole at the end of 90 days, the complaint procedure set forth in reg. 465-X-5-.03(2) will proceed as follows: 1. The Board shall schedule a hearing"
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "503ed3bedf7ebd9c0750b17ad61b0225b44f0b9aa00b7e8dda3e81ba96650ce8",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "Rule 5-.03(3)(c) has the Board file a complaint and allow 90 days to make the bond whole, then schedule a hearing. 30, 60 and 120 days do not appear as the cure period.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    },
+    "CBLAL-RSK-043": {
+      "author": "builder-contractorlaw-al-2",
+      "sources": "tools/contractorlaw/states/contractorlaw-al/round2/sources.md",
+      "citations": [
+        {
+          "claim": "With insurance, no witness signs.",
+          "url": "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf",
+          "edition": "Alabama Home Builders Licensure Board law and administrative rules, combined edition, December 2026",
+          "locator": "Code of Alabama 34-14A-19(b)(1), page 16",
+          "quote": "the incorporated provision may be signed or initialed, electronically or otherwise, by the residential home builder and the homeowner without the signature of a witness."
+        }
+      ],
+      "calculations": [],
+      "review": {
+        "revision": "7c80bf068094ef16846f0263ec9728c67865e1800390ea6da1855174fb6481c3",
+        "reviewer": "reader2-contractorlaw-al",
+        "reason": "34-14A-19(b)(1) lets the builder and homeowner sign or initial the provision 'without the signature of a witness' when the builder has insurance, and the stem says insured and places it in the contract. One witness is the rule of (b)(2) for an uninsured builder and of the superseded 2025 text. Two or three are never required.",
+        "math": "none",
+        "official": true,
+        "question": true,
+        "answer": true,
+        "alternatives": true,
+        "explanation": true
+      },
+      "verified_on": "2027-01-02",
+      "documents": {
+        "https://hblb.alabama.gov/wp-content/uploads/2026/12/HBLB-LAW-REGS-COMBINED.pdf": "60d14ed9a436a579fab3d1a1ac7c7d125369c1eeb354cdf79896b3ca5c7f03b0"
+      }
+    }
+  }
+}
